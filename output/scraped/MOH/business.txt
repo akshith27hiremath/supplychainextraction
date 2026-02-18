@@ -1,0 +1,537 @@
+=== SEC 10-K FILING ===
+Company: Molina Healthcare Inc.
+Ticker: MOH
+Industry: Healthcare - Insurance
+Section: Business Description (Item 1)
+Fiscal Year End: 20241231
+Filing Date: 2025-02-11
+========================
+
+ Item 1. BUSINESS 
+
+OVERVIEW 
+
+ABOUT MOLINA HEALTHCARE 
+
+Molina Healthcare, Inc., a FORTUNE 500 company, provides managed healthcare services under the Medicaid and Medicare programs, and through the state insurance marketplaces (the &#8220;Marketplace&#8221;). Molina was founded in 1980 as a provider organization serving low-income families in Southern California and reincorporated in Delaware in 2002. We served approximately 5.5 million members as of December 31, 2024, located across 21 states. 
+
+Our business footprint, as of December 31, 2024, is illustrated below. 
+
+FINANCIAL HIGHLIGHTS ##TABLE_START &#160; Year Ended December 31, &#160; 2024 2023 (In millions, except per-share amounts) Premium Revenue $ 38,627 $ 32,529 Total Revenue $ 40,650 $ 34,072 
+
+Medical Care Ratio (&#8220;MCR&#8221;) (1) 
+
+89.1 % 88.1 % Net Income $ 1,179 $ 1,091 Net Income per Diluted Share $ 20.42 $ 18.77 ##TABLE_END
+
+_______________________ 
+
+(1) Medical care ratio represents medical care costs as a percentage of premium revenue. 
+
+OUR SEGMENTS 
+
+We currently have four reportable segments consisting of: 1) Medicaid; 2) Medicare; 3) Marketplace; and 4) Other. 
+
+The Medicaid, Medicare, and Marketplace segments represent the government-funded or sponsored programs under which we offer managed healthcare services. The Other segment, which is insignificant to our consolidated results of operations, includes long-term services and supports consultative services in Wisconsin. 
+
+Refer to Notes to Consolidated Financial Statements, Note 16, &#8220;Segments,&#8221; for further information, including segment revenue and profit information. 
+
+Molina Healthcare, Inc. 2024 Form 10-K | 3 
+
+SEGMENT MEMBERSHIP 
+
+The following table summarizes our membership by segment as of the dates indicated: 
+
+##TABLE_START As of December 31, 2024 2023 Medicaid 4,890,000 4,542,000 Medicare 242,000 172,000 Marketplace 403,000 281,000 Total 5,535,000 4,995,000 ##TABLE_END
+
+SEGMENT PREMIUM REVENUE 
+
+The following table presents our consolidated premium revenue by segment for the periods indicated: 
+
+##TABLE_START Year Ended December 31, 2024 2023 (In millions) Medicaid $ 30,579 $ 26,327 Medicare 5,542 4,179 Marketplace 2,506 2,023 Total $ 38,627 $ 32,529 ##TABLE_END
+
+MISSION 
+
+Our mission is to improve the health and lives of our members by delivering high-quality health care. 
+
+VISION 
+
+We will distinguish ourselves as the low-cost, most effective and reliable health plan delivering government-sponsored care. 
+
+STRATEGY 
+
+Our long-term growth strategy remains unchanged, as we continue to be a pure-play government-sponsored healthcare business, which provides us with opportunities to compete in high-growth, synergistic market segments with attractive and sustainable margins. Our strategic priorities include: 
+
+&#8226; Organic growth of our core businesses by growing with new state procurement opportunities, retaining existing contracts, increasing market share in current service areas and pursuing carve-in and/or adjacent opportunities; 
+
+&#8226; Inorganic growth through accretive acquisitions; 
+
+&#8226; Reinvesting excess capital in the business or returning it to shareholders (e.g., share repurchases); and 
+
+&#8226; Strong MCR and general and administrative (&#8220;G&#38;A&#8221;) management to drive attractive and sustainable margins. 
+
+Our strategy analyzes our changing environment to identify the largest opportunities and risks within our portfolio and the adequacy of our capabilities. 
+
+Landscape. The competition is fierce, as our markets are attractive. Public policy and demographics continue to be positive catalysts for growth. The integration of Medicaid and low-income Medicare poses an opportunity and a threat, but the Marketplace risk pool continues to stabilize. Our evolving portfolio and environment require us to focus on developing new capabilities. 
+
+Retrospective. We have successfully executed our strategic plan and have confidence that we can continue to do so. We have achieved 19% revenue growth and 12% earnings per share growth from 2019 to 2024. We have achieved an 80% new contract win rate, and a 90% re-procurement win rate for Medicaid requests for proposal (&#8220;RFPs&#8221;) during this timeframe. 
+
+The Plan. Our long-term strategy remains unchanged. Our current target is 11% to 13% revenue growth, and 13% to 15% earnings per share growth, leading us to achieve $52 to $55 billion in premium revenue by 2027. We plan to maintain our balanced approach to growth, including market share gains, new state contracts, and mergers and 
+
+Molina Healthcare, Inc. 2024 Form 10-K | 4 
+
+acquisitions. We will continue to focus on driving market share gains through improved execution of enrollment and retention. Our proven track record of RFP success makes us confident in our ability to retain current revenue and to pursue the majority of new state opportunities with a continued high win rate. We plan to continue executing on our acquisitions pipeline at attractive prices and with strong integrations. 
+
+How We Will Execute. To enable the achievement of our growth strategy, we will continue providing low-cost and high quality health care services, with a seamless member experience, evolving capabilities in value-based contracting and strong clinical operations. We will also continue maintaining a strong capital foundation, enhancing the operating model, our management processes and organizational design, harnessing the power of our second line leaders and staff, and seeking continual talent upgrades. As part of our operating enhancements, we are making appreciable investments in AI administrative tools and initiatives to create efficiencies and save costs. 
+
+KEY DEVELOPMENTS 
+
+We are pleased with the continued success of our profitable growth strategy, which included strong performance on Medicaid state procurements in 2024, and the Bright Health Medicare and ConnectiCare acquisitions that we closed on January 1, 2024, and February 1, 2025, respectively. Collectively, newly reported RFP successes and acquisitions in 2024 represent nearly $7 billion of incremental annual premium revenue, which will be partially realized in 2025, is expected to be mostly realized in 2026 and is expected to be fully realized in 2027 and 2028. More detail on recent developments and accomplishments relating to our growth strategy is presented below: 
+
+Connecticut Acquisition&#8212;Marketplace and Medicare. Effective February 1, 2025, we closed on our acquisition of ConnectiCare Holding Company, Inc. (&#8220;ConnectiCare&#8221;), a wholly owned subsidiary of EmblemHealth, Inc. ConnectiCare is a leading health plan in the state of Connecticut serving approximately 140,000 members across Marketplace, Medicare, and certain commercial products. The purchase price for the transaction was $350 million. 
+
+Idaho Procurement&#8212;Medicaid and Medicare . In December 2024, the Idaho Department of Health and Welfare announced that it intends to award a contract to our Idaho health plan to administer the state&#8217;s Dually-Eligible Medicare/Medicaid Managed Care Plan, which provides access to integrated benefits to the state&#8217;s dual eligible population. The new contract, which is expected to commence on January 1, 2026, is expected to have an initial term of four years, with a potential one-year extension. 
+
+Georgia Procurement&#8212;Medicaid. In December 2024, the Georgia Department of Administrative Services issued the Notice of Intent to Award in the Georgia Families Medicaid Managed procurement. Our Georgia health plan was the top scorer, and was noticed for award of one of the four statewide contracts. The new contract was originally scheduled to commence on July 1, 2025; however, due to ongoing procurement protests, we now anticipate implementation beginning on July 1, 2026. 
+
+Ohio Procurement&#8212;Medicare. In November 2024, our Ohio health plan was awarded a contract to provide benefits to the state&#8217;s Next Generation MyCare program. The new contract is expected to commence on January 1, 2026 in the 29 counties where MyCare Ohio is currently available, with statewide expansion of the program to follow as quickly as possible. 
+
+Michigan Procurement&#8212;Medicare. In October 2024, our Michigan health plan was awarded a contract to provide benefits for the state&#8217;s Highly Integrated Dual Eligible Special Needs Plan (&#8220;HIDE D-SNP&#8221;) in six service regions. In November 2024, the Michigan procurement office announced it was cancelling the previously-issued notice of intent to award contracts. The state simultaneously re-issued the RFP. In December 2024, we were re-awarded the contract in eleven service regions, Michigan&#8217;s entire lower peninsula. This award facilitates the transition of our existing Medicare-Medicaid Plan (&#8220;MMP&#8221;) members to a HIDE D-SNP product and ensures a new dual-eligibles growth opportunity by expanding our footprint from two regions to eleven. The new contract, which is expected to commence on January 1, 2026 in select regions, will be implemented statewide in 2027 and is expected to continue for seven years, with up to three renewal options. 
+
+Massachusetts Procurement&#8212;Medicare. In September 2024, our Massachusetts health plan was selected to proceed to contract negotiations to operate both One Care and Senior Care Options plans. This selection is expected to allow us to operate the One Care 21-64 program, and to retain our position in the Senior Care Options program. The programs provide physical, behavioral, long-term services and supports, and other community services to dual-eligibles. The new contract is expected to commence on January 1, 2026. 
+
+Florida Procurement&#8212;Medicaid. In July 2024, we were notified that the Florida Agency for Healthcare Administration awarded a Medicaid managed care contract to Molina Healthcare of Florida. The contract commenced on February 1, 2025 and will run through December 31, 2030. We expect to serve approximately 90,000 Medicaid beneficiaries in Miami-Dade County. 
+
+Molina Healthcare, Inc. 2024 Form 10-K | 5 
+
+New Mexico Procurement&#8212;Medicaid. Our new contract with the New Mexico Health Care Authority commenced on July 1, 2024 and will run through December 31, 2026, with a further expected extension. The new contract added approximately 33,000 members. 
+
+Wisconsin Procurement&#8212;Medicaid. In May 2024, the Wisconsin Department of Health Services awarded a contract to provide services under the Family Care and Family Care Partnership program in its Geographic Service Region 5 to our Wisconsin health plan. The contract commenced on January 1, 2025, and is expected to have a duration of two years, with an option for three two-year extensions. Additionally, we were re-awarded our sole contract position in the self-directed long-term services and supports personal care program. 
+
+Michigan Procurement&#8212;Medicaid. In April 2024, we announced that the Michigan Department of Health and Human Services awarded a Comprehensive Health Care Program contract to our Michigan health plan. We were awarded the contract in six service regions. The new Medicaid contract commenced on October 1, 2024. The new contract is expected to have a duration of five years, with an option for three one-year extensions. 
+
+Mississippi Procurement&#8212;Medicaid. In the second quarter of 2024, the Mississippi Division of Medicaid extended the existing contracts for the state fiscal year that began on July 1, 2024. We now expect the new four-year contract, which will cover both TANF &#38; ABD and CHIP, to commence on July 1, 2025. 
+
+Texas Procurement&#8212;Medicaid - STAR CHIP. In the first quarter of 2024, we were notified of the Texas Health and Human Services Commission&#8217;s intent to award us a contract for Temporary Assistance for Needy Families (&#8220;TANF&#8221;) and Children&#8217;s Health Insurance Program (&#8220;CHIP&#8221;) (known in Texas as the STAR &#38; CHIP programs, and both existing contracts for Molina), expanding our footprint and expecting to grow our market share. The expected start of operations and other final contract terms are still pending. 
+
+Virginia Procurement&#8212;Medicaid. In April of 2024, the Virginia Department of Medical Assistance Services (&#8220;DMAS&#8221;) issued a notice of intent to award which did not include our Virginia health plan as an awardee for its Cardinal Care Managed Care (&#8220;CCMC&#8221;) procurement. We exercised our right to protest that decision. On April 19, 2024, DMAS upheld its notice of intent to award in response to our protest. On April 26, 2024, Molina filed a legal action in Virginia Circuit Court over DMAS&#8217;s decision not to award Molina a CCMC contract. The state court action continues. A trial date has not been set. In addition, DMAS separately notified us that they were exercising the contractual extension option for current contract for the period from July 1, 2024 through June 30, 2025. 
+
+California Acquisition&#8212;Medicare. Effective January 1, 2024, we closed on our acquisition of 100% of the issued and outstanding capital stock of Bright Health Medicare, which added approximately 109,000 members. 
+
+California Procurement&#8212;Medicaid. Our new contract with the California Department of Health Care Services (&#8220;DHCS&#8221;) commenced on January 1, 2024, which enabled us to continue servicing Medi-Cal members in most of our existing counties and significantly expanded our footprint in Los Angeles County. 
+
+Nebraska Procurement&#8212;Medicaid. Our new contract with the Nebraska Department of Health and Human Services commenced on January 1, 2024, which added approximately 114,000 members. 
+
+Texas Procurement&#8212;Medicaid - STAR+PLUS. In the first quarter of 2023, we were notified of the Texas Health and Human Services Commission&#8217;s intent to award us a contract for Texas&#8217; Medicaid-managed care program for adults with disabilities or who are age 65 or older (known in Texas as the STAR+PLUS program). The new STAR+PLUS contract began on September 1, 2024 and grew our market share. 
+
+CAPITAL MANAGEMENT 
+
+Continued management of our cash, investments, and capital structure is enabling us to meet the short- and long-term objectives and obligations of our business while maintaining liquidity and financial flexibility. We have continued to execute a capital plan that has produced a strong and stable balance sheet, with a simplified capital structure, which resulted in the following accomplishments in 2024: 
+
+&#8226; Our regulated health plans paid $997 million in total dividends to the parent company, representing cash in excess of their capital needs. 
+
+&#8226; Investment income increased $58 million in 2024, or 15%, due mainly to growth in invested assets. 
+
+&#8226; In November 2024, we completed the private offering of $750 million aggregate principal amount of 6.250% senior notes due 2033. We used the approximately $740 million in net proceeds from this offering for general corporate purposes, which may include repayment of indebtedness, share repurchases, funding for acquisitions, capital expenditures, additions to working capital and capital contributions to our health plan subsidiaries to meet statutory requirements in new or existing states. 
+
+Molina Healthcare, Inc. 2024 Form 10-K | 6 
+
+&#8226; In the third and fourth quarters of 2024, we completed purchases of our common stock pursuant to stock purchase programs authorized by our board of directors in September 2023 and October 2024, respectively. Under these programs, pursuant to Rule 10b5-1 trading plans, we: 
+
+&#9702; Purchased approximately 1,465,000 shares for $500 million in the third quarter of 2024 (average cost of $341.25 per share). 
+
+&#9702; Purchased approximately 1,666,000 shares for $500 million in the fourth quarter of 2024 (average cost of $300.04 per share). 
+
+OUR BUSINESS 
+
+MEDICAID 
+
+Overview 
+
+Medicaid was established in 1965 under the U.S. Social Security Act to provide healthcare and long-term services and support to low-income Americans. Although jointly funded by federal and state governments, Medicaid is a state-operated and state-implemented program. Subject to federal laws and regulations, states have significant flexibility to structure their own programs in terms of eligibility, benefits, delivery of services, and provider payments. As a result, there are 56 separate Medicaid programs&#8212;one for each U.S. state, each U.S. territory, and the District of Columbia. 
+
+The federal government guarantees matching funds to states for qualifying Medicaid expenditures based on each state&#8217;s federal medical assistance percentage (&#8220;FMAP&#8221;). A state&#8217;s FMAP is calculated annually and varies inversely with average personal income in the state. The approximate average FMAP across all jurisdictions is currently 62%, and currently ranges from a federally established FMAP floor of 50% to as high as 83%. Most states have contracted with managed care plans to provide Medicaid services to beneficiaries, seeking to increase budget predictability, constrain spending, improve access to care and value, and meet other objectives. 
+
+We expect our Medicaid enrollment to increase by over 100,000 in 2025, to a total of five million members by the end of the year. In 2025, we anticipate a benefit from our recent RFP successes in Florida, New Mexico, Wisconsin, Michigan, Mississippi and Texas, as well as from organic growth. 
+
+We participate in the following Medicaid programs: 
+
+&#8226; Temporary Assistance for Needy Families (&#8220;TANF&#8221;) &#8211; This is the most common Medicaid program. It primarily covers low-income families with children. 
+
+&#8226; Medicaid Aged, Blind or Disabled (&#8220;ABD&#8221;) &#8211; ABD programs cover low-income persons with chronic physical disabilities or behavioral health impairments. ABD beneficiaries typically use more services than those served by other Medicaid programs because of their critical health issues. 
+
+&#8226; Children&#8217;s Health Insurance Program (&#8220;CHIP&#8221;) &#8211; CHIP is a joint federal and state matching program that provides healthcare coverage to children whose families earn too much to qualify for Medicaid coverage. States have the option of administering CHIP through their Medicaid programs. 
+
+&#8226; Medicaid Expansion &#8211; In states that have elected to participate, Medicaid Expansion provides eligibility to nearly all low-income individuals under age 65 with incomes at or below 138% of the federal poverty line. 
+
+&#8226; Long Term Services and Supports (&#8220;LTSS&#8221;) &#8211; LTSS programs cover a range of medical and personal care assistance that people may need &#8211; for several weeks, months, or years &#8211; when they experience difficulty completing self-care tasks as a result of aging, chronic illness, or disability. Such services include, but are not limited to, nursing facility care, adult daycare programs, home health aide services, personal care services, transportation, and supported employment as well as assistance provided by a family caregiver. 
+
+Contracts 
+
+Our state Medicaid contracts typically have terms of three to five years, contain renewal options exercisable by the state Medicaid agency, and allow either the state or the health plan to terminate the contract with or without cause. Such contracts are subject to risk of loss in states that issue RFPs open to competitive bidding by other health plans. If one of our health plans is not a successful responsive bidder to a state RFP, its contract may not be renewed. 
+
+In addition to contract renewal, our state Medicaid contracts may be amended periodically to include or exclude certain health benefits, such as pharmacy services, behavioral health services, or long-term care services, the addition or withdrawal of populations such as the ABD; and expansion into or retraction from certain new regions or service areas. 
+
+Molina Healthcare, Inc. 2024 Form 10-K | 7 
+
+Status of Significant Contracts 
+
+Our Medicaid premium revenue constituted 79% of our consolidated premium revenue in the year ended December 31, 2024. Our Medicaid contracts with the states of California, New York, Texas, and Washington each accounted for approximately 10% or more of our consolidated Medicaid premium revenues in the year ended December 31, 2024. The current status of each of these contracts is described below. 
+
+California . The three DHCS Medi-Cal contracts and plan-to-plan subcontract for Los Angeles County commenced on January 1, 2024, which enabled us to continue serving Medi-Cal members in Los Angeles, Riverside/San Bernardino, Sacramento, and San Diego counties and significantly expanded our footprint in Los Angeles County. The expansion in Los Angeles County added 500,000 new members. Our California Medicaid contracts represented premium revenue of approximately $4,121 million, or 13%, of our consolidated Medicaid premium revenue in 2024. 
+
+New York. Our presence in New York increased substantially after completion of the Magellan Complete Care acquisition in December 2020, the Affinity Health Plan acquisition in October 2021 and the AgeWell New York acquisition in 2022. Affinity Health Plan is a Medicaid managed care organization serving members in New York City, Westchester, Orange, Nassau, Suffolk, and Rockland counties in New York. AgeWell is a specialty managed care organization that provides long-term care services at home or in the community for those who are chronically ill or disabled in The Bronx, New York City, Queens, Brooklyn, Nassau, Westchester, and Suffolk counties. Our New York Medicaid contracts represented premium revenue of approximately $3,373 million, or 11%, of our consolidated Medicaid premium revenue in 2024. 
+
+Texas. Our new contract for the Texas STAR+PLUS program commenced on September 1, 2024, retaining our entire existing footprint in each of Bexar, Dallas, El Paso, Harris, Hidalgo, Jefferson, Northeast Texas, and Tarrant service areas and grew our market share. In the first quarter of 2024, we were notified of the Texas Health and Human Services Commission&#8217;s intent to award us a contract for TANF and CHIP (known in Texas as the STAR &#38; CHIP programs, and both existing contracts for Molina), expanding our footprint, and expecting to grow our market share. The expected start of operations and other final contract terms are still pending. Our Texas Medicaid contracts represented approximately $4,126 million, or 14%, of consolidated Medicaid premium revenue in 2024. 
+
+Washington. Our managed care contract with the Washington State Health Care Authority (&#8220;HCA&#8221;) covers all ten regions of the state&#8217;s Apple Health Integrated Managed Care program, and was effective through December 31, 2024. HCA has renewed the contract through December 31, 2025, with a further renewal expected for 2026. HCA is expected to re-procure for Medicaid with an anticipated release of an RFP no earlier than sometime in 2026, with an expected contract effective date of January 1, 2027. Our Washington Medicaid contract represented approximately $3,998 million, or 13%, of consolidated Medicaid premium revenue in 2024. 
+
+A loss of any of our significant Medicaid contracts could have a material adverse effect on our business, financial condition, cash flows, or results of operations. 
+
+Basis for Premium Rates 
+
+Under our Medicaid contracts, state government agencies pay our health plans per-member per-month (&#8220;PMPM&#8221;) rates that vary by state, line of business, demographics and, in most instances, health risk factors. CMS requires these rates to be actuarially sound. In exchange for the payment received, Molina arranges, pays for, and manages healthcare services provided to Medicaid beneficiaries. Therefore, our health plans are at risk for the medical costs associated with their members&#8217; healthcare. Premium rates under our Medicaid contracts are subject to each state&#8217;s annual appropriation process. The premium rates paid to our health plans may vary substantially between states and among various government programs and may not be commensurate with the current medical cost trends in the states and the health acuity levels of our members. For the year ended December 31, 2024, Medicaid program PMPM premium rates ranged from $290 to $1,380. 
+
+Member Enrollment and Marketing 
+
+Most states allow eligible Medicaid members to select the Medicaid plan of their choice. This opportunity to choose a plan is typically afforded to the member at the time of first enrollment and, at a minimum, annually thereafter. In some of the states in which we operate, a substantial majority of new Medicaid members voluntarily select a plan with the remainder subject to the auto-assignment process described below, while in other states less than half of new members voluntarily choose a plan. 
+
+Our Medicaid health plans may benefit from auto-assignment of individuals who do not choose a plan, but for whom participation in managed care programs is mandatory. Each state differs in its approach to auto-assignment, but one or more of the following criteria is typical in auto-assignment algorithms: a Medicaid beneficiary's previous enrollment with a health plan or experience with a particular provider contracted with a health plan, enrolling family 
+
+Molina Healthcare, Inc. 2024 Form 10-K | 8 
+
+members in the same plan, a plan's quality or performance status, a plan&#8217;s network and enrollment size, awarding all auto-assignments to a plan with the lowest bid in a county or region, and equal assignment of individuals who do not choose a plan in a specified county or region. 
+
+Our Medicaid marketing efforts are regulated by the states in which we operate, each of which imposes different requirements for, or restrictions on, Medicaid sales and marketing. These requirements and restrictions are revised from time to time. None of the jurisdictions in which we operate permit direct sales by Medicaid health plans. 
+
+MEDICARE 
+
+Overview 
+
+Medicare is a federal program that provides eligible persons age 65 and over, and some disabled persons, with a variety of hospital, medical insurance, and prescription drug benefits. Medicare is funded by Congress, and administered by CMS. Medicare beneficiaries may enroll in a Medicare Advantage plan, under which managed care plans contract with CMS to provide benefits that are comparable to original Medicare. Since 2006, Medicare beneficiaries have had the option of selecting a prescription drug benefit from an existing Medicare Advantage plan. The drug benefit, available to beneficiaries for a monthly premium, is subject to cost-sharing depending upon the specific benefit design of the selected plan. 
+
+Over 12 million low-income elderly and disabled people qualify for both the Medicare and Medicaid programs (&#8220;dual eligible&#8221; individuals). These beneficiaries are more likely than other Medicare beneficiaries to be frail, live with multiple chronic conditions, and have functional and cognitive impairments. Medicare is their primary source of health insurance coverage. Medicaid supplements Medicare by paying for services not covered by Medicare, such as dental care and long-term care services and supports, and by helping to cover Medicare&#8217;s premiums and cost-sharing requirements. Together, these two programs help to shield very low-income Medicare beneficiaries from potentially unaffordable out-of-pocket medical and long-term care costs. 
+
+We expect our Medicare enrollment to increase by approximately 3% in 2025, to a total of 250,000 members by the end of the year, including the 39,000 members we added as a result of the ConnectiCare acquisition, effective February 1, 2025. In 2025, we are participating in Medicare in all our markets except Florida and Iowa. 
+
+We participate in the following Medicare programs: 
+
+&#8226; Medicare Advantage-Part D (&#8220;MAPD&#8221;) &#8211; We contract with CMS under the Medicare Advantage program to provide benefits in excess of original Medicare, including cost-sharing and enhanced prescription drug benefits under Part D, that are targeted towards low-income beneficiaries; 
+
+&#8226; Dual Eligible Special Needs Plan (&#8220;D-SNP&#8221;) &#8211; We contract with CMS to provide benefits in excess of original Medicare, including care coordination complex case management and care management; 
+
+&#8226; Highly-Integrated Dual Special Needs Plans (&#8220;HIDE&#8221;) &#8211; We contract with CMS and state Medicaid agencies to integrate care at a higher level than a typical D-SNP for dually eligible beneficiaries; 
+
+&#8226; Fully-Integrated Dual Special Needs Plans (&#8220;FIDE&#8221;) &#8211; We contract with CMS and state Medicaid agencies to fully integrate care for dually eligible beneficiaries under a single managed care plan; 
+
+&#8226; Medicare-Medicaid Plans (&#8220;MMP&#8221;) &#8211; To coordinate care and deliver services in a more financially efficient manner, some states have undertaken demonstration programs to integrate Medicare and Medicaid services for dual-eligible individuals. Our MMPs are transitioning to other products, as described further below. 
+
+Contracts 
+
+We enter into MAPD contracts with CMS annually, and for D-SNP, HIDE, FIDE and MMP (collectively, &#8220;dual-eligible programs&#8221;), we enter into contracts with CMS, in partnership with each state&#8217;s department of health and human services. Such contracts typically have terms of one to three years. 
+
+Status of MMP Contracts 
+
+In May 2022, CMS published a Final Rule that addressed the termination of the Financial Alignment Initiative Demonstration. Under a provision within the Final Rule, states can maintain their existing MMP through a two-year extension until December 31, 2025, so long as the applicable state provided CMS with a transition plan by October 1, 2022. In the proposed rule for contract year 2025, CMS has further provided states with a process for identifying a pathway to a FIDE or HIDE D-SNP plan. 
+
+Our California MMP members were transitioned to Molina&#8217;s California EAE-SNP products early in 2023. 
+
+In November 2024, our Ohio health plan was awarded a contract to provide benefits to the state&#8217;s Next Generation MyCare program. The new contract is expected to commence on January 1, 2026 in the 29 counties where MyCare 
+
+Molina Healthcare, Inc. 2024 Form 10-K | 9 
+
+Ohio is currently available, with statewide expansion of the program following as quickly as possible. 
+
+In December 2024, our Michigan health plan was awarded a contract to provide benefits for the state&#8217;s HIDE D-SNP in eleven service regions. The new contract, which is expected to commence on January 1, 2026 in select regions, will be implemented statewide in 2027. 
+
+In South Carolina, we expect MMP members to be cross-walked to a HIDE product without an RFP process. In Texas, we expect MMP members to be cross-walked to a FIDE product without an RFP process. Illinois has issued an RFP to transition MMP members to a FIDE D-SNP effective January 1, 2026. 
+
+Basis for Premium Rates 
+
+Under Medicare Advantage, managed care plans contract with CMS, and for the dual-eligible programs with CMS and state governments, to provide benefits in exchange for a PMPM premium payment that varies based on health plan Star rating and member demographics, including county of residence and health risk factors. The premium payment considers inflation, non-benefit expense requirements, other Medicare Advantage bids submitted to CMS, changes in utilization patterns and average per capita fee-for-service Medicare costs in the calculation of the PMPM premium payment. Amounts payable to us under the dual-eligible programs and Medicare Advantage contracts are subject to annual revision by CMS, including any federal budget cuts or tax changes applicable to Medicare. We elect to participate in each Medicare service area or region on an annual basis. 
+
+CMS developed the Medicare Advantage Star ratings system to help beneficiaries choose among competing plans, awarding between 1.0 and 5.0 stars to Medicare Advantage plans based on performance in certain measures of quality. The Star ratings are used by CMS to award quality bonus payments to Medicare Advantage plans. Beginning with the 2014 Star ratings, Medicare Advantage plans were required to achieve a minimum of 4.0 Stars to qualify for a quality bonus payment. In addition, a Medicare Advantage plan will be determined to be low-performing if it receives fewer than three stars for three consecutive years. Beginning in 2016, those Medicare plans that achieve less than a three-star rating for three consecutive years will be issued a notice of non-renewal of their contract for the following year. See further discussion of Star ratings under Operations/Quality . 
+
+Medicare Advantage premiums are subject to retroactive increase or decrease based on the health status of our Medicare members, as measured by member risk scores determined pursuant to the CMS risk adjustment model. The data we provide to CMS to determine risk scores is subject to audit by CMS at the contract level, by plan year on an on-going basis. Such risk adjustment data validation (&#8220;RADV&#8221;) audits can result in retroactive and prospective premium adjustments. We record the estimated impact of audit settlements as a reduction to premium revenues, based upon available information, in the year that CMS determines repayment is required. On January 30, 2023, CMS finalized its approach to RADV audits, including its decision to extrapolate the results of audit samples when calculating payment errors, which will also not include the Fee-For-Service Adjuster. CMS will apply extrapolation to audits for the 2018 payment year. On November 14, 2024, CMS initiated the payment year 2018 MA RADV audits, and CMS expects to begin issuing payment year 2018 audit findings in mid-calendar year 2026. CMS also announced the removal of the Fee-For-Service Adjuster from the risk adjustment data validation audit methodology beginning for payment year 2018. On March 31, 2023, CMS issued its final 2024 Medicare Advantage Rate Announcement, which implements a three-year phase-in of certain changes to the methodology CMS will use to perform risk adjustment for plan years 2024 through 2026. Under the new risk adjustment model that was implemented in 2024, CMS has changed the manner by which over 2,000 diagnosis codes, across a range of disease and condition categories, are considered for purposes of patient risk scoring, with certain of these codes no longer impacting risk scoring. On April 1, 2024, CMS released the 2025 Medicare Advantage Rate Announcement, which continues the three-year phase in by blending 67% of the risk score calculated using the updated 2024 MA risk adjustment model with 33% of the risk score calculated using the 2020 MA risk adjustment model. In addition, CMS also finalized improvements to the Part D drug benefit for 2025, limiting out-of-pocket costs for prescription drugs for seniors to no more than $2,000. 
+
+Compared with our Medicaid programs, Medicare programs generate higher average PMPM revenues and healthcare costs. For the year ended December 31, 2024, Medicare program PMPM premium rates ranged from $1,140 to $4,310. 
+
+Member Enrollment and Marketing 
+
+Our Medicare members may be enrolled through auto-assignment, as described above in &#8220;Medicaid&#8212;Member Enrollment and Marketing,&#8221; or by enrolling in our plans with the assistance of insurance agents employed by Molina, outside brokers, or via the Internet. Generally, the enrollment period occurs between mid-October and early December for coverage that begins on the following January 1. 
+
+Molina Healthcare, Inc. 2024 Form 10-K | 10 
+
+Our Medicare marketing and sales activities are regulated by CMS and the states in which we operate. CMS has oversight over all marketing materials used by Medicare Advantage plans, and in some cases has imposed advance approval requirements. CMS generally limits sales activities to those conveying information regarding benefits, describing the operations of our managed care plans, and providing information about eligibility requirements. 
+
+We employ our own insurance agents and contract with independent, licensed insurance agents to market our Medicare Advantage products. We have continued to expand our use of independent agents because the cost of these agents is largely variable and we believe the use of independent, licensed agents is more conducive to the shortened Medicare selling season and the open enrollment period. The activities of our independent, licensed insurance agents are also regulated by CMS. We also use direct mail, mass media and the Internet to market our Medicare Advantage products. 
+
+MARKETPLACE 
+
+Overview 
+
+The ACA authorized the creation of Marketplace insurance exchanges, allowing individuals and small groups to purchase federally subsidized health insurance effective January 1, 2014. Marketplace plans must be ACA-compliant, meeting standards established by the federal government, including a requirement to cover certain essential health benefits. Certain beneficiaries qualify for premium tax credits and cost-sharing reductions based on annual household income. Plans are categorized by metal tiers (Platinum, Gold, Silver or Bronze), which determine how beneficiaries and the plan share costs (e.g., premiums, out-of-pocket costs and deductibles). We offer Marketplace plans in many of the states where we offer Medicaid health plans. Our plans allow our Medicaid members to stay with their providers as they transition between Medicaid and the Marketplace. Additionally, our plans remove financial barriers to quality care and seek to minimize members' out-of-pocket expenses. In 2025, we are participating in the Marketplace in all our markets except Arizona, Iowa, Massachusetts, Nebraska, New York, and Virginia. 
+
+We expect our Marketplace enrollment to increase by almost 50% in 2025, to a total of 580,000 members by the end of the year, including the 66,000 members we added as a result of the ConnectiCare acquisition, effective February 1, 2025. This would represent an estimated Marketplace premium revenue increase of approximately 60% in 2025, while continuing to maintain our target margins. 
+
+Contracts 
+
+We enter into contracts with CMS annually for the state Marketplace programs. These contracts have a one-year term ending on December 31, and must be renewed annually. 
+
+Basis for Premium Rates 
+
+For Marketplace, we develop each state&#8217;s premium rates during the spring of each year for policies effective in the following calendar year. Premium rates are based on our estimates of utilization of services and unit costs, anticipated member risk acuity and related federal risk adjustment transfer amounts, and non-benefit expenses such as administrative costs, taxes, and fees. The premium rates are filed for approval with the various state and federal authorities in accordance with the rules and regulations applicable to the ACA individual market, including, but not limited to, minimum loss ratio thresholds and adjustments for permissible rate variations by age, geographic area, and variations in plan design. In the year ended December 31, 2024, Marketplace program PMPM premium rates ranged from $400 to $1,980. 
+
+Member Enrollment and Marketing 
+
+Our Marketplace members enroll in our plans with the assistance of insurance agents employed by Molina, outside brokers, vendors, direct to consumer marketing, and via the Internet. 
+
+While our Marketplace sales activities are regulated by CMS (such as eligibility determinations), our marketing activities are regulated by the individual states in which we operate. Some states require us to obtain prior approval of our marketing materials, others simply require us to provide them with copies of our marketing materials, and some states do not request our marketing materials. We are able to freely contact our members and provide them with marketing materials as long as those materials are fair and do not discriminate. 
+
+Our Marketplace sales and marketing strategy is to provide high quality, affordable, compliant and consumer-centric Marketplace products through a variety of distribution channels. Our Marketplace products are displayed on the Federally Facilitated Marketplace (&#8220;FFM&#8221;) and the State Based Marketplace (&#8220;SBM&#8221;) in the states in which we participate in the Marketplace. We also contract with independent, licensed insurance agents to market our Marketplace products. The activities of our independently licensed insurance agents are also regulated by both 
+
+Molina Healthcare, Inc. 2024 Form 10-K | 11 
+
+CMS and the departments of insurance in the states in which we participate. Our sales cycle typically peaks during the annual Open Enrollment Period (&#8220;OEP&#8221;) as defined and regulated by CMS and the applicable FFM and SBM . 
+
+TRENDS AND UNCERTAINTIES 
+
+REGULATORY DEVELOPMENTS AND RELATED TRENDS 
+
+Federal Economic Stabilization and Other Programs 
+
+The COVID-19 pandemic was the worst public health crisis of the last 100 years, and a national public health emergency (&#8220;PHE&#8221;) was declared. The surge of COVID-19 cases, hospitalizations, and testing requirements put increased pressure on medical costs in 2020 and 2021. The increases were more than offset by a reduction in non-COVID related costs, including the postponement and cancellation of elective procedures; however, many of our state Medicaid partners implemented medical cost risk corridors, which resulted in increased rebate payments back to the states. The impact of the pandemic began to decrease in 2022, as the high levels of vaccination, widespread population immunity, and available treatments significantly reduced the risk of severe COVID-19 disease, hospitalization, and death. 
+
+The Consolidated Appropriations Act of 2023 authorized states to resume redeterminations and terminate coverage for ineligible enrollees starting on April 1, 2023, irrespective of the status of the PHE. Consequently, all states in which we operate had begun disenrolling members, resulting in a loss of members that were gained due to the suspension of redetermination for Medicaid eligibility during the PHE. 
+
+The PHE officially ended on May 11, 2023. There are several healthcare programs tied to the PHE which were impacted by this change in policy. These include coverage of COVID-19 testing and vaccines, changes to the Medicare fee schedule for COVID-related treatments, and free coverage of at-home COVID-19 diagnostic tests. Per federal statutory and regulatory requirements, some of these programs concluded with the end of the PHE, while some continued through 2024, and some are expected to remain in place permanently. 
+
+Operations 
+
+Enrollment and Premium Revenue 
+
+Excluding acquisitions and our exit from Puerto Rico, we estimate we added approximately one million new Medicaid members since March 31, 2020, when we first began to report on the impacts of the pandemic. We believe this membership increase was mainly due to the suspension of redeterminations for Medicaid eligibility. Due to the resumption of redeterminations discussed above, we estimate we lost approximately 675,000 members, based on our experience to date. The medical cost profile of members who have been disenrolled is more favorable than the Medicaid segment average, and when combined with higher utilization in our continuing population, our Medicaid MCR for the year ended December 31, 2024 was higher than our expectations and above our long-term target. Based on the experience to date, we expect that we will ultimately retain approximately 30% of the membership gained since March 31, 2020. 
+
+LEGISLATIVE AND POLITICAL ENVIRONMENT 
+
+PRESSURES ON FUNDING 
+
+Due to states&#8217; budget challenges and political agendas at both the state and federal levels, there are a number of different legislative proposals being considered, some of which would involve significantly reduced federal or state spending on the Medicaid and Medicare programs, constitute a fundamental change to the federal role in healthcare and, if enacted, could have a material adverse effect on our business, financial condition, cash flows, or results of operations. These proposals include elements such as the following, as well as numerous other potential changes and reforms: 
+
+&#8226; Changes in the entitlement nature of Medicaid (and perhaps Medicare as well) by capping future increases in federal health spending for these programs, reducing the FMAP, paid to states by the federal government, overall or solely for the ACA Medicaid expansion population in states, and shifting much more of the risk for health costs in the future to states and consumers; 
+
+&#8226; Reversing the ACA&#8217;s expansion of Medicaid that enables states to cover low-income childless adults; 
+
+&#8226; Changing Medicaid to a state block grant program, including potentially capping spending on a per-enrollee basis; 
+
+&#8226; Requiring Medicaid beneficiaries to work; 
+
+&#8226; Limiting the amount of lifetime benefits for Medicaid beneficiaries; 
+
+&#8226; Raising Medicare eligibility to age 67; and 
+
+&#8226; In some states, shifting to an alignment of Medicaid and Medicare for dual eligible members. 
+
+Molina Healthcare, Inc. 2024 Form 10-K | 12 
+
+Recently, members of the U.S. House of Representatives have started to weigh a series of legislative proposals targeting Medicaid, Medicare, and other entitlement programs as part of a broader campaign to reduce federal spending, and they may pursue these spending cuts in exchange for their support of raising the debt ceiling, the legal cap that allows the U.S. government to borrow money to pay its bills. In addition, President Trump has issued a number of executive orders intended to reduce government spending, and we expect there will be continued proposals targeting reimbursement methodologies and the number of individuals eligible for government healthcare programs. 
+
+AFFORDABLE CARE ACT 
+
+In addition to past proposals calling for the full repeal of the Affordable Care Act - proposals which could be renewed again in the future - proposed changes and reforms to the ACA have included, or may include, the following: 
+
+&#8226; Eliminating or reducing the advanced premium tax credits and cost sharing reductions for low-income individuals who purchase their health insurance through the Marketplaces; 
+
+&#8226; Expanding and encouraging the use of private health savings accounts; 
+
+&#8226; Providing for insurance plans that offer fewer and less extensive health insurance benefits than under the ACA&#8217;s essential health benefits package, including broader use of catastrophic coverage plans, or short-term health insurance; 
+
+&#8226; Establishing and funding high risk pools or reinsurance programs for individuals with chronic or high-cost conditions; and 
+
+&#8226; Allowing insurers to sell insurance across state lines. 
+
+The passage of any of these changes or other reforms could have a material adverse effect on our business, financial condition, cash flows, or results of operations. 
+
+OPERATIONS 
+
+QUALITY 
+
+Our long-term success depends, to a significant degree, on the quality of the services we provide. We are focused on providing our members effective and appropriate access to care at the right time and in the right setting, including preventive health and wellness and care management. We offer our government customers, members and providers reliable service and a seamless experience. 
+
+As of December 31, 2024, 19 of our health plans were accredited by the National Committee for Quality Assurance (&#8220;NCQA&#8221;), and 17 of our health plans have earned NCQA&#8217;s Health Equity Accreditation, which is awarded to organizations that lead the market in providing culturally and linguistically sensitive services and work to reduce disparities in health care. Additionally, eight health plans earned NCQA&#8217;s Long Term Services and Supports Distinction. We believe that these objective measures of quality are important to state Medicaid agencies, as a growing number of states link reimbursement and patient assignment to quality scores. 
+
+In October 2022, CMS published its updated Medicare 2023 Star Ratings based on plan year 2021 data. For the 2023 Star Ratings, five of our plans had a decrease of 0.5 Stars, two of our plans had a decrease of 1 Star, one plan had a decrease of 1.5 Stars, and two plans either maintained or increased Star Ratings by 0.5. The decreases to the 2023 Star Ratings impacted the 2024 bonus year payments. 
+
+In October 2023, CMS published its updated Medicare 2024 Star Ratings based on plan year 2022 data. For the 2024 Star Ratings, three of our plans had a decrease of 0.5 Stars, one of our plans had a decrease of 1 Star, four plans maintained their ratings, and one plan had an increase of 0.5 Stars. The decreases to the 2024 Star Ratings impact the 2025 bonus year payments. 
+
+In October 2024, CMS published its updated Medicare 2025 Star Ratings based on plan year 2023 data. For the 2025 Star Ratings, six plans maintained their ratings, two plans had an increase of 0.5 Stars, and one plan had an increase of 1 Star, and three of our plans had a decrease of 0.5 Stars. The 2025 Star Rating included an additional plan reaching 3.5 Stars, strengthening our 2026 rebates. 
+
+Approximately 45% of our 2025 Medicare premium revenue is not impacted by Star Ratings. We are actively working on improvement plans and remain committed to invest in these programs to improve our quality Star scores with a focus on member experience and access measures. 
+
+Molina Healthcare, Inc. 2024 Form 10-K | 13 
+
+For the states where our health plans are accredited by the NCQA and/or have Medicare Star Ratings, the table below presents such health plans&#8217; NCQA status, as well as their current scores as part of the Medicare Star Ratings, which measures the quality of Medicare plans across the country using a 5-star rating system. 
+
+PROVIDERS 
+
+We arrange healthcare services for our members through contracts with a vast network of providers, including independent physicians and physician groups, hospitals, ancillary providers, and pharmacies. We strive to ensure that our providers have the appropriate expertise and cultural and linguistic experience. 
+
+The quality, depth and scope of our provider network are essential if we are to ensure quality, cost-effective care for our members. In partnering with quality, cost-effective providers, we utilize clinical and financial information derived by our medical informatics function, as well as the experience we have gained in serving Medicaid members, to gain insight into the needs of both our members and our providers. 
+
+Physicians 
+
+We contract with both primary care physicians and specialists, many of whom are organized into medical groups or independent practice associations. Primary care physicians provide office-based primary care services. Primary care physicians may be paid under capitation or fee-for-service contracts and may receive additional compensation by providing certain preventive care services. Under capitation payment arrangements, healthcare providers receive fixed, pre-arranged monthly payments per enrolled member, whereas under fee-for-service payment arrangements, healthcare providers are paid a fee for each particular service rendered. Our specialists care for patients for a specific episode or condition, usually upon referral from a primary care physician, and are usually compensated on a fee-for-service basis. When we contract with groups of physicians on a capitated basis, we monitor their solvency. 
+
+Molina Healthcare, Inc. 2024 Form 10-K | 14 
+
+Hospitals 
+
+We generally contract with hospitals that have significant experience dealing with the medical needs of the Medicaid population. We reimburse hospitals under a variety of payment methods, including fee-for-service, per diems, diagnostic-related groups, capitation, and case rates. 
+
+Ancillary Providers 
+
+Our ancillary agreements provide coverage of medically-necessary care, including laboratory services, home health, physical, speech and occupational therapy, durable medical equipment, radiology, ambulance and transportation services, and are reimbursed on a capitation and fee-for-service basis. 
+
+Pharmacy 
+
+We outsource pharmacy benefit management services, including claims processing, pharmacy network contracting, rebate processing and mail and specialty pharmacy fulfillment services. Via a &#8220;Market Check&#8221; provision in the agreement with our long-standing pharmacy benefit management (&#8220;PBM&#8221;) company, CVS Caremark (&#8220;Caremark&#8221;), we re-negotiated network and administrative costs (for calendar years 2024 through 2026) to Molina&#8217;s benefit. The benefit was largely driven by improvements in network rates, partially offset by higher administrative costs. 
+
+MEDICAL MANAGEMENT 
+
+Our mission is to improve the health outcomes and lives of our members by delivering high-quality healthcare. We believe our singular focus on government-sponsored healthcare enables us to identify and implement efficiencies that distinguish us as the low-cost, high-quality health plan of choice. We emphasize primary care physicians as the central point of delivery for routine and preventive care, coordination of referrals to specialists, and appropriate assessment of the need for hospital care. This model has proved to be an effective method of coordinating medical care for our members. 
+
+Utilization Management 
+
+Our goal is to optimize access to low-cost, high-quality care. This is achieved by sound clinical policy based on current evidence-based practices. Additionally, we continuously monitor utilization patterns and strive to identify new opportunities to reduce costs and improve quality of care. Our utilization management process serves as a bridge to identify at-risk members for referral into internally developed case management programs such as &#8220; Transitions of Care ,&#8221; which facilitates post-discharge safety and appropriate outcomes. 
+
+Population Management 
+
+We believe high-quality, affordable care is achieved through a variety of programs tailored to our members&#8217; emerging needs. Individuals are identified for interventions, and programs are customized, based on predictive analytics and our member assessment process. These tools ensure that the appropriate level of services and support are provided to address physical health, behavioral health, and social determinants of health. This comprehensive and customized approach is designed to help members achieve their goals and improve their overall quality of life. 
+
+Pharmacy Management 
+
+Our pharmacy programs are designed to make us a trusted partner in improving member health and healthcare affordability. We strategically partner with physicians and other healthcare providers who treat our members. This collaboration results in drug formularies and clinical initiatives that promote improved patient care. We employ full-time pharmacists and pharmacy technicians who work closely with providers to educate them about our formulary products, clinical programs, and the importance of cost-effective care. 
+
+Medical Cost Management 
+
+We use various strategies to mitigate the negative effects of healthcare cost inflation. Specifically, our health plans use coordination of care programs for our members, product and benefit designs, hospital inpatient management systems, sophisticated analytics, and care management programs related to complex chronic conditions, prenatal and premature infant care and certain other conditions. Our health plans emphasize preventive healthcare and appropriate use of specialty and hospital services with their contracted independent providers. There can be no assurance, however, that our strategies to mitigate medical care cost inflation will be successful. Competitive pressures, new healthcare and pharmaceutical product introductions, demands from healthcare providers and customers, applicable regulations, or other factors may affect our ability to control medical care costs. 
+
+Molina Healthcare, Inc. 2024 Form 10-K | 15 
+
+INFORMATION TECHNOLOGY 
+
+Our business is dependent on effective and secure information systems that assist us in processing provider claims, monitoring utilization and other cost factors, supporting our medical management techniques, providing data to our regulators, and implementing our data security measures. Our members and providers also depend upon our information systems for enrollment, premium processing, primary care and specialist physician roster access, membership verifications, claims status, provider payments, and other information. 
+
+We have partnered with third parties to support our information technology systems. This makes our operations vulnerable to adverse effects if such third parties fail to perform adequately. In 2019, we entered into an agreement with a third-party vendor who manages certain of our information technology services including, among other things, our infrastructure operations, end-user services, data centers, public cloud and application management. In 2022, we extended our agreement for an additional seven years. As a result of the agreement, we were able to reduce our administrative expenses, while improving the reliability of our information technology functions, and maintain targeted levels of service and operating performance. A portion of these services are provided on our premises, while other portions of the services are performed at the vendor&#8217;s facilities. 
+
+Our information systems require an ongoing commitment of significant resources to maintain, protect, and enhance existing systems and develop new systems to keep pace with continuing changes in information processing technology, evolving systems and regulatory standards, changing customer preferences, acquisitions and increased security risks. 
+
+CENTRALIZED SERVICES 
+
+We provide certain centralized medical and administrative services to our subsidiaries pursuant to administrative services agreements that include, but are not limited to, information technology, product development and administration, underwriting, claims processing, customer service, certain care management services, human resources, marketing, purchasing, risk management, actuarial, finance, accounting, compliance, legal and public relations. 
+
+COMPETITIVE CONDITIONS AND ENVIRONMENT 
+
+We face varying levels of competition. Healthcare reform proposals may cause organizations to enter or exit the market for government-sponsored health programs. However, the licensing requirements and bidding and contracting procedures in some states may present partial barriers to entry into our industry. 
+
+We compete for government contracts, renewals of those government contracts, members, and providers. State agencies consider many factors in awarding contracts to health plans. Among such factors are the health plan&#8217;s provider network, quality scores, medical management, degree of member satisfaction, timeliness of claims payment, and financial resources. Potential members typically choose a health plan based on a specific provider being a part of the network, the quality of care and services available, accessibility of services, and reputation or name recognition of the health plan. We believe factors that providers consider in deciding whether to contract with a health plan include potential member volume, payment methods, timeliness and accuracy of claims payment, and administrative service capabilities. 
+
+Medicaid 
+
+The Medicaid managed care industry is subject to ongoing changes as a result of healthcare reform, business consolidations and new strategic alliances. We compete with national, regional, and local Medicaid managed care companies, and health maintenance organizations, principally on the basis of size, location, quality of the provider network, quality of service, and reputation. There is increasing competition driven by renewed interest from large national health plans. Our primary competitors in the Medicaid managed care industry include Centene Corporation, CVS Health Corporation, Elevance Health, Inc., UnitedHealth Group Inc., and large not-for-profit healthcare organizations. Competition can vary considerably from state to state, and some of our competitors have larger membership bases and/or greater financial resources than our health plans in the markets in which we compete. 
+
+Medicare 
+
+The Medicare market is highly competitive across the country, with large competitors, such as CVS Health Corporation, Humana Inc., and UnitedHealth Group Inc. 
+
+Marketplace 
+
+Margins and the risk pool are stabilizing with the market returning to rational pricing; however, a potential sunset of enhanced subsidiaries creates risk to near-term growth and risk pool stability. Low-income members who receive 
+
+Molina Healthcare, Inc. 2024 Form 10-K | 16 
+
+government subsidies comprise the vast majority of Marketplace membership, which is served by a limited number of health plans. Our primary competitor for low-income Marketplace membership is Centene Corporation. 
+
+REGULATION 
+
+Our health plans are highly regulated by both state and federal government agencies. Regulation of managed care products and healthcare services varies from jurisdiction to jurisdiction, and changes in applicable laws and rules occur frequently. Regulatory agencies generally have discretion to issue regulations and interpret and enforce laws and rules. Compliance with such laws and rules may lead to additional costs related to the implementation of additional systems, procedures and programs that we have not yet identified. Such agencies have become increasingly active in recent years in their review and scrutiny of health insurers and managed care organizations, including those operating in the Medicaid and Medicare programs. 
+
+HIPAA AND THE HITECH ACT 
+
+In 1996, Congress enacted the Health Insurance Portability and Accountability Act (&#8220;HIPAA&#8221;). All health plans are subject to HIPAA, including ours. HIPAA generally requires health plans to: 
+
+&#8226; Establish the capability to receive and transmit electronically certain administrative healthcare transactions, such as claims payments, in a standardized format; 
+
+&#8226; Afford privacy to patient health information; and 
+
+&#8226; Protect the privacy of patient health information through physical and electronic security measures. 
+
+In 2009, the Health Information Technology for Economic and Clinical Health Act (&#8220;HITECH&#8221;) imposed requirements on uses and disclosures of health information; included requirements for HIPAA business associate agreements; extended parts of HIPAA privacy and security provisions to business associates; added data breach notification requirements for covered entities and business associates and reporting requirements to the U.S. Department of Health and Human Services (&#8220;HHS&#8221;) and, in some cases, to the media; strengthened enforcement; and imposed higher financial penalties for HIPAA violations. In the conduct of our business, depending on the circumstances, we may act as either a covered entity and/or a business associate. HIPAA privacy regulations do not preempt more stringent state privacy laws and regulations that may apply to us. 
+
+We maintain a HIPAA compliance program, which we believe complies with HIPAA privacy and security regulations, and monitor our compliance with applicable state and federal privacy and security laws and regulations. 
+
+Healthcare reform created additional tools for fraud prevention, including increased oversight of providers and suppliers participating or enrolling in Medicaid, CHIP, and Medicare. Those enhancements included mandatory licensure for all providers, and site visits, fingerprinting, and criminal background checks for higher risk providers. 
+
+FRAUD AND ABUSE LAWS AND THE FALSE CLAIMS ACT 
+
+Because we receive payments from federal and state governmental agencies, we are subject to various laws commonly referred to as &#8220;fraud and abuse&#8221; laws, including federal and state anti-kickback statutes, prohibited referrals, and the federal False Claims Act, which permit agencies and enforcement authorities to institute a suit against us for violations and, in some cases, to seek treble damages, criminal and civil fines, penalties, and assessments. Violations of these laws can also result in exclusion, debarment, temporary or permanent suspension from participation in government healthcare programs, or the institution of corporate integrity agreements. Liability under such federal and state statutes and regulations may arise if we know, or it is determined that we should have known, that information we provide to form the basis for a claim for government payment is false or fraudulent. 
+
+Fraud, waste and abuse prohibitions encompass a wide range of operating activities, including kickbacks or other inducements for referral of members or for the coverage of products (such as prescription drugs) by a plan, billing for unnecessary medical services by a provider, upcoding, payments made to excluded providers, improper marketing, and the violation of patient privacy rights. In particular, there has recently been increased scrutiny by the Department of Justice on health plans&#8217; risk adjustment practices, particularly in the Medicare program. Companies involved in government healthcare programs such as Medicaid and Medicare are required to maintain compliance programs to detect and deter fraud, waste and abuse, and are often the subject of fraud, waste and abuse investigations and audits. 
+
+The federal government has taken the position that claims presented in violation of the federal anti-kickback statute may be considered a violation of the federal False Claims Act. In addition, under the federal civil monetary penalty statute, the HHS Office of Inspector General has the authority to impose civil penalties against any person who, among other things, knowingly presents, or causes to be presented, certain false or otherwise improper claims. Qui tam actions under federal and state law are brought by a private individual, known as a relator, on behalf of the 
+
+Molina Healthcare, Inc. 2024 Form 10-K | 17 
+
+government. A relator who brings a successful qui tam lawsuit can receive 15 to 30 percent of the damages the government recovers from the defendants, which damages are trebled under the False Claims Act. Because of these financial inducements offered to plaintiffs, qui tam actions have increased significantly in recent years, causing greater numbers of healthcare companies to incur the costs of having to defend false claims actions, many of which are spurious and without merit. In addition, meritorious false claims actions could result in fines, or debarment from the Medicare, Medicaid, or other state or federal healthcare programs. 
+
+LICENSING AND SOLVENCY 
+
+Our health plans are generally licensed by the insurance departments in the states in which they operate, except the following: our California health plans are licensed by the California Department of Managed Health Care; one of our New York health plans is licensed as a prepaid health services plan by the New York State Department of Health; and our Massachusetts health plan is regulated as a risk-bearing entity by the Massachusetts Executive Office of Health and Human Services. 
+
+Our health plans are subject to stringent requirements to maintain a minimum amount of statutory capital determined by statute or regulation, and restrictions that limit their ability to pay dividends to us. For further information, refer to the Notes to Consolidated Financial Statements, Note 15, &#8220;Commitments and Contingencies&#8212;Regulatory Capital Requirements and Dividend Restrictions.&#8221; 
+
+HUMAN CAPITAL 
+
+As of December 31, 2024, we had just over 18,000 employees. Our diverse employee population reflects the diversity of the members and communities we serve. 
+
+We continue to focus on providing opportunities for our employees that are intellectually stimulating and emotionally fulfilling, and programs and benefits that are financially rewarding. We are also focused on attracting and retaining top talent in a competitive market. 
+
+We continue to introduce improvements focused on employee development, leader effectiveness, hiring strategies, and human capital policies and practices. We believe these improvements help us to achieve our goal to become a destination employer in the government-sponsored healthcare industry. 
+
+Annually, we invite all employees to participate in our engagement survey. The purpose of our survey is to obtain honest, comprehensive feedback on what is going well, and which strategic, operational or cultural concerns are top of mind for our employees. Our results demonstrate improvement and exceed industry benchmarks. 
+
+Succession planning and managing our talent pipelines continue to be key to our human capital strategy. We regularly monitor high performer retention and development. Our performance management practices and pay and recognition programs are aligned with meeting and exceeding our corporate objectives. The board of directors has purview to our employee engagement survey results, key executive performance, and succession planning. 
+
+We offer formal leadership development programs including new leader orientation, executive onboarding, front-line leadership essentials, and experienced leader development. We have targeted development plans for critical roles with an emphasis on leadership and business acumen. 
+
+We invest in our workforce through market competitive total rewards including pay, benefits and time-off. Our pay and recognition programs are designed to engage, motivate and reward top performers and attract new talent. To foster ownership and align the interests of employees with shareholders, we offer an Employee Stock Purchase Plan and grant equity-based compensation under our long-term incentive plan to eligible employees. 
+
+We also offer a comprehensive suite of benefits to all eligible employees, including, among others: 
+
+&#8226; Comprehensive health insurance coverage for employees working 30 hours or more per week; 
+
+&#8226; 401(k) employer matching contributions of up to 100% on the first 4% contributed by the employee; 
+
+&#8226; Personal time off that provides employees with paid time away from work, combining vacation and sick leave; 
+
+&#8226; Paid parental leave to support bonding time for new parents; 
+
+&#8226; Volunteer time off that provides employees with paid time away from work to build strong community partnerships and connect with the people we serve; 
+
+&#8226; Employee wellness programs that provide tools and incentives to live a healthy life focusing on physical, emotional, financial, and work well-being; 
+
+&#8226; Supplemental life insurance and disability plans to provide financial security for our employees and their families; 
+
+&#8226; Employee discount and other programs, including tuition reimbursement; and 
+
+Molina Healthcare, Inc. 2024 Form 10-K | 18 
+
+&#8226; Employee assistance program benefits that provide up to six confidential counseling sessions per rolling 12-month period and includes assistance with physical, emotional, and financial related matters. 
+
+AVAILABLE INFORMATION 
+
+Our principal executive offices are located at 200 Oceangate, Suite 100, Long Beach, California 90802, and our telephone number is (562) 435-3666. 
+
+You can access our website at www.molinahealthcare.com to learn more about our Company. From that site, you can download and print copies of our Annual Reports on Form 10-K, Quarterly Reports on Form 10-Q, and Current Reports on Form 8-K, along with amendments to those reports. You can also download our Corporate Governance Guidelines, board of directors&#8217; committee charters, Code of Business Conduct and Ethics and Environmental, Social and Governance Report. We make periodic reports and amendments available, free of charge, as soon as reasonably practicable after we file or furnish these reports to the U.S. Securities and Exchange Commission (&#8220;SEC&#8221;). Additionally, the SEC maintains their website, http://www.sec.gov, that contains reports, proxy and information statements, and other information regarding issuers that file electronically with the SEC. We will also provide a copy of any of our corporate governance policies published on our website free of charge, upon request. To request a copy of any of these documents, please submit your request to: Molina Healthcare, Inc., 200 Oceangate, Suite 100, Long Beach, California 90802, Attn: Investor Relations. Information on or linked to our website (including the charters, reports, policies and documents noted above) is neither part of nor incorporated by reference into this Form 10-K or any other SEC filings. 
+
+Molina Healthcare, Inc. 2024 Form 10-K | 19 
+

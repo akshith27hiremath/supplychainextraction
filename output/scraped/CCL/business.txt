@@ -1,0 +1,135 @@
+=== SEC 10-K FILING ===
+Company: Carnival Corporation & plc
+Ticker: CCL
+Industry: Consumer Discretionary - Cruise Lines
+Section: Business Description (Item 1)
+Fiscal Year End: 20241130
+Filing Date: 2025-01-27
+========================
+
+ Item 1. Business . 
+
+A. Overview 
+
+I. Summary 
+
+Carnival Corporation was incorporated in Panama in 1974 and Carnival plc was incorporated in England and Wales in 2000. Carnival Corporation and Carnival plc operate a dual listed company (&#8220;DLC&#8221;), whereby the businesses of Carnival Corporation and Carnival plc are combined through a number of contracts and through provisions in Carnival Corporation&#8217;s Articles of Incorporation and By-Laws and Carnival plc&#8217;s Articles of Association. The two companies operate as if they are a single economic enterprise with a single executive management team and identical Boards of Directors, but each has retained its separate legal identity. Carnival Corporation and Carnival plc are both public companies with separate stock exchange listings and their own shareholders. Together with their consolidated subsidiaries, Carnival Corporation and Carnival plc are referred to collectively in this Form 10-K as &#8220;Carnival Corporation &#38; plc,&#8221; &#8220;company,&#8221; &#8220;our,&#8221; &#8220;us&#8221; and &#8220;we.&#8221; We are the largest global cruise company, and among the largest leisure travel companies, with a portfolio of world-class cruise lines - AIDA Cruises, Carnival Cruise Line, Costa Cruises, Cunard, Holland America Line, P&#38;O Cruises (Australia), P&#38;O Cruises (UK), Princess Cruises and Seabourn. 
+
+During 2024, we announced that we will sunset the P&#38;O Cruises (Australia) brand and fold its Australia operations into Carnival Cruise Line in March 2025. 
+
+II. Purpose &#38; Mission, Vision, Values and Priorities 
+
+Purpose &#38; Mission 
+
+To deliver unforgettable happiness to our guests by providing extraordinary cruise vacations, while honoring the integrity of every ocean we sail, place we visit and life we touch. 
+
+Vision 
+
+As the global leader in the cruise industry, we will lead the way in innovative and sustainable cruising to deliver memorable vacations and build borderless connections. 
+
+Culture Essentials (our Core Values) 
+
+&#8226; Speak Up - Our voice is our strength. Every one of us, regardless of level or role, speaks up when we have questions, comments, concerns, or new ideas. If we see something wrong or that does not seem right, we say something and trust our voices will be heard without fear of retaliation. 
+
+&#8226; Respect &#38; Protect - The health, safety and well-being of our people and the planet are vital. We choose to take decisive actions to respect and protect every life we touch, the places we sail and the laws that govern us. 
+
+&#8226; Empower - We and our team members have the time, tools and support we need to do our best work. We are empowered to take personal ownership and accountability to succeed, and we take pride in our work. 
+
+&#8226; Improve - Our business is built on forward motion. We have the courage to dream big, driving innovation and continuous improvement in guest and team member experiences, operations, compliance, sustainability and beyond. 
+
+&#8226; Listen &#38; Learn - We listen actively and seek to understand before responding, because the more perspectives we have, the better decisions we make. We value and respect the words and ideas of others, keeping an open mind, and learning from our successes and failures. 
+
+&#8226; Communicate - We openly share our knowledge, skills and information across brands, functions and the entire company to further our collective success. Together we champion our purpose &#38; mission, vision, values and company priorities. 
+
+Priorities 
+
+Ensure each of our world-class brands owns its space in the vacation market by delivering extraordinary experiences tailored to its guests. 
+
+We understand vacation expectations and preferences vary widely among our diverse audience of potential guests. To fulfill our purpose &#38; mission, and in the process achieve outstanding guest satisfaction levels, industry-leading demand and improved pricing, each of our brands must carve out a distinct identity for delivering cruise experiences. Our brands must effectively market their uniqueness to existing and potential guests and deliver on their promise across the entire guest journey. 
+
+Become travel and leisure&#8217;s employer of choice. 
+
+We celebrate our diverse team of over 160,000 team members representing approximately 150 countries and are committed to providing a welcoming and inclusive environment where people from different backgrounds, experiences and walks of life can succeed. We care deeply for our team members and must always cultivate an atmosphere of openness, respect and trust. We know our team members are at the heart of inspiring unforgettable happiness, so we strive to be the world&#8217;s number-one choice for hospitality, travel and leisure careers. 
+
+Maintain our commitment to seek excellence in compliance, environmental protection and in looking after the safety, health and well-being of every life we touch. 
+
+Achieving our purpose &#38; mission depends on being good corporate citizens and stewards of the environment. Safeguarding the planet we call home, our guests, the communities we serve, and our Carnival family, and complying with the laws and regulations that govern our business, is vital to our success. 
+
+Set the pace with the industry&#8217;s smartest solutions that deliver on our sustainability roadmap to 2030. 
+
+Our earth, ecosystem and environment are vital to our success. Without the incredible communities and scenic spaces we operate in, our purpose &#38; mission of inspiring unforgettable happiness would be impossible. We are determined to lead the way in sustainable cruising by promoting positive climate action, contributing to a circular economy, partnering with the communities we sail to and from and reducing our environmental footprint. To do this, we are investing in technology upgrades and fleet improvements, piloting alternative fuel types and optimizing itineraries. 
+
+Strengthen our balance sheet and deliver long-term shareholder value. 
+
+In recent years, travel and leisure has endured volatility unlike anything seen in modern history, including unique obstacles that disproportionately affected the cruise industry. With our operations now at full strength and the continued support of our guests, team members, investors and other stakeholders, we are focused on our financial fitness. We are determined to drive revenue, operate effectively and efficiently at scale, generate record levels of cash from operations and invest our capital wisely. We believe this will allow us to responsibly reduce our debt over time, improve our return on invested capital as well as return to investment-grade leverage metrics. 
+
+B. Global Cruise Industry 
+
+I. Overview 
+
+Cruising offers a broad range of products and services to suit vacationing guests of many ages, backgrounds and interests. Each brand in our portfolio meets the needs of a distinct set of consumer psychographics and vacation needs which allows us to penetrate large addressable customer segments. The mobility of cruise ships enables us to move our vessels between regions in order to meet changing demand across different geographic areas. 
+
+Cruise brands can be broadly classified as offering contemporary, premium and luxury cruise experiences. The contemporary experience appeals to a broad segment of the cruise vacation industry, including families with children of all ages, features a variety of activities and entertainment venues and historically includes cruises that last seven days or less. The premium experience emphasizes quality, comfort, style and more destination-focused itineraries. The premium experience generally includes cruises that last from seven to 14 days. The luxury experience is generally characterized by very high standards of accommodation and service, smaller vessel size and exotic itineraries to ports that are inaccessible by larger ships. We have product and service offerings in each of these three broad classifications. 
+
+II. Passenger Capacity by Ocean Going Vessels 
+
+##TABLE_START Passenger Capacity as of December 31 (a) (b) Calendar Year Global Cruise Industry (c) Carnival Corporation &#38; plc 2021 636,270 253,950 2022 663,970 259,060 2023 701,110 263,300 2024 733,010 269,970 2025 777,700 272,380 2026 801,450 272,380 2027 823,630 277,710 ##TABLE_END
+
+(a) 2025-2027 data is estimated based on announced newbuilds and ship retirements. 
+
+(b) In accordance with cruise industry practice, passenger capacity is calculated based on the assumption of two passengers per cabin even though some cabins can accommodate three or more passengers. 
+
+(c) Global cruise industry data was obtained from Cruise Industry News. 
+
+III. Competition 
+
+We compete with land-based vacation alternatives throughout the world, such as hotels, resorts (including all-inclusive resorts), theme parks, organized tours, casinos, vacation ownership properties, and other internet-based alternative lodging sites. Based on 2024 Cruise Industry News statistics, as of December 31, 2024, we, along with our principal cruise competitors Royal Caribbean Group, Norwegian Cruise Line Holdings, Ltd. and MSC Cruises, represented approximately 80% of the cruise industry capacity. 
+
+C. Our Global Cruise Business 
+
+I. Segment and Brand Information ##TABLE_START November 30, 2024 Passenger Capacity Percentage of Total Capacity Number of Cruise Ships 
+
+North America and Australia (&#8220;NAA&#8221;) Segment 
+
+Carnival Cruise Line 89,100 (a) 33 % 27 Princess Cruises 50,580 19 % 16 Holland America Line 22,920 8 % 11 P&#38;O Cruises (Australia) 7,230 (a) 3 % 3 Seabourn 2,640 1 % 6 172,490 64 % 63 Europe Segment 
+
+Costa Cruises (&#8220;Costa&#8221;) 
+
+31,140 12 % 9 
+
+AIDA Cruises (&#8220;AIDA&#8221;) 
+
+32,280 12 % 11 P&#38;O Cruises (UK) 24,300 9 % 7 Cunard 9,770 4 % 4 97,490 36 % 31 269,970 100 % 94 ##TABLE_END
+
+(a) During 2024, we announced that we will sunset the P&#38;O Cruises (Australia) brand and fold its Australia operations into Carnival Cruise Line in March 2025. Pacific Encounter and Pacific Adventure will be transferred to Carnival Cruise Line in early 2025 and Pacific Explorer is expected to leave the fleet in February 2025. 
+
+We also have a Cruise Support segment that includes our portfolio of leading port destinations and exclusive islands as well as other services, all of which are operated for the benefit of our cruise brands. 
+
+In addition to our cruise operations, we own Holland America Princess Alaska Tours, the leading tour company in Alaska and the Canadian Yukon, which complements our Alaska cruise operations. Our tour company owns and operates hotels, lodges, glass-domed railcars and motorcoaches which comprise our Tour and Other segment. 
+
+II. Ships Under Contract for Construction 
+
+As of November 30, 2024, we have a total of six cruise ships expected to be delivered through 2033. Our ship construction contracts are with Fincantieri in Italy and Meyer Werft in Germany. 
+
+##TABLE_START Expected Delivery Date Passenger Capacity Lower Berth Carnival Cruise Line Newbuild April 2027 5,330 Newbuild March 2028 5,330 Newbuild July 2029 6,160 Newbuild July 2031 6,160 Newbuild June 2033 6,160 Princess Cruises Star Princess September 2025 4,310 ##TABLE_END
+
+III. Descriptions of Cruise Brands 
+
+Carnival Cruise Line is &#8220;The World&#8217;s Most Popular Cruise Line&#174;&#8221; and has provided multi-generational family entertainment at exceptional value to its guests for over 50 years. Carnival Cruise Line creates an environment where guests can be their most playful selves on ships that are designed to inspire the experience of bringing people together, with limitless opportunities for guests to create their own fun. 
+
+During 2024, we announced that we will sunset the P&#38;O Cruises (Australia) brand and fold its Australia operations into Carnival Cruise Line in March 2025. Pacific Encounter and Pacific Adventure will be transferred to Carnival Cruise Line in early 2025 and Pacific Explorer is expected to leave the fleet in February 2025. 
+
+Princess Cruises is The Love Boat&#174;, the brand that introduced the world to the elegance and romance of modern-day cruising and has delivered dream vacations to millions of guests for nearly 60 years in the most sought-after destinations. Princess combines extraordinary large ship amenities with elite service personalization and simplicity to create meaningful connections and unforgettable moments in the most incredible settings across the globe. 
+
+Holland America Line has been exploring the world for over 150 years with expertly crafted itineraries, extraordinary service and genuine connections to destinations. Holland America Line visits over 100 countries around the world and has shared the thrill of Alaska with guests for more than 75 years with its ideal mid-sized ships. Guests enjoy extraordinary entertainment at sea and dining venues featuring exclusive dishes by world-famous chefs. 
+
+Seabourn, a leader in ultra-luxury cruising, sails to legendary cities and less-traveled ports. Intimate ships with a yacht-like atmosphere, allow guests to discover the unexpected&#8212;about the world and about themselves. Guests enjoy all ocean-front suites and world-class gourmet dining as they wish. Seabourn creates moments of surprise and delight known as &#8220;Seabourn Moments&#8221; in an environment that fosters building meaningful connections with fellow travelers, crew members and the communities they visit. Seabourn&#8217;s fleet includes two purpose-built ultra-luxury expedition ships offering amenities such as submarines, Zodiacs&#174; and kayaks. 
+
+For over 75 years, Costa has brought wonder to guests&#8217; lives, allowing them to discover unique destinations and experiences both onboard and onshore. Costa's warm hospitality and high-quality onboard services feature a true European touch and Italian passion, setting Costa apart from any other cruise experience. 
+
+AIDA is the most recognized brand in the German cruise market. Its ships visit many beautiful destinations around the world and bring together people of all ages. AIDA inspires guests with excellent service and a variety of extraordinary experiences. The smile on the bow of the ships represents the unique AIDA attitude on life &#8212; relaxed, friendly, colorful, cosmopolitan and uncomplicated. 
+
+P&#38;O Cruises (UK) is Britain&#8217;s largest cruise line and its heritage can be traced back over 185 years. P&#38;O Cruises (UK) welcomes guests to extraordinary travel experiences designed in a distinctively British way - through a blend of discovery, relaxation and exceptional service catered towards British tastes. P&#38;O Cruises (UK)&#8217;s fleet of premium ships deliver authentic travel experiences around the globe, combining style, quality and innovation with a sense of occasion and attention to detail, to create a truly memorable holiday. 
+
+For nearly 185 years, the iconic Cunard fleet has perfected the timeless art of luxury ocean travel. Cunard&#8217;s distinct voyages are meticulously crafted to offer fine dining and bars, unique entertainment, and the famous White Star Service&#174;, comfort and style. A pioneer in transatlantic journeys and World Voyages, its destinations also include Europe, the Caribbean and Alaska. 
+

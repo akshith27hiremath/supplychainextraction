@@ -1,0 +1,95 @@
+=== SEC 10-K FILING ===
+Company: Corpay Inc.
+Ticker: CPAY
+Industry: Professional Services - Fleet Management
+Section: Risk Factors (Item 1A)
+Fiscal Year End: 20241231
+Filing Date: 2025-02-27
+========================
+
+ that we face, refer to Part I, &#8220;Item 1A. Risk Factors.&#8221; 
+
+Use of Third Parties 
+
+To regularly assess whether our cybersecurity strategies and processes remain appropriate to prevent, investigate and address 
+
+cybersecurity-related issues, we engage with information security and forensics firms with specialized industry knowledge. Our 
+
+collaboration with these third parties includes the administration of third-party security questionnaires, risk assessments and 
+
+testing and consultation on security enhancements to attempt to mitigate threats. We also collaborate with third parties, 
+
+regulators and law enforcement, when appropriate, to resolve security incidents and assist in efforts to prevent unauthorized 
+
+access to our processing systems. 
+
+In order to oversee and identify risks from cybersecurity threats and incidents associated our use of third-party service 
+
+providers, we maintain a risk management program designed to help protect against the misuse of information technology. In 
+
+addition to risk assessments and questionnaires obtained upon selection of a new service provider, we also perform annual 
+
+third-party risk assessments to ensure these service providers continue to meet contractual obligations for cybersecurity, 
+
+regulatory and industry requirements. 
+
+Governance 
+
+Board of Directors Oversight 
+
+The Information Technology and Security Committee (ITSC) is responsible for providing oversight and leadership for our 
+
+information technology security and cybersecurity planning processes, policies and objectives. The ITSC is composed of board 
+
+members with both industry knowledge as well as expertise in technology and security, finance and risk management. The 
+
+primary purpose of the committee is to review, assess and make recommendations regarding the long-term strategy for global 
+
+information security and the evolution of our technology in a competitive environment. 
+
+To accomplish this purpose, the information technology and security committee has four primary responsibilities: 
+
+&#8226; to understand the security controls and assessments conducted on major card platforms and concur that such controls 
+
+are comparable to industry best practices and standards as appropriate; 
+
+&#8226; to assess technology modernization plans and processing platform strategies to validate proper investment in multi- 
+
+year initiatives that maintain effective and efficient use of Company resources; 
+
+&#8226; to review progress on significant IT projects against milestones and quality indicators and evaluate actions intended to 
+
+drive quality and timeliness; and 
+
+&#8226; to evaluate the prioritization of strategies for intellectual property protection. 
+
+Management's Role 
+
+The Board and the information technology and security committee directed the formation of a cross-functional cybersecurity 
+
+council and receive regular cybersecurity reports from the Company's Chief Information Officer (CIO) and the CISO , among 
+
+others. These reports include updates on our cybersecurity strategy and execution of its processes, including updates on 
+
+procedures to prepare for, prevent, detect, respond to and recover from (as applicable) cybersecurity incidents. Such updates 
+
+also include updates on our continued compliance with regulatory requirements. Our information security and risk management 
+
+program is periodically evaluated by third-party specialists, and the results of those reviews are reported to the Board. 
+
+Our CISO, who reports directly to our CIO, has served in various roles in information technology and information security for 
+
+over 20 years, with experience in technology risk management, cybersecurity, compliance, network engineering, information 
+
+systems and business resiliency. He is a Certified Information Systems Security Professional and Certified Information Systems 
+
+Auditor. 
+
+Our CISO manages our information security and oversees our data security personnel and our incident response and business 
+
+continuity management programs to assess and manage the cybersecurity element of our risk management program, including 
+
+policies, cybersecurity training, security operations and engineering, cybersecurity threat detection and incident response. Our 
+
+CISO informs and updates the Board about any information security incidents that may pose a significant risk to us. 
+

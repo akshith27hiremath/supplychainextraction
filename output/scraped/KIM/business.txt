@@ -1,0 +1,377 @@
+=== SEC 10-K FILING ===
+Company: Kimco Realty Corporation
+Ticker: KIM
+Industry: Real Estate - Retail
+Section: Business Description (Item 1)
+Fiscal Year End: 20241231
+Filing Date: 2025-02-21
+========================
+
+ Item 1. Bu siness 
+
+Overview 
+
+The Company is the leading owner and operator of high-quality, open-air, grocery-anchored shopping centers and mixed-use properties in the United States. The Company&#8217;s mission is to create destinations for everyday living that inspire a sense of community and deliver value to our many stakeholders. 
+
+The Company began operations through its predecessor, The Kimco Corporation, which was organized in 1966 upon the contribution of several shopping center properties owned by its principal stockholders. In 1973, these principals formed the Company as a Delaware corporation, and, in 1985, the operations of The Kimco Corporation were merged into the Company. The Company completed its initial public stock offering (the &#8220;IPO&#8221;) in November 1991, and, commencing with its taxable year which began January 1, 1992, elected to qualify as a REIT in accordance with Sections 856 through 860 of the Internal Revenue Code of 1986, as amended (the &#8220;Code&#8221;). To qualify as a REIT, the Company must meet several organizational and operational requirements and is required to annually distribute at least 90% of its net taxable income, determined without regard to the dividends paid deduction and excluding any net capital gain. In addition, the Company will be subject to federal income tax at regular corporate rates to the extent that it distributes less than 100% of its net taxable income, including any net capital gains. In January of 2023, the Company consummated the Reorganization into an UPREIT structure as described in the Explanatory Note at the beginning of this Annual Report. If, as the Company believes, it is organized and operates in such a manner so as to qualify and remain qualified as a REIT under the Code, the Company generally will not be subject to U.S. federal income tax, provided that distributions to its stockholders equal at least the amount of its REIT taxable income, as defined in the Code. The Company maintains certain subsidiaries that made joint elections with the Company to be treated as taxable REIT subsidiaries (&#8220;TRSs&#8221;). This permits the Company to engage in certain business activities that a REIT may not conduct directly, by conducting such business activities through such TRSs. A TRS is subject to federal and state taxes on its income, and the Company includes a provision for taxes in its consolidated financial statements. In 1994, the Predecessor reorganized as a Maryland corporation. In March 2006, the Predecessor was added to the S&#38;P 500 Index, an index containing the stock of 500 Large Cap companies, most of which are U.S. corporations. The Company's common stock, Class L Depositary Shares, Class M Depositary Shares, and Class N Depositary Shares are traded on the New York Stock Exchange (&#8220;NYSE&#8221;) under the trading symbols &#8220;KIM&#8221;, &#8220;KIMprL&#8221;, &#8220;KIMprM&#8221;, and &#8220;KIMprN&#8221;, respectively. 
+
+The Company is a self-administered REIT and has not engaged, nor does it expect to retain, any REIT advisors in connection with the operation of its properties. The Company&#8217;s ownership interests in real estate consist of its consolidated portfolio and portfolios where the Company owns an economic interest, such as properties in the Company&#8217;s investment real estate management programs, where the Company partners with institutional investors and also retains management. 
+
+The Company began to expand its operations through the development of real estate and the construction of shopping centers but revised its growth strategy to focus on the acquisition and redevelopment of existing shopping centers that include a grocery component. Additionally, the Company developed various residential and mixed-use operating properties and continues to obtain entitlements to embark on additional projects of this nature through re-development opportunities. 
+
+The Company has implemented its investment real estate management format through the establishment of various institutional joint venture programs, in which the Company has noncontrolling interests. The Company earns management fees, acquisition fees, disposition fees as well as promoted interests based on achieving certain performance metrics. 
+
+In addition, the Company has capitalized on its established expertise in retail real estate by establishing other ventures in which the Company owns a smaller equity interest and provides management, leasing and operational support for those properties. The Company has also provided preferred equity capital to real estate professionals and, from time to time, provides real estate capital, retail real estate financing and management services to both healthy and distressed retailers. The Company has also made selective investments in secondary market opportunities where a security or other investment is, in management&#8217;s judgment, priced below the value of the underlying assets, however, these investments are subject to volatility within the equity and debt markets. 
+
+At December 31, 2024, the Parent Company is the managing member of Kimco OP and owns 99.84% of the limited liability company interests of, and exercises exclusive control over, Kimco OP as described in detail in the Explanatory Note to this Form 10-K. 
+
+As of December 31, 2024, the Company had interests in 568 shopping center properties (the &#8220;Combined Shopping Center Portfolio&#8221;), aggregating 101.1 million square feet of gross leasable area (&#8220;GLA&#8221;), located in 30 states. In addition, the Company had 67 other property interests, primarily including net leased properties, preferred equity investments, and other investments, totaling 5.5 million square feet of GLA. 
+
+&#160; 
+
+&#160; 
+
+RPT Merger 
+
+On August 28, 2023, the Company and RPT Realty (&#8220;RPT&#8221;) announced that they had entered into a definitive merger agreement (the &#8220;Merger Agreement&#8221;) pursuant to which the Company would acquire RPT through a series of mergers (collectively, the &#8220;RPT Merger&#8221;). On January 2, 2024, RPT merged with and into the Company, with the Company continuing as the surviving public company. The RPT Merger added 56 open-air shopping centers, 43 of which were wholly-owned and 13 of which were owned through a joint venture, comprising 13.3 million square feet of GLA. In addition, as a result of the RPT Merger, the Company obtained RPT&#8217;s 6% stake in a 49-property net lease joint venture. 
+
+Under the terms of the Merger Agreement, each RPT common share was converted into 0.6049 of a newly issued share of the Company&#8217;s common stock, together with cash in lieu of fractional shares, and each 7.25% Series D Cumulative Convertible Perpetual Preferred Share of RPT was converted into the right to receive one depositary share representing one one-thousandth of a share of the Company&#8217;s newly issued 7.25% Class N Cumulative Convertible Perpetual Preferred Stock, par value $1.00 per share (&#8220;Class N Preferred Stock&#8221;). In connection with the RPT Merger, the Company issued 53.0 million shares of common stock, 1.8 million depositary shares of Class N Preferred Stock, and 953,400 OP Units. See Footnote 2 of the Notes to Consolidated Financial Statements for further details on the RPT Merger. 
+
+Economic Conditions 
+
+The economy continues to face challenges, which could impact the Company and its tenants, including elevated inflation and interest rates. These factors could slow economic growth and adversely affect the Company and its tenants which could negatively affect the overall demand for retail space, including the demand for leasable space in the Company&#8217;s properties and could materially adversely impact the Company&#8217;s business, financial condition, results of operations or stock price. The Company continues to monitor economic, financial, and social conditions and will assess its asset portfolio for any impairment indicators. If the Company determines that any of its assets are impaired, the Company would be required to take impairment charges, and such amounts could be material. 
+
+Business Objective and Strategies 
+
+The Company has developed a strong nationally diversified portfolio of open-air, grocery anchored shopping centers located in drivable first-ring suburbs primarily within 18 major metropolitan Sun Belt and coastal markets, which are supported by strong demographics, significant projected population growth, and where the Company perceives significant barriers to entry. As of December 31, 2024, the Company derived 82% of its proportionate share of annualized base rental revenues from these top major metro markets. The Company&#8217;s shopping centers provide essential, necessity-based goods and services to the local communities and are primarily anchored by a grocery store, home improvement center, off-price retailer, discounter and/or service-oriented tenant. 
+
+The Company&#8217;s focus on high-quality locations has led to significant opportunities for value creation through the reinvestment in its assets to add density, replace outdated shopping center concepts, and better meet changing consumer demands. In order to add density to existing properties, the Company has obtained multi-family entitlements for 12,379 units of which 3,357 units have been constructed as of December 31, 2024. The Company continues to place strategic emphasis on live/work/play environments and in reinvesting in its existing assets, while building shareholder value. This philosophy is exemplified by the Company&#8217;s Signature Series TM properties which include key value creation projects in the Company's portfolio that exemplify our transformation and highlight our focus on quality, concentration around core metropolitan statistical areas, and/or growth through redevelopment and development opportunities. Signature Series properties also include fully entitled, shovel-ready mixed-use projects, and opportunities that the Company continues to identify and entitle as it seeks to achieve the highest and best use of its real estate, enhance its communities, and create value for its stakeholders for years to come. 
+
+The strength and security of the Company&#8217;s balance sheet remains central to its strategy. The Company&#8217;s strong balance sheet and liquidity position are evidenced by its investment grade unsecured debt ratings (A-/BBB+/Baa1) by three major ratings agencies. The Company maintains one of the longest weighted average debt maturity profiles in the REIT industry, now at 8.0 years. The Company expects to continue to operate in a manner that fosters strong debt and fixed charge coverage metrics. 
+
+Business Objective 
+
+The Company&#8217;s primary business objective is to be the premier owner and operator of open-air, grocery-anchored shopping centers, and a growing portfolio of mixed-use assets, in the U.S. The Company believes it can achieve this objective by: 
+
+&#8226; increasing the value of its existing portfolio of properties and generating higher levels of portfolio growth; 
+
+&#8226; increasing cash flows for reinvestment and/or for distribution to shareholders while maintaining conservative payout ratios; 
+
+&#8226; maintaining strong debt metrics and its A-/BBB+/Baa1 unsecured debt ratings; 
+
+&#8226; continuing growth in desirable demographic areas with successful retailers, primarily focused on grocery anchors; and 
+
+&#160; 
+
+&#160; 
+
+&#8226; increasing the number of entitlements for residential use. 
+
+During September 2024, Fitch Ratings assigned the Company a rating of A- for its senior unsecured debt, assigned a BBB credit rating for its preferred stock, and assigned its &#8216;Stable&#8217; rating outlook. As a result, the Company achieved certain interest rate reductions and facility fee reduction for its unsecured revolving credit facility (the &#8220;Credit Facility&#8221;) and unsecured term loans. In addition, during September 2024, S&#38;P Global Ratings affirmed the Company's BBB+ credit rating for its senior unsecured debt and changed its outlook from 'Stable' to 'Positive'. During January 2025, Moody's Ratings affirmed the Company's Baa1 credit rating, for its senior unsecured debt rating and changed its outlook from 'Stable' to 'Positive'. 
+
+Business Strategies 
+
+The Company believes it is well positioned to achieve sustainable growth, with its strong core portfolio and its recent acquisitions allowing the Company to achieve higher occupancy levels, increased rental rates and rental growth in the future. To further achieve the Company's business objectives it has identified the following strategic goals: 
+
+&#8226; Capitalizing on efficiencies and advantages of scale to serve as the best-in-class operator for tenants. 
+
+&#8226; Providing essential, necessity-based goods and services to local communities. 
+
+&#8226; Maintaining a strong balance sheet with ample liquidity. 
+
+&#8226; Expanding a nationally diversified portfolio located in the high barrier to entry, first-ring suburbs within key major metropolitan Sun Belt and coastal markets. 
+
+&#8226; Unlocking the highest and best use of real estate through its entitlement program and redevelopment projects through a disciplined capital allocation strategy. 
+
+&#8226; Leading in corporate responsibility, delivering value to investors, tenants, employees and communities. 
+
+&#160; 
+
+The Company has identified the following areas where it is well positioned for sustainable growth in the future. 
+
+&#160; 
+
+##TABLE_START &#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+High Quality, Diversified Portfolio 
+
+&#160; 
+
+Accretive Capital 
+
+Allocation 
+
+&#160; 
+
+Significant Financial Strength 
+
+&#160; 
+
+Corporate Responsibility Leadership 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#8226; Well positioned, grocery anchored portfolio in major Sun Belt and coastal markets, with 91% of the portfolio within the Sun Belt and/or coastal markets 
+
+&#8226; Highly diversified tenant base led by healthy mix of essential, necessity-based tenants and omni channel retailers 
+
+&#8226; Provide critical last-mile solution to its diverse pool of tenants 
+
+&#160; 
+
+&#8226; Generate additional internal and external growth through accretive acquisitions and (re)development 
+
+&#8226; Growth through a curated collection of mixed-use projects and redevelopments 
+
+&#8226; Opportunistic acquisition and structured investment platform (&#8220;Plus&#8221;) business focused on accretive unique opportunities 
+
+&#160; 
+
+&#8226; Maintain a strong balance sheet and liquidity position with an emphasis on reduced leverage and a sustainable and growing dividend 
+
+&#8226; Over $2.7 billion of immediate liquidity, including the Company's $2.0 billion unsecured revolving credit facility 
+
+&#8226; 8.0-year consolidated weighted average debt maturity profile 
+
+&#8226; Over 525 unencumbered properties, approximately 91% of the centers in the Company's portfolio 
+
+&#160; 
+
+&#8226; Over 60 years of delivering value to investors, tenants, employees, and communities 
+
+&#8226; Corporate Responsibility approach is aligned with core business strategy 
+
+&#8226; Proactive approach to quantifying, disclosing and managing climate, reputational and other risks 
+
+&#160; 
+
+##TABLE_END &#160; 
+
+&#160; 
+
+The Company reduces its operating and leasing risks through diversification achieved by the geographic distribution of its properties and a large tenant base. As of December 31, 2024, no single open-air shopping center accounted for more than 1.2% of the Company's annualized base rental revenues, including the proportionate share of base rental revenues from properties in which the Company has less than a 100% economic interest, or more than 1.3% of the Company&#8217;s total shopping center GLA. Furthermore, at December 31, 2024, the Company&#8217;s single largest tenant represented only 3.7%, and the Company&#8217;s five largest tenants aggregated less than 10.7%, of the Company&#8217;s annualized base rental revenues, including the proportionate share of base rental revenues from properties in which the Company has less than a 100% economic interest. 
+
+&#160; 
+
+&#160; 
+
+As one of the original participants in the growth of the shopping center industry and the nation's largest owner and operator of open-air shopping centers, the Company has established close relationships with major national and regional retailers and maintains a broad network of industry contacts. Management is associated with and/or actively participates in many shopping center and REIT industry organizations. Notwithstanding these relationships, there are numerous regional and local commercial developers, real estate companies, financial institutions and other investors who compete with the Company for the acquisition of properties and other investment opportunities and in seeking tenants who will lease space in the Company&#8217;s properties. 
+
+The Company&#8217;s executive and senior management teams are seasoned real estate operators with extensive retail and public company leadership experience. The Company&#8217;s management has a deep industry knowledge and well-established relationships with retailers, brokers, and vendors through many years of operational and transactional experience, as well as significant capital markets capabilities. The Company believes that management&#8217;s expertise, experience, reputation, and key relationships in the retail real estate industry provides it with a significant competitive advantage in attracting new business opportunities. 
+
+Government Regulation 
+
+Compliance with various governmental regulations has an impact on our business, including our capital expenditures, earnings and competitive position, which can be material. We incur costs to monitor and take actions to comply with governmental regulations that are applicable to our business, which include, among others, federal securities laws and regulations, applicable stock exchange requirements, REIT and other tax laws and regulations, environmental and health and safety laws and regulations, local zoning, usage and other regulations relating to real property and the Americans with Disabilities Act of 1990. 
+
+In addition, see Item 1A. Risk Factors for a discussion of material risks to us, including, to the extent material, to our competitive position, relating to governmental regulations, and see &#8220;Item 7. Management&#8217;s Discussion and Analysis of Financial Condition and Results of Operations&#8221; together with our audited consolidated financial statements and the related notes thereto for a discussion of material information relevant to an assessment of our financial condition and results of operations, including, to the extent material, the effects that compliance with governmental regulations may have upon our capital expenditures and earnings. 
+
+Human Capital Resources 
+
+The Company believes that its associates are one of its strongest resources. The Company is committed to best practices in all phases of the associate life cycle, including recruitment, training, development and promotion. By cultivating high levels of associate satisfaction, management&#8217;s goal is to ensure the Company remains a significant driving force in commercial real estate well into the future. 
+
+The Company is an equal opportunity employer committed to hiring, developing, and supporting a collaborative workforce. The Company takes steps to support its commitment that employment decisions (including how persons are recruited, hired, assigned and promoted) are not made on the basis of any legally protected characteristic. All of our employees must adhere to a Code of Business Conduct and Ethics that sets standards for appropriate behavior and includes required, regular internal training on preventing, identifying, reporting and stopping any type of discrimination and/or retaliation. 
+
+To attract and retain high performing individuals, we are committed to partnering with our associates to provide opportunities for their professional development and promote their health and well-being. We offer a broad range of benefits, and we believe our compensation package and benefits are competitive with others in our industry. Our benefits programs include a robust offering of medical, dental, vision, life, disability and a number of exciting ancillary benefits, all of which require modest associate contributions or are offered at no cost to associates. The Company also provides a Safe Harbor 401(k) program with both pretax and Roth offerings including a robust, fully vested matching contribution. 
+
+The Company has earned Great Place to Work certification for seven consecutive years and has been recognized as a recipient of Best Workplaces in Real Estate, Best Workplaces in New York, and Best Workplaces for Millennials. 
+
+The Company operates under a hybrid work model, which balances valuable face-to-face interactions with individual preferences for ideal work conditions. By focusing on communication, collaboration, and innovation, and by encouraging associates to be deliberate in where and how they choose to work, the model results in an engaged, satisfied and efficient workforce. 
+
+The Company&#8217;s executive and management team promotes a true &#8220;open door&#8221; environment in which all feedback and suggestions are welcome. Whether it be through regular face to face discussion, all employee calls, department meetings, frequent training sessions, Coffee Connections with the executive team, use of our BRAVO recognition program, participation in our leadership development programs, or suggestions through the Company's internet portal, associates are encouraged to be inquisitive and share ideas. Those ideas have resulted in a number of programs and benefit enhancements. 
+
+&#160; 
+
+&#160; 
+
+The Company promotes physical and mental health, including access to a national gym membership program and no cost access to numerous health and wellness applications for associates and their family members. It supports an internal Wellness Council and hosts regular wellness and nutrition seminars and health screenings. 
+
+Engaging in the community is important to the Company and its associates. Across the Company's numerous offices, associates host volunteer and social activities. The Company promotes and supports associate volunteerism with two volunteer days off per year and a Company matching program in support of each associates charitable endeavors. Employees may participate in KIMunity Councils focused in the areas of culture, charitable and in-kind giving, wellness, sustainability, and tenant engagement. 
+
+The Company's executive offices are located at 500 North Broadway, Suite 201, Jericho, NY 11753, a mixed-use property that is wholly-owned by the Company, and its telephone number is (516) 869-9000 or 1-800-764-7114. Nearly all corporate functions, including legal, data processing, finance and accounting are administered by the Company from its executive offices in Jericho, New York and supported by the Company&#8217;s regional offices. As of December 31, 2024, a total of 717 persons were employed by the Company, of which 31% were located in our corporate office with the remainder located in 31 offices throughout the United States or working remotely. The average tenure of our employees was 9.6 years. 
+
+Corporate Responsibility Programs 
+
+The Company strives to build a thriving and viable business, one that succeeds by delivering long-term value for its stakeholders. We believe that the Company&#8217;s Corporate Responsibility programs are aligned with its core business strategy of creating destinations for everyday living that inspire a sense of community and deliver value to its many stakeholders. 
+
+The Company&#8217;s Board of Directors sets the Company&#8217;s overall Corporate Responsibility program objectives and oversees enterprise risk management. The Nominating and Corporate Governance Committee of the Board of Directors is responsible for overseeing the Company&#8217;s efforts with regard to the Company&#8217;s Corporate Responsibility matters. 
+
+The Company recognizes that climate change is a significant stakeholder issue threatening the viability of economic and environmental systems globally. As a real estate portfolio owner, the Company works to monitor physical and transition risks as well as opportunities posed to its business by climate change and quantifies and discloses the climate information regarding its activities. The Company has established a near-term greenhouse gas (&#8220;GHG&#8221;) emissions reduction target of reducing Scope 1 and 2 emissions 30% from a 2018 baseline by 2030, and separately has a target of achieving net zero Scope 1 and 2 GHG emissions by 2050. 
+
+Climate risks and opportunities are generally evaluated at both the corporate and individual asset level. The following table summarizes relevant climate risks identified as a part of the Company&#8217;s ongoing risk assessment process. The Company may be subject to other climate risks not included below. 
+
+&#160; 
+
+##TABLE_START Climate Risk 
+
+Description 
+
+Physical 
+
+&#160; 
+
+&#160; 
+
+Acute Hazards - Windstorms 
+
+Increased frequency and intensity of windstorms, such as hurricanes, could lead to property damage, loss of property value, increased operation and capital costs and insurance premiums, and interruptions to business operations. 
+
+&#160; 
+
+Acute Hazards - Flooding 
+
+Change in rainfall conditions leading to increased frequency and severity of flooding could lead to property damage, loss of property value, increased operating and capital costs and insurance premiums, and interruptions to business operations. 
+
+&#160; 
+
+Acute Hazards - Wildfires 
+
+Change in fire potential could lead to permanent loss of property, stress on human health (air quality) and stress on ecosystem services. 
+
+&#160; 
+
+Chronic Stressors - Sea Level Rise 
+
+Rising sea levels could lead to storm surge and other potential impacts for low-lying coastal properties leading to damage, loss of property value, increased operating and capital costs and insurance premiums, and interruptions to business operations. 
+
+&#160; 
+
+Chronic Stressors - Heat and Water Stress 
+
+Increases in temperature could lead to droughts and decreased available water supply could lead to higher utility usage and supply interruptions. 
+
+Transition 
+
+&#160; 
+
+&#160; 
+
+Policy and Legal 
+
+Regulations at the federal, state and local levels, in addition to stakeholder adherence to international regulations, could impose additional operating and capital costs associated with utilities, energy efficiency, building materials and building design. 
+
+&#160; 
+
+Reputation and Market 
+
+Increased interest among retail tenants in building efficiency, sustainable design criteria and "green leases", which incorporate provisions intended to promote sustainability at the property, could result in decreased demand for outdated space. Potential for fluctuating costs for carbon intensive raw materials used to construct and renovate properties. 
+
+&#160; 
+
+Technology 
+
+Increasing market and regulatory expectations may result in increased investment in upgrading technology and assets, including training and startup costs. 
+
+##TABLE_END &#160; 
+
+&#160; 
+
+&#160; 
+
+The Company&#8217;s approach in mitigating these risks include, but are not limited to (i) carrying additional insurance coverage relating to flooding and windstorms, (ii) maintaining a geographically diversified portfolio, which limits exposure to event driven risks, (iii) creating a form &#8220;green lease&#8221; for its tenants, which incorporates varied criteria that align landlord and tenant sustainability priorities as well as establishing green construction criteria and (iv) implementing emergency preparedness and operational energy and water efficiency programs. 
+
+In 2020, the Company issued $500.0 million in 2.70% notes due 2030 in its inaugural green bond offering. The net proceeds from this offering are allocated to finance or refinance, in whole or in part, recently completed, existing or future eligible green projects, which projects are to be aligned with the four core components of the Green Bond Principles, 2018 as administered by the International Capital Market Association. As of June 30, 2024, the Company reached full allocation of the $500.0 million green bond. Additionally, the Company&#8217;s $2.0 billion Credit Facility is a green credit facility, which incorporates rate adjustments associated with attainment (or non-attainment) of Scope 1 and 2 greenhouse gas emissions reductions. In 2024, the Company entered into a credit agreement in which $310.0 million in new term loans were issued with rate adjustments that are also tied to the attainment (or non-attainment) of Scope 1 and 2 greenhouse gas emissions. During 2024, the Company attained the Scope 1 and 2 gas emissions targets and achieved the maximum interest rate adjustment to its Credit Facility and certain of its term loans. 
+
+Additional information about our approach to corporate responsibility is available in our Corporate Responsibility Report, which can be found on the Company&#8217;s website. Such information is not incorporated by reference into, and is not part of, this annual report on Form 10-K. 
+
+Information About Our Executive Officers 
+
+The following table sets forth information with respect to the executive officers of the Company as of December 31, 2024: 
+
+&#160; 
+
+##TABLE_START Name 
+
+&#160; 
+
+Age 
+
+&#160; 
+
+Position 
+
+&#160; 
+
+Joined Kimco 
+
+Milton Cooper 
+
+&#160; 
+
+&#160; 
+
+Executive Chairman of the Board of Directors 
+
+&#160; 
+
+Co-Founder 
+
+Conor C. Flynn 
+
+&#160; 
+
+&#160; 
+
+Chief Executive Officer 
+
+&#160; 
+
+Ross Cooper 
+
+&#160; 
+
+&#160; 
+
+President and Chief Investment Officer 
+
+&#160; 
+
+Glenn G. Cohen 
+
+&#160; 
+
+&#160; 
+
+Executive Vice President, Chief Financial Officer 
+
+&#160; 
+
+David Jamieson 
+
+&#160; 
+
+&#160; 
+
+Executive Vice President, Chief Operating Officer 
+
+&#160; 
+
+##TABLE_END &#160; 
+
+Available Information 
+
+The Company&#8217;s website is located at http://www.kimcorealty.com . The information contained on our website does not constitute part of this Form 10-K. On the Company&#8217;s website you can obtain, free of charge, a copy of this Form 10-K, quarterly reports on Form 10-Q, current reports on Form 8-K and amendments to those reports filed or furnished pursuant to Section 13(a) or 15(d) of the Exchange Act, as soon as reasonably practicable, after we file such material electronically with, or furnish it to, the SEC. The public may read and obtain a copy of any materials we file electronically with the SEC at http://www.sec.gov . 
+

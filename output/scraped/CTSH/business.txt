@@ -1,0 +1,311 @@
+=== SEC 10-K FILING ===
+Company: Cognizant Technology Solutions Corporation
+Ticker: CTSH
+Industry: Professional Services - IT Services
+Section: Business Description (Item 1)
+Fiscal Year End: 20241231
+Filing Date: 2025-02-12
+========================
+
+ Item 1. Business 
+
+Overview 
+
+Cognizant is one of the world&#8217;s leading professional services companies, engineering modern businesses and delivering strategic outcomes for our clients. We help clients modernize technology, reimagine processes and transform experiences so they can stay ahead in today's fast-changing world, where AI is beginning to reshape organizations in every field. We provide industry expertise and close client collaboration, combining critical perspective with a flexible engagement style. We tailor our services and solutions to specific industries with an integrated global delivery model that employs client service and delivery teams based at client locations and dedicated global and regional delivery centers. Our collaborative services include digital services and solutions, consulting, application development, systems integration, quality engineering and assurance, engineering research and development, application maintenance, infrastructure and security as well as business process services and automation. Digital, AI-enhanced services continue to be an important part of our portfolio, aligning with our clients' focus on becoming data-enabled, customer-centric and differentiated businesses. 
+
+Our purpose, vision and values are central to Cognizant's strategic approach. We have evolved our values to prioritize those that support our vision and enhance our ability to innovate and co-create with our clients. 
+
+In order to achieve this vision and support our clients, we are focusing on accelerating growth, becoming an employer of choice and simplifying our operations through modernization and an AI-enabled IT roadmap. In executing our strategy, we seek to drive organic growth through investments in our digital and AI capabilities across industries and geographies, including the extensive training and reskilling of our technical teams and the expansion of our local workforces in the United States and other markets around the world. Additionally, we pursue select strategic acquisitions to expand our talent, experience and capabilities in key technologies or in particular geographies or industries. In 2024, we acquired Belcan, a leading global supplier of engineering research &#38; development services for the commercial aerospace, defense, space, marine and industrial verticals, and Thirdera, an Elite ServiceNow Partner specializing in advisory, implementation and optimization solutions related to the ServiceNow platform. See Note 3 to our consolidated financial statements for additional information. 
+
+We are focused on expanding our partner ecosystem across a broad range of technology companies, including hyperscalers, cloud providers, enterprise software companies, best-in-class digital software enterprises and emerging start-ups. We believe this partner ecosystem will enable us to enhance our innovative, integrated offerings, by combining third-party products with our service solutions, to deliver enterprise-wide digital transformation. 
+
+##TABLE_START Cognizant 5 
+
+December 31, 2024 Form 10-K ##TABLE_END
+
+&#160; 
+
+Reportable Business Segments 
+
+In 2024, we went to market across seven industry-based operating segments, which are aggregated into four reportable business segments: 
+
+&#8226; Health Sciences (HS) - This reportable business segment is comprised of a single operating segment of the same name. 
+
+&#8226; Financial Services (FS) 
+
+&#9702; Banking 
+
+&#9702; Insurance 
+
+&#8226; Products and Resources (P&#38;R) 
+
+&#9702; Retail and Consumer Goods 
+
+&#9702; Manufacturing, Logistics, Energy and Utilities 
+
+&#9702; Travel and Hospitality 
+
+&#8226; Communications, Media and Technology (CMT) - This reportable business segment is comprised of a single operating segment of the same name. 
+
+Beginning in 2025, we go to market across four industry-based operating segments, which will match our four reportable business segments - (i) Health Sciences (ii) Financial Services (iii) Products and Resources and (iv) Communications, Media and Technology. These changes reflect how the operating segments will be managed and reported to the CODM but will not affect the reportable segments' financial results. 
+
+Our clients seek to partner with service providers that have a deep understanding of their businesses, industry initiatives, customers, markets and cultures and the ability to create solutions tailored to meet their individual business needs. Across industries, our clients are confronted with the risk of being disrupted by nimble, digital-native competitors. Our clients increasingly feel the need to transform and are therefore redirecting their focus and investment to new operating models and embracing DevOps, AI and other key technologies that enable quick adjustments to shifts in their markets. We believe that our deep knowledge of our clients&#8217; businesses and the industries we serve has been central to our growth and high client satisfaction, and we continue to develop and deploy our client-centric culture, innovating together to produce transformative outcomes. 
+
+Our HS segment consists of healthcare providers and payers, and life sciences companies, including pharmaceutical, biotech and medical device companies. Demand in this segment is driven by emerging industry trends, including the shift towards consumerism, outcome-based care, digital health and delivering seamless, patient-centered experiences. These trends result in increased demand for services that drive operational improvements in areas such as clinical development, pharmacovigilance and manufacturing, as well as claims processing, enrollment, membership and revenue cycle management. Demand is also created by the adoption and integration of digital technologies such as AI and predictive data analytics to improve clinical trial designs, data security, patient engagement and care outcomes. 
+
+Our FS segment includes banking, capital markets, payments and insurance companies. Demand in this segment is driven by our clients&#8217; need to modernize legacy infrastructure and adopt digital technologies to serve their customers while complying with significant regulatory requirements and adapting to market changes. These technologies enable enhanced customer experience, through automation, analytics and AI-driven value creation in areas such as digital lending, hyper-personalized banking, fraud detection, underwriting and next-generation payments. Clients are also increasingly leveraging technology services partners as end-to-end orchestrators uniting hyperscalers, independent software vendors, fintech players, data providers, and enterprise and business process management platforms to deliver integrated solutions at scale and speed. 
+
+Our P&#38;R segment includes manufacturers, automakers, retailers, consumer goods companies, and travel and hospitality companies, as well as businesses providing logistics, energy and utility services. Demand in this segment is driven by our clients&#8217; focus on improving the efficiency and sustainability of their operations; the enablement and integration of mobile platforms to support sales and customer experience enhancement initiatives; the generational shift from mechanical to software-defined, experience-driven vehicles; grid modernization to support a consumer-driven energy landscape that enables cleaner, more efficient energy use; and their adoption and integration of digital technologies, such as intelligent systems to manage supply chains and enhance overall customer experiences, and IoT to generate data and insights for factories, fleets, products and real estate companies. 
+
+Our CMT segment includes global communications, media and entertainment, education, information services and technology companies. Demand in this segment is driven by our clients&#8217; need for services related to digital content, business 
+
+##TABLE_START Cognizant 6 
+
+December 31, 2024 Form 10-K ##TABLE_END
+
+&#160; 
+
+process automation, AI adoption, operational efficiency, unified user experiences and the generation of new revenue streams. In response to this demand, our focus areas include network monetization, media supply chain transformation, product engineering, AI integration, verticalization, data modernization and customer experience design. 
+
+For the year ended December 31, 2024, the distribution of our revenues across our four reportable business segments was as follows: 
+
+The services we provide are distributed among a number of clients in each of our reportable business segments. The volume of work performed for specific clients may vary significantly from year to year. A loss of a significant client or a few significant clients in a particular segment could materially reduce revenues for that segment. The services we provide to our larger clients are often critical to their operations and termination of our services would typically require an extended transition period with gradually declining revenues. 
+
+See Note 2 to our consolidated financial statements for additional information related to disaggregation of revenues by client location, service line and contract-type for each of our reportable business segments. 
+
+Services and Solutions 
+
+Our services include AI and other technology services and solutions, consulting, application development, systems integration, quality engineering and assurance, application maintenance, infrastructure and security as well as business process services and automation. Additionally, we develop, license, implement and support proprietary and third-party software products and platforms. Central to our strategy to align with our clients&#8217; need for continuous transformation is our sustained investment in new technologies, including new forms of AI, cloud, data modernization, automation, digital engineering and IoT. These capabilities enable clients to put AI at the core of their operations, improve the experiences they offer to their customers, tap into new revenue streams, automate operations, defend against digital- and AI-native competitors and reduce costs. 
+
+In most cases, our clients operate in hybrid technology environments, running critical new digital initiatives alongside essential legacy systems. In the AI era, our clients have an accelerated need to modernize their businesses, which has intensified demand for next-gen capabilities in AI, automation, digital commerce and secure distributed work. We believe our deep understanding of our clients' established systems and their digital ambitions provides us with a unique advantage as we work with them to architect solutions that are both transformative and practical. 
+
+Our services and solutions are organized into six integrated practices, which help us deliver these capabilities in ways that align with each client&#8217;s specific transformation journey. These practices are Core Technologies and Insights, Enterprise Platform Services, Industry Solutions, Intuitive Operations and Automation, Software and Platform Engineer ing, and Cognizant Moment, our new digital experience practice. Our consulting professionals have deep industry-specific expertise and work closely across our practices to create intuitive operating models that leverage a wide range of technologies across our clients&#8217; enterprises to deliver higher levels of efficiency, new value for their customers and business outcomes that align to their industries. 
+
+##TABLE_START Cognizant 7 
+
+December 31, 2024 Form 10-K ##TABLE_END
+
+&#160; 
+
+Core Technologies and Insights 
+
+Our Core Technologies and Insights practice helps clients build agile and relevant organizations that apply the power of AI, cloud, data and IoT to help them perform better and innovate faster. Our clients can harness data securely in cloud-first architectures, enabling them to become highly resilient enterprises that are capable of quickly adapting to market dynamics. Areas of focus within this practice are: 
+
+&#8226; AI and analytics, which helps clients identify and adopt the best AI use cases for their enterprise and formulate actionable insights from unstructured data to drive a greater understanding of their customers and operations; 
+
+&#8226; Cloud, infrastructure and security, which helps simplify, modernize and safeguard IT environments, creating a solid foundation for AI innovation; and 
+
+&#8226; IoT, which enables the convergence of the physical and the digital in smart products. 
+
+Enterprise Platform Services 
+
+Our Enterprise Platform Services practice helps our clients transform multiple front- and back-office business processes, implementing enterprise-wide platforms that enable customer experience, customer relationship management, human capital management, supply chain management, enterprise resource planning and financial processes. Our services decrease time to market, drive efficiencies and deliver impactful experiences. Our clients can better share information, simplify IT processes, automate workflow and improve flexibility. This practice focuses on application services, which help enterprises engage their partner ecosystems more productively, and run their operations and financial organizations more efficiently while enabling improved employee and customer experiences. We work closely with partners including Adobe, Amazon Web Services, Cisco, Google, Microsoft, Oracle, Pegasystems, Salesforce, SAP, ServiceNow, Workday and many others. 
+
+Industry Solutions 
+
+Our Industry Solutions practice was established in 2023 as part of Cognizant&#8217;s strategy to build differentiation at the industry level. The practice integrates industry technologists and thought leaders specialized in vertical micro-segments. These teams work with specialized partners to develop industry-specific products and services that enable clients to improve productivity, increase operational excellence and accelerate innovation. 
+
+Intuitive Operations and Automation 
+
+Our Intuitive Operations and Automation practice helps clients build and run modern operations through two main vehicles: AI-led automation, which includes advisory and process and IT automation solutions designed to simplify and accelerate automation adoption, and business process outsourcing services, which help deliver business outcomes including revenue growth, increased customer and employee satisfaction and cost savings. Our automation advisory, implementation and managed services experts partner with clients to transform end-to-end processes, design and manage the next-generation human and digital workforce, enable seamless experiences and achieve multi-fold productivity increases. Our technology-driven business process outsourcing services help clients transform and run functions and industry-specific processes such as finance and accounting, omni-channel customer care, loan origination, annotation services, location-based services and medical data management. 
+
+Software and Platform Engineering 
+
+Our Software and Platform Engineering practice helps clients develop modern enterprises through digital software engineering products, services and solutions that support optimization and modernization of their IT estates and deliver new value for their customers. This practice manages delivery platforms that enable enterprise transformation at scale and accelerate the wide use of generative AI in the enterprise. Our clients can leverage data, technologies and our digital engineering, design and product development capabilities to build world-class experiences, and a responsive, agile and intuitive framework for continuous innovation. Areas of focus are: 
+
+&#8226; Digital engineering, which delivers modern business software; 
+
+&#8226; Application development and management, which improves or reimagines applications; and 
+
+&#8226; Quality engineering and assurance, which helps clients build and run the highest quality software. 
+
+##TABLE_START Cognizant 8 
+
+December 31, 2024 Form 10-K ##TABLE_END
+
+&#160; 
+
+Digital Experience Services (Cognizant Moment) 
+
+Established in 2024, Cognizant Moment is our digital experience practice, designed to help clients leverage the power of AI to reimagine customer experiences and engineer innovative strategies aimed at driving growth. Cognizant Moment delivers intelligent ecosystem orchestration, connecting experiences as well as their underlying data, technology and operations across the entire enterprise. This approach enables clients to leverage generative AI's content generation capabilities alongside human ingenuity to innovate and differentiate by informing and automating processes, and creating dynamic, hyper-personalized experiences for their customers. 
+
+Global Delivery Model 
+
+We operate in an integrated global delivery model, with delivery centers worldwide to provide our full range of services to our clients. Our model leverages methodologies, tools, AI and other enablers to optimize delivery by enhancing people's capabilities through technology. We continue to modernize our delivery operations through lean processes, increased automation and integrated, AI-infused systems. Our employees are deployed at client sites, local or in-country delivery centers, regional delivery centers and offshore delivery centers, as required to best serve our clients. Our extensive facilities, technology and communications infrastructure are designed to enable the effective collaboration of our global workforce across locations and geographies. 
+
+Competition 
+
+The markets for our services are highly competitive, characterized by a large number of participants and subject to rapid change. Competitors may include systems integration firms, contract programming companies, application software companies, cloud computing service providers, traditional consulting firms, professional services groups of computer equipment companies, infrastructure management companies, outsourcing companies, boutique digital companies and clients' in-house technology resources, such as GCCs. Our direct competitors include, among others, Accenture, Atos, Capgemini, CGI, Deloitte Digital, DXC Technology, EPAM Systems, Genpact, HCL Technologies, IBM Consulting, Infosys Technologies, Tata Consultancy Services and Wipro. In addition, we compete with numerous smaller local companies in the various geographic markets in which we operate. For additional information, see Part I, Item 1A. Risk Factors . 
+
+The principal competitive factors affecting the markets for our services include the provider&#8217;s reputation and experience, strategic advisory capabilities, digital services capabilities, performance and reliability, responsiveness to customer needs, financial stability, corporate governance and competitive pricing of services. Accordingly, we rely on the following to compete effectively: 
+
+&#8226; investments to scale our AI capabilities; 
+
+&#8226; our recruiting, training and retention model; 
+
+&#8226; an entrepreneurial culture and approach to our work; 
+
+&#8226; a broad client referral base; 
+
+&#8226; investment in process improvement and knowledge capture; 
+
+&#8226; our global delivery model; 
+
+&#8226; financial stability and good corporate governance; 
+
+&#8226; continued focus on responsiveness to client needs, quality of services and competitive prices; and 
+
+&#8226; project management capabilities and technical expertise. 
+
+Intellectual Property, Certain Trademarks, Trade Names and Service Marks 
+
+We provide value to our clients based, in part, on our proprietary innovations, methodologies, software, reusable knowledge capital and other IP assets. We recognize the importance of IP and its ability to differentiate us from our competitors. Accordingly, we have made investments in protecting our IP, including areas directed at AI-related technologies. We seek IP protection for many of our innovations and rely on a combination of patent, copyright and trade secret laws, confidentiality procedures and contractual provisions to protect our IP. We have registered, and applied for the registration of, U.S. and international trademarks, service marks, and domain names to protect our brands, including our Cognizant brand, which is one of our most valuable assets. We own or are licensed under a number of patents, trademarks and copyrights of varying duration, relating to our products and services. We also have policies requiring our employees to respect the IP rights of others. While our proprietary IP rights are important to our success, we believe our business as a whole is not materially dependent on any particular IP right or any particular group of patents, trademarks, copyrights or licenses, other than our Cognizant brand. 
+
+##TABLE_START Cognizant 9 
+
+December 31, 2024 Form 10-K ##TABLE_END
+
+&#160; 
+
+Cognizant&#174; and other trademarks appearing in this report are registered trademarks or trademarks of Cognizant and its affiliates in the United States and other countries. This Annual Report on Form 10-K also contains trademarks, trade names and service marks of other companies, which are the property of their respective owners. Solely for convenience, trademarks, trade names and service marks referred to in this Annual Report on Form 10-K may appear without the &#174;, &#8482; or SM symbols, but such references are not intended to indicate, in any way, that we will not assert, to the fullest extent under applicable law, our rights to these trademarks, trade names and service marks. We do not intend our use or display of other parties&#8217; trademarks, trade names or service marks to imply, and such use or display should not be construed to imply a relationship with, or endorsement or sponsorship of us by, these other parties. 
+
+Our People and Culture 
+
+Cognizant is a people-centric company, with a distinct culture that is highly collaborative, innovative and supportive. We aim to be the employer of choice in our industry and for our people to feel motivated, engaged, included and empowered to do their best work through meaningful careers. 
+
+We had approximately 336,800 employees at the end of 2024, with 241,500 in India, 42,800 in North America, 15,700 in Continental Europe, 8,200 in the United Kingdom and 28,600 in various other locations throughout the rest of the world. As of December 31, 2024, women represented approximately 38% of our workforce. 
+
+We utilize subcontractors to provide additional capacity and flexibility in meeting client demand, though the number of subcontractors has historically been immaterial relative to our employee headcount. We are not party to any significant collective bargaining agreements. Globally, we balance the portion of our employees that rely on visas with consideration of the needs of our business to fulfill client demand and the risks to our business, including the costs associated with and ability to staff employees on visas to work in-country. For additional information, see Part I, Item 1A. Risk Factors . 
+
+&#8226; Culture and experience: Our vibrant culture is a key differentiator. We work intentionally to create a global community that is high energy, collaborative, inclusive and innovative. 
+
+&#8211; Our people are guided by our core values, which we refreshed in 2024 based on input from employees and others: work as one, raise the bar, dare to innovate, do the right thing and own it. 
+
+&#8211; Employees are encouraged to embrace a spirit of innovation and entrepreneurship: our grassroots Bluebolt program enables any employee to submit ideas for implementation with clients or internally. 
+
+&#8211; Our global affinity groups available to all employees, learning courses on leadership, and leader guides to create thriving teams help to ensure our people feel respected and comfortable bringing their unique talents to shape stronger outcomes for clients. 
+
+&#8211; Our employees are passionate about volunteerism: in 2024, over 47,000 employees gave their time and talents to causes such as community skilling and education. 
+
+&#8226; Employee engagement and retention : We prioritize listening to our people and enhancing the employee experience to ensure our employees feel heard, valued and supported in their roles. 
+
+&#8211; We conduct an annual engagement survey to collect employee feedback. After each survey, we report and act upon results, and people managers build action plans for improvement. 
+
+&#8211; We regularly assess retention. For the years ended December 31, 2024 and 2023, our Voluntary Attrition - Tech Services was 15.9% and 13.8%, respectively. 
+
+&#8211; We&#8217;re recognized as a top employer by leading organizations based on the experiences and real feedback of our people. In 2024, this included: Great Place to Work&#174; Certification&#8482; in 20 countries representing approximately 85% of our population, America's Greatest Workplaces from Newsweek, The American Opportunity Index 2024 Employer of Choice, Forbes World's Best Employers, Work Wellbeing 100, Time&#8217;s World's Best Companies 2024, LinkedIn Top Companies in India, among others. 
+
+&#8226; Continuous upskilling: Learning is at the core of our business. From pre-employment to experienced practitioners, our award-winning learning ecosystem enables all levels of our workforce to stay on the leading edge of technology and acquire new skills that power their career growth. 
+
+&#8211; In 2024, more than 277,000 employees acquired at least one skill through our learning ecosystem. 
+
+&#8211; In addition to digital skills, we prioritize generative AI skill building &#8211; more than 168,000 associates, including 1,700 leaders, have taken generative AI trainings in 2024, including through Cognizant&#8217;s Synapse program. 
+
+##TABLE_START Cognizant 10 
+
+December 31, 2024 Form 10-K ##TABLE_END
+
+&#160; 
+
+&#8211; We provide a learning marketplace and tailored learning journeys to employees based on market trends, current skills and employee interests. 
+
+&#8226; Career and talent development : We seek to enable our people to build unique and varied careers with Cognizant, and to empower them to shape their paths. 
+
+&#8211; We encourage regular role movement and career growth and progression through an internal job move program, a talent marketplace and promotions. 
+
+&#8211; As part of our talent review and performance processes, managers and employees have regular career developmental conversations. 
+
+&#8211; We build our leadership pipeline and capability at all levels through leadership development initiatives, assessments based on our leadership competencies, multi-stakeholder feedback, coaching, accelerated programs, partnerships with leading universities and more. Our training programs for leaders aim to enhance skills that support an inclusive environment. 
+
+&#8226; Total rewards: Cognizant&#8217;s total rewards are designed to reward employees through compensation, benefits, and recognition programs and support their physical, mental and financial wellbeing both inside and outside of work. 
+
+&#8211; Our comprehensive portfolio includes compensation programs, healthcare benefits, risk protection coverage, overall wellbeing and family care, tax savings programs, income protection, retirement and financial planning resources, time off programs, recognition and more. 
+
+&#8211; We promote awareness and ensure access to mental health support through on-demand mental health training, wellbeing events, and free counseling sessions via our Employee Assistance Program, among other initiatives. Additionally, Cognizant&#8217;s mental health ally network has hundreds of trained and certified employees who provide peer-to-peer support. 
+
+&#8211; Cognizant&#8217;s recognition program includes an internal social platform that celebrates service milestones and enables leader-initiated and peer-to-peer awards for both non-monetary and monetary appreciation. We also support creating a culture of recognition through manager guides, engagement toolkits, funds for team celebrations and more. 
+
+Governmental Regulation 
+
+As a result of the size, breadth and geographic diversity of our business, our operations are subject to a variety of laws and regulations in the jurisdictions in which we operate, including with respect to import and export controls, temporary work authorizations or work permits and other immigration laws, content requirements, trade restrictions, tariffs, taxation, anti-corruption, the environment, government affairs, internal and disclosure control obligations, data privacy, intellectual property, employee and labor relations. For additional information, see Part I, Item 1A. Risk Factors as well as the "Business Outlook" section within Part I. Item 7. Management&#8217;s Discussion and Analysis of Financial Condition and Results of Operations. Executive Summary . 
+
+Information About Our Executive Officers 
+
+The following table identifies our current executive officers: 
+
+##TABLE_START Name Age Capacities in Which Served Ravi Kumar S 53 Chief Executive Officer 
+
+Jatin Dalal 
+
+50 Chief Financial Officer Balu Ganesh Ayyar 63 
+
+EVP and President, Intuitive Operations and Automation and Industry Solutions 
+
+Kathryn Diaz 
+
+55 EVP, Chief People Officer 
+
+Surya Gummadi 48 EVP and President, Americas 
+
+John Kim 57 
+
+EVP, Chief Legal Officer, Chief Administrative Officer and Corporate Secretary 
+
+Robert Telesmanic 58 
+
+SVP, Controller and Chief Accounting Officer 
+
+Rajesh Varrier 
+
+EVP, Global Head of Operations, and Chairman and Managing Director, Cognizant India 
+
+##TABLE_END
+
+&#160; 
+
+##TABLE_START Cognizant 11 
+
+December 31, 2024 Form 10-K ##TABLE_END
+
+&#160; 
+
+Ravi Kumar Singisetti (also referred to as Ravi Kumar S or Ravi Kumar) has been our Chief Executive Officer since January 2023. Prior to joining Cognizant, Mr. Kumar was the President of Infosys, an Indian multinational technology company, where he led the Infosys Global Services Organization across all global industry segments from January 2016 to October 2022. While serving as President of Infosys, he also served as Chairman of the Board of various Infosys subsidiaries. Prior to such role, Mr. Kumar served in positions of increasing authority at PricewaterhouseCoopers, Cambridge Technology Partners, Oracle Corporation, Sapient and Infosys. He is a member of the Board of Directors of Transunion, where he is a member of the Compensation Committee and the Mergers, Acquisitions and Integration Committee. He is also on the Board of Directors for the U.S. Chamber of Commerce. Mr. Kumar has a bachelor&#8217;s degree in engineering from Shivaji University and an MBA from Xavier Institute of Management, India. 
+
+Jatin Dalal has been our Chief Financial Officer since December 2023. Prior to joining Cognizant, Mr. Dalal served as Chief Financial Officer of Wipro Limited, a publicly traded multinational technology and services consulting company, from April 2015 to November 2023 and assumed additional responsibilities as President from December 2019 to November 2023 . Previously, he held various leadership positions at Wipro, including CFO, IT Business from 2011 to 2015. He joined Wipro in 2002 from the General Electric Company, where he began his career in 1999. Mr. Dalal holds a bachelor&#8217;s degree in engineering from the National Institute of Technology in Surat, India. He also has a postgraduate diploma in business administration with a specialization in finance and international business from Narsee Monjee Institute of Management Studies in Mumbai, India. In addition, Mr. Dalal is a Chartered Accountant (India), a Chartered Management Accountant (UK) and a Chartered Financial Analyst (USA). Mr. Dalal has earned an Advanced Computer Security Certificate from Stanford University. Mr. Dalal is also an alumnus of the Advanced Management Program of The Wharton School of the University of Pennsylvania. 
+
+Balu Ganesh Ayyar has been our Executive Vice President and President, Intuitive Operations and Automation since July 2022 and assumed additional responsibilities for Industry Solutions in April 2023. Previously, he was Executive Vice President and President, Digital Operations from August 2019 to June 2022. Prior to joining Cognizant, Mr. Ayyar was the CEO of Mphasis, a global IT services company listed in India, from 2009 to 2017. Prior to Mphasis, Mr. Ayyar spent nearly two decades with Hewlett-Packard, holding a variety of leadership roles across multiple geographies. 
+
+Kathryn (Kathy) Diaz has been our Executive Vice President, Chief People Officer since September 2023. She held the role on an interim basis from May 2023 to September 2023. Prior to being appointed Chief People Officer, Ms. Diaz served as SVP, Head of Global Total Rewards at Cognizant from July 2020 until September 2023. Prior to joining Cognizant in 2020, Ms. Diaz was VP, Total Rewards at Pearson, a multinational publishing and education company. She was the VP of Global Compensation, Global Mobility and HR Systems at PVH (the parent company of Calvin Klein and Tommy Hilfiger). Previously, Ms. Diaz spent over 20 years in a series of HR leadership positions at Merck &#38; Co, Inc. She holds a bachelor&#8217;s degree in accounting from Rider University and an MBA from Lehigh University. 
+
+Surya Gummadi has been our Executive Vice President and President, Americas since January 2023. He held the role on an interim basis from late June 2022 to January 2023. Prior to being appointed President of the Americas, Mr. Gummadi served as Senior Vice President of our Health Sciences business segment from April 2022 to January 2023, Senior Vice President and head of our Healthcare business from July 2020 to April 2022, Vice President and market leader of our Healthcare business from February 2020 to July 2020 and Vice President and market head for our Health Plans business from October 2017 to February 2020. Prior to that, he served in a variety of roles during his more than 20-year tenure with Cognizant. He holds a degree in mechanical engineering from Indian Institute of Technology, Bombay. 
+
+John Kim has been our Executive Vice President, Chief Legal Officer, Chief Administrative Officer and Corporate Secretary since February 2024. Previously, he was Executive Vice President, General Counsel, Chief Corporate Affairs Officer and Secretary, holding this position from March 2021 to February 2024, Before March 2021, he served as our Senior Vice President and Deputy General Counsel, Global Commercial Contracts. Prior to joining Cognizant in 2019, Mr. Kim held a variety of senior leadership roles at Capgemini from January 2012 to November 2019, including Global Head of Big Deals. Prior to Capgemini, Mr. Kim served as U.S. Counsel for WNS Global Services from July 2009 to June 2011 and held a variety of leadership roles at Cendant Travel Distribution Services (now known as Travelport) from January 2001 to June 2006, including General Counsel and Chief Compliance Officer. He holds a bachelor&#8217;s degree in English literature from Columbia University and obtained his law degree from Cornell Law School. 
+
+Robert Telesmanic has been our Senior Vice President, Controller and Chief Accounting Officer since January 2017, a Senior Vice President since 2010 and our Corporate Controller since 2004. Prior to that, he served as our Assistant Corporate Controller from 2003 to 2004. Prior to joining Cognizant, Mr. Telesmanic spent over 14 years with Deloitte &#38; Touche LLP. Mr. Telesmanic has a Bachelor of Science degree from New York University and an MBA from Columbia University. 
+
+##TABLE_START Cognizant 12 
+
+December 31, 2024 Form 10-K ##TABLE_END
+
+&#160; 
+
+Rajesh Varrier has been our Executive Vice President, Global Head of Operations since September 2024 and assumed the role of Chairman and Managing Director, Cognizant India beginning October 2024. Prior to joining Cognizant in September 2024, Mr. Varrier held a number of positions at Infosys, an Indian multinational technology company, including serving as EVP, Global Head of Services from November 2023 to April 2024, EVP, Head of Operations Infosys Americas and Global Head of Digital Experience and Microsoft Practice from June 2023 to October 2023 and SVP, Global Head of Digital Experience and Microsoft Practice from April 2018 to June 2023. Prior to that, Mr. Varrier was CIO and Digital Officer for Aditya Birla Sun Life Insurance. Mr. Varrier is a member of the Nasscom Executive Council and a member of the Board of Directors of Cognizant Foundation India. Mr. Varrier holds a bachelor&#8217;s degree in physics, and a postgraduate degree in Computer Engineering from the University of Mumbai. 
+
+None of our executive officers are related to any other executive officer or to any of our Directors. Our executive officers are appointed annually by the Board of Directors and generally serve until their successors are duly appointed and qualified. 
+
+Corporate History 
+
+We began our IT development and maintenance services business in early 1994 as an in-house technology development center for The Dun &#38; Bradstreet Corporation and its operating units. In 1996, we were spun off from The Dun &#38; Bradstreet Corporation and, in 1998, we completed an initial public offering to become a public company. 
+
+Available Information 
+
+We make our SEC filings available free of charge through our website at www.cognizant.com as soon as reasonably practicable after we electronically file such material with, or furnish such material to, the SEC. 
+
+No information on our website is incorporated by reference into this Form 10-K or any other public filing made by us with the SEC. The SEC maintains an internet site at http://www.sec.gov that contains reports, proxy and information statements and other information regarding issuers that file electronically with the SEC. 
+
+##TABLE_START Cognizant 13 
+
+December 31, 2024 Form 10-K ##TABLE_END
+
+&#160; 
+

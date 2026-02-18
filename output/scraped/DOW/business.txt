@@ -1,0 +1,408 @@
+=== SEC 10-K FILING ===
+Company: Dow Inc.
+Ticker: DOW
+Industry: Materials - Commodity Chemicals
+Section: Business Description (Item 1)
+Fiscal Year End: 20241231
+Filing Date: 2025-02-04
+========================
+
+ ITEM 1. BUSINESS 
+
+##TABLE_END
+
+THE COMPANY 
+
+Dow Inc. was incorporated on August 30, 2018, under Delaware law, to serve as a holding company for The Dow Chemical Company and its consolidated subsidiaries ("TDCC" and together with Dow Inc., "Dow" or the "Company"). Dow Inc. operates all of its businesses through TDCC, a wholly owned subsidiary, which was incorporated in 1947 under Delaware law and is the successor to a Michigan corporation, of the same name, organized in 1897. The Company's principal executive offices are located at 2211 H.H. Dow Way, Midland, Michigan 48674. 
+
+Available Information 
+
+The Company's Annual Reports on Form 10-K, Quarterly Reports on Form 10-Q and Current Reports on Form 8-K, and amendments to those reports filed or furnished pursuant to Section 13(a) or 15(d) of the Securities Exchange Act of 1934, are available free of charge at www.dow.com/investors , as soon as reasonably practicable after the reports are electronically filed or furnished with the U.S. Securities and Exchange Commission ("SEC"). The SEC maintains a website that contains these reports as well as proxy statements and other information regarding issuers that file electronically. The SEC's website is www.sec.gov . Dow's website and its content are not deemed incorporated by reference into this report. 
+
+Except as otherwise indicated by the context, the term "Union Carbide" means Union Carbide Corporation and the term "Dow Silicones" means Dow Silicones Corporation, both wholly owned subsidiaries of the Company. 
+
+ABOUT DOW 
+
+Dow is one of the world&#8217;s leading materials science companies, serving customers in high-growth markets such as packaging, infrastructure, mobility and consumer applications. The Company's global breadth, asset integration and scale, focused innovation, leading business positions and commitment to sustainability enables the Company to achieve profitable growth and help deliver a sustainable future. Dow operates manufacturing sites in 30 countries and employs approximately 36,000 people. In 2024, Dow delivered sales of approximately $43 billion. Learn more about Dow's ambition to be the most innovative, customer-centric, inclusive and sustainable materials science company in the world by visiting www.dow.com . 
+
+BUSINESS SEGMENTS AND PRODUCTS 
+
+The Company conducts its worldwide operations through six global businesses which are organized into the following operating segments: Packaging &#38; Specialty Plastics, Industrial Intermediates &#38; Infrastructure and Performance Materials &#38; Coatings. Corporate contains the reconciliation between the totals for the operating segments and the Company's totals. The Company did not aggregate any operating segments when determining its reportable segments. See Part II, Item 7. Management&#8217;s Discussion and Analysis of Financial Condition and Results of Operations and Note 25 to the Consolidated Financial Statements for additional information concerning the Company&#8217;s operating segments. 
+
+PACKAGING &#38; SPECIALTY PLASTICS 
+
+The Packaging &#38; Specialty Plastics operating segment consists of two highly integrated global businesses: Hydrocarbons &#38; Energy and Packaging and Specialty Plastics. The segment employs the industry&#8217;s broadest polyolefin product portfolio, supported by the Company&#8217;s proprietary catalyst and manufacturing process technologies. These differentiators, plus collaboration at the customer&#8217;s design table, enable the segment to deliver more reliable, durable, higher-performing solutions designed for recyclability and enhanced plastics circularity and sustainability. The segment serves customers, brand owners and ultimately consumers in key markets including food and specialty packaging; industrial and consumer packaging; health and hygiene; caps, closures and pipe applications; consumer durables; mobility; and infrastructure. 
+
+The Company&#8217;s unique advantages compared with its competitors include extensive low-cost feedstock positions around the world; unparalleled scale, global footprint and market reach; world-class manufacturing sites in every geographic region; deep customer and brand owner understanding; portfolio of higher-value functional polymers, such as polyolefin elastomers, semiconductive and jacketing compound solutions and wire and cable insulation; and market-driven application development and technical support. 
+
+The segment remains agile by participating in the entire ethylene-to-polyethylene chain integration, enabling the Company to manage market swings with industry-leading feedstock and derivative flexibility, and therefore optimize returns while reducing long-term earnings volatility. The Company&#8217;s unrivaled value chain ownership is further strengthened by its Pack Studio locations in every geographic region, which help customers and brand owners deliver faster and more efficient packaging product commercialization through a global network of laboratories, technical experts and testing equipment. 
+
+Hydrocarbons &#38; Energy 
+
+Hydrocarbons &#38; Energy is a leading global producer of ethylene, a key chemical building block that the Company consumes primarily within the Packaging &#38; Specialty Plastics segment. Ethylene is transferred to downstream derivative businesses at market-based prices, which are generally equivalent to prevailing market prices for large volume purchases. In addition to ethylene, the business is a leading producer of propylene and aromatics products that are used to manufacture materials consumers use every day. The business also produces and procures the power, steam and feedstocks used by the Company&#8217;s manufacturing sites. 
+
+Packaging and Specialty Plastics 
+
+Packaging and Specialty Plastics serves growing, high-value sectors using world-class technology, broad existing product lines, and a rich product pipeline that creates competitive advantages for the entire packaging value chain. The business is a recognized leader in the production, marketing and innovation of polyethylene. The business is also a leader in other ethylene derivatives, such as polyolefin elastomers, ethylene vinyl acetate and ethylene propylene diene monomer ("EPDM") rubber serving mobility; consumer; wire and cable; and construction end-markets. Market growth is expected to be driven by major shifts in population demographics; improving socioeconomic status in emerging geographic regions; consumer and brand owner demand for increased functionality including sustainable offerings through lower-carbon and circular solutions; global efforts to reduce food waste; growth in telecommunications networks; global development of electrical transmission and distribution infrastructure; and renewable energy applications such as wind power and solar (photovoltaic). 
+
+Details on Packaging &#38; Specialty Plastics' 2024 net sales, by business and geographic region, are as follows: 
+
+* Europe, Middle East, Africa and India ("EMEAI") 
+
+Products 
+
+Major applications/market segments and products are listed below by business: 
+
+##TABLE_START Business Applications/Market Segments Major Products Key Raw Materials Key Competitors Hydrocarbons &#38; Energy Purchaser of feedstocks; production of cost competitive hydrocarbon monomers utilized by Dow's derivative businesses; and energy, principally for use in Dow&#8217;s global operations Ethylene, propylene, benzene, butadiene, octene, aromatics co-products, power, steam, other utilities Butane, condensate, ethane, naphtha, natural gas, propane Chevron Phillips Chemical, ExxonMobil, INEOS, LyondellBasell, SABIC, Shell, Sinopec Packaging and Specialty Plastics Adhesives; automotive; caps, closures and pipe applications; construction; cosmetics; electrical transmission and distribution; food and supply chain packaging; footwear; health and hygiene; housewares; industrial specialty applications using polyolefin elastomers, ethylene copolymers, and EPDM; irrigation pipe; mobility; photovoltaic encapsulants; sporting goods; telecommunications infrastructure; toys and infant products Acrylics, bio-based plasticizers, copolymer, elastomers, ethylene copolymer resins, EPDM, ethylene vinyl acetate ("EVA"), methacrylic acid copolymer resins, polyethylene ("PE"), high-density polyethylene ("HDPE"), low-density polyethylene ("LDPE"), linear low-density polyethylene ("LLDPE"), polyolefin plastomers, resin additives and modifiers, semiconductive and jacketing compound solutions and wire and cable insulation Aliphatic solvent, butene, ethylene, hexene, octene, propylene Borealis, ExxonMobil, INEOS, Lanxess, LyondellBasell, Nova, SABIC ##TABLE_END
+
+Joint Ventures : 
+
+This segment includes a portion of the Company's share of the results of the following joint ventures: 
+
+&#8226; EQUATE Petrochemical Company K.S.C.C. (&#8220;EQUATE&#8221;) - a Kuwait-based company that manufactures ethylene, polyethylene and ethylene glycol, and manufactures and markets monoethylene glycol, diethylene glycol and polyethylene terephthalate resins; owned 42.5 percent by the Company. 
+
+&#8226; The Kuwait Olefins Company K.S.C.C. (&#8220;TKOC&#8221;) - a Kuwait-based company that manufactures ethylene and ethylene glycol; owned 42.5 percent by the Company. 
+
+&#8226; Map Ta Phut Olefins Company Limited (&#8220;Map Ta Phut&#8221;) - a Thailand-based company that manufactures propylene and ethylene; the Company has an effective ownership of 32.77 percent (of which 20.27 percent is owned directly by the Company and aligned with the Industrial Intermediates &#38; Infrastructure segment and 12.5 percent is owned indirectly through the Company&#8217;s equity interest in Siam Polyethylene Company Limited, an entity that is part of The SCGC-Dow Group and aligned with the Packaging &#38; Specialty Plastics segment). 
+
+&#8226; Sadara Chemical Company ("Sadara") - a Saudi Arabian company that manufactures chlorine, ethylene, propylene and aromatics for internal consumption and manufactures and sells polyethylene, ethylene oxide and propylene oxide derivative products, and isocyanates; owned 35 percent by the Company. The Company continues to be responsible for marketing a significant portion of Sadara&#8217;s products through the Company&#8217;s established sales channels. In 2021, Dow and the Saudi Arabian Oil Company agreed to a marketing rights transition plan. Execution of the transition plan is ongoing and progressing towards aligning marketing rights and responsibilities to levels more consistent with each partner's equity ownership. This transition will not impact equity earnings, but is expected to reduce the Company's sales of Sadara products over the transition period. 
+
+This segment also includes the Company's share of the results of the following joint ventures: 
+
+&#8226; The Kuwait Styrene Company K.S.C.C. - a Kuwait-based company that manufactures styrene monomer; owned 42.5 percent by the Company. 
+
+&#8226; The SCGC-Dow Group - a group of Thailand-based companies (consisting of Siam Polyethylene Company Limited; Siam Polystyrene Company Limited; Siam Styrene Monomer Company Limited; and Siam Synthetic Latex Company Limited) that manufactures polyethylene, polystyrene, styrene, latex and specialty elastomers; owned 50 percent by the Company. 
+
+Current and Future Investments 
+
+The Company has announced investments that are being progressed over the next several years and are expected to enhance competitiveness. These include: 
+
+&#8226; Construction of the world's first net-zero Scope 1 and 2 carbon dioxide equivalent ("CO 2 e") emissions integrated ethylene and derivatives complex in Alberta, Canada. This project is expected to deliver 2 million metric tons of organic growth in attractive, high-end markets while decarbonizing 20 percent of Dow's global ethylene capacity. 
+
+&#8226; Construction of a world-scale polyethylene unit on the U.S. Gulf Coast, based on Dow&#8217;s proprietary process technologies, to meet consumer-driven demand in specialty packaging, health and hygiene, and industrial and consumer packaging applications. 
+
+&#8226; Ongoing collaboration with Mura Technology (&#8220;Mura&#8221;) to help solve the global plastics waste challenge and advance circularity via circular feedstocks, which are converted into recycled plastics. 
+
+The Company's ambition includes becoming the most sustainable materials science company, with a strategy to advance the well-being of humanity by helping lead the transition to a sustainable planet and society. This includes lowering energy and greenhouse gas ("GHG") emissions and further enabling a shift to a circular economy for plastics by focusing on resource efficiency and integrating recycled content and renewable feedstocks into its production processes. Additionally, the Company's Transform the Waste target aims to transform plastic waste and other forms of alternative feedstock to commercialize 3 million metric tons of circular and renewable solutions annually by 2030. As part of that strategy, Dow completed or progressed the following investments in 2024: 
+
+&#8226; Dow acquired Circulus Holdings, LLC, a U.S. mechanical recycling company that converts plastic waste into post-consumer resin. This acquisition includes two facilities in the United States with a total recycling capacity of 50,000 metric tons per year and supports Dow's efforts towards the Transform the Waste target. 
+
+&#8226; Dow completed the sale of its flexible packaging laminating adhesives business in 2024 to Arkema, S.A. The completion of this sale exemplifies Dow's commitment to aligning the Company's portfolio with its growth strategy and circularity platforms. 
+
+&#8226; Dow signed a Memorandum of Understanding ("MOU") with Ambipar, a Brazilian multinational and global leader in environmental solutions, to expand the strategic alliance between Dow and Ambipar and help drive transformation of the plastic recycling market in Brazil. By 2030, Dow and Ambipar target leading polyethylene recycling in Brazil, increasing operations from 2,000 metric tons per year to 60,000 metric tons per year. 
+
+&#8226; Dow signed an additional MOU with SCG Chemicals in 2024 to expand its circularity partnership and transform 200,000 metric tons per year of plastic waste into circular products by 2030 in the Asia Pacific geographic region. The partnership supports Dow's efforts towards the Transform the Waste target. 
+
+&#8226; The first Mura plant in the United Kingdom commenced commissioning of its 20,000 metric ton advanced recycling facility in the fourth quarter of 2024 and will begin feedstock production in 2025. Dow will be the main recipient of the product produced at this site. 
+
+&#8226; Dow continued to collaborate with X-energy, a nuclear energy innovation company, to advance the design of the previously announced advanced small modular reactor nuclear project at the Seadrift Operations manufacturing site in Texas, which includes developing a construction permit application for submittal to the Nuclear Regulatory Commission. The project is expected to be funded 50 percent by the U.S. Department of Energy under the Advanced Reactor Demonstration Program and will be operated by a subsidiary of NextEra Energy, one of the nation&#8217;s major nuclear operators. 
+
+&#8226; Dow continued its collaboration with Hanseatic Energy Hub GmbH ("HEH") as a minority stakeholder and is working with HEH's current members to advance Germany's capabilities to import supplies of liquified natural gas, bio-liquified natural gas and synthetic natural gas through the construction of an import terminal. HEH and its shareholders approved the final investment decision for this project on March 4, 2024. The HEH consortium plans to build, own, and operate an import terminal for liquified gases onsite at Dow's Stade, Germany industrial park. The zero-emission terminal will be co-located with Dow's facilities in Stade. Dow is making land available for the construction of the terminal as well as infrastructure services, off-gas heat, site services and mutual harbor use rights. 
+
+&#8226; Dow and privately-held New Energy Blue reached a long-term supply agreement to produce bio-based ethylene from renewable agricultural residues. This is the first agreement in North America to generate plastic sourced materials from corn stover (stalks and leaves), and is the Company's first agreement in North America to utilize agriculture residues for plastic production. Under the terms of the supply agreement, Dow will support the 
+
+design of New Energy Freedom, a new facility in the United States that is expected to process corn stover and produce commercial quantities of second-generation ethanol and clean lignin, with nearly half of the ethanol to be turned into bio-based ethylene feedstock reducing CO 2 e emissions from plastic production, and using it in recyclable applications across transportation, footwear, and packaging. 
+
+&#8226; Dow and Reciclar S.A. joined forces to build an efficient model for plastic recycling in Argentina that will produce more than 6,500 metric tons of post-consumer plastic resin. This collaboration agreement with Reciclar S.A. spans three years and aims to improve the capacity of Reciclar S.A. to process waste on a larger scale and produce high-quality post-consumer plastic materials under the REVOLOOP TM brand. 
+
+&#8226; Dow has several renewable power agreements in place globally that continue to support progress toward its goal to reduce net annual Scope 1 and 2 CO 2 e emissions by 5 million metric tons by 2030. 
+
+INDUSTRIAL INTERMEDIATES &#38; INFRASTRUCTURE 
+
+The Industrial Intermediates &#38; Infrastructure operating segment consists of two customer-centric global businesses - Industrial Solutions and Polyurethanes &#38; Construction Chemicals - that develop important intermediate chemicals that are essential to manufacturing processes, as well as downstream, customized materials and formulations that use advanced development technologies. These businesses primarily produce and market ethylene oxide and propylene oxide derivatives that are aligned to market segments as diverse as appliances; coatings; furniture and bedding; building and construction; mobility; electronics; surfactants for cleaning and sanitization; infrastructure; and oil and gas. The businesses' global scale and reach, world-class technology, research and development capabilities and materials science expertise enable the Company to be a premier solutions provider offering customers value-added sustainable solutions to enhance comfort, energy efficiency, product effectiveness and durability. 
+
+Industrial Solutions 
+
+Industrial Solutions provides a broad portfolio of solutions that enable and improve the manufacture of consumer and industrial goods and services. The business&#8217; solutions minimize friction and heat in mechanical processes; manage the oil and water interface; deliver ingredients for maximum effectiveness; facilitate dissolvability; enable product identification; decarbonize oil and gas products; reduce energy intensity, water use and increase efficacy in broad washing applications; and provide the foundational building blocks for the development of chemical technologies. The business supports manufacturers across a large variety of end-markets, notably coatings; detergents and cleaners; crop protection; consumer health; electronics; oil and gas; inks; lubricants and fluids. The business is a leading producer of purified ethylene oxide, amines, solvents and glycol ethers. 
+
+Polyurethanes &#38; Construction Chemicals 
+
+Polyurethanes &#38; Construction Chemicals consists of three businesses: Polyurethanes, Chlor-Alkali &#38; Vinyl (&#8220;CAV&#8221;) and Construction Chemicals. The Polyurethanes business is the world&#8217;s largest producer of propylene oxide, propylene glycol and polyether polyols, a leading producer of aromatic isocyanates and fully formulated polyurethane systems for rigid, semi-rigid and flexible foams, as well as a leading producer of coatings, adhesives, sealants, elastomers and composites that serve consumers; industrial; building and construction; and mobility end-markets. This includes applications for appliances; furniture; bedding; refrigerated transport; building insulation panels; automotive seat cushions and acoustics; and aircraft deicing fluids. The CAV business provides chlorine and caustic soda supply and markets caustic soda, a valuable co-product of the chlor-alkali manufacturing process, ethylene dichloride and vinyl chloride monomer. The CAV business' assets are predominantly in Western Europe and Latin America and largely produce materials for internal consumption. The Construction Chemicals business provides cellulose ethers, redispersible latex powders, and acrylic emulsions used as key building blocks for differentiated building and construction materials across many market segments and applications ranging from roofing and flooring to gypsum-, cement-, concrete- and dispersion-based building materials. Both Polyurethanes and Construction Chemicals deliver sustainable products aligned toward green building markets yielding reduced environmental impacts and lower product intensity compared to traditional offerings. 
+
+Details on Industrial Intermediates &#38; Infrastructure's 2024 net sales, by business and geographic region, are as follows: 
+
+Products 
+
+Major applications/market segments and products are listed below by business: 
+
+##TABLE_START Business Applications/Market Segments Major Products Key Raw Materials Key Competitors Industrial Solutions Broad range of products for specialty applications including consumer health; agriculture crop protection offerings; aircraft deicing fluids; solvents for coatings; heat transfer fluids for concentrated solar power and data center cooling applications; solvents for electronics processing; food preservation; fuel markers; industrial and institutional cleaning; infrastructure applications; lubricant additives; products and services for energy markets including exploration, production, transmission, refining, mining, gas processing and carbon capture to optimize supply, improve efficiencies and manage emissions 
+
+Butyl glycol ethers, VERSENE &#8482; Chelants, UCAR &#8482; Deicing Fluids, UCARSOL &#8482; Amines and related technology for carbon capture and gas treating, ethanolamines, ethylene oxide ("EO"), ethyleneamines, ELEVATE &#8482; Additives for enhanced oil recovery, UCON &#8482; Fluids, DOWANOL &#8482; Glycol Ethers, DOWTHERM &#8482; Heat Transfer Fluids, DOWFROST &#8482; Fluids for data center cooling; higher glycols, isopropanolamines, low-VOC solvents, methoxypolyethylene glycol, methyl isobutyl, polyalkylene glycol, CARBOWAX &#8482; SENTRY &#8482; Polyethylene Glycol, TERGITOL &#8482; and TRITON &#8482; brand surfactants, demulsifiers, drilling and completion fluids, rheology modifiers, scale inhibitors, shale inhibitors, specialty amine solvents, surfactants, water clarifiers, frothing separating agents 
+
+Ammonia, butene, ethylene, phenol, propylene BASF, Eastman, Hexion, Huntsman, INEOS, LyondellBasell, SABIC, Sasol, Shell Polyurethanes &#38; Construction Chemicals Aircraft deicing fluids; alumina; pulp and paper; appliances; automotive; bedding; building and construction; flooring; footwear; heat transfer fluids; hydraulic fluids; infrastructure; mobility; packaging; textiles and transportation; caulks and sealants; cement-based tile adhesives; concrete solutions; elastomeric roof coatings; industrial non-wovens; plasters and renders; roof tiles and siding; sport grounds and tape joint compounds 
+
+Aniline, caustic soda, ethylene dichloride ("EDC"), methylene diphenyl diisocyanate (&#8220;MDI&#8221;), polyether polyols, propylene glycol ("PG"), propylene oxide ("PO"), polyurethane systems, vinyl chloride monomer ("VCM"), AQUASET &#8482; Acrylic Thermosetting Resins, DOW &#8482; Latex Powder, RHOPLEX &#8482; and PRIMAL &#8482; Acrylic Emulsion Polymers, WALOCEL &#8482; Cellulose Ethers 
+
+Aniline, benzene, carbon monoxide, caustic soda, cell effluent, cellulose, chlorine, electric power, ethylene, hydrogen peroxide, propylene Arkema, Ashland, BASF, Covestro, Eastman, Huntsman, Wanhua ##TABLE_END
+
+Joint Ventures 
+
+This segment includes a portion of the Company's share of the results of EQUATE, TKOC, Map Ta Phut and Sadara. 
+
+Current and Future Investments 
+
+The Company expects to make investments over the next several years to enhance competitiveness and increase underlying mid-cycle earnings in its Polyurethanes &#38; Construction Chemicals and Industrial Solutions businesses. The investments will include alkoxylation capacity expansions and finishing capabilities, investments to support growth in polyurethane systems and efficiency improvements around the world. 
+
+In 2024, the Company benefited from the completion of an integrated MDI distillation and prepolymers facility along the U.S. Gulf Coast to increase distillation capabilities by 30 percent versus prior levels, which is expected to improve integrated margins for the portfolio. In addition, the Company completed the expansion of propylene glycol capacity at the existing joint venture facility in Map Ta Phut, Thailand by 80,000 metric tons per year, bringing total capacity to 250,000 metric tons per year, the largest propylene glycol plant in the region. This additional capacity came online in March 2024 and will support customer growth for food and pharma applications. 
+
+In 2024, the Industrial Solutions business continued to ramp up previously completed investments on the U.S. Gulf Coast and in Europe to expand capacity of specialty amines and alkoxylation chemistries to serve fast growing energy transition, pharmaceutical, home care, cleaning, and agriculture end-markets. The Company also further advanced applications in data center cooling with DOWFROST TM LC Heat Transfer Fluid, which is specifically formulated for liquid-cooled, direct-to-chip applications and provides exceptional corrosion protection, freeze protection and ensures a long life-span of the system. The Company also announced its intent to invest in a new world-scale carbonate solvents facility in the United States to support domestic electric vehicle and energy storage markets in collaboration with the U.S. Department of Energy Office of Clean Energy Demonstrations. 
+
+In 2024, the Company also progressed the following: 
+
+&#8226; The Industrial Solutions business advanced investments to expand alkoxylation capacity in the United States and Europe. These investments build on previously announced capacity expansions, collectively increasing the Company's global alkoxylation capacity by 70 percent versus the 2020 baseline. The additional capacity is needed to support increasing demand across a wide range of fast-growing end-markets where the Company is delivering 10 percent to 15 percent annual growth rates, from home and personal care to industrial and institutional cleaning solutions and pharmaceuticals. The investments are backed by supply agreements with customers, including leading consumer brands, and are expected to come online in the United States and Europe within the next year. 
+
+&#8226; The Polyurethanes &#38; Construction Chemicals business made significant progress in scaling key projects aligned with its long-term sustainability goals. Together with key industry partners and selected customers, Dow has created an innovative industry ecosystem, which pioneers the RENUVA TM end-of-life mattress recycling program at an industrial scale, covering everything from collection and dismantling to re-polyol production and mattress manufacturing. Also, as part of its circular strategy, the Polyurethanes &#38; Construction Chemicals business commercializes mass-balanced circular feedstock solutions, SPECFLEX TM CIR, for mobility applications. 
+
+&#8226; In support of customer requests to reduce Scope 3 emissions, the Polyurethanes &#38; Construction Chemicals business successfully launched propylene glycol and CAV low-carbon offerings under Dow's DECARBIA TM portfolio of reduced carbon materials, in which the decarbonization potential reaches from more than 40 percent to well above 90 percent depending on product grades. 
+
+&#8226; Dow announced a strategic review of select assets in Europe, primarily certain polyurethanes assets within the Industrial Intermediates &#38; Infrastructure segment, as part of an effort to continue to optimize its global asset footprint. The strategic review is expected to be completed in 2025. 
+
+PERFORMANCE MATERIALS &#38; COATINGS 
+
+The Performance Materials &#38; Coatings operating segment includes industry-leading franchises that deliver a wide array of solutions into consumer, infrastructure and mobility end-markets. The segment consists of two global businesses: Coatings &#38; Performance Monomers and Consumer Solutions. These businesses primarily utilize the Company's acrylics-, cellulosics- and silicone-based technology platforms to serve the needs of the architectural and industrial coatings; home and personal care; consumer and electronics; mobility; industrial and chemical processing; and infrastructure (including residential and commercial buildings) end-markets. Both businesses employ materials science capabilities, global reach and unique products and technology combining chemistry platforms to deliver differentiated, market-driven and sustainable innovations to customers. 
+
+Coatings &#38; Performance Monomers 
+
+Coatings &#38; Performance Monomers consists of two businesses: Coating Materials and Performance Monomers. The Coating Materials business makes critical ingredients and additives that help advance the performance of paints and coatings. The business offers innovative and sustainable products to accelerate paint and coatings performance across diverse market segments, including architectural paints and coatings, as well as industrial coatings applications used in maintenance and protective industries, wood, metal packaging, traffic markings, thermal paper and leather. These products enhance coatings by improving hiding and coverage characteristics, enhancing durability against nature and the elements, lowering or eliminating volatile organic compounds content, reducing maintenance and improving ease of application. The Performance Monomers business manufactures acrylics-based building blocks needed for the production of coatings, textiles, adhesives and home and personal care products. 
+
+Consumer Solutions 
+
+Consumer Solutions consists of two businesses: Performance Silicones &#38; Specialty Materials and Silicone Feedstocks &#38; Intermediates. The Performance Silicones &#38; Specialty Materials business delivers an unmatched portfolio of performance-enhancing materials to meet the diverse needs of customers in fast-growing markets, including infrastructure; consumer and electronics; industrial and chemical processing; mobility; and home and personal care. It focuses resources on delivering valuable differentiation via market-driven innovations and sustainable solutions, which address lower-carbon footprint and circularity goals while enabling continued growth. The Silicone Feedstocks &#38; Intermediates business focuses on maximizing productivity and optimizing margins by leveraging Dow&#8217;s scale and global reach. It is charged with producing silicon metal, siloxanes and intermediates, which are key materials to manufacture differentiated downstream silicone products. 
+
+Details on Performance Materials &#38; Coatings' 2024 net sales, by business and geographic region, are as follows: 
+
+Products 
+
+Major applications/market segments and products are listed below by business: 
+
+##TABLE_START Business Applications/Market Segments Major Products Key Raw Materials Key Competitors Coatings &#38; Performance Monomers Acrylic binders for architectural paints and coatings, industrial coatings and paper; adhesives; dispersants; impact modifiers; inks and paints; opacifiers and surfactants for both architectural and industrial applications; plastics additives; processing aids; protective and functional coatings; rheology modifiers 
+
+ACOUSTICRYL &#8482; Liquid-Applied Sound Damping Technology; acrylates; ACRYSOL &#8482; Rheology Modifiers; AVANSE &#8482; Acrylic Binders; EVOQUE &#8482; Pre-Composite Polymer; foam cell promoters; FORMASHIELD &#8482; Acrylic Binder; high-quality impact modifiers; MAINCOTE &#8482; Acrylic Epoxy Hybrid; methacrylates; processing aids; RHOPLEX &#8482; Acrylic Resin; TAMOL &#8482; Dispersants; FASTRACK &#8482; Road Marking Resins; vinyl acetate monomers; weatherable acrylic capstock compounds for thermoplastic and thermosetting materials 
+
+Acetic acid, acetone, acrylic acid, ammonia, butanol, butyl acrylate, methanol, methyl methacrylate, propylene, styrene Arkema, BASF, Celanese, Evonik, LyondellBasell, Wacker Chemie Consumer Solutions Personal and home care; mobility; infrastructure; consumer and electronics; industrial and chemical processing 
+
+Adhesives and sealants; antifoams and surfactants; coatings and controlled release; coupling agents and crosslinkers; fluids, emulsions and dispersions; formulating and processing aids; granulation and binders; oils; polymers and emollients; opacifiers; reagents; resins, gels and powders; rheology modifiers; rubber; solubility enhancers; aerospace composites; surfactants and solvents; encapsulants for solar photovoltaic applications; ACUSOL &#8482; Prime 1 Polymer; AMPLIFY &#8482; Si PE 1000 Polymer System; bio-based, readily biodegradable SunSpheres &#8482; BIO SPF Booster; DOWSIL &#8482; Silicone Products; SILASTIC&#8482; Silicone Elastomers; SYL-OFF &#8482; Silicone Release Coatings 
+
+Methanol, platinum, silica, silicon metal Elkem, Momentive, Shin-Etsu, Wacker Chemie ##TABLE_END
+
+Current and Future Investments 
+
+In 2024, key growth capital projects in every major geographic region were brought online to meet customer needs in fast-growing markets. These include: 
+
+&#8226; Capacity expansions of silicone key intermediates enabling downstream growth globally across multiple end-markets, such as infrastructure; consumer and electronics; and mobility. 
+
+&#8226; Capacity expansions in Europe, Middle East, Africa and India ("EMEAI") to meet demand growth for sustainable silicone solutions in the personal care end-markets. 
+
+&#8226; Capacity expansions in Asia Pacific to meet growing demand for mobility, infrastructure, consumer and electronics end-markets. 
+
+&#8226; Capacity expansions in U.S. &#38; Canada to accelerate growth in targeted applications within mobility, personal care, and infrastructure end-markets. 
+
+The Company continues to make targeted incremental investments strategically focused on higher-return and faster-payback projects that will require lower levels of capital investment in both the Coatings &#38; Performance Monomers and Consumer Solutions businesses. These investments aim to expand manufacturing capacity, capabilities and efficiency, which further enhance competitiveness across end-markets. 
+
+Growth investments drive realization of the Company's broad product innovation portfolio where over 90 percent of projects deliver sustainability benefits. As part of this portfolio, the Coatings &#38; Performance Monomers business continues to make significant strides in advancing architectural coatings innovations that provide both performance and sustainability benefits. The Company's capital strategy is aligned with industry trends to further expand investments focused on accelerating end-markets, including electronics, infrastructure and mobility. Debottlenecking investments allow the Company to fully leverage its global footprint and world-scale facilities to increase supply chain flexibility. 
+
+By leveraging global scale and a broad innovation portfolio, the Company is well-positioned to deliver differentiated solutions and sustainable materials in key end-markets, including infrastructure, electronics, industrial, mobility, and home and personal care. 
+
+CORPORATE 
+
+Corporate includes certain enterprise and governance activities (including insurance operations, environmental operations, etc.); non-business aligned joint ventures; non-business aligned litigation expenses; and discontinued or non-aligned businesses. 
+
+RAW MATERIALS 
+
+The Company operates in an integrated manufacturing environment. Basic raw materials are processed through many stages to produce a number of products that are sold as finished goods at various points in those processes. Hydrocarbon-based raw materials are the major raw material streams that feed the production of the Company's finished goods. The Company purchases hydrocarbon-based raw materials including ethane, propane, butane, naphtha and condensate as feedstocks. These raw materials are used in the production of both saleable products and energy. The Company also purchases and sells certain monomers, primarily ethylene and propylene, to balance internal production and internal consumption. The Company purchases natural gas, primarily to generate electricity, and purchases electric power to supplement internal generation. In addition, the Company produces a portion of its electricity needs in Louisiana and Texas; Alberta, Canada; The Netherlands; the United Kingdom; and Germany. 
+
+The Company's primary source of these raw materials are natural gas liquids ("NGLs"), which are derived from natural gas and crude oil production, and naphtha, which is produced during the processing and refining of crude oil. Given recent advancements in shale gas, shale oil and conventional drilling techniques, the Company expects these raw materials to be in abundant supply. The Company's suppliers of these raw materials include regional, international and national oil and gas companies. 
+
+The Company purchases raw materials on both short- and long-term contracts. The Company had adequate supplies of raw materials in 2024 and expects to continue to have adequate supplies of raw materials in 2025. 
+
+INDUSTRY SEGMENTS AND GEOGRAPHIC REGION RESULTS 
+
+See Note 25 to the Consolidated Financial Statements for information regarding Dow's chief operating decision maker, net sales, significant segment expenses, Operating EBIT and total assets by segment, as well as net sales and long-lived assets by geographic region. 
+
+SIGNIFICANT CUSTOMERS AND PRODUCTS 
+
+All products and services are marketed primarily through the Company&#8217;s sales force, although in some instances more emphasis is placed on sales through distributors. In 2024, no significant portion of the Company's sales was dependent upon a single customer. 
+
+PATENTS, LICENSES AND TRADEMARKS 
+
+The Company continually applies for and obtains U.S. and foreign patents and has a substantial number of pending patent applications throughout the world. At December 31, 2024, the Company owned approximately 4,000 active U.S. patents and 27,000 active foreign patents as follows: 
+
+##TABLE_START Remaining Life of Patents Owned at Dec 31, 2024 United States Rest of World Within 5 years 700 4,200 6 to 10 years 1,400 9,200 11 to 15 years 1,500 12,200 16 to 20 years 400 1,400 Total 4,000 27,000 ##TABLE_END
+
+The Company&#8217;s primary purpose in obtaining patents is to protect the results of its research for use in operations and licensing. The Company is party to a substantial number of patent licenses, including intellectual property cross-license agreements and other technology agreements, and also has a substantial number of trademarks and 
+
+trademark registrations in the United States and in other countries, including the &#8220;Dow in Diamond&#8221; trademark. Although the Company considers that its patents, licenses and trademarks in the aggregate constitute a valuable asset, it does not regard its business as being materially dependent on any single or group of related patents, licenses or trademarks. 
+
+PRINCIPAL PARTLY OWNED COMPANIES 
+
+The Company&#8217;s principal nonconsolidated affiliates at December 31, 2024, including direct and indirect ownership interest for each, are listed below: 
+
+##TABLE_START Principal Nonconsolidated Affiliate Country Ownership Interest Business Description EQUATE Petrochemical Company K.S.C.C. Kuwait 42.50 % Manufactures ethylene, polyethylene and ethylene glycol, and manufactures and markets monoethylene glycol, diethylene glycol and polyethylene terephthalate resins The Kuwait Olefins Company K.S.C.C. Kuwait 42.50 % Manufactures ethylene and ethylene glycol The Kuwait Styrene Company K.S.C.C. Kuwait 42.50 % Manufactures styrene monomer 
+
+Map Ta Phut Olefins Company Limited 1 
+
+Thailand 32.77 % Manufactures propylene and ethylene 
+
+Sadara Chemical Company 2 
+
+Saudi Arabia 35.00 % Manufactures chlorine, ethylene, propylene and aromatics for internal consumption and manufactures and sells polyethylene, ethylene oxide and propylene oxide derivative products, and isocyanates The SCGC-Dow Group: Siam Polyethylene Company Limited Thailand 50.00 % Manufactures polyethylene Siam Polystyrene Company Limited Thailand 50.00 % Manufactures polystyrene Siam Styrene Monomer Company Limited Thailand 50.00 % Manufactures styrene monomer Siam Synthetic Latex Company Limited Thailand 50.00 % Manufactures latex and specialty elastomers ##TABLE_END
+
+1. The Company's effective ownership of Map Ta Phut is 32.77 percent, of which the Company directly owns 20.27 percent and indirectly owns 12.50 percent through its equity interest in Siam Polyethylene Company Limited. 
+
+2. The Company is responsible for marketing a significant portion of Sadara products outside of the Middle East zone through the Company's established sales channels. Under this arrangement, the Company purchases and sells Sadara products for a marketing fee. In 2021, Dow and the Saudi Arabian Oil Company agreed to a marketing rights transition plan. Execution of the transition plan is ongoing and progressing towards aligning marketing rights and responsibilities to levels more consistent with each partner's equity ownership. 
+
+See Note 11 to the Consolidated Financial Statements for additional information regarding nonconsolidated affiliates. 
+
+COMMITMENT TO SUSTAINABILITY 
+
+Dow believes its purpose is to deliver a sustainable future through its materials science and collaboration with its partners. That is why Dow is actively aligning its business and sustainability strategy, operational footprint, product offerings and technologies to unlock new sustainable growth opportunities within the markets it serves and deliver long-term value to its stakeholders. 
+
+The following four areas are critical for Dow to consistently deliver responsible, best-in-class performance and value growth: 
+
+Protecting the Climate 
+
+Climate change is a critical challenge to the world and Dow&#8217;s business. Dow embraces its responsibility to help reduce global GHG emissions and the impacts of climate change on natural ecosystems. Dow&#8217;s approach to climate protection includes efforts to both mitigate and adapt to climate change. 
+
+Advancing a Circular Economy and Safer Materials 
+
+Dow is continuously looking for better ways to make, use and reuse materials, to help keep them out of the environment and retain their value for as long as possible in support of a sustainable future. Dow believes in considering the total impact of a product over its life cycle, including factors such as demands and impacts on nature, GHG, performance, longevity and end of life, while also working to extend the lifespan of materials. 
+
+Dow is focused on utilizing its strong innovation pipeline to develop safer materials or reduce or eliminate priority substances in its products. The Company also invests in upstream manufacturing technologies to reduce facility emissions and, where necessary, restricts downstream uses of some substances. 
+
+Cultivating a Thriving Team and Community 
+
+Dow is committed to lead with inclusion, elevate its focus on diversity and embed equity into its practices, policies and processes for breakthrough results. The Company supports an innovative, sustainable and inclusive future where its communities can thrive, everyone has equitable access to careers in science, technology, engineering and math and skilled trades, and employees are empowered to accelerate change. 
+
+Driving Accountability and Best-in-Class Performance 
+
+Dow exercises strong corporate governance through transparency, risk management, effective leadership, ethical compliance and behavior, and stakeholder feedback and management. Dow&#8217;s approach to corporate governance is centered on its core values and helps create and maintain a culture that supports long-term success, strengthens decision-making and builds trust in the Company. Dow&#8217;s leadership starts with its experienced and highly skilled Board of Directors ("Board"). Among other duties, the Board oversees and guides the Company&#8217;s strategy, environmental, social and governance priorities, and risk management to help promote the creation of long-term value for its shareholders. 
+
+Dow has implemented and continues to expand on its multi-decade targets intended to put the Company on a path to achieve a sustainable future, which include the following: 
+
+&#8226; By 2030: 
+
+&#9702; Dow will reduce its net annual Scope 1 and 2 CO 2 e emissions by 5 million metric tons compared with its 2020 baseline, representing a 15 percent reduction from 2020 and a 30 percent reduction in GHG emissions since 2005. 
+
+&#9702; Dow will implement a robust land management strategy. Its top 20 water-dependent sites will have water stewardship plans, and 10 of those sites will be water-resilient. 
+
+&#9702; Dow will transform plastic waste and other forms of alternative feedstock to commercialize 3 million metric tons of circular and renewable solutions annually. 
+
+&#8226; By 2035: 
+
+&#9702; All Dow sites will have water stewardship plans. 
+
+&#8226; By 2050: 
+
+&#9702; Dow intends to be carbon neutral (Scopes 1+2+3, plus product benefits). 
+
+&#9702; Dow will partner to conserve 50,000 acres of habitat and its top 20 water-dependent sites will be water-resilient. 
+
+The Company's progress in achieving these targets is reviewed regularly by management and with the Environment, Health, Safety &#38; Technology ("EHS&#38;T") Committee of the Board. 
+
+Additional discussion of matters pertaining to sustainability, including the Company's actions related to sustainability, is included in Part I, Item 1A. Risk Factors; Part II, Item 7. Management's Discussion and Analysis of Financial Condition and Results of Operations; and Notes 1, 4 and 15 to the Consolidated Financial Statements. In addition, detailed information on the Company's performance regarding sustainability matters and goals, including the Company's annual INtersections Report, is accessible through Dow's Investors webpage at www.dow.com/investors . Dow's website and its content are not deemed incorporated by reference into this report. 
+
+HUMAN CAPITAL 
+
+Dow&#8217;s ambition &#8211; to be the most innovative, customer-centric, inclusive and sustainable materials science company in the world &#8211; starts with people. Dow employees create innovative and sustainable materials science solutions to advance the world. Every answer starts with asking the right questions, which is why the diverse, dedicated Dow team collaborates with customers and other stakeholders to find solutions to the world's toughest challenges. The Company's values of Respect for People, Integrity and Protecting Our Planet are fundamental beliefs that are ingrained in each action taken, can never be compromised and are the foundation of the Company's Code of Conduct. 
+
+The Company is dedicated to employee health and safety and is invested in fostering a culture of inclusion and continuous learning while supporting its employees through its Total Rewards plans and programs to ensure all Dow employees are respected, valued and encouraged to make their fullest contribution. 
+
+Safety, Employee Health and Well-Being 
+
+A commitment to safety and employee health is ingrained in Dow&#8217;s culture and central to how the Dow team works. Dow uses a comprehensive, integrated operating discipline management system that includes policies, requirements, best practices and procedures associated with health and safety. In 2024, the Company achieved an Occupational Safety and Health Administration Total Recordable Injury and Illness Rate of 0.18, based upon the number of incidents per 200,000 work hours for employees and contractors globally. This measure, along with a consistent set of globally applied, as well as locally defined, leading indicators of safety performance, are cornerstones of Dow's worker protection program. The Company maintains a robust, globally tracked near-miss program for situations that did not result in an injury, but could have been high consequence had circumstances been slightly different. This data is reviewed regularly by management and the EHS&#38;T Committee of the Board, is visible to all employees and is built into digital dashboards that include actual injury information for every Dow location around the world. 
+
+As part of the Company&#8217;s total worker health strategy, employees have access to occupational health services at no cost through on-site, Company-managed clinics at its manufacturing locations or an offsite provider overseen by Dow Occupational Health. In addition to access for occupational health needs, the Company also has a comprehensive well-being strategy, which is framed across four dimensions &#8211; physical, mental, community and financial well-being &#8211; for an approach that is holistic, global, employee centered and outcome-driven. Key ambitions across the four dimensions focus on elements such as workplace stress, psychological safety, resiliency, workload, healthy eating and activities, and social community and inclusion opportunities. 
+
+Dow maintains active Crisis Management Teams at the corporate level and in each region where the Company operates to ensure appropriate plans are in place in the event of natural disasters or other emergencies. 
+
+Inclusion, Diversity &#38; Equity 
+
+At Dow, inclusion, diversity and equity (&#8220;ID&#38;E&#8221;) is a business imperative evidenced by inclusion serving as a core pillar of the Company's ambition statement. A strategic and intentional focus on ID&#38;E not only enhances the employee experience and satisfaction, but it also supports innovation, customer experience and understanding of the communities the Company serves. In 2024, Dow advanced to #3 on the Fair360 Top 50 Companies list, remaining in the top 10 for the second consecutive year. Additionally, for the fourth year in a row, Dow was recognized on the Fortune 100 Best Companies to Work For &#174; list. These are significant accomplishments that represent only two of the many awards the Company received related to its efforts in ID&#38;E. 
+
+Dow's strategic ID&#38;E efforts are directed by its Chief Inclusion Officer and Office of Inclusion, which supports implementation throughout Dow&#8217;s businesses, functions and regions. Three Inclusion Councils drive the ID&#38;E strategy from the top of the Company down and across the enterprise: 
+
+&#8226; The President&#8217;s Inclusion Council defines and supports Dow's ID&#38;E strategy from the top. 
+
+&#8226; A Senior Leaders&#8217; Inclusion Council influences change through senior and mid-level business, geographic and functional leaders. 
+
+&#8226; A Joint Inclusion Council collaborates to drive maximum employee engagement through Employee Resource Group (&#8220;ERG&#8221;) leadership. 
+
+Dow&#8217;s 10 ERGs represent a workforce rich in diversity of thought, perspectives and backgrounds. Dow&#8217;s ERGs help develop a high-performance workplace culture and cultivate a positive employee experience that supports business growth. ERG participation is voluntary and open to the Company's total workforce with strong allyship representation. Senior leaders serve as executive sponsors for each ERG. In addition, Dow has a Paid Time Off Policy which provides employees time off to volunteer and engage in ERG activities. In 2024, 61 percent of Dow&#8217;s workforce and 97 percent of Dow people leaders participated in at least one ERG. 
+
+Inclusion and diversity metrics, including global spend with certified diverse suppliers, global representation of women and U.S. ethnic minority representation, are embedded in the performance award bonus program for over 3,000 leaders. The results are published internally on a quarterly basis and reviewed regularly by management with the Compensation and Leadership Development Committee of the Board. 
+
+Global pay disparity studies have been conducted at Dow for over 20 years to assess fair treatment between genders and between U.S. ethnic minorities and non-minorities and to ensure Dow&#8217;s pay practices are being implemented as intended. The results have been publicly disclosed within the Company's annual INtersections Report. As part of Dow&#8217;s ID&#38;E efforts, the Company will continue to conduct annual pay gap studies and actively engage with an external partner to further develop and continue to apply best practices. 
+
+Total Rewards 
+
+To achieve Dow&#8217;s ambition, the Company invests in its people, who are at the heart of the Company, through its Total Rewards plans and programs. The Total Rewards plans and programs are structured to attract, retain and motivate Dow&#8217;s employees. Dow&#8217;s Total Rewards are designed to support all aspects of its employees &#8211; their compensation, future, health, life and career. The Company is committed to aligning its strategy and culture with the needs of its employees and optimizing the investment Dow makes in Total Rewards. 
+
+As a global company with a diverse team, Dow aims to ensure employees have access to resources that allow them to meet their unique needs. That is why Dow has established three guiding principles that define its Total Rewards strategy: 1) ensuring programs are market competitive; 2) providing employees with offerings that align with their preferences to promote their financial, mental and physical well-being; and 3) offering programs that drive a performance-oriented, results-based culture that enables long-term shareholder value creation. Dow adapts its programs for geography-specific requirements, as well as cultural standards and expectations. 
+
+Employee Engagement, Learning and Development 
+
+Throughout an employee&#8217;s career, the Company supports development through a blend of learning approaches including in-person and virtual trainings, digital learning platforms, on-the-job training and a series of leadership development programs. The Company launched a new skills framework in 2024. The skills framework is aligned to enterprise competencies that support Dow's ambition. Additionally, the skills-valued focus increases the transparency of skills needed for current and future jobs and is embedded in talent practices to support employee growth, development and skill building for evolving business needs. 
+
+Annually, all employees have the opportunity to provide feedback on employee experience and offer insights into how to improve Dow&#8217;s working culture through a global employee opinion survey. A key component of the survey is an opportunity for employees to provide feedback on the effectiveness of their direct leader. In 2024, 73 percent of employees responded to the annual survey. The feedback received through this annual survey and additional quarterly checkpoint surveys is used to drive actions to improve the overall Dow experience for employees across the Company, as well as to support continuous improvement in leader effectiveness. 
+
+At December 31, 2024, the Company permanently employed approximately 36,000 people on a full-time basis. 
+
+##TABLE_START * U.S. ethnic minorities include employees who self-identify as American Indian or Alaskan Native, Asian, Black or African American, Hispanic or Latino, Native Hawaiian or other Pacific Islander, or two or more races. Employees who self-identify as White are considered U.S. Non-Minority. ##TABLE_END
+
+Additional information regarding Dow&#8217;s human capital measures can be found in the Company's annual INtersections Report, as well as Dow's U.S. Equal Employment Opportunity Report (EEO-1), accessible through the Inclusion and Diversity webpage at www.dow.com/diversity . Dow&#8217;s website and its content are not deemed incorporated by reference into this report. 
+
+OTHER ACTIVITIES 
+
+The Company engages in property and casualty insurance and reinsurance primarily through its Liana Limited subsidiaries. 
+
+EXECUTIVE OFFICERS OF THE REGISTRANT 
+
+Set forth below is information related to the Company's executive officers as of February 4, 2025: 
+
+##TABLE_START Name, Age Present Position with Registrant Year Elected as Executive Officer of Dow Inc. Other Business Experience since January 1, 2020 Marco ten Bruggencate, 51 President, Industrial Intermediates &#38; Infrastructure 2024 DOW INC.: President, Industrial Intermediates &#38; Infrastructure since December 2024. TDCC: President, Industrial Intermediates &#38; Infrastructure since December 2024. DOW EUROPE GMBH: President, EMEAI 1 from July 2024 to December 2024; Commercial Vice President for Packaging &#38; Specialty Plastics for Europe, Middle East, and Africa from November 2019 to July 2024. 
+
+Lisa Bryant, 49 Chief Human Resources Officer 2022 DOW INC.: Chief Human Resources Officer since November 2022. 
+
+TDCC: Chief Human Resources Officer since November 2022; Senior Global Human Resources Director for Finance, Legal, Public Affairs, and Government Affairs from May 2020 to November 2022; North America Human Resources Director from February 2019 to May 2020. 
+
+Karen S. Carter, 54 Chief Operating Officer 2019 DOW INC.: Chief Operating Officer since December 2024; President, Packaging &#38; Specialty Plastics from November 2022 to December 2024; Chief Human Resources Officer and Chief Inclusion Officer from April 2019 to November 2022. 
+
+TDCC: Chief Operating Officer since December 2024; President, Packaging &#38; Specialty Plastics from November 2022 to December 2024; Chief Human Resources Officer from October 2018 to November 2022; Chief Inclusion Officer from July 2017 to November 2022. 
+
+Keith Cleason, 58 President, Packaging &#38; Specialty Plastics 2024 DOW INC.: President, Packaging &#38; Specialty Plastics since December 2024. TDCC: President, Packaging &#38; Specialty Plastics since December 2024; Business Vice President for Olefins, Aromatics &#38; Alternatives and Univation Technologies from July 2018 to December 2024. 
+
+Andrea L. Dominowski, 50 Controller and Vice President of Controllers 2024 DOW INC.: Controller and Vice President of Controllers since February 2024. 
+
+TDCC: Controller and Vice President of Controllers since February 2024; Global Business Director for Silicone Feedstocks &#38; Intermediates from August 2020 to February 2024; Regional Finance Director for North America from January 2018 to August 2020. 
+
+Jim Fitterling, 63 Chair and Chief Executive Officer 2018 DOW INC.: Chair since April 2020; Chief Executive Officer since August 2018. 
+
+TDCC: Chair since April 2020; Chief Executive Officer since July 2018. 
+
+Brendy Lange, 41 President, Performance Materials &#38; Coatings 2024 DOW INC.: President, Performance Materials &#38; Coatings since April 2024. 
+
+TDCC: President, Performance Materials &#38; Coatings since April 2024; Business Vice President, Dow Industrial Solutions from February 2020 to April 2024; Global Business Director, Dow Industrial Solutions from January 2017 to February 2020. 
+
+John M. Sampson, 64 Senior Vice President, Operations, Manufacturing &#38; Engineering 2021 DOW INC.: Senior Vice President, Operations, Manufacturing &#38; Engineering since October 2020. 
+
+OLIN CORPORATION: Executive Vice President, Business Operations from April 2019 to September 2020. 
+
+A. N. Sreeram, 57 Senior Vice President of Research &#38; Development and Chief Technology Officer 2019 DOW INC.: Senior Vice President of Research &#38; Development and Chief Technology Officer since April 2019. 
+
+TDCC: Chief Technology Officer since October 2015; Senior Vice President of Research &#38; Development since August 2013. 
+
+Jeffrey L. Tate, 55 Chief Financial Officer 2023 DOW INC.: Chief Financial Officer since November 2023. 
+
+TDCC: Chief Financial Officer since November 2023. 
+
+LEGGETT &#38; PLATT INCORPORATED: Executive Vice President and Chief Financial Officer from September 2019 to June 2023. 
+
+Amy E. Wilson, 54 General Counsel and Corporate Secretary 2018 DOW INC.: General Counsel and Corporate Secretary since April 2019. 
+
+TDCC: General Counsel since October 2018; Corporate Secretary since February 2015. 
+
+##TABLE_END
+
+1. Europe, Middle East, Africa and India. 
+
+##TABLE_START 

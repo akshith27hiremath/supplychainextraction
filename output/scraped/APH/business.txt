@@ -1,0 +1,837 @@
+=== SEC 10-K FILING ===
+Company: Amphenol Corporation
+Ticker: APH
+Industry: Unknown
+Section: Business Description (Item 1)
+Fiscal Year End: Unknown
+Filing Date: 2025-02-07
+========================
+
+ Item 1. Business 
+
+&#8203; 
+
+General 
+
+&#8203; 
+
+Amphenol Corporation is one of the world&#8217;s largest designers, manufacturers and marketers of electrical, electronic and fiber optic connectors and interconnect systems, antennas, sensors and sensor-based products and coaxial, high-speed and specialty cable. The Company estimates, based on recent reports of industry analysts, that worldwide sales of interconnect and sensor-related products were approximately $250 billion in 2024. 
+
+&#8203; 
+
+Certain predecessor businesses of the Company were founded in 1932, and the Company was incorporated under the laws of the State of Delaware in 1986. The Company&#8217;s Class A Common Stock (&#8220;Common Stock&#8221;) began trading on the New York Stock Exchange in 1991. 
+
+&#8203; 
+
+Reportable Business Segments 
+
+&#8203; 
+
+The Company&#8217;s strategy is to provide our customers with comprehensive design capabilities, a broad selection of products and a high level of quality and service on a worldwide basis, while maintaining continuing programs of productivity improvement and cost control. The Company aligns its businesses into three reportable business segments: (i) Harsh Environment Solutions , (ii) Communications Solutions and (iii) Interconnect and Sensor Systems . This alignment and segment structure reinforces the Company&#8217;s entrepreneurial culture and enables clear accountability of each of our business unit general managers, while enhancing the scalability of Amphenol&#8217;s business for the future. The Company has three segment managers who lead their respective reportable business segments, each reporting directly to the Company&#8217;s Chief Executive Officer. All segment information throughout this Annual Report is presented under our three reportable segments . 
+
+&#8203; 
+
+A description of each of our reportable business segments is as follows:
+
+&#8203; 
+
+&#9679; Harsh Environment Solutions &#8211; the Harsh Environment Solutions segment designs, manufactures and markets a broad range of ruggedized interconnect products, including connectors and interconnect systems, specialty cable, printed circuits and printed circuit assemblies and other products.
+
+&#8203; 
+
+&#9679; Communications Solutions &#8211; the Communications Solutions segment designs, manufactures and markets a broad range of connector and interconnect systems, including high speed, radio frequency, power, fiber optic and other products, coaxial and high-speed cable, as well as antennas.
+
+&#8203; 
+
+&#9679; Interconnect and Sensor Systems &#8211; the Interconnect and Sensor Systems segment designs, manufactures and markets a broad range of sensors, sensor-based systems, connectors and value-add interconnect systems.
+
+&#8203; 
+
+The following table provides a summary of the end markets that we service and our key products within each of the three reportable business segments:
+
+&#8203; 
+
+##TABLE_START Reporting Segment 
+
+&#160; 
+
+Harsh Environment Solutions 
+
+&#160; 
+
+Communications Solutions 
+
+&#160; 
+
+Interconnect and Sensor Systems 
+
+&#8203; 
+
+&#8203; 
+
+&#8203; 
+
+&#8203; 
+
+&#8203; 
+
+&#8203; 
+
+&#8203; 
+
+% of 2024 Net Sales: 
+
+29%
+
+42%
+
+29%
+
+&#8203; 
+
+&#8203; 
+
+&#8203; 
+
+&#8203; 
+
+&#8203; 
+
+&#8203; 
+
+&#8203; 
+
+End Markets 
+
+&#8203; 
+
+&#9679; Automotive
+
+&#9679; Commercial Aerospace
+
+&#9679; Defense
+
+&#9679; Industrial
+
+&#9679; Information Technology and Data Communications
+
+&#9679; Mobile Networks
+
+&#8203; 
+
+&#9679; Automotive
+
+&#9679; Broadband Communications
+
+&#9679; Commercial Aerospace
+
+&#9679; Defense
+
+&#9679; Industrial
+
+&#9679; Information Technology and Data Communications
+
+&#9679; Mobile Devices
+
+&#9679; Mobile Networks
+
+&#8203; 
+
+&#9679; Automotive
+
+&#9679; Commercial Aerospace
+
+&#9679; Defense
+
+&#9679; Industrial
+
+&#9679; Information Technology and Data Communications
+
+&#9679; Mobile Networks
+
+&#8203; 
+
+&#8203; 
+
+&#8203; 
+
+&#8203; 
+
+&#8203; 
+
+&#8203; 
+
+&#8203; 
+
+Key Products 
+
+&#8203; 
+
+Connectors and Connector Systems: 
+
+&#9679; harsh environment data, power, fiber optic and radio frequency interconnect products 
+
+&#8203; 
+
+Value-Add Products: 
+
+&#9679; backplane interconnect systems 
+
+&#9679; cable assemblies and harnesses 
+
+&#9679; cable management products 
+
+&#8203; 
+
+Cable: 
+
+&#9679; coaxial cable 
+
+&#8203; 
+
+Other: 
+
+&#9679; flexible and rigid printed circuit boards 
+
+&#8203; 
+
+Connectors and Connector Systems: 
+
+&#9679; fiber optic interconnect products 
+
+&#9679; high-speed interconnect products 
+
+&#9679; radio frequency interconnect products 
+
+&#8203; 
+
+Value-Add Products: 
+
+&#9679; cable assemblies and harnesses 
+
+&#8203; 
+
+Antennas: 
+
+&#9679; consumer device antennas 
+
+&#9679; network infrastructure antennas 
+
+&#8203; 
+
+Cable: 
+
+&#9679; coaxial, power and specialty cable 
+
+&#8203; 
+
+Other: 
+
+&#9679; hinges and other mechanical products 
+
+&#9679; production-related products 
+
+&#8203; 
+
+Connectors and Connector Systems: 
+
+&#9679; busbars and power distribution systems 
+
+&#9679; power interconnect products 
+
+&#8203; 
+
+Value-Add Products: 
+
+&#9679; backplane interconnect systems 
+
+&#9679; cable assemblies and harnesses 
+
+&#8203; 
+
+Sensors and Sensor-based Products: 
+
+&#9679; force 
+
+&#9679; gas and moisture 
+
+&#9679; level 
+
+&#9679; position 
+
+&#9679; pressure 
+
+&#9679; temperature 
+
+&#9679; vibration 
+
+##TABLE_END &#8203; 
+
+For further details related to the Company&#8217;s reportable business segments, information regarding the Company&#8217;s operations and results by reportable segment, as well as the Company&#8217;s net sales and long-lived assets by geographic area, refer to Note 13 of the Notes to Consolidated Financial Statements, which is incorporated herein by reference.
+
+&#8203; 
+
+&#8203; 
+
+Our Strategy 
+
+&#8203; 
+
+The Company&#8217;s overall strategy is to provide our customers with comprehensive design capabilities, a broad selection of products and a high level of quality and service on a worldwide basis, while maintaining continuing programs of productivity improvement and cost control. Specifically, our business strategy is as follows: 
+
+&#8203; 
+
+&#9679; Pursue broad market diversification - The Company constantly strives to increase the diversity of its markets, customers, applications and products. Due to the tremendous variety of opportunities in the electronics industry, management believes that it is important to participate wherever significant growth opportunities are available. This diversification positions us to proliferate our technologies across the broadest array of opportunities and reduces our exposure to any one particular market, thereby reducing the variability of our financial performance. An overview of the Company&#8217;s market and product participation is described under &#8220;Markets&#8221;. 
+
+&#8203; 
+
+&#9679; Develop high-technology performance-enhancing solutions - The Company seeks to expand the scope and number of its preferred supplier relationships with customers across its diverse end markets. The Company works closely with its customers at the design stage to create and manufacture innovative solutions. These products generally have higher value-added content than other interconnect, antenna and sensor products, and have been developed across the Company&#8217;s end markets. The Company is focused on technology leadership in the interconnect areas of radio frequency, power, harsh environment, high-speed and fiber optics, as well as antennas and sensors, as it views these technology areas to be of particular importance to our global customer base. 
+
+&#8203; 
+
+&#9679; Expand global presence - The Company is strategically expanding and shifting its global manufacturing, engineering, sales and service operations to better serve its existing customer base, penetrate developing markets and establish new customer relationships. As the Company&#8217;s global customers have grown their international operations to access developing world markets and lower manufacturing costs, the Company is continuing to expand and shift its international footprint in order to provide real-time capabilities to these customers. The majority of the Company&#8217;s international operations have broad capabilities, including new product development. The Company is also able to take advantage of the lower manufacturing costs in some regions, and has established low-cost manufacturing and assembly facilities around the world. 
+
+&#8203; 
+
+&#9679; Control costs - The Company recognizes the importance in today&#8217;s global marketplace of maintaining a competitive cost structure. Innovation, product quality and performance, and comprehensive customer service are not mutually exclusive with controlling costs. Controlling costs is part of a mindset. It is having the discipline to invest in programs that have a good return, maintaining a cost structure as flexible as possible to respond to changes in the marketplace, working with suppliers and vendors in a fair but prudent way to ensure a reasonable cost for materials and services and creating a mindset where managers manage the Company&#8217;s assets as if they were their own. 
+
+&#8203; 
+
+&#9679; Pursue strategic acquisitions and investments - The Company believes that the industry in which it operates is highly fragmented and continues to provide significant opportunities for strategic acquisitions. As a result, we continue to pursue acquisitions of high-potential companies with strong management teams that complement our existing business while further expanding our product lines, technological capabilities and geographic presence. We seek to enhance the performance of acquired companies by leveraging Amphenol&#8217;s position with customers across our diverse end markets, our leading technologies and our access to low-cost manufacturing around the world. In 2024, the Company invested approximately $2.2 billion to fund two acquisitions, while in 2023, the Company invested approximately $970 million to fund 10 acquisitions. Our acquisitions in 2024 and 2023 have strengthened our customer base and product offerings in many of our end markets and have brought new high-performing management teams into the Company. In particular, the acquisition in May 2024 of Carlisle Interconnect Technologies (&#8220;CIT&#8221;), a leading global supplier of harsh environment interconnect solutions, primarily to the commercial aerospace, defense and industrial end markets, with a wide range of products, including wire and cable, cable assemblies, contacts, connectors and sensors, represents one of the largest acquisitions in the Company&#8217;s history. Management believes that CIT&#8217;s wide range of products are highly complementary to Amphenol&#8217;s existing interconnect and sensor solutions. 
+
+&#8203; 
+
+&#9679; Foster collaborative, entrepreneurial management - Amphenol&#8217;s management system is designed to provide clear income statement and balance sheet responsibility in a flat organizational structure. Each general manager is enabled and incented to grow and develop their business and to think entrepreneurially in providing innovative, timely and cost-effective solutions to meet customer needs. In addition, Amphenol&#8217;s general managers have access to the resources of the larger organization and are encouraged to work collaboratively with their peers throughout the Company to meet the needs of the expanding marketplace and to achieve common goals. As the Company has grown, we have preserved this unique culture of entrepreneurship by ensuring that our executive organization can effectively drive the performance of and collaboration among our global general managers. The alignment of the Company&#8217;s businesses into three divisions (representing the Company&#8217;s reportable business segments), each led by a segment manager reporting directly to the Chief Executive Officer, reinforces this culture and enables clear accountability, while enhancing the scalability of the Company&#8217;s entrepreneurial organization.
+
+&#8203; 
+
+Markets 
+
+&#8203; 
+
+The Company sells products to customers in a diversified set of end markets. For a discussion of certain risks related to the Company&#8217;s end markets, refer to the subsection titled &#8220;Risks Related to our End Markets&#8221; included in Part I, Item 1A. Risk Factors herein.
+
+&#8203; 
+
+Automotive - Amphenol is a leading supplier of advanced interconnect systems, sensors and antennas for a growing array of automotive applications. In addition, Amphenol has developed advanced technology solutions for hybrid and electric vehicles and is working with leading global customers to proliferate these advanced interconnect products into next-generation automobiles. Sales into the automotive market represented approximately 20% of the Company&#8217;s net sales in 2024, with sales into the following primary end applications: 
+
+&#8203; 
+
+##TABLE_START &#8203; 
+
+&#8203; 
+
+&#8203; 
+
+&#9679; antennas
+
+&#160;
+
+&#9679; lighting
+
+&#9679; charging stations
+
+&#8203; 
+
+&#9679; passenger connectivity
+
+&#9679; climate control
+
+&#8203; 
+
+&#9679; power management
+
+&#9679; electric vehicles
+
+&#8203; 
+
+&#9679; safety and security systems
+
+&#9679; engine management and control
+
+&#8203; 
+
+&#9679; sensing systems
+
+&#9679; exhaust monitoring and cleaning
+
+&#8203; 
+
+&#9679; telematics systems
+
+&#9679; hybrid vehicles
+
+&#8203; 
+
+&#9679; transmission systems
+
+&#9679; infotainment and communications
+
+&#8203; 
+
+&#8203; 
+
+##TABLE_END &#8203; 
+
+Broadband Communications - Amphenol is a world leader in broadband communication products for cable, satellite and telecommunications-based video and data networks, with industry-leading engineering, design and manufacturing expertise. The Company offers a wide range of products to service the broadband market, including customer premises and distribution cable, connectors and value-add interconnect products, passive components, active and passive fiber optic interconnect components, interconnect enclosures, as well as interconnect products integrated into headend equipment. Sales into the broadband communications market represented approximately 3% of the Company&#8217;s net sales in 2024, with sales into the following primary end applications: 
+
+&#8203; 
+
+##TABLE_START &#160;
+
+&#8203; 
+
+&#8203; 
+
+&#9679; cable, satellite &#38; telecommunications networks
+
+&#160;
+
+&#9679; network switching equipment
+
+&#9679; customer premises equipment
+
+&#8203; 
+
+&#9679; satellite interface devices
+
+&#9679; high-speed internet hardware
+
+&#8203; 
+
+&#9679; set-top boxes
+
+##TABLE_END &#8203; 
+
+Commercial Aerospace - Amphenol is a leading provider of high-performance interconnect systems and components to the commercial aerospace market. In addition to connector and interconnect assembly products, the Company also provides rigid and flexible printed circuits, high-technology cable management products as well as sensors. Our products are specifically designed to operate in the harsh environments of commercial aerospace, while also providing substantial weight reduction, simplified installation and/or minimal maintenance. Sales into the commercial aerospace market represented approximately 6% of the Company&#8217;s net sales in 2024, with sales into the following primary end applications: 
+
+&#8203; 
+
+##TABLE_START &#8203; 
+
+&#8203; 
+
+&#8203; 
+
+&#9679; aircraft and airframe power distribution
+
+&#160;
+
+&#9679; in-flight entertainment
+
+&#9679; avionics
+
+&#8203; 
+
+&#9679; in-flight internet connectivity
+
+&#9679; controls and instrumentation
+
+&#8203; 
+
+&#9679; lighting and control systems
+
+&#9679; engines
+
+&#8203; 
+
+&#9679; wire bundling and cable management
+
+##TABLE_END &#8203; 
+
+##TABLE_START &#8203; 
+
+&#8203; 
+
+&#8203; 
+
+##TABLE_END &#8203; 
+
+##TABLE_START &#8203; 
+
+&#8203; 
+
+&#8203; 
+
+##TABLE_END Defense - Amphenol is a world leader in the design, manufacture and supply of high-performance interconnect systems for harsh environment aerospace and defense applications. Such products require superior performance and reliability under conditions of stress and in hostile environments such as vibration, pressure, humidity, radiation and rapid and severe temperature changes. Amphenol provides an unparalleled product breadth, from aerospace and defense specification connectors to customized high-speed board level interconnects; from flexible to rigid printed circuit boards; from backplane systems to completely integrated assemblies; and from sensors to sensor-based systems. Amphenol is a technology leader, participating in major programs from the earliest inception across each phase of the production cycle. Sales into the defense market represented approximately 11% of the Company&#8217;s net sales in 2024, with sales into the following primary end applications: 
+
+&#8203; 
+
+##TABLE_START &#9679; airframe
+
+&#8203; 
+
+&#9679; naval
+
+&#9679; avionics
+
+&#8203; 
+
+&#9679; ordnance and missile systems
+
+&#9679; communications
+
+&#8203; 
+
+&#9679; radar systems
+
+&#9679; engines
+
+&#8203; 
+
+&#9679; rotorcraft
+
+&#9679; ground vehicles and tanks
+
+&#8203; 
+
+&#9679; satellite and space programs
+
+&#9679; homeland security
+
+&#8203; 
+
+&#9679; unmanned aerial vehicles
+
+##TABLE_END &#8203; 
+
+Industrial - Amphenol is a technology leader in the design, manufacture and supply of high-performance interconnect systems, sensors and antennas for a broad range of industrial applications. Amphenol&#8217;s core competencies include application-specific industrial interconnect solutions utilizing integrated assemblies, including with both cable and flexible printed circuits, as well as high-power interconnects requiring advanced engineering and system integration. In particular, our innovative solutions facilitate the increasing demands of embedded computing, power distribution and electrification within industrial applications. Sales into the industrial market represented approximately 24% of the Company&#8217;s net sales in 2024, with sales into the following primary end applications: 
+
+&#8203; 
+
+##TABLE_START &#8203; 
+
+&#8203; 
+
+&#9679; agricultural equipment
+
+&#160;
+
+&#9679; marine
+
+&#9679; alternative and traditional energy generation
+
+&#8203; 
+
+&#9679; medical equipment
+
+&#9679; batteries and hybrid drive systems
+
+&#8203; 
+
+&#9679; oil and gas
+
+&#9679; entertainment
+
+&#8203; 
+
+&#9679; power distribution
+
+&#9679; factory and machine tool automation
+
+&#8203; 
+
+&#9679; public safety
+
+&#9679; heavy equipment
+
+&#8203; 
+
+&#9679; rail mass transit
+
+&#9679; instrumentation
+
+&#8203; 
+
+&#9679; semiconductor manufacturing equipment
+
+&#9679; internet of things
+
+&#8203; 
+
+&#9679; smart manufacturing
+
+&#9679; LED lighting
+
+&#8203; 
+
+&#9679; transportation
+
+##TABLE_END &#8203; 
+
+Information Technology and Data Communications - Amphenol is a global provider of interconnect solutions to designers, manufacturers and operators of internet-enabling systems. With our industry-leading high-speed, power and active and passive fiber optic interconnect technologies, together with superior simulation and testing capability and cost effectiveness, Amphenol is a market leader in interconnect development for the information technology and data communications (&#8220;IT datacom&#8221;) market. Our products enable a broad array of IT datacom systems and applications, including a growing range of systems to power artificial intelligence and machine learning. Whether industry standard or application-specific designs are required, Amphenol provides customers with products that enable performance at the leading edge of next-generation, high-speed, power and fiber optic technologies. Sales into the IT datacom market 
+
+represented approximately 24% of the Company&#8217;s net sales in 2024, with sales into the following primary end applications: 
+
+&#8203; 
+
+##TABLE_START &#8203; 
+
+&#8203; 
+
+&#8203; 
+
+&#8203; 
+
+&#8203; 
+
+&#9679; artificial intelligence (&#8220;AI&#8221;)
+
+&#8203; 
+
+&#9679; servers
+
+&#9679; cloud computing and data centers
+
+&#8203; 
+
+&#9679; storage systems
+
+&#9679; gaming systems
+
+&#8203; 
+
+&#9679; transmission
+
+&#9679; networking equipment
+
+&#8203; 
+
+&#9679; web service providers
+
+##TABLE_END &#8203; 
+
+Mobile Devices - Amphenol designs and manufactures an extensive range of interconnect products, antennas and electromechanical components, including hinges, found in a wide array of mobile computing devices. Amphenol&#8217;s capability for high-volume production of these technically demanding, miniaturized products, combined with our speed of new product introduction, are critical drivers of the Company&#8217;s long-term success in this market. Sales into the mobile devices market represented approximately 9% of the Company&#8217;s net sales in 2024, with sales into the following primary end applications: 
+
+&#8203; 
+
+##TABLE_START &#8203; 
+
+&#8203; 
+
+&#8203; 
+
+&#8203; 
+
+&#8203; 
+
+&#9679; consumer electronics
+
+&#160;
+
+&#9679; production-related products
+
+&#9679; mobile and smart phones, including accessories
+
+&#8203; 
+
+&#9679; wearable and hearable devices
+
+&#9679; mobile computing devices, including laptops, tablets and e-readers
+
+&#8203; 
+
+&#8203; 
+
+##TABLE_END &#8203; 
+
+Mobile Networks - Amphenol is a leading global interconnect solutions provider to the mobile networks market and offers a wide product portfolio, including antennas, cable, connectors and interconnect systems. The Company&#8217;s products are used in current and next generation wireless communications standards, including in 5G networks. In addition, the Company works with service providers around the world to offer an array of antennas and installation-related site solution interconnect products. Sales into the mobile networks market represented approximately 3% of the Company&#8217;s net sales in 2024, with sales into the following primary end applications: 
+
+&#8203; 
+
+##TABLE_START &#8203; 
+
+&#8203; 
+
+&#8203; 
+
+&#8203; 
+
+&#8203; 
+
+&#9679; antenna systems
+
+&#160;
+
+&#9679; mobile switches
+
+&#9679; base stations
+
+&#8203; 
+
+&#9679; radio links
+
+&#9679; core network controllers
+
+&#8203; 
+
+&#9679; small cells
+
+&#9679; distributed antenna systems (DAS)
+
+&#8203; 
+
+&#8203; 
+
+##TABLE_END &#8203; 
+
+Customers and Geographies 
+
+&#8203; 
+
+The Company manufactures and sells a broad portfolio of products on a global basis to customers in a wide variety of industries. Our customers include many of the leaders in their respective industries, and our relationships with them typically date back many years. We believe that our diversified customer base provides us with the opportunity to leverage our skills and experience across markets and reduces our exposure to particular end markets. Additionally, we believe that the diversity of our customer base is an important asset of the Company. 
+
+&#8203; 
+
+For many years, customers have generally been consolidating their lists of qualified suppliers to companies that have the ability to meet certain technical, quality, delivery and other standards while maintaining geographic flexibility and competitive prices. The Company has positioned its global resources to compete effectively in this environment. As an industry leader, the Company has established close working relationships with many of its customers on a global basis. These relationships allow the Company to better anticipate and respond to these customer needs when designing new products and new technical solutions. By working with customers to develop new products and technologies, the Company is able to identify and act on trends and leverage knowledge about next-generation technology across our portfolio of products. In addition, the Company has concentrated its efforts on service, procurement and manufacturing improvements designed to increase product quality and performance and lower product lead-time and cost. For a discussion of certain risks related to the Company&#8217;s sales, refer to the subsection titled &#8220;Risks Related to our End Markets&#8221; included in Part I, Item 1A. Risk Factors herein.
+
+&#8203; 
+
+The Company&#8217;s products are sold to thousands of original equipment manufacturers (or OEMs) in numerous countries throughout the world. The Company&#8217;s products are also sold to electronic manufacturing services (EMS) companies, to original design manufacturers (or ODMs) and to service providers, including telecommunications network service providers and web service providers. No single customer accounted for 10% or more of the Company&#8217;s net sales during the years ended December 31, 2024, 2023 and 2022. 
+
+&#8203; 
+
+The Company sells its products through its own global sales force, independent representatives and a global network of electronics distributors. The Company&#8217;s sales to distributors represented approximately 18% and 17% of the Company&#8217;s net sales in 2024 and 2023, respectively. In addition to product design teams and collaborative initiatives with customers, the Company uses key account managers to manage certain customer relationships on a global basis so that it can bring to bear its total resources to meet the worldwide needs of its multinational customers. 
+
+&#8203; 
+
+Manufacturing 
+
+&#8203; 
+
+The Company is a global manufacturer employing advanced manufacturing processes including molding, stamping, plating, turning, computer numerical control (CNC) machining, 3D printing, extruding, die casting, certain other manufacturing, automation and assembly operations and proprietary process technology for connectors, specialty and coaxial cable production, antenna and sensor fabrication. Outsourcing of certain manufacturing processes is used when cost-effective. Substantially all of the Company&#8217;s manufacturing facilities operate under certification to management system standards of globally recognized, industry certification organizations. Many of our facilities are certified to quality management systems, primarily ISO9001, but also may include ISO13485, AS9100, and IATF16949. In addition, approximately half of our facilities are also certified to environmental or occupational health and safety management systems, including ISO14001 and ISO45001. 
+
+&#8203; 
+
+The Company&#8217;s manufacturing facilities are generally vertically integrated operations from the initial design stage through final design and manufacturing. The Company designs, manufactures and assembles its products at facilities in approximately 40 countries around the world. Our global coverage positions us near many of our customers&#8217; locations and allows us to assist them in consolidating their supply base and lowering their production and logistics costs. In addition, the Company generally relies on local management in every region, which we believe creates a high degree of organizational stability and operational agility, as well as a deeper understanding of local markets. We believe our broad and balanced geographic distribution lowers our exposure to particular geographies. This was evident in recent years, as we were generally able to support our customers even if pandemic-related restrictions and other challenges were present in a particular geography. The Company believes that its global presence is an important competitive advantage, as it allows the Company to provide quality products on a timely and worldwide basis to its multinational customers, while at the same time offering a level of resiliency and diversification against local risks and challenges that may emerge in any single geography. 
+
+&#8203; 
+
+The Company employs a global manufacturing strategy to provide proximity and reliable service to customers, while also lowering production and logistics costs. Our strategy is to maintain strong cost and quality controls in our manufacturing and assembly operations. The Company evaluates and adjusts its expense levels and workforce to reflect current business conditions and attempts to maximize operating profitability as well as the return on capital investments. This strategy has been, and continues to be, critical to the Company&#8217;s ability to mitigate any potential supply chain constraints. The Company sources materials and components for its products on a worldwide basis. To better serve certain high-volume customers, the Company has established facilities near these major customers. The Company seeks to position its manufacturing and assembly facilities in order to serve local markets while coordinating, as appropriate, product design and manufacturing responsibility with the Company&#8217;s other operations around the world. For a discussion of certain risks related to the Company&#8217;s global operations, refer to the subsection titled &#8220;Risks Related to our Global Operations&#8221; included in Part I, Item 1A. Risk Factors herein.
+
+&#8203; 
+
+Research and Development 
+
+&#8203; 
+
+The Company&#8217;s product development strategy is to rely on product design teams at most of our business units around the world working collaboratively with customers, which often results in the Company obtaining approved vendor status for its customers&#8217; new products and programs. The Company focuses its research and development efforts primarily on those product areas that it believes have the potential for broad market applications and significant sales within a one- to three-year period. The Company seeks to have its products become widely accepted within the industry for similar applications and products manufactured by other potential customers, which the Company believes will provide additional sources of future revenue. At the end of 2024, our research, development and engineering efforts, which relate to the creation of new and improved products and processes, were supported by approximately 4,600 of our employees and were performed primarily by individual business units focused on specific markets and product technologies. 
+
+&#8203; 
+
+Intellectual Property 
+
+&#8203; 
+
+We own a significant portfolio of patents that principally relate to mechanical, electrical, radio frequency, optical and electronic features of interconnect, antenna and sensor products. We also own a portfolio of trademarks and are a licensee of various patents and trademarks. Patents for individual products extend for varying periods according to the date of patent filing or grant and the legal term of patents in the various countries where patent protection is obtained. Trademark rights may potentially extend for longer periods of time and are dependent upon the laws of various jurisdictions and the use of the trademarks. 
+
+&#8203; 
+
+We also rely upon trade secrets, manufacturing know-how, continuing technological innovations and licensing opportunities to maintain and improve our competitive position. We review third-party proprietary rights, including patents and patent applications, as available, in an effort to develop an effective intellectual property strategy, avoid infringement of third-party proprietary rights, identify licensing opportunities and monitor the intellectual property claims of others.
+
+&#8203; 
+
+From time to time, the Company is involved in disputes with third parties regarding the Company&#8217;s or such third party&#8217;s intellectual property assets, particularly patents. While we consider our patents and trademarks to be valuable assets, we do not believe that our competitive position or our operations are dependent upon or would be materially impacted by the loss of any single patent or group of related patents, or by a third party&#8217;s successful enforcement of its patents against us or any of our products. For a discussion of certain risks related to the Company&#8217;s intellectual property, refer to the risk factor titled &#8220; We may experience difficulties in enforcing our intellectual property rights, which could result in loss of market share, and we may be subject to claims of infringement of the intellectual property rights of others &#8221; in Part I, Item 1A. Risk Factors herein.
+
+&#8203; 
+
+Raw Materials 
+
+&#8203; 
+
+The Company purchases a wide variety of raw materials for the manufacture of its products, including (i) precious metals such as gold, silver and palladium, (ii) aluminum, steel, copper, titanium and metal alloy products and (iii) plastic materials. The Company also purchases a wide variety of mechanical and electronic components for the manufacturing of its products. Such raw materials and components are generally available throughout the world and are purchased locally from a variety of suppliers. The Company is generally not dependent upon any one source for raw materials or components or, if one source is used, the Company generally attempts to protect itself through long-term supply agreements. From time to time, the Company has encountered, and in the future may encounter, difficulties in obtaining certain raw materials or components necessary for production at reasonable costs due to supply chain constraints and logistical challenges, which may include regulatory restrictions and the imposition of additional tariffs. These difficulties may also negatively impact the pricing of materials and components sourced or used by the Company. While the Company does not currently anticipate significant, broad-based difficulties in obtaining raw materials or components necessary for production, inflationary pressures and increased commodity prices may impact the cost and availability of certain raw materials and components used by the Company and result in supply shortages for discrete raw materials or components. For a discussion of certain risks related to the availability of and dependence on raw materials and components, refer to the risk factor titled &#8220; The Company and certain of its suppliers and customers have experienced, and may in the future experience, difficulties obtaining certain raw materials and components, and the cost of certain of the Company&#8217;s raw materials and components may increase &#8221; in Part I, Item 1A. Risk Factors herein. Information regarding our obligations related to commitments to purchase certain goods and services is disclosed in Note 14 of the Notes to Consolidated Financial Statements. 
+
+&#8203; 
+
+Competition 
+
+&#8203; 
+
+The Company encounters competition in all areas of its business. The Company competes primarily on the basis of technology innovation, product quality and performance, price, customer service and delivery time. Primary competitors include Aptiv, Belden, CommScope, Eaton, Foxconn, Glenair, HARTING, Hirose, HUBER+SUHNER, ICT Luxshare, JAE, Jonhon, JST, Molex, Phoenix Contact, Radiall, Rosenberger, Sensata, TE Connectivity and Yazaki, among others. In addition, the Company competes with a large number of smaller companies who compete in specific geographies, markets or products. For a discussion of certain risks related to competition, refer to the risk factor titled &#8220; The Company encounters competition in all areas of our business &#8221; in Part I, Item 1A. Risk Factors herein.
+
+&#8203; 
+
+Backlog and Seasonality 
+
+&#8203; 
+
+The Company estimates that its backlog of unfilled firm orders as of December 31, 2024 was approximately $6.1 billion compared with backlog of approximately $4.0 billion as of December 31, 2023. The increase in the Company&#8217;s backlog was primarily related to strong demand for the Company&#8217;s products that support AI applications, as well as contributions from the Company&#8217;s acquisition program. Orders typically fluctuate from quarter to quarter based on customer demand and general business conditions. Unfilled orders may generally be cancelled prior to shipment of goods. It is expected that nearly all of the Company&#8217;s backlog will be filled within the next 12 months. A significant portion of the Company&#8217;s business, such as sales to the communications-related markets and sales to distributors, generally have short lead times. Therefore, backlog may not be indicative of future demand. Generally, the Company does not experience significant seasonality in its business, although historically, the strongest quarters have typically been the last two quarters of our fiscal year .
+
+&#8203; 
+
+Environmental Matt ers 
+
+&#8203; 
+
+Certain operations of the Company are subject to environmental laws and regulations that govern the discharge of pollutants into the air and water, as well as the handling and disposal of solid and hazardous wastes. The Company believes that its operations are currently in substantial compliance with applicable environmental laws and regulations and that the costs of continuing compliance will not have a material adverse effect on the Company&#8217;s financial condition, results of operations or cash flows. For more information on certain environmental matters, refer to Note 14 of the Notes to Consolidated Financial Statements. For a discussion of certain risks related to environmental matters, refer to the risk factor titled &#8220; The Company is subject to environmental laws and regulations that could adversely affect our business &#8221; in Part I, Item 1A. Risk Factors herein.
+
+&#8203; 
+
+Government Regulation 
+
+&#8203; 
+
+As a global company, we are subject to various laws and regulations applicable to parties doing business with the U.S. and other governments, including laws and regulations governing reporting obligations, interactions with government officials, performance of government contracts, the use and treatment of government furnished property and the nature of materials used in our products. In addition, the Company and its products are subject to import and export regulations present in each of the various jurisdictions in which we operate around the world. Certain of our products, including purchased components of such products, are subject to U.S. and non-U.S. export control laws and regulations, and may be exported only with the required export license or through an export license exception. The issuances of such licenses, in particular within the defense market, are subject to complex laws and regulations that could change frequently and with limited notice, depending on the jurisdiction, geopolitical events or other factors. The Company has systems in place to apply for licenses and to maintain compliance with any such regulations. Separately, we are required to comply with certain U.S. and non-U.S. economic sanctions and trade embargoes, as well as the terms of any preferential duty and/or tariff programs in which we participate. 
+
+&#8203; 
+
+For a discussion of certain risks related to government regulation, including export and import controls and sanctions, refer to the risk factors titled &#8220; The Company is exposed to political, economic, military and other risks related to operating in countries outside the United States, and changes in general economic conditions, geopolitical conditions, U.S. and other countries&#8217; trade policies and other factors beyond the Company&#8217;s control may adversely impact its business and operating results ,&#8221; &#8220; The Company must comply with complex export and import controls as well as economic sanctions and trade embargoes imposed by the United States government and other countries ,&#8221; &#8220; Our business and financial results may be adversely affected by government contracting risks ,&#8221; and &#8220; Our international operations require us to comply with anti-corruption laws and regulations of the U.S. government and various foreign jurisdictions, and our business reputation and financial results may be impaired by improper conduct by any of our employees, customers, suppliers, distributors or any other business partners ,&#8221; in Part I, Item 1A. Risk Factors herein.
+
+&#8203; 
+
+Human Capital Management and Our Culture 
+
+&#8203; 
+
+The Company&#8217;s success is closely tied to the capability, adaptability and accountability of our diverse, global organization. One of the key components of our business strategy is the fostering of a collaborative and entrepreneurial management culture. Each of our general managers operates in a flat organizational structure and is enabled and incented to grow and develop their business, with the support of the resources of the larger organization. We believe this structure, with approximately 140 general managers running unique, independent businesses, creates an environment and 
+
+culture where each of our general managers has a more direct link to the success of their individual businesses and a more personal connection to the employees they oversee and the communities in which they operate. 
+
+&#8203; 
+
+As of December 31, 2024, the Company had approximately 125,000 employees worldwide, of which approximately 12,000 were located in the United States. Less than 10% of Amphenol&#8217;s U.S. workforce is represented by an independent trade union or covered by collective bargaining. The Company believes that it has a good relationship with both its unionized and non-unionized employees. 
+
+&#8203; 
+
+Our Board of Directors (the &#8220;Board&#8221;) is actively involved in overseeing the Company&#8217;s employee-related strategies and practices as well as the Company&#8217;s culture. This oversight is conducted both directly and through certain of the Board&#8217;s committees. At each of its regularly scheduled quarterly meetings, the Board reviews changes in key personnel and, at least once a year, meets with management to discuss various human resources related topics. We believe the Company&#8217;s culture has been a critical component of the Company&#8217;s success and reinforcing that culture is a key responsibility of our executive management. 
+
+&#8203; 
+
+Our business spans the globe, and the employees in our facilities reflect the diversity of the communities in which we operate. At Amphenol, we promote and maintain a culture of respect and appreciation of differences in our employees. The Company generally relies on local management in every business unit to foster a strong culture consistent with the Company&#8217;s values and to be cognizant of local circumstances and requirements, which we believe creates a high degree of organizational stability and a deep commitment to our people and the local community. A key hallmark of our structure is our entrepreneurial culture that creates clear accountability for each of our general managers, who are our key business leaders. Our core management team is comprised of these general managers and their controllers, as well as our group general managers and executive management team. Women represented 22% of this core management team at the end of 2024. Of our total employees worldwide, approximately half are women. 
+
+&#8203; 
+
+The safety and well-being of our employees is critical to the successful operation of our business. Our health and safety activities are overseen by our corporate environmental, health, safety and sustainability leadership team and are managed by our local teams, who coordinate on-site safety programs, resources, reporting and training in our facilities. We believe that this model of coaching and tracking at the corporate level, but administering at the facility level, has allowed us to provide training and supervision that better fits the local needs of each of our workforces. 
+
+&#8203; 
+
+The Company is focused on providing fair and competitive compensation and benefits to our employees around the world. In the U.S., in addition to competitive compensation, the Company maintains various employee benefits such as health and related insurance, retirement savings programs and health savings and flexible spending accounts. Outside the U.S., we maintain compensation and other benefits competitive with local market conditions. 
+
+&#8203; 
+
+Amphenol strives to be a positive influence in the communities in which we operate around the world. Most of our community outreach is organized by our local management teams, which helps ensure that our efforts are working in support of the local communities in which our employees live and work. 
+
+&#8203; 
+
+Sustainability Report 
+
+&#8203; 
+
+We have a shared commitment to create innovative products that enable our customers to improve the lives of people around the world, to support the well-being of our employees and communities and to sustain the health of our planet. We believe that long-term value for our Company is created through making sustainable business choices, building strong relationships with our stakeholders and engaging in good corporate governance. Whether through reducing our and our partners&#8217; environmental footprint, following humane labor practices, supporting the development of our global team, ensuring the strength and integrity of our supply chain or giving back to our communities, we have always believed that it is not just good stewardship, but good business to focus on the long-term sustainability of Amphenol .
+
+&#8203; 
+
+The Company publishes an annual sustainability report (&#8220;Sustainability Report&#8221;) to highlight our goals and areas of progress and success in sustainability matters, including climate-related topics. The Sustainability Report discusses our approach and progress on the environmental, social and governance (&#8220;ESG&#8221;) issues most significant to our business, including ESG-related strategies, programs, goals and metrics that demonstrate our commitment to our stakeholders. The Sustainability Report is designed to inform and engage the Company&#8217;s broad range of stakeholders, such as investors, customers, suppliers, employees and members of the communities in which we operate, among others. Our 2023 Sustainability Report was prepared in accordance with the Global Reporting Initiative (&#8220;GRI&#8221;) Standards 
+
+framework and topics identified under the Sustainability Accounting Standards Board (&#8220;SASB&#8221;) standards and outlines board and executive-level oversight of climate-related risks and opportunities identified in the Task Force on Climate-Related Financial Disclosures (&#8220;TCFD&#8221;) recommendations. The SASB standards and GRI and TCFD frameworks encourage companies to disclose climate-related topics that are important to certain interested stakeholders, even if not material for purposes of the U.S. securities laws. Furthermore, the materiality standards under these frameworks and other regimes we may consider are different from, and often more expansive than, the materiality standard under the U.S. securities laws. Our 2023 Sustainability Report is available on our website at https://amphenol.com/sustainability . The items discussed in our 2023 Sustainability Report have not required material capital expenditures or operating expenses, nor caused material operational challenges or risks to the Company&#8217;s business or results of operations beyond those items disclosed in Item 1A. Risk Factors within the risk factors titled &#8220; The Company may be negatively impacted by extreme weather conditions and natural catastrophic events, including those caused or intensified by climate change and global warming ,&#8221; and &#8220; The Company is subject to, and may continue to be subject to, incremental costs, risks and regulations associated with efforts to combat the negative effects of climate change. &#8221; Information included in our 2023 Sustainability Report and our website is not incorporated by reference in, and does not form part of, this Annual Report. Our 2024 Sustainability Report is expected to be released during the second quarter of 2025. 
+
+&#8203; 
+
+Available Information 
+
+&#8203; 
+
+The SEC maintains a website that contains reports, proxy and information statements and other information regarding issuers, including Amphenol, that file with the SEC. Any such documents that the Company files with the SEC can be obtained by the public on the SEC&#8217;s website at http://www.sec.gov . This Annual Report and all of the Company&#8217;s other filings with the SEC, such as quarterly reports on Form 10-Q, current reports on Form 8-K, proxy statements, and any amendments to such reports filed or furnished pursuant to Section 13(a) or 15(d) of the Exchange Act, are also available to view, free of charge, on the Company&#8217;s website, www.amphenol.com , as soon as reasonably practicable after they are electronically filed with, or furnished to, the SEC. Also included on the Company&#8217;s website are press releases, information about the Company&#8217;s financial results and performance, and other information about the Company&#8217;s business. Copies of this Annual Report are also available without charge, from Amphenol Corporation, Investor Relations, 358 Hall Avenue, Wallingford, CT 06492. The information on our website is not incorporated by reference in this Annual Report. 
+
+&#8203; 
+

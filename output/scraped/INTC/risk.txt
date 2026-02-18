@@ -1,0 +1,11 @@
+=== SEC 10-K FILING ===
+Company: Intel Corporation
+Ticker: INTC
+Industry: Technology - Semiconductors
+Section: Risk Factors (Item 1A)
+Fiscal Year End: 20241228
+Filing Date: 2025-01-31
+========================
+
+ Item 1A. Risk Factors Pages 31 - 46 
+

@@ -1,0 +1,13 @@
+=== SEC 10-K FILING ===
+Company: The Bank of New York Mellon Corporation
+Ticker: BK
+Industry: Financial Services - Custody
+Section: Risk Factors (Item 1A)
+Fiscal Year End: 20241231
+Filing Date: 2025-02-27
+========================
+
+ ITEM 1A. RISK FACTORS 
+
+The information required by this Item is set forth in the Annual Report under &#8220;MD&#38;A &#8211; Risk Factors,&#8221; which portion is incorporated herein by reference. 
+

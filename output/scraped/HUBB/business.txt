@@ -1,0 +1,153 @@
+=== SEC 10-K FILING ===
+Company: Hubbell Incorporated
+Ticker: HUBB
+Industry: Industrials - Electrical Products
+Section: Business Description (Item 1)
+Fiscal Year End: 20241231
+Filing Date: 2025-02-13
+========================
+
+ ITEM 1 Business 
+
+&#160; 
+
+Hubbell Incorporated (herein referred to as &#8220;Hubbell&#8221;, the &#8220;Company&#8221;, the &#8220;registrant&#8221;, &#8220;we&#8221;, &#8220;our&#8221; or &#8220;us&#8221;, which references shall include its divisions and subsidiaries as the context may require) was founded as a proprietorship in 1888, and was incorporated in Connecticut in 1905. Recognized for our innovation, quality, and deep commitment to serving our customers for over 135 years, Hubbell is a world-class manufacturer of electrical and utility solutions, with more than 75 brands used around the world. We provide utility and electrical solutions that enable our customers to operate critical infrastructure reliably and efficiently, and we empower and energize communities through innovative solutions supporting energy infrastructure In Front of the Meter, on The Edge, and Behind the Meter. In Front of the Meter is where utilities transmit and distribute energy to their customers. The Edge connects utilities with owners and operators and allows energy and data to be distributed back and forth. Behind the Meter is where owners and operators of building and other critical infrastructure consume energy. 
+
+Our products are either sourced complete, manufactured or assembled by subsidiaries in the United States, Canada, Puerto Rico, Mexico, the People&#8217;s Republic of China (&#8220;China&#8221;), the United Kingdom (&#8220;UK&#8221;), Brazil, Australia, Spain, Ireland, and the Republic of the Philippines. Hubbell also participates in joint ventures in Hong Kong and the Republic of the Philippines, and maintains offices in Singapore, Italy, China, India, Mexico, South Korea, Chile, and countries in the Middle East. 
+
+The Company&#8217;s reporting segments consist of the Utility Solutions segment and the Electrical Solutions segment. 
+
+The Company&#8217;s annual report on Form 10-K, quarterly reports on Form 10-Q, current reports on Form 8-K, and all amendments to those reports are made available free of charge through the Investor Relations section of the Company&#8217;s website at http://www.hubbell.com as soon as practicable after such material is electronically filed with, or furnished to, the SEC. The information contained on the Company&#8217;s website or connected to our website is not incorporated by reference into this Annual Report on Form 10-K and should not be considered part of this report. 
+
+##TABLE_START HUBBELL INCORPORATED - Form 10-K 
+
+##TABLE_END
+
+Utility Solutions Segment ##TABLE_START ##TABLE_END
+
+Hubbell Utility Solutions has leading positions In Front of the Meter and on The Edge. The Utility Solutions segment (64% of consolidated revenues in 2024, 61% in 2023 and 58% in 2022) consists of businesses that design, manufacture, and sell a wide variety of electrical distribution, transmission, substation, and telecommunications products, which support applications In Front of the Meter. This includes utility transmission &#38; distribution (T&#38;D) components such as arresters, insulators, connectors, anchors, bushings, enclosures, cutouts and switches. The Utility Solutions segment also offers solutions that serve The Edge of the utility infrastructure, including smart meters, communications systems, and protection and control devices. Hubbell Utility Solutions supports the electrical distribution, electrical transmission, water, gas distribution, telecommunications, and solar and wind markets. While Hubbell believes its sales in this area are not materially dependent upon any customer or group of customers, a substantial variability in purchases by electrical utilities would affect this segment. 
+
+Products of the Utility Solutions segment are sold under various brands and/or trademarks into the electrical distribution, substation and transmission markets as well as, markets for grid protection and controls, utility meters and advanced metering infrastructure and telcom and gas distribution markets. The products are sold into these markets primarily through distributors, or directly to utilities. Brands and/or trademarks of products of the Utility Solutions segment include: 
+
+##TABLE_START &#8226; Aclara&#174; &#8226; Chance&#174; &#8226; Anderson&#174; &#8226; PenCell&#174; &#8226; Fargo&#174; &#8226; Hubbell&#174; &#8226; Polycast&#174; &#8226; Opti-loop Design&#174; &#8226; Quazite&#174; &#8226; Quadri*sil&#174; &#8226; Trinetics&#174; &#8226; Reuel&#174; &#8226; Electro Composites&#174; &#8226; USCO&#8482; &#8226; CDR&#8482; &#8226; RFL Design&#174; &#8226; Hot Box&#174; &#8226; PCORE&#174; &#8226; Delmar&#8482; &#8226; Turner Electric&#174; &#8226; EMC&#8482; &#8226; Longbow&#8482; &#8226; Ohio Brass&#174; &#8226; Meramec&#174; &#8226; Reliaguard&#174; &#8226; Greenjacket&#174; &#8226; Armorcast&#174; &#8226; Beckwith Electric&#8482; &#8226; Continental&#174; &#8226; R.W. Lyall&#8482; &#8226; Gas Breaker&#174; &#8226; AEC&#8482; &#8226; Ripley&#174; &#8226; Electro Industries / Gauge Tech&#8482; &#8226; Balestro&#8482; &#8226; Systems Control&#8482; ##TABLE_END
+
+##TABLE_START 
+
+HUBBELL INCORPORATED - Form 10-K 
+
+##TABLE_END
+
+Electrical Solutions Segment ##TABLE_START ##TABLE_END
+
+Hubbell Electrical Solutions is positioned Behind the Meter, providing key components to building operators and industrial customers that enable them to manage their energy and operate critical infrastructure more efficiently and effectively. The Electrical Solutions segment (36% of consolidated revenues in 2024, 39% in 2023 and 42% in 2022) comprises businesses that sell stock and custom products including standard and special application wiring device products, rough-in electrical products, and connector and grounding products, as well as other electrical equipment. 
+
+Products of the Electrical Solutions segment have applications in the light industrial, non-residential, wireless communications, transportation, data center, and heavy industrial markets. Electrical Solutions segment products are typically used in and around industrial, commercial and institutional facilities by electrical contractors, maintenance personnel, electricians, utilities, and telecommunications companies. In addition, certain of our businesses design and manufacture industrial controls and communication systems used in the non-residential and industrial markets. Many of these products are designed such that they can also be used in harsh and hazardous locations where a potential for fire and explosion exists due to the presence of flammable gasses and vapors. Harsh and hazardous products are primarily used in the oil and gas (onshore and offshore) and mining industries. We also offer a variety of wiring devices and electrical products that have residential and utility applications. 
+
+In December 2023, the Company entered into a definitive agreement to sell its residential lighting business for a cash purchase price of $131 million, subject to customary adjustments. The residential lighting business sells indoor and outdoor lighting solutions. The business generated $187.1 million in sales in 2023. The assets and liabilities of this business are recorded in assets and liabilities held for sale in the Consolidated Balance Sheet as of December 31, 2023. The transaction closed in the first quarter of 2024 and the Company recorded a pre-tax loss on the sale of $5.3 million, which is recorded within Total other expense in the Company &#8217; s Consolidated Statement of Income. 
+
+Products of the Electrical Solutions segment are sold under various brands and/or trademarks and are primarily sold through electrical and industrial distributors, home centers, retail and hardware outlets, and residential product oriented internet sites. Special application products are primarily sold through wholesale distributors to contractors, industrial customers and original equipment manufacturers (&#8220;OEMs&#8221;). Brands and/or trademarks of products of the Electrical Solutions segment include: 
+
+##TABLE_START &#8226; Hubbell&#174; &#8226; Bell&#174; &#8226; Raco&#174; &#8226; Gleason Reel&#174; &#8226; ACME Electric&#174; &#8226; Kellems&#174; &#8226; TayMac&#174; &#8226; Hipotronics&#174; &#8226; Powerohm&#174; &#8226; EC&#38;M Design&#174; &#8226; Bryant&#174; &#8226; Wiegmann&#174; &#8226; AccelTex Solutions&#8482; &#8226; iDevices&#174; &#8226; Austdac&#8482; &#8226; Burndy&#174; &#8226; Killark&#174; &#8226; GAI-Tronics&#174; &#8226; Connector Products&#8482; &#8226; Chalmit&#8482; &#8226; CMC&#174; &#8226; Hawke&#8482; &#8226; PCX&#8482; ##TABLE_END
+
+##TABLE_START HUBBELL INCORPORATED - Form 10-K 
+
+##TABLE_END
+
+Information Applicable to Our Business ##TABLE_START ##TABLE_END
+
+International Operations 
+
+&#160; 
+
+The Company has several operations located outside of the United States. These operations manufacture, assemble and/or procure and market Hubbell products and services for both the Utility Solutions and Electrical Solutions segments. 
+
+&#160; 
+
+See Note 21 &#8212; Industry Segments and Geographic Area Information in the Notes to Consolidated Financial Statements and Item 1A. Risk Factors relating to manufacturing in and sourcing from foreign countries. 
+
+Customers 
+
+We have an extensive customer base of distributors, wholesalers, electric utilities, OEMs, electrical contractors, telecommunications companies and retail and hardware outlets. We are not dependent on a single customer, however, our top ten customers account for approximately 41% of our Net sales. 
+
+Raw Materials 
+
+Raw materials used in the manufacture of Hubbell products primarily include steel, aluminum, brass, copper, bronze, zinc, nickel, plastics, elastomers and petrochemicals. Hubbell also purchases certain electrical and electronic components, including solenoids, printed circuit boards, integrated circuit chips and cord sets, from a number of suppliers. Hubbell is not materially dependent upon any one supplier for raw materials used in the manufacture of its products and equipment however the cost and supply of these materials may be affected by disruptions in availability of raw materials, components or sourced finished goods. See also Item 7A. Quantitative and Qualitative Disclosures about Market Risk. 
+
+Patents 
+
+&#160; 
+
+Hubbell has approximately 3,100 active United States and foreign patents covering a portion of its products, which expire at various times. While Hubbell deems these patents to be of value, it does not consider its business to be dependent upon patent protection. Hubbell also licenses products under patents owned by others, as necessary, and grants licenses under certain of its patents. 
+
+Working Capital 
+
+&#160; 
+
+Inventory, accounts receivable and accounts payable levels, payment terms and, where applicable, return policies are in accordance with the general practices of the electrical products industry and standard business procedures. Certain businesses require a portion of the transaction price to be paid in advance of transfer of control. These payments are treated as a contract liability and are classified in Other accrued liabilities in the Consolidated Balance Sheets. Contract assets primarily relate to performance obligations satisfied prior to payment that are recorded in Other current assets in the Consolidated Balance Sheets. See also Item 7. Management&#8217;s Discussion and Analysis of Financial Condition and Results of Operations. 
+
+##TABLE_START 
+
+HUBBELL INCORPORATED - Form 10-K 
+
+##TABLE_END
+
+Backlog 
+
+&#160; 
+
+Substantially all of the backlog existing at December 31, 2024 in the Electrical Solutions segment is expected to be shipped to customers in 2025. In the Utility Solutions segment, substantially all of the backlog existing at December 31, 2024 is expected to be shipped during 2025, along with approximately $70 million of backlog of contracts that span multiple years, primarily related to long-term contracts within the Utility Solutions segment to deliver and install meters and grid monitoring sensor technology. The backlog of orders believed to be firm at December 31, 2024 was $1,898 million compared to $2,328 million at December 31, 2023. Although this backlog is important, the majority of Hubbell&#8217;s revenues result from sales of inventoried products or products that have short periods of manufacture. 
+
+Competition 
+
+&#160; 
+
+Hubbell experiences substantial competition in all categories of its business, but does not compete with the same companies in all of its product categories. The number and size of competitors vary considerably depending on the product line. Hubbell cannot specify with precision the number of competitors in each product category or their relative market position. However, some of its competitors are larger companies with substantial financial and other resources. Hubbell considers product performance, reliability, quality and technological innovation to be important factors relevant to all areas of its business and considers its reputation as a manufacturer of quality products to be an important factor in its business. In addition, product price, service levels and other factors can affect Hubbell&#8217;s ability to compete. 
+
+##TABLE_START HUBBELL INCORPORATED - Form 10-K 
+
+##TABLE_END
+
+Environment 
+
+&#160; 
+
+The Company is subject to various federal, state and local government requirements relating to the protection of employee health and safety and the environment. The Company believes that, as a general matter, its policies, practices and procedures are properly designed to prevent unreasonable risk of environmental damage and personal injury to its employees and its customers&#8217; employees and that the handling, manufacture, use and disposal of hazardous or toxic substances are in accordance with environmental laws and regulations. 
+
+&#160; 
+
+Like other companies engaged in similar businesses, the Company has incurred or acquired through business combinations, remedial response and voluntary cleanup costs for site contamination, and is a party to product liability and other lawsuits and claims associated with environmental matters, including past production of products containing toxic substances. Additional lawsuits, claims and costs involving environmental matters are likely to continue to arise in the future. However, considering past experience and reserves, the Company does not anticipate that these matters will have a material adverse effect on earnings, capital expenditures, financial condition or competitive position. See also Item 1A. Risk Factors and Note 16 &#8212; Commitments and Contingencies in the Notes to Consolidated Financial Statements. 
+
+Human Capital 
+
+Our commitment to developing our employees is one of four pillars that guide Hubbell as a company. We recruit, hire, and develop talent that meets and anticipates the ever-changing needs of our enterprise and our stakeholders. Hubbell provides market-competitive compensation, health and well-being programs, and retirement benefits based on the countries and markets in which we operate to motivate market-leading performance. 
+
+As of December 31, 2024, Hubbell had approximately 17,700 salaried and hourly employees of whom approximately 10,600, or 60% are located in the United States. Approximately 2,470 of these U.S. employees are represented by 8 labor unions. Hubbell considers its labor relations to be satisfactory and regularly engages with its labor unions. 
+
+Hubbell is committed to fostering an environment that respects and encourages individual differences, diversity of thought, and talent. We strive to create a workplace where employees feel that their contributions are welcomed and valued, allowing them to fully engage their talents and training in their work, while generating personal satisfaction in their role within Hubbell. 
+
+Across the enterprise, there are a variety of ways we invest in our people to learn - on the job, in the classroom, through self-directed learning, or through leadership programs. We have expanded our learning management system (known as Hubbell University) to make new content and training available to our employees. The Company has also expanded leadership development programs to provide career development to employees at all levels and continues to expand its Campus Programs to foster a pipeline of early career talent at Hubbell. 
+
+The Company also encourages its employees to give back to their communities. The Company supports employees&#8217; spirit of volunteerism in their communities throughout the year with its Volunteer Paid Time Off policy, which provides all employees with up to 8 hours of paid time off a year to volunteer with an eligible 501(c)(3) charity of their choice. 
+
+As a manufacturing company, we focus on protecting the health and safety of our employees and educate employees on how to Think Safe, Work Safe and Go Home Safe. We dedicate resources to track and monitor safety and recordable incidents using an enterprise-wide data management system. Through the Company&#8217;s myLife program, the Company also provides comprehensive, competitive benefits that retain and support our employees&#8217; health, wealth and peace of mind. 
+
+The Elevate Employee Experience Survey (Elevate) is conducted annually across Hubbell. It is our employees&#8217; opportunity to share perspectives on topics important to them. In 2024, the third year of the survey, Hubbell saw continued strong engagement with over 88% of Hubbell&#8217;s employees participating worldwide. The feedback provided through Elevate is then used to create action plans at all of Hubbell&#8217;s locations. In 2024, employees shared that they wanted to better understand Hubbell&#8217;s long term strategies and how their roles contribute. Hubbell launched &#8220;Align 2027&#8221; for all employees in mid-2024. This was an interactive learning experience where cross-functional teams locally or virtually worked through an exercise that brought to life Hubbell&#8217;s refreshed brand, Vision, Mission, Core Values, key markets, products, history and strategic objectives. Employees were afforded time to connect and better understand how each of their roles fit together to better help Hubbell achieve a common purpose. This experience was a demonstration of how Hubbell implements employee feedback from the Elevate survey into action. 
+
+##TABLE_START 
+
+HUBBELL INCORPORATED - Form 10-K 
+
+##TABLE_END
+
+Information about our Executive Officers ##TABLE_START 
+
+Name (1) 
+
+Age Present Position Business Experience Gerben W. Bakker 60 Chairman of the Board, President and Chief Executive Officer Present position since May 2021; previously President and Chief Executive Officer since October 2020; President and Chief Operating Officer June 2019 to October 2020; Group President, Power Systems February 2014 to June 2019; various other positions at Hubbell 1988 to 2014. William R. Sperry 62 Executive Vice President, Chief Financial Officer Present position since May 2020; previously, Executive Vice President, Chief Financial Officer and Treasurer June 2019 to May 2020; Senior Vice President and Chief Financial Officer 2012 to 2019; Vice President, Corporate Strategy and Development August 2008 to June 2012; also a member of the board of directors of MSA Safety Incorporated since February 2019. Jonathan M. Del Nero 53 Vice President, Controller Present position since January 2021; previously, Assistant Controller 2014 to January 2021. Alyssa R. Flynn 53 Chief Human Resources Officer Present position since February 2022; previously Vice President, Compensation, Benefits &#38; HR Systems from 2014 to February 2022; Chief of Staff to the Chief Executive Officer from June 2021 to February 2022. Gregory A. Gumbs 55 President, Utility Solutions Segment Present position since July 2023; previously President and CEO, Bosch Rexroth, September 2020 to June 2023; Vice President &#38; General Manager Electrical Energy Automation Solutions Business, Eaton Corporation 2015 to May 2020. Katherine A. Lane 47 Senior Vice President, General Counsel and Secretary Present position since May 2021; previously Vice President, General Counsel and Secretary June 2019 to May 2021; Vice President, Acting General Counsel and Secretary March 2019 to June 2019; Vice President, Associate General Counsel 2017 to March 2019; various other positions at Hubbell 2010 to 2017. Mark E. Mikes 60 President, Electrical Solutions Segment Present position since July 2023; previously Division President, Hubbell Power Systems and Enterprise Operational Excellence from July 2022 to June, 2023; Division President, Hubbell Power Systems, November, 2019 to July, 2022; various other position at Hubbell, 1989 - November, 2019. ##TABLE_END
+
+(1) As of February 13, 2025, there are no family relationships among any of the above executive officers and any of our directors. For information related to our Board of Directors, refer to Item 10. Directors, Executive Officers and Corporate Governance. 
+
+##TABLE_START HUBBELL INCORPORATED - Form 10-K 
+
+##TABLE_END
+

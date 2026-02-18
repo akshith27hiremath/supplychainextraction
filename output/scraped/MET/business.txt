@@ -1,0 +1,565 @@
+=== SEC 10-K FILING ===
+Company: MetLife Inc.
+Ticker: MET
+Industry: Insurance - Life
+Section: Business Description (Item 1)
+Fiscal Year End: 20241231
+Filing Date: 2025-02-21
+========================
+
+ Item 1. Business 
+
+Index to Business 
+
+##TABLE_START &#160; Page 
+
+Business Overview &#38; Strategy 
+
+Segments and Corporate &#38; Other 
+
+Policyholder Liabilities 
+
+Underwriting and Pricing 
+
+Reinsurance Activity 
+
+Regulation 
+
+Competition 
+
+Human Capital Resources 
+
+Information About Our Executive Officers 
+
+Trademarks 
+
+Available Information 
+
+##TABLE_END
+
+Business Overview &#38; Strategy 
+
+As used in this Form 10-K, &#8220;MetLife,&#8221; the &#8220;Company,&#8221; &#8220;we,&#8221; &#8220;our&#8221; and &#8220;us&#8221; refer to MetLife, Inc., a Delaware corporation incorporated in 1999, its subsidiaries and affiliates. 
+
+MetLife is one of the world&#8217;s leading financial services companies, providing insurance, annuities, employee benefits and asset management. We hold leading market positions in the United States (&#8220;U.S.&#8221;), Asia, Latin America, Europe and the Middle East. We are also one of the largest institutional investors in the U.S. with a general account portfolio invested primarily in fixed income securities (corporate, structured products, municipals, and government and agency) and mortgage loans, as well as real estate, real estate joint ventures, other limited partnerships and equity securities. 
+
+We believe that our trusted global brand, diversified and resilient business, and position as a leader in attractive markets are the powers of our business. Over the next five years we will execute on our New Frontier strategy, which was designed to accelerate growth across our global platform while delivering attractive returns and all-weather performance. New Frontier builds upon the success of our Next Horizon strategy, which we implemented in 2019, with an aim to focus, simplify and differentiate the Company. 
+
+Under our New Frontier strategy, we intend to leverage the Company&#8217;s strengths to prioritize growth across four key areas of opportunity: 
+
+##TABLE_START &#8226; Extend our leadership in Group Benefits; 
+
+&#8226; Capitalize on our unique retirement platform; 
+
+&#8226; Accelerate our growth in Asset Management; and 
+
+&#8226; Expand in high growth international markets. 
+
+##TABLE_END
+
+MetLife is organized into six segments: Group Benefits; Retirement and Income Solutions (&#8220;RIS&#8221;); Asia; Latin America; Europe, the Middle East and Africa (&#8220;EMEA&#8221;); and MetLife Holdings. In addition, the Company reports certain of its results of operations in Corporate &#38; Other. Se e &#8220;&#8212; Segments and Corporate &#38; Other&#8221; and Note 2 of the Notes to the Consolidated Financial Statements for further information on the Company&#8217;s segments and Corporate &#38; Other. 
+
+##TABLE_START MetLife 
+
+Group Benefits 
+
+RIS 
+
+Asia 
+
+Latin America 
+
+EMEA 
+
+MetLife Holdings 
+
+##TABLE_END
+
+In the fourth quarter of 2024, MetLife and General Atlantic, L.P. (&#8220;General Atlantic&#8221;) announced the formation of a life and annuity reinsurance company, Chariot Reinsurance, Ltd. (&#8220;Chariot Re&#8221;) which is expected to launch in the first half of 2025, subject to regulatory approvals and other closing conditions. MetLife will own an equity interest in Chariot Re. MetLife is targeting ceding a block of liabilities composed of structured settlement annuity contracts and group annuity contracts associated with pension risk transfers to Chariot Re. MetLife Investment Management and General Atlantic will exclusively provide global investment management services to Chariot Re. 
+
+Segments and Corporate &#38; Other 
+
+We offer a broad range of products and services aimed at serving the financial needs of our customers. We sell these products to corporations and other institutions (including local, state and federal governments) and their respective employees, as well as individuals. 
+
+Group Benefits 
+
+We have built a leading position in the U.S. group insurance market through long-standing relationships with many of the largest employers in the U.S. 
+
+Our Group Benefits segment, based in the U.S., offers life insurance, dental, group short- and long-term disability, paid family and medical leave, individual disability, accidental death and dismemberment (&#8220;AD&#38;D&#8221;) insurance, accident &#38; health insurance, and vision, as well as prepaid legal plans and pet insurance. We also sell administrative services-only (&#8220;ASO&#8221;) arrangements to some employers. 
+
+We distribute Group Benefits products and services through a sales force primarily comprised of MetLife employees that is segmented by the size of the target customer. Account executives sell either directly to corporate and other group customers or through an intermediary, such as a broker or consultant. Employers have been emphasizing voluntary products and, as a result, we have increased our focus on communicating and marketing to employees in order to further foster sales of those products. 
+
+We have entered into arrangements with third parties to expand opportunities to market and distribute Group Benefits products and services. We also sell Group Benefits products and services through sponsoring associations and affinity groups and provide life, dental, accident &#38; health, and vision coverage to certain employees of the U.S. Government. We have longstanding relationships with these employees and continue to cultivate and expand them through additional product offerings. 
+
+Our Group Benefits segment quarterly claims experience may vary, as seasonal illnesses effect mortality and morbidity, and due to utilization rate fluctuation in our non-medical health businesses. Annual benefit renewal implementation, enrollment, and marketing costs normally elevate expenses for the Group Benefits segment in the fourth quarter. 
+
+##TABLE_START Major Products Term Life Insurance A guaranteed benefit upon the death of the insured for a specified time period in return for the periodic payment of premiums. Premiums may be guaranteed at a level amount for the coverage period or may be non-level and non-guaranteed. Term contracts expire without value at the end of the coverage period when the insured party is still living. Variable Life Insurance Insurance coverage through a contract that gives the policyholder flexibility in investment choices and, depending on the product, in premium payments and coverage amounts, with certain guarantees. Premiums and account balances can be directed by the policyholder into a variety of separate account investment options or directed to the Company&#8217;s general account. In the separate account investment options, the policyholder bears the entire risk of the investment results. With some products, by maintaining certain premium level, policyholders may have the advantage of various guarantees that may protect the death benefit from adverse investment experience. Universal Life Insurance Insurance coverage on the same basis as variable life, except that premiums, and the resulting accumulated balances, are allocated only to the Company&#8217;s general account. With some products, by maintaining a certain premium level, policyholders may have the advantage of various guarantees that may protect the death benefit from adverse investment experience. Dental Insurance and ASO arrangements that assist employees, retirees and their families in maintaining oral health while reducing out-of-pocket expenses. Disability Insurance and ASO arrangements for groups and individuals to provide benefits for income replacement, payment of business overhead expenses or mortgage protection, in the event of the disability of the insured. Accident &#38; Health Insurance Accident, critical illness or hospital indemnity coverage to the insured. Vision Insurance, ASO arrangements, and managed eye health and vision care solutions to assist employees, retirees and their families in maintaining vision health while reducing out-of-pocket expenses. Offered to commercial groups, individuals, health plans and government sponsored programs through a nationwide provider network, retail optical chains and online eyewear providers. 
+
+##TABLE_END
+
+Retirement and Income Solutions 
+
+Our RIS segment, based in the U.S., provides funding and financing solutions that help institutional customers mitigate and manage liabilities primarily associated with their employee benefit programs using a spectrum of life and annuity-based insurance and investment products. 
+
+We distribute RIS products and services through dedicated sales teams and relationship managers primarily comprised of MetLife employees. We may sell products directly to benefit plan sponsors and advisors or through brokers, consultants or other intermediaries. In addition, these sales professionals work with individual, group and global distribution areas to better reach and service customers, brokers, consultants and other intermediaries. 
+
+##TABLE_START Major Products Stable Value Products &#8226; General account guaranteed interest contracts (&#8220; GIC s&#8221;) are designed to provide stable value investment options within tax-qualified defined contribution plans by offering a fixed maturity investment with a guarantee of liquidity at contract value for participant transactions. 
+
+&#8226; Separate account GIC s are available to defined contribution plan sponsors by offering market value returns on separate account investments with a general account guarantee that plan participants will always be able to transact in their accounts at contract value. 
+
+&#8226; Synthetic GICs or &#8220;wraps&#8221; are contracts available only to the sponsor of a participant-directed defined contribution plan. The contract &#8220;wraps&#8221; a portfolio of investments owned by the plan to provide a guarantee that plan participants will always be able to transact in their accounts at contract value. Generally, a wrap contract means that participants will not experience negative returns. 
+
+&#8226; Private floating rate funding agreements are generally privately placed, unregistered investment contracts issued as general account obligations with interest credited based on a specified rate or agreed upon short-term benchmark rate. These agreements are used for money market funds, securities lending cash collateral portfolios and short-term investment funds. 
+
+Annuities Pension Risk Transfers General account and separate account annuities are offered in connection with defined benefit pension plans which include single premium buyouts allowing for full or partial transfers of pension liabilities. 
+
+&#8226; General account annuities include non-participating group contract benefits purchased for retired or active employees covered under terminating or ongoing pension plans. 
+
+&#160; 
+
+&#8226; Separate account annuities include both participating and non-participating group contract benefits. Participating contract benefits are purchased for retired, terminated, or active employees covered under active or terminated pension plans. The assets supporting the guaranteed benefits for each contract are held in a separate account, however, the Company fully guarantees all benefit payments. Non-participating contracts have economic features similar to our general account product, but offer the added protection of an insulated separate account. Under accounting principles generally accepted in the United States of America (&#8220;GAAP&#8221;), these annuity contracts are treated as general account products. 
+
+Institutional Income Annuities General account contracts that are guaranteed payout annuities purchased for employees upon retirement or termination of employment. Contracts can be life or non-life contingent non-participating contracts which do not provide for any loan or cash surrender value and, with few exceptions, do not permit future considerations. Structured Settlements Customized annuities designed to serve as an alternative to a lump sum payment in a lawsuit initiated because of personal injury, wrongful death, or a workers&#8217; compensation claim or other claim for damages. Surrenders are generally not allowed, although commutations are permitted in certain circumstances. Guaranteed payments consist of life contingent annuities, term certain annuities and lump sums. 
+
+##TABLE_END
+
+##TABLE_START Risk Solutions 
+
+Longevity Reinsurance Solutions 
+
+Longevity reinsurance is a risk mitigation solution for United Kingdom (&#8220;U.K.&#8221;) pension plan sponsors and U.K. insurance companies that write pension risk transfer business, converting uncertain future pension benefit obligations into a fixed stream of payments to MetLife over the duration of the contract as opposed to a lump sum at inception in typical pension risk transfer transactions. 
+
+Benefit Funding Solutions Specialized life insurance products and funding agreements designed specifically to provide solutions for funding postretirement benefits and company-, bank- or trust-owned life insurance used to finance nonqualified benefit programs for executives. Funded Reinsurance Solutions Funded reinsurance is a risk mitigation tool for insurance companies that write pension risk transfer business primarily in the U.K. It provides a single-premium reinsurance solution that transfers both the longevity risk and investment risk associated with U.K. bulk pensions. 
+
+Capital Markets Investment Products &#8226; Funding agreement-backed notes are offered in medium term note programs, under which funding agreements are issued to special-purpose trusts that issue marketable notes in U.S. dollars or foreign currencies. The proceeds of these note issuances are used to acquire funding agreements with matching interest and maturity payment terms from certain subsidiaries of MetLife, Inc. The notes are underwritten and marketed by major investment banks&#8217; broker-dealer operations and are sold to institutional investors. 
+
+&#8226; Funding agreement-backed commercial paper is issued by a special-purpose limited liability company which deposits the proceeds under a master funding agreement issued to it by Metropolitan Life Insurance Company (&#8220;MLIC&#8221;). The commercial paper is issued in U.S. dollars or foreign currencies, receives the same short-term credit rating as MLIC and is marketed by major investment banks&#8217; broker-dealer operations. 
+
+&#8226; Funding agreements are issued by certain of our insurance subsidiaries to the Federal Home Loan Bank of New York (&#8220;FHLBNY&#8221;) and to a subsidiary of the Federal Agricultural Mortgage Corporation. 
+
+##TABLE_END
+
+Asia 
+
+Our Asia operations are geographically diverse encompassing both developed and emerging markets. We operate in nine jurisdictions throughout Asia, with our largest operation in Japan. We market our products and services through a range of proprietary and third-party distribution channels. 
+
+In Japan, our face-to-face channels, including both career and general agency, continue to be critical to our overall distribution strategy, catering to various needs of individual retail customers. Outside of Japan, our distribution strategies vary by market and leverage a combination of career and general agencies and bancassurance. In select markets, we also use independent brokers for retail sales and our employee sales force to sell group products. 
+
+##TABLE_START Major Products Life Insurance Whole and term life, endowments, universal and variable life, as well as group life products. Accident &#38; Health Insurance Full range of accident &#38; health products, including hospitalization, cancer, critical illness, disability, income protection and personal accident coverage. Retirement and Savings Fixed and variable annuities, as well as regular savings products. ##TABLE_END
+
+Latin America 
+
+Our largest operations are in Mexico and Chile. We market our products and services through a multi-channel distribution strategy which varies by geographic region and stage of market development. 
+
+We have an exclusive and captive agency distribution network which sells a variety of individual life, accident &#38; health, and pension products. Our direct marketing channel includes sponsors and telesales representatives selling mainly accident &#38; health and individual life products directly to consumers. We also work with brokers and independent agents on sales of group and individual life, accident &#38; health, group medical, dental and pension products, and worksite marketing. We also offer to government employees life and medical insurance, as well as retirement and savings, and other products. 
+
+##TABLE_START Major Products Life Insurance Whole and term life, endowments, universal and variable life, as well as group life products. Retirement and Savings Fixed annuities and pension products. Fixed income annuities provide for asset distribution needs. Our savings-oriented pension products are primarily offered in Chile under a mandatory privatized social security system. 
+
+Accident &#38; Health Insurance Group and individual major medical, accidental, and supplemental health products, including AD&#38;D, hospital indemnity, medical reimbursement, and medical coverage for serious medical conditions, as well as dental products. Credit Insurance Policies designed to fulfill certain loan obligations in the event of the policyholder&#8217;s death. ##TABLE_END
+
+EMEA 
+
+We operate across EMEA in both developed (Western Europe) and emerging (Central and Eastern Europe, Middle East and Africa) markets. Our largest operations are in the Gulf region, the U.K. and France. In more mature markets, we focus our strategy on our preferred market segments to play a &#8220;niche&#8221; role. We also have a strong market presence in emerging markets leveraging a multi-channel distribution strategy. 
+
+Our businesses in EMEA use captive and independent agency, independent brokerage, bancassurance, corporate solutions and direct-to-consumer distribution channels. 
+
+##TABLE_START 
+
+Major Products 
+
+Life Insurance Traditional and non-traditional life insurance products, such as whole and term life, endowments and variable life products, as well as group term life programs in most markets. Retirement and Savings Fixed annuities and pension products, including group pension programs in select markets. Accident &#38; Health Insurance Individual and group personal accident and supplemental health products, including AD&#38;D, hospital indemnity, scheduled medical reimbursement plans, and coverage for serious medical conditions. In addition, we provide individual and group major medical coverage in select markets. Credit Insurance Policies designed to fulfill certain loan obligations in the event of the policyholder&#8217;s death. ##TABLE_END
+
+MetLife Holdings 
+
+This segment consists of operations relating to products and businesses that we no longer actively market in the U.S. These include variable, universal, term and whole life insurance, variable, fixed and index-linked annuities, and long-term care insurance. It also includes an in-force block of assumed variable annuity guarantees from a third party. See Note 9 of the Notes to the Consolidated Financial Statements for information on a reinsurance transaction that closed in November 2023. 
+
+##TABLE_START Major Products Variable, Universal and Term Life Insurance Similar to products offered by our Group Benefits segment, except that these products were historically marketed to individuals through various retail distribution channels. For a description of these products, see &#8220;&#8212; Group Benefits.&#8221; Whole Life Insurance A benefit upon the death of the insured in return for the periodic payment of a fixed premium over a predetermined period. Whole life insurance includes policies that provide a participation feature in the form of dividends. Policyholders may receive dividends in cash, or apply them to increase death benefits, increase cash values available upon surrender or reduce the premiums required to maintain the contract in-force. Variable Annuities Variable annuities provide for asset accumulation and asset distribution needs. Variable annuities allow the contractholder to allocate deposits into various investment options in a separate account, as determined by the contractholder. In certain variable annuity products, contractholders may also choose to allocate all or a portion of their account to the Company&#8217;s general account and are credited with interest at rates we determine, subject to specified minimums. Contractholders may also elect certain minimum death benefit and minimum living benefit guarantees for which additional fees are charged and where asset allocation restrictions may apply. Fixed and Indexed-Linked Annuities Fixed annuities provide for asset accumulation and asset distribution needs. Deposits made into deferred annuity contracts are allocated to the Company&#8217;s general account and are credited with interest at rates we determine, subject to specified minimums. Fixed income annuities provide a guaranteed monthly income for a specified period of years and/or for the life of the annuitant. Additionally, the Company has issued indexed-linked annuities which allow the contractholder to participate in returns from equity indices. 
+
+Long-term Care Protection against the potentially high costs of long-term health care services. Generally pays benefits to insureds who need assistance with activities of daily living or have a cognitive impairment. ##TABLE_END
+
+Corporate &#38; Other 
+
+Corporate &#38; Other contains various start-up, developing and run-off businesses. Also included in Corporate &#38; Other are: the excess capital, as well as certain charges and activities, not allocated to the segments (including external integration and disposition costs, internal resource costs for associates committed to acquisitions and dispositions and enterprise-wide strategic initiatives), interest expense related to the majority of the Company&#8217;s outstanding debt, expenses associated with certain legal proceedings and income tax audit issues, the elimination of intersegment amounts (which generally relate to investment expenses and intersegment loans bearing interest rates commensurate with related borrowings), and the Company&#8217;s institutional investment management business (through which the Company provides public fixed income, private capital and real estate investment solutions to institutional investors worldwide). 
+
+Policyholder Liabilities 
+
+We establish, and carry as liabilities, actuarially determined amounts that are calculated to meet policy obligations when a policy matures or is surrendered, an insured dies or becomes disabled or upon the occurrence of other covered events, or to provide for future annuity payments. Our liabilities for future policy benefits and claims are established based on estimates by actuaries of how much we will need to pay for future benefits and claims. For life insurance and annuity products, we calculate these liabilities based on assumptions and estimates, including estimated premiums to be received over the assumed life of the policy, the timing of the event covered by the insurance policy and the amount of benefits or claims to be paid. We establish liabilities for claims and benefits based on assumptions and estimates of losses and liabilities incurred. Amounts for actuarial liabilities are computed and reported on the consolidated financial statements in conformity with GAAP. For more details on policyholder liabilities see &#8220;Management&#8217;s Discussion and Analysis of Financial Condition and Results of Operations &#8212; Summary of Critical Accounting Estimates &#8212; Future Policy Benefit Liabilities.&#8221; 
+
+MetLife, Inc.&#8217;s insurance subsidiaries, including affiliated reinsurers, establish statutory reserves under methods prescribed by the insurance laws of their respective domiciliary jurisdiction. These reserves are reported as liabilities, and we expect them to be sufficient to meet policy and contract obligations, when taken together with expected future premiums and interest at assumed rates. Statutory reserves and actuarial liabilities for future policy benefits reported under GAAP generally differ due to the difference in accounting requirements. 
+
+U.S. state insurance laws and regulations require certain MetLife entities to submit an annual opinion and memorandum of a qualified actuary. In it, the qualified actuary states that the statutory reserves and related actuarial amounts recorded in support of specified policies and contracts, and the assets supporting such statutory reserves and related actuarial amounts, adequately provide for the anticipated cash flow required to meet contractual obligations and related expenses. 
+
+Insurance regulators in many of the non-U.S. jurisdictions in which we operate require certain MetLife entities to prepare and submit a sufficiency analysis of the reserves presented in the locally required regulatory financial statements. See &#8220;&#8212; Regulation &#8212; State Insurance Regulation &#8212; Reserves and Asset Adequacy Analysis.&#8221; 
+
+Underwriting and Pricing 
+
+We use a variety of underwriting and pricing management controls. Our Global Risk Management department develops product pricing standards and oversees underwriting practices in MetLife&#8217;s insurance businesses. We also regularly conduct experience studies to monitor assumptions against expectations, impose formal new product approval processes, periodically update product profitability studies, and use reinsurance to manage our exposures, as appropriate. See &#8220;&#8212; Reinsurance Activity.&#8221; 
+
+Underwriting 
+
+Our underwriters and actuaries use detailed underwriting policies, guidelines and procedures to assess and quantify insurance risks, and determine the type and the amount of risk we are willing to accept. 
+
+Insurance underwriters consider an applicant&#8217;s medical history and other factors such as financial profile, foreign travel, vocations and alcohol, drug and tobacco use. Group insurance underwriters generally evaluate the risk characteristics of the prospective insured group, but may underwrite members of a group on an individual basis for certain voluntary products and coverages. Our own employees generally perform our underwriting, but intermediaries review certain policies under guidelines established by us. Generally, we are not obligated to accept any risk or group of risks from, or to issue a policy or group of policies to, any employer or intermediary. We review requests for coverage on their merits and issue policies only after we have examined and approved the particular risk or group under our underwriting guidelines. 
+
+We periodically review all our underwriting to maintain high standards of quality and consistency. Our reinsurers generally have the right to audit our underwriting. 
+
+We use underwriting policies, guidelines, philosophies, and strategies that we intend to be competitive and suitable for the customer, the agent and us, to facilitate quality sales, and to serve our customers&#8217; needs while supporting our financial strength and business objectives. We aim to ensure that underwriting risk levels are appropriately reflected in our product pricing. 
+
+We continually review our underwriting policies, guidelines, philosophies, and strategies in light of applicable regulations and to ensure that our policies remain competitive, support our marketing strategies and profitability goals, and otherwise remain appropriate. 
+
+Pricing 
+
+Product pricing reflects our globally consistent standards. Regional product and finance teams price all of our insurance business with oversight from Global Risk Management. We base our pricing on the expected benefits payout which we calculate through the use of assumptions for mortality, longevity, morbidity, expenses, persistency and investment returns and macroeconomic factors such as inflation. We price investment-oriented products based on factors such as investment returns, expenses, persistency, optionality, and possible variability of results. 
+
+Our pricing of certain products may include prospective and retrospective experience rating features. For prospective experience rating, we evaluate past experience to determine future premium rates and we bear all prior year gains and losses. For retrospective experience rating, we evaluate past experience to determine our cost of providing insurance for the customer in light of any features that allow us to recoup certain losses or distribute certain gains back to the policyholder based on prior years&#8217; experience. 
+
+We continually review our pricing guidelines in light of applicable regulations and to ensure that our policies remain competitive, support our marketing strategies and profitability goals, and otherwise remain appropriate. 
+
+Reinsurance Activity 
+
+We enter into reinsurance agreements primarily as a purchaser of reinsurance for our various insurance products and also as a provider of reinsurance for some pension products and insurance products issued by third parties. We purchase reinsurance in order to limit losses, minimize exposure to significant risks, and provide additional capacity for future growth. Our reinsurance covers individual risks, group risks, or defined blocks of business, primarily on a coinsurance, yearly renewable term, excess, or catastrophe excess basis. The extent of our retained risks depends on our risk evaluation, subject, in certain circumstances, to maximum retention limits based on our risk appetite. We also cede first dollar mortality risk under certain contracts. We reinsure both mortality and other risks. We obtain reinsurance for capital requirement purposes and when its economic impact makes it appropriate to do so. 
+
+We also reinsure for risk and capital management purposes among affiliates, including affiliated U.S. captive reinsurers and affiliated non-U.S. reinsurers. See &#8220;Management&#8217;s Discussion and Analysis of Financial Condition and Results of Operations &#8212; Liquidity and Capital Resources &#8212; The Company &#8212; Capital &#8212; Affiliated Reinsurance Transactions.&#8221; 
+
+For information regarding reinsurance by segment, our catastrophic coverage, and ceded reinsurance recoverable balances, included in premiums, reinsurance and other receivables on the consolidated balance sheets, see Note 9 of the Notes to the Consolidated Financial Statements. 
+
+Regulation 
+
+Overview 
+
+In the U.S., state regulators primarily regulate our life insurance companies, with additional federal regulation of some of our products and services. The insurance holding company laws of various U.S. jurisdictions apply to MetLife, Inc. and its U.S. insurance subsidiaries. Furthermore, consumer protection laws, privacy, anti-money laundering, securities, commodities, broker-dealer and investment adviser regulations, environmental and unclaimed property laws and regulations, and the Employee Retirement Income Security Act of 1974 (&#8220;ERISA&#8221;) also apply to some of MetLife&#8217;s operations, products and services. 
+
+Outside of the U.S., insurance regulatory authorities in the jurisdictions in which our insurance businesses are located or operate principally regulate those businesses. In addition, securities, pension, and other authorities oversee our investment and pension companies where they operate. Regulators also subject our non-U.S. insurance businesses to current and developing solvency regimes, which impose various capital and other requirements. Additionally, regulators may enhance their capital standards and supervision, and impose additional non-U.S. and global regulatory initiatives. 
+
+Set forth below is a summary of the material regulatory frameworks applicable to MetLife, Inc. and its subsidiaries. 
+
+U.S. Federal Initiatives 
+
+U.S. federal initiatives can affect our business in a variety of ways, including regulation of financial services, securities, derivatives, pensions, health care, money laundering, foreign sanctions and corrupt practices, and taxation. 
+
+The Dodd-Frank Wall Street Reform and Consumer Protection Act (&#8220;Dodd-Frank&#8221;) increased the federal role in regulating businesses such as ours, including in the following ways: 
+
+&#8226; The Financial Stability Oversight Council (&#8220;FSOC&#8221;) may designate certain financial companies that pose a threat to U.S. financial stability as non-bank systemically important financial institutions (&#8220;non-bank SIFI&#8221;) subject to supervision by the Board of Governors of the Federal Reserve System and the Federal Reserve Bank of New York. 
+
+&#8226; The Federal Insurance Office (&#8220;FIO&#8221;) within the Department of the Treasury may participate in the negotiations of international insurance agreements with foreign regulators for the U.S., collect information about the insurance industry, and recommend prudential standards. 
+
+&#8226; If an entity such as MetLife, Inc. or another non-insurance financial institution faces insolvency or threat of default significantly impacting U.S. financial stability, the Federal Deposit Insurance Corporation (&#8220;FDIC&#8221;) could liquidate it as a receiver. In that case, the Bankruptcy Code, which ordinarily governs liquidations, would not apply. The FDIC&#8217;s purpose would be mitigating the systemic risks the institution&#8217;s failure poses, rather than adhering to traditional bankruptcy objectives, possibly resulting in different creditor treatment. However, state insurance laws would continue to apply to an insurance company resolution. 
+
+&#8226; Dodd-Frank provisions may also affect the investments and investment activities of MetLife, Inc. and its subsidiaries, including imposing federal regulation of such activities. 
+
+In 2023, the FSOC adopted final guidance establishing a new process for designating certain financial companies as non-bank SIFIs. This revised approach evaluates risk factors such as leverage, liquidity risk and maturity mismatch, interconnections, operational risks, complexity, or opacity, inadequate risk management, concentration, and destabilizing activities, regardless of whether those risks arise from activities, firms, or otherwise. Under the guidance, the FSOC is no longer required to conduct a cost-benefit analysis and an assessment of the likelihood of a non-bank financial company&#8217;s material financial distress before considering the designation of the company. The revised process could have the effect of simplifying and shortening FSOC&#8217;s procedures for designating certain financial companies as non-bank SIFIs, thereby subjecting such companies to additional supervision, examination, and regulation. Any such designation would create uncertainties for the non-bank financial company regarding the likelihood, frequency or impact of any formal or informal regulatory or supervisory actions or inquiries; the scope of applicable regulatory or supervisory requirements or restrictions and the related compliance measures and internal controls; and the permissibility of certain activities or transactions. It is difficult to predict the potential impact of these changes. 
+
+The Competitive Health Insurance Reform Act amended the McCarran-Ferguson Act, extending U.S. antitrust laws to encompass the &#8220;business of health insurance&#8221; and broadening U.S. regulatory authority accordingly. Consequently, we anticipate increased regulatory oversight and litigation risk for U.S. products, including dental and vision. See &#8220;Risk Factors &#8212; Regulatory and Legal Risks &#8212; Changes in Laws or Regulation, or in Supervisory and Enforcement Policies, May Reduce Our Profitability, Limit Our Growth, or Otherwise Adversely Affect Us.&#8221; 
+
+Health Care Regulation 
+
+Demand for and pricing of products is subject to tax uncertainty. Federal health care statutes and corresponding regulations have increased costs unpredictably for certain products and may have additional adverse effects. They have also harmed our competitive position, as these rules have a disparate impact on our products compared to products offered by our not-for-profit competitors. See &#8220;Risk Factors &#8212; Regulatory and Legal Risks &#8212; Changes in Laws or Regulation, or in Supervisory and Enforcement Policies, May Reduce Our Profitability, Limit Our Growth, or Otherwise Adversely Affect Us.&#8221; 
+
+U.S. Insurance Holding Company Regulation 
+
+We are subject to U.S. state insurance holding company laws and regulations that are generally based on the National Association of Insurance Commissioners&#8217; (&#8220;NAIC&#8221;) Insurance Holding Company System Regulatory Act and Regulation. These vary by jurisdiction, but generally require a controlled insurance company (an insurer that is a subsidiary of an insurance holding company) to register and file reports with state regulatory authorities about its capital structure, ownership, financial condition, intercompany transactions, and general business operations. Furthermore, state holding company laws require the ultimate controlling person of a U.S. insurer to file an annual enterprise risk report with the lead state of the insurance holding company system. This report identifies risks likely to have a material adverse effect upon the financial condition or liquidity of the insurer or its insurance holding company system as a whole. Each of our insurance subsidiaries&#8217; domiciliary states has implemented these requirements. The holding company laws also authorize state insurance commissioners to act as global group-wide supervisors for internationally active insurance groups (&#8220;IAIGs&#8221;). All states have adopted laws and regulations enhancing group-wide supervision. 
+
+State Insurance Regulation 
+
+Each of MetLife&#8217;s U.S. insurance subsidiaries is licensed and regulated in its jurisdiction of domicile and/or in each jurisdiction where it conducts insurance business. The extent of insurance regulation in such jurisdictions varies, but most jurisdictions regulate the financial aspects and business conduct of insurers through broad administrative powers, including: (i) licensing companies and agents to transact business; (ii) regulating certain premium rates; (iii) reviewing and approving certain policy forms, including required policyholder disclosures; (iv) establishing statutory capital and reserve requirements and solvency standards; and (v) with respect to jurisdictions of domicile, restricting dividend payments and other transactions between affiliates. 
+
+Each of our insurance subsidiaries must file reports, generally including detailed annual financial statements, with insurance regulators in each jurisdiction where it does business. Such authorities will periodically examine their books, records, accounts, and business practices. In 2019, MetLife entered into a consent order with the New York State Department of Financial Services (&#8220;NYDFS&#8221;) relating to unclaimed property following an open market conduct quinquennial exam, under which it paid a fine and customer restitution, and submitted remediation plans for approval. Except for this consent order and other items as described in Note 24 of the Notes to the Consolidated Financial Statements, during the years ended December 31, 2024, 2023 and 2022, MetLife did not receive any material adverse findings resulting from state insurance department examinations of its insurance subsidiaries. 
+
+Organizations like the NAIC encourage insurance supervisors to establish Supervisory Colleges to facilitate cooperation among insurance supervisors to enhance their understanding of risk profiles of U.S.-based insurance groups with international operations. MetLife&#8217;s lead state regulator, the NYDFS, annually chairs Supervisory College meetings that MetLife&#8217;s key U.S. and non-U.S. regulators attend. 
+
+Surplus and Capital 
+
+Insurers must maintain their capital and surplus at or above minimum levels set in their respective jurisdictions. Regulators possess discretionary authority to limit or prohibit an insurer&#8217;s sales to policyholders if the insurer fails to meet these standards or if they find that the further transaction of business would be hazardous to policyholders. For developments that could affect our ratio of free cash flow to adjusted earnings results, and thus our surplus and capital, see &#8220;Risk Factors.&#8221; 
+
+Dividend Restrictions 
+
+State insurance statutes typically restrict the dividends or other distributions an insurance company subsidiary may pay to its parent company and limit transactions between an insurer and its affiliates. Dividends exceeding prescribed limits and transactions above a specified size between an insurer and its affiliates require domiciliary insurance regulator approval. See &#8220;Management&#8217;s Discussion and Analysis of Financial Condition and Results of Operations &#8212; Liquidity and Capital Resources &#8212; MetLife, Inc. &#8212; Liquidity and Capital Sources &#8212; Dividends from Subsidiaries.&#8221; See also &#8220;Dividend Restrictions&#8221; in Note 19 of the Notes to the Consolidated Financial Statements for further information regarding such limitations. 
+
+Risk-Based Capital 
+
+Most of our U.S. insurance subsidiaries are subject to risk-based capital (&#8220;RBC&#8221;) requirements. RBC is calculated annually based on a formula that considers various asset, premium, claim, expense and statutory reserve items, reflecting asset, insurance, interest rate, and market and business risk characteristics. Regulators use this formula as an early warning tool to identify inadequately capitalized insurers. See &#8220;Statutory Equity and Income&#8221; in Note 19 of the Notes to the Consolidated Financial Statements and &#8220;Management&#8217;s Discussion and Analysis of Financial Condition and Results of Operations &#8212; Liquidity and Capital Resources &#8212; The Company &#8212; Capital &#8212; Statutory Capital and Dividends.&#8221; 
+
+We calculate our internally defined &#8220;Statement-Based Combined RBC Ratio&#8221; by dividing the sum of total adjusted capital for MetLife, Inc.&#8217;s principal U.S. insurance subsidiaries, excluding American Life Insurance Company (&#8220;American Life&#8221;), by the sum of company action level RBC for such subsidiaries, including annual Special Considerations Letters (&#8220;SCL"), as discussed below. Our Statement-Based Combined RBC Ratio was in excess of 360% and in excess of 380% at December 31, 2024 and 2023, respectively. By contrast, we calculate an &#8220;NAIC-Based Combined RBC Ratio&#8221; based on such subsidiaries&#8217; statutory-based financial statements and NAIC capital and reserving standards. This NAIC-Based Combined RBC Ratio was in excess of 380% and in excess of 400% at December 31, 2024 and 2023, respectively. 
+
+NAIC developments related to the RBC framework are described below. 
+
+&#8226; RBC Revisions. The NAIC approved an RBC update for mortality risk that took effect at year-end 2022, which had a modest positive impact on our reported RBC ratios. In 2023, the NAIC increased the RBC factor for structured security residual tranches from 30% to 45%, which became effective for year-end 2024 RBC filings and had an immaterial impact on RBC. The NAIC is currently reviewing the RBC treatment of collateralized loan obligations (&#8220;CLOs&#8221;). See &#8220;&#8212; Investments&#8221; for additional information. 
+
+&#8226; Bond Project. The NAIC adopted a new, principles-based definition of a bond that became effective in certain statutory accounting guidance as of January 1, 2025. This will result in new reporting and disclosure requirements, and will lead to categorical changes associated with these investments in the regulatory reports. These changes are not expected to have a material impact on RBC. 
+
+&#8226; Interest Maintenance Reserve. In 2023, the NAIC adopted an interim solution with regard to the treatment of an insurer&#8217;s negative interest maintenance reserve (&#8220;IMR&#8221;) balance, which may occur in a rising interest rate environment and can impact how accurately the insurer&#8217;s surplus and financial strength are captured in its statutory financial statements due to lower surplus and RBC ratios. The NAIC&#8217;s interim statutory accounting guidance is effective until December 31, 2025 and permits an insurer with a company action level RBC ratio greater than 150% (or an authorized control level RBC ratio greater than 300%) to admit negative IMR up to 10% of its general account capital and surplus, subject to certain restrictions and reporting obligations. These interim changes had an immaterial impact on RBC. The NAIC is developing a long-term solution for this issue. 
+
+&#8226; Group Capital Calculation. The NAIC&#8217;s group capital calculation (&#8220;GCC&#8221;) tool uses an RBC aggregation methodology for all entities within an insurance holding company system, including non-U.S. entities. The annual GCC filing requirement is now mandated by the majority of states, including New York, our lead state regulator, and most of our U.S. subsidiaries&#8217; domiciliary states. We cannot predict what impact this regulatory tool may have on our business. 
+
+Investments 
+
+State insurance laws and regulations limit how much our U.S. insurance subsidiaries can invest in certain asset categories, such as below investment grade fixed income securities, real estate equity, other equity investments, and derivatives, and require diversification of investment portfolios. Investments exceeding regulatory limitations are not admitted for purposes of measuring surplus. In some instances, laws require us to divest any non-qualifying investments. 
+
+The NAIC is focused on enhancing regulatory oversight of insurers&#8217; investments in complex assets, such as structured securities. In connection with evaluating the risks of investing in leveraged loans and CLOs, the NAIC Purposes and Procedures Manual provides that the NAIC Structured Securities Group (&#8220;SSG&#8221;) will assign risk weights to CLOs using its own modeling rather than credit ratings. The SSG will model CLO investments and evaluate tranche-level losses across all debt tranches under various collateral stress scenarios to minimize RBC arbitrage. The NAIC&#8217;s goal is to ensure that the aggregate RBC factor for owning all tranches of a CLO is similar to that required for owning all of the underlying loan collateral. Insurers are required to begin reporting the financially modeled NAIC designations for CLOs with their year-end 2025 financial statement filings. The NAIC is collaborating with interested parties to refine the process for modeling CLO investments. 
+
+In addition, many of our non-U.S. insurance subsidiaries and pension companies are subject to other investment laws and regulations. 
+
+Reserves and Asset Adequacy Analysis 
+
+The NAIC&#8217;s valuation manual contains a principle-based approach to the calculation of life insurance reserves. Principle-based reserving, which is designed to better address reserving for life insurance and annuity products, has been adopted by all states. 
+
+In early 2024, the NAIC launched an initiative to address declines in reserve requirements following certain offshore reinsurance transactions, which could lead the NAIC to propose higher reserve requirements for cedants that are parties to certain offshore reinsurance treaties. 
+
+We use capital markets solutions through captives to fund a portion of our statutory reserve requirements for several products, such as level premium term life products and MLIC&#8217;s closed block, which are subject to the NAIC&#8217;s Valuation of Life Insurance Policies Model Regulation (commonly referred to as Regulation XXX), and universal and variable life policies with secondary guarantees subject to NAIC Actuarial Guideline 38 (commonly referred to as Guideline AXXX). NAIC Actuarial Guideline 48 (&#8220;AG 48&#8221;) enhances the statutory financial statement disclosure of an insurer's use of captives and narrows permissible assets backing statutory reserves. The NAIC&#8217;s Term and Universal Life Insurance Reserve Financing Model Regulation codifies the same substantive requirements as AG 48. States must either adopt the model regulation or use AG 48 to satisfy the NAIC accreditation requirement. 
+
+Each year a qualified actuary must submit an opinion stating that the statutory reserves of our U.S. insurance subsidiaries, including affiliated captive reinsurers, make adequate provision, according to accepted actuarial standards of practice, for the anticipated cash flows required by the contractual obligations and related expenses of such subsidiary. We may increase reserves in order to submit this opinion without qualification. 
+
+In addition, the NYDFS issues SCLs to New York-licensed insurance companies, including MLIC, that affect year-end asset adequacy testing. An SCL could mandate assumption changes that would require us to increase, or influence our decision to release, certain asset adequacy reserves, which could materially impact our statutory capital and surplus. See &#8220;Statutory Equity and Income&#8221; in Note 19 of the Notes to the Consolidated Financial Statements. 
+
+Many of our non-U.S. insurance operations must also analyze the adequacy of their statutory reserves. In most of those cases, a locally qualified actuary must submit an adequacy analysis, although regulatory and actuarial analytic standards vary widely. 
+
+Adjusting Non-Guaranteed Elements of Life Insurance Products 
+
+New York&#8217;s Insurance Regulation 210 sets standards for the determination and any readjustment of non-guaranteed elements (&#8220;NGEs&#8221;) that may vary at the insurer&#8217;s discretion for life insurance policies and annuity contracts delivered or issued for delivery in New York. NGEs include cost of insurance for universal life insurance policies, as well as interest crediting rates for annuities and universal life insurance policies. The regulation requires insurers to notify policyholders in advance of any change in NGEs that is adverse to policyholders and, with respect to life insurance, to notify the NYDFS prior to any such changes. The regulation generally prohibits insurers from increasing profit margins for in-force policies or adjusting NGEs in order to recoup past losses. 
+
+Guaranty Associations 
+
+Many jurisdictions require our insurance subsidiaries to participate in guaranty associations that pay insurance benefits owed by insolvent or failed insurers. These associations levy assessments on member insurers based on the proportionate share of the premiums written by member insurers in the lines of business in which the impaired, insolvent or failed insurer engaged. We have established liabilities for guaranty fund assessments that we consider adequate. 
+
+Certain Non-U.S. Regulations 
+
+Regulators supervise our non-U.S. insurance and pension businesses through periodic examinations of insurance company books and records, financial reporting requirements, market conduct examinations and policy filing requirements. The European Insurance and Occupational Pensions Authority along with European legislation, requires European regulators, such as the Central Bank of Ireland, to establish supervisory forums for European Economic Area (&#8220;EEA&#8221;)-based insurance groups with significant European operations, including MetLife. These forums facilitate cooperation and coordination among European supervisors to enhance their understanding of an insurance group&#8217;s risk profile. 
+
+Non-U.S. jurisdictions also restrict the amount of dividends and other distributions from subsidiaries and remittances from branches. For example, a portion of the annual earnings of our Japan operations may be repatriated each year, and may further be distributed to MetLife, Inc. as a dividend. We may determine not to repatriate profits from the Japan operations or to repatriate a reduced amount in order to maintain or improve the solvency of the Japan operations or for other reasons. In addition, the Financial Services Agency in Japan (&#8220;FSA&#8221;) may limit or not permit profit repatriations or other transfers of funds to the U.S. if such transfers would be detrimental to the solvency or financial strength of our Japan operations or for other reasons. 
+
+Solvency Regimes 
+
+Our EEA insurance business is subject to the Solvency II Directive, governing capital adequacy, risk management and regulatory reporting. Solvency II harmonizes insurance regulation across the European Union (&#8220;EU&#8221;). Its capital requirements are forward-looking and based on the risk profile of each individual insurance company in order to promote comparability, transparency and competitiveness. 
+
+The U.K. and EU have completed reviews of their solvency regimes. The new U.K. rules were effective at the end of 2024. For the EU, we expect detailed guidance to be completed in 2025, with compliance beginning in 2027. 
+
+Mexico has adopted a Solvency II-type regulatory framework which imposes reserve and capital requirements and corporate governance to foster transparency. In line with the requirements of the local Solvency II, insurance companies calculate and report their capital requirement using a standard formula designed by the local regulators (&#8220;CNSF&#8221;). In addition, as required, certain MetLife entities must submit annual Own Risk and Solvency Assessment (&#8220;ORSA&#8221;) reports to the CNSF on an ongoing basis. 
+
+In Chile, the law implementing Solvency II-like regulation continues in the studies stage. The implementation date for the new solvency regime has not yet been set; however, it could be in force within four years after the final regulation is published. MetLife Chile must also submit an annual ORSA report to the regulator. 
+
+The Brazilian insurance regulator has established an insurance framework for minimum capital requirements based on risk, criteria for investment activities, a formal risk management function, and a formal enterprise risk management (&#8220;ERM&#8221;) framework. 
+
+Japanese law requires insurers to maintain solvency standards to protect policyholders and to support their own financial strength. Most Japanese life insurers maintain a solvency margin ratio well in excess of the legally mandated minimum. In addition, we expect Japan to adopt an economic value-based solvency regime in 2025. 
+
+In China, the business of our joint venture (as well as the industry) has implemented China Risk Oriented Solvency System (&#8220;C-ROSS&#8221;), a risk-based solvency regime. Like Solvency II, C-ROSS focuses on risk management and has three pillars (strengthen quantitative capital requirements, enhance qualitative supervision and establish a governance and market discipline process). In 2021, the China Banking and Insurance Regulatory Commission (&#8220;CBIRC&#8221;) issued C-ROSS Phase II rules, further enhancing the C-ROSS system. CBIRC has adopted a transition period approach based on actual circumstances, with full implementation to be in place by no later than 2026. In 2023, China&#8217;s State Council created the National Financial Regulatory Administration (&#8220;NFRA&#8221;) to oversee regulation of the financial sector. NFRA has replaced its predecessor, CBIRC. 
+
+Korea&#8217;s Financial Supervisory Service implemented a new solvency system in 2023. This system reflects the International Association of Insurance Supervisors (&#8220;IAIS&#8221;) global Insurance Capital Standard and incorporates certain product portfolio and other features specific to the Korean market and includes mark-to-market valuation. 
+
+IAIS 
+
+The IAIS is a voluntary membership association of insurance supervisors and regulators. It is the global standard-setting body responsible for developing and assisting in the implementation of principles, standards and guidance, as well as supporting material, for the supervision of the insurance sector. As a member of the Financial Stability Board (&#8220;FSB&#8221;), the IAIS helps to manage systemic risk globally. The IAIS&#8217;s holistic framework assesses and mitigates systemic risk in the global insurance sector. The framework monitors vulnerabilities at jurisdictional and global levels to address any such risk through the application of enhanced supervisory measures based on existing insurance core principles and the common framework for supervision of IAIGs. In 2022, the FSB endorsed this framework and stopped designating global systemically important insurers. 
+
+An IAIS proposal becomes effective when it is enacted through legislation or regulation in the applicable jurisdiction. Accordingly, the impact on MetLife, Inc. of the IAIS&#8217;s global proposals is uncertain. 
+
+Cybersecurity, Privacy and Data Protection, and Innovation and Technology Regulation 
+
+We are subject to a variety of laws and regulations at the local, state, federal and international levels regarding the handling of personal information, including health-related and customer information and employee data. Various laws in the U.S. and globally require companies such as ours to inform individuals of their privacy rights. Our personal information processing practices further dictate whether, how, and under what circumstances we may transfer, process or receive personal information, the interpretation and scope of which are constantly evolving and vary significantly across jurisdictions. Furthermore, we must comply with laws and regulations governing the security and integrity of our information systems, many of which require comprehensive information security programs, and mandatory notifications to affected individuals and regulators in the event of security breaches and other cyber incidents. Increasing cybersecurity risks and threats from various actors have increased regulatory focus on cybersecurity practices, and regulatory and legislative activity in the areas of privacy, data protection and cybersecurity continues to increase worldwide. Below, we highlight some of the key data protection and cybersecurity laws and regulations to which we are subject. 
+
+Cybersecurity 
+
+The NYDFS promulgated the New York Cybersecurity Requirements for Financial Services Companies (the &#8220;Regulation&#8221;) to promote the protection of customer information and information technology. Entities under the NYDFS&#8217;s jurisdiction, such as our insurance entities licensed in New York, must conduct risk assessments of their information systems and maintain a cybersecurity program designed to protect the confidentiality, integrity and availability of such systems and data. The Regulation mandates, among other things: (i) technical safeguards and controls relating to the governance framework for a cybersecurity program; (ii) risk-based policies, procedures and minimum standards for technology systems for data protection; (iii) minimum standards for cyber breach responses, including notice to the NYDFS of certain material events; (iv) designation of a Chief Information Security Officer (&#8220;CISO&#8221;); (v) oversight of third party service providers; and (vi) identification and documentation of material deficiencies, remediation plans and annual certifications of regulatory compliance. Covered entities that fail to comply with the Regulation may be subject to NYDFS enforcement actions, the result of which could lead to civil penalties, and other legal and reputational costs. 
+
+In 2023, the NYDFS adopted amendments to the Regulation, including: (a) implementing additional governance and oversight measures; (b) expanding the types of cybersecurity events that require timely notification to the NYDFS; (c) mandating notifications to the NYDFS within 24 hours of a cyber-ransom payment; and (d) requiring enhancements to written policies and procedures related to remote access, vulnerability management, data retention and access privileges. The majority of the new requirements became effective in 2024. We cannot predict what effect the amended Regulation will have on our business or compliance costs. 
+
+The NAIC&#8217;s Insurance Data Security Model Law (the &#8220;Cybersecurity Model Law&#8221;) requires insurers to develop and maintain a risk-based information security program, establish data security standards and notify insurance commissioners of certain cybersecurity events. Certain of our insurance subsidiaries&#8217; domiciliary states have adopted the Cybersecurity Model Law, and more may adopt it in the future. Additional compliance efforts may present an increasing demand on our systems and resources, and require significant new and ongoing investments in compliance processes, personnel, and technical infrastructure. 
+
+Privacy and Data Protection 
+
+In the U.S., we are subject to state laws imposing obligations on the processing of personal information and providing consumers specific rights over such information. For instance, the California Consumer Privacy Act (&#8220;CCPA&#8221;) requires covered companies to provide disclosures to California consumers about such companies&#8217; data collection, use and sharing practices and gives California residents expanded rights with respect to the processing of their personal information. In 2020, the CCPA was amended by the California Privacy Rights Act, imposing additional rights and obligations. While a significant portion of our business is exempted from the CCPA, the Health Insurance Portability and Accountability Act and other state insurance laws to which we are subject grant similar rights to insureds. 
+
+Additional states either have proposed or adopted new comprehensive privacy laws, which may apply to certain portions of our business. However, several of these state laws include broad entity-wide exemptions for financial institutions. The NAIC is also developing amendments to update its Privacy of Consumer Financial and Health Information Regulation (Model 672). The proposed amendments, which are expected to be finalized in 2025, are expected to expand the definition of nonpublic personal information; add consumer rights to request access, correction and deletion of nonpublic personal information; and add requirements for contracts with third-party service providers. 
+
+Outside of the U.S., our subsidiaries are subject to various data protection regimes, including the General Data Protection Regulation (EU) 2016/679 (&#8220;GDPR&#8221;), which imposes strict requirements for controllers and processors of personal data and on transfers of personal data outside of the EEA to countries which have not been deemed &#8220;adequate&#8221; by the European Commission. 
+
+Following the U.K.&#8217;s exit from the EU, data privacy law in the U.K. includes the GDPR as assimilated (formally retained) in U.K. law. The interpretation of the U.K. GDPR may eventually start to differ from the GDPR, and ensuring compliance with each is, and will remain, an ongoing commitment that involves substantial costs. We are also subject to increasingly restrictive laws in other jurisdictions that address and impose strict requirements on cross-border data transfers. 
+
+Innovation and Technology 
+
+As a result of increased innovation and technology, the NAIC and insurance regulators are focused on the use of &#8220;big data&#8221; techniques, such as the use of artificial intelligence (&#8220;AI&#8221;), machine learning and automated decision-making. In 2023, the NAIC&#8217;s Innovation, Cybersecurity and Technology (H) Committee (the &#8220;(H) Committee&#8221;) adopted the Model Bulletin on the Use of Artificial Intelligence Systems by Insurers (the &#8220;AI Bulletin&#8221;). States have started to adopt the AI Bulletin, which outlines how insurance regulators should govern the development, acquisition and use of AI technologies, as well as the types of information that regulators may request during an investigation or examination of an insurer in regard to AI systems. The (H) Committee has also formed a new task force that is charged with creating a regulatory framework for the oversight of insurers&#8217; use of third-party data and models. 
+
+Further, the NAIC and state insurance regulators have been focused on addressing unfair discrimination in the use of consumer data and technology, and some states have passed laws targeting unfair discrimination practices. In 2024, the NYDFS released its circular letter, which applies to all authorized insurers in New York, such as MLIC and Metropolitan Tower Life Insurance Company. The circular letter provides guidance on how insurers should develop and manage their use of external consumer data and AI systems in underwriting and pricing so as not to harm consumers. 
+
+We expect big data and AI technologies to remain important issues for the NAIC and state and international regulators. We cannot predict which insurance regulators will adopt the AI Bulletin, or what, if any, changes to laws or regulations may be enacted with regard to &#8220;big data&#8221; or AI technologies in the U.S. or outside of the U.S. For example, the European Union&#8217;s Artificial Intelligence Act (&#8220;EU AI Act&#8221;) became effective in 2024. Among other things, the EU AI Act prohibits certain &#8220;unacceptable&#8221; AI practices while seeking to boost innovation and ensure fundamental rights are not infringed by the technology. We continue to monitor the developments of the EU AI Act and other governmental initiatives around the world, particularly in jurisdictions where we operate. 
+
+Standards of Conduct, ERISA, Fiduciary Considerations, and Other Pension and Retirement Regulation 
+
+We provide products and services to certain employee benefit plans that are subject to ERISA and/or Section 4975 of the Internal Revenue Code of 1986, as amended (the &#8220;Code&#8221;). ERISA and the Code impose restrictions, including fiduciary duties to perform solely in the interests of ERISA plan participants and beneficiaries, and to avoid prohibited non-exempt transactions. The applicable provisions of ERISA and the Code are subject to enforcement by the U.S. Department of Labor (the &#8220;DOL&#8221;), the Internal Revenue Service (&#8220;IRS&#8221;) and the Pension Benefit Guaranty Corporation. 
+
+The prohibited transaction rules of ERISA and the Code generally restrict the provision of investment advice to ERISA plans and participants and to Individual Retirement Accounts (and certain other arrangements) if the investment recommendation results in fees paid to an individual advisor, the firm that employs the advisor or their affiliates that vary according to the investment recommendation chosen, unless an exemption or exception is available. Similarly, without an exemption or exception, fiduciary advisors are prohibited from receiving compensation from third parties in connection with their advice. ERISA also affects certain of our in-force insurance policies and annuity contracts, as well as insurance policies and annuity contracts we may sell in the future. 
+
+In 2021, the DOL&#8217;s final version of the prohibited transaction exemption (&#8220;PTE&#8221;) 2020-02 went into effect, which allows investment advice fiduciaries to receive compensation without violating ERISA, subject to impartial conduct standards and disclosure obligations aligned with Securities and Exchange Commission (&#8220;SEC&#8221;) rules. In the preamble to PTE 2020-02, the DOL also provided its interpretation of the five-part test used to determine whether a person is acting as an ERISA investment advice fiduciary. In April 2024, DOL finalized and published a regulation to change the definition of &#8220;fiduciary&#8221; for purposes of ERISA and parallel provisions of the Code, when a financial professional, including an insurance producer, provides investment advice, and to amend various existing PTEs that financial professionals rely on when making recommendations. Shortly thereafter, these changes were challenged in court, and in July 2024, two federal district courts entered separate stays of the effective date of the new regulation regarding the definition of &#8220;fiduciary&#8221; and the amendments to the PTEs, pending further orders of the courts. The DOL has appealed these stay orders. We are evaluating the potential impact of these developments on our business, particularly as it pertains to the sale of insurance, annuity and welfare benefit products to retirement investors. 
+
+Federal and state securities regulators have adopted standards of conduct when recommending securities, including variable insurance products. The SEC&#8217;s Regulation Best Interest requires broker-dealers to act in the best interest of retail consumers when recommending account types, securities transactions or investment strategies involving securities, including recommendations to individuals receiving recommendations about their retirement accounts. In addition, the Financial Industry Regulatory Authority (&#8220;FINRA&#8221;) rules impose requirements on broker-dealers relating to the sale of variable insurance products. 
+
+State regulators and legislatures have proposed measures that would make broker-dealers, sales agents, and investment advisers and their representatives subject to a fiduciary duty when providing products and services to customers. The North American Securities Administrators Association has proposed revisions to its broker-dealer conduct model rule intended to apply Regulation Best Interest at the state level and prohibiting the use of the terms &#8220;advisor&#8221; or &#8220;adviser&#8221; without being registered as an investment adviser. Although Regulation Best Interest does not include a private right of action, some of the state proposals and adopted regulations would allow for a private right of action. As a result of these developments, it is possible that it may become more costly to provide and distribute our products and services, and that we might be subject to additional litigation and regulatory investigations regarding our compliance with those rules. 
+
+In January 2025, the Chilean Congress approved a major pension reform bill, which improves pensions by increasing employer contributions, correcting certain inequalities, raising the guaranteed minimum pension and modifying Chile&#8217;s Pension Fund Administrators system to allow new pension fund administrators into the market. The impact of such pension reform on our Chilean pension business is being assessed. 
+
+Management of Climate Risk and ESG 
+
+Climate risk has come under increased scrutiny by regulators and the NAIC. In New York, the NYDFS expects both New York domestic insurers, such as MLIC, and foreign authorized insurers, such as our other insurance subsidiaries licensed in New York, to manage material climate risks by taking actions that are proportionate to the nature, scale and complexity of their businesses. However, the NYDFS issued separate guidance for New York domestic insurers, which contains more detailed expectations, such as (i) ensuring the board of directors understands relevant climate risks; (ii) performing regular reviews of the insurer&#8217;s procedures that are designed to manage climate risks; (iii) using scenario analysis to inform the insurer&#8217;s business strategies and risk assessment; and (iv) incorporating material climate risks into its financial risk management (e.g., ERM and ORSA). In addition, New York&#8217;s regulation governing ERM, which applies to New York domestic and foreign authorized insurers, was amended to require an insurance group&#8217;s ERM function to address climate change risk. 
+
+The NAIC has adopted a standard for insurance companies to report their climate-related risks as part of its annual Climate Risk Disclosure Survey, which applies to insurers that meet the reporting threshold of $100 million in countrywide direct premium and are licensed in one of the participating jurisdictions. The new disclosure standard is consistent with the international Task Force on Climate-Related Financial Disclosures&#8217; framework for reporting climate-related financial information. 
+
+Pursuant to its authority under Dodd-Frank, the FIO is also assessing how the insurance sector may mitigate climate risks and help achieve national climate-related goals. In 2023, the FIO released a report which urges insurance regulators to adopt climate-related risk-monitoring guidance in order to enhance their regulation and supervision of insurers. 
+
+The SEC is also focused on climate, and environmental, social and governance (&#8220;ESG&#8221;) risks and opportunities. In March 2024, the SEC adopted final rules requiring registrants to provide additional climate-related information in their registration statements and annual reports, including in their financial statements. In April 2024, following litigation challenging the final rules, the SEC voluntarily stayed the final rules pending completion of judicial review. In 2022, the SEC also proposed rules requiring registered investment companies, business development companies, and registered and certain unregistered investment advisers to disclose in their fund prospectuses, annual reports and Form ADV information about how funds and advisers incorporate ESG factors into their investment strategies. 
+
+In 2023, California adopted laws establishing climate disclosure and climate-related financial risk reporting requirements which apply to companies doing business in California that meet applicable revenue thresholds. Also in 2023, California adopted a law establishing disclosure requirements for entities operating within California that market, sell, purchase, or use voluntary carbon offsets, as well as those that make claims of achieving net zero emissions or carbon neutrality that operate within and make such claims within the state. MetLife is in compliance with such requirements. 
+
+The EU Corporate Sustainability Reporting Directive (&#8220;CSRD&#8221;) requires in-scope companies to report on (i) how sustainability issues might create financial risks for the company; and (ii) the company&#8217;s impacts on people and the environment. CSRD applies on a staggered basis to companies, over a multi-year period, with the first reports due in 2025 in respect of the 2024 financial year. MetLife&#8217;s largest insurance subsidiary in Europe is in scope for this first phase. 
+
+Consumer Protection Laws 
+
+As part of Dodd-Frank, Congress established the Consumer Financial Protection Bureau (&#8220;CFPB&#8221;) to supervise and regulate institutions that provide certain financial products and services to consumers. Although the consumer financial services subject to the CFPB&#8217;s jurisdiction generally exclude insurance business of the kind in which we engage, the CFPB does have authority to regulate non-insurance consumer services we provide. Consumer protection laws in non-U.S. jurisdictions may also affect us. 
+
+Derivatives Regulation and Clearing of Treasury Securities 
+
+Dodd-Frank includes a framework of regulation of the over-the-counter (&#8220;OTC&#8221;) derivatives markets requiring clearing of certain OTC derivative transactions and imposes additional costs, including reporting and margin requirements. Centralized clearing also exposes us to the risk of a default by a clearing member or clearinghouse with respect to our cleared derivative transactions. 
+
+Dodd-Frank also expanded the definition of &#8220;swap&#8221; and mandated the SEC and U.S. Commodity Futures Trading Commission (&#8220;CFTC&#8221;) to study whether &#8220;stable value contracts&#8221; should be treated as swaps. Pursuant to the definition and the SEC&#8217;s and CFTC&#8217;s interpretive regulations, products offered by our insurance subsidiaries, other than stable value contracts, might also be treated as swaps. Special federal banking rules apply to certain derivatives contracts and other agreements with some banking institutions and certain of their affiliates. These rules generally limit or delay the rights of counterparties upon the insolvency of such banking institutions which could increase our counterparty risk. 
+
+In 2024, the principal U.S. federal banking regulatory agencies reproposed for public comment regulations to implement certain international &#8220;Basel III&#8221; capital standards, which could affect capital charges applicable to banks and their affiliates engaged in derivatives activities. This could increase the costs of our risk mitigation using derivatives, as well as impact the availability of derivatives from our counterparties. 
+
+In 2023, the SEC adopted rules to require that covered clearing agencies have policies and procedures reasonably designed to require every direct participant of the agency to submit for clearing eligible secondary market transactions in U.S. Treasury securities. The rule effectively requires such participants to clear eligible cash transactions in U.S. Treasury securities beginning on December 31, 2025. Furthermore, the rule effectively requires eligible repurchase and reverse repurchase transactions in U.S. Treasury securities to be cleared beginning on June 30, 2026. As a result, certain transactions between such participants and us will be required to be cleared. The rule&#8217;s potential effect on the U.S. Treasury markets is uncertain. 
+
+Securities, Broker-Dealer and Investment Adviser Regulation 
+
+U.S. federal and state securities laws and regulations apply to insurance products that meet the definition of a &#8220;security,&#8221; including variable annuity contracts and variable life insurance policies, and certain fixed interest rate or index-linked contracts with features that require them to be registered as securities or exempt from registration. As a result, some of our subsidiaries and their activities in offering and selling variable insurance contracts and policies are subject to extensive regulation under these securities laws. 
+
+Federal and state securities laws and regulations generally grant regulatory agencies broad rulemaking and enforcement powers. In some non-U.S. jurisdictions, some of our insurance products are considered &#8220;securities&#8221; under local law, and we may be subject to local securities regulations and oversight by local securities regulators. 
+
+Some of our subsidiaries and their activities in offering and selling variable insurance products are subject to extensive regulation under the federal securities laws and regulations administered by the SEC. These subsidiaries issue variable annuity contracts and variable life insurance policies with separate accounts that are registered with the SEC as investment companies under the Investment Company Act of 1940, as amended (the &#8220;Investment Company Act&#8221;) or are exempt from registration under the Investment Company Act. Such separate accounts are generally divided into sub-accounts, each of which invests in an underlying mutual fund which is itself a registered investment company under the Investment Company Act. In addition, the variable annuity contracts and variable life insurance policies associated with these separate accounts are registered with the SEC under the Securities Act of 1933, as amended (the &#8220;Securities Act&#8221;) or are exempt from registration under the Securities Act. One of our insurance subsidiaries issues a fixed interest rate contract with features that require it to be registered under the Securities Act. 
+
+Certain variable contract separate accounts sponsored by our subsidiaries are exempt from registration but may be subject to other provisions of the federal securities laws. 
+
+Two of our U.S. subsidiaries are registered with the SEC as broker-dealers under the Securities Exchange Act of 1934, as amended (the &#8220;Exchange Act&#8221;) and are members of, and subject to regulation by, FINRA. The SEC, CFTC and FINRA from time to time propose and adopt rules and regulations that impact broker-dealers and products deemed to be securities. One of our U.S. broker-dealers serves as the principal underwriter and distributor of these variable products and other securities offerings. Our broker-dealer distributes these products via unaffiliated third-party broker-dealers and financial intermediaries that sell these products to end investors. Under SEC rules, these selling broker-dealers are required to comply with various SEC and FINRA rules and regulations, including Regulation Best Interest. SEC rules also require these selling broker-dealers to disclose the nature of services, their standard of conduct, and their conflicts of interest to their retail customers. With regard to insurance products, the NAIC revised its Suitability in Annuity Transactions Model Regulation to add a &#8220;best interest&#8221; standard for the sale of annuities. All of our insurance subsidiaries&#8217; domiciliary states have adopted the model regulation or another form of the best interest standard. 
+
+One of our U.S. subsidiaries is registered as an investment adviser with the SEC under the Investment Advisers Act of 1940, as amended. In addition, we have non-U.S. subsidiaries that are registered or licensed in non-U.S. jurisdictions to conduct our investment management business. We may also be subject to similar laws and regulations in non-U.S. jurisdictions with respect to the provision of investment advisory services or the conducting of other activities. 
+
+Federal and state securities regulatory authorities and FINRA from time to time make inquiries and conduct examinations regarding compliance by MetLife, Inc. and its subsidiaries with securities and other laws and regulations. We cooperate with such inquiries and examinations and take corrective action when warranted. 
+
+Diversity and Corporate Governance 
+
+The NAIC and state insurance regulators are evaluating issues related to diversity within the insurance industry. In New York, for example, the NYDFS expects insurers to make diversity of their leadership a business priority and a key element of their corporate governance, and it includes diversity-related questions in its examination process. 
+
+Environmental Laws and Regulations 
+
+As an owner and operator of real property in many jurisdictions, we are subject to extensive environmental laws and regulations in such jurisdictions, as well as the associated risks of environmental liabilities. In addition, we hold equity interests in companies that could potentially be subject to such liabilities. We routinely have environmental assessments performed with respect to real estate being acquired for investment and real property to be acquired through foreclosure. Based on information currently available to us, we believe that any costs associated with compliance with environmental laws and regulations or any remediation of such properties will not have a material adverse effect on our business, results of operations or financial condition. 
+
+Unclaimed Property 
+
+We are subject to the laws and regulations of states and other jurisdictions concerning identification, reporting and escheatment of unclaimed or abandoned funds, and are subject to audit and examination for compliance with these requirements. See &#8220;&#8212; State Insurance Regulation,&#8221; which references a consent order. See also Note 24 of the Notes to the Consolidated Financial Statements. 
+
+Brighthouse Separation Tax Treatment 
+
+Prior to the spin-off distribution of Brighthouse Financial, Inc. (together with its subsidiaries, &#8220;Brighthouse&#8221;) common stock in 2017, we received a private letter ruling from the IRS regarding certain significant issues under the Code, as well as an opinion from tax counsel that the distribution qualified for non-recognition of gain or loss to us and our shareholders pursuant to Sections 355 and 361 of the Code, except to the extent of cash received in lieu of fractional shares, each subject to the accuracy of and compliance with certain representations, assumptions and covenants therein. 
+
+Notwithstanding the receipt of the private letter ruling and the tax opinion, the IRS could determine that the distribution should be treated as a taxable transaction, for example, if it determines that any of the representations, assumptions or covenants on which the private letter ruling is based are untrue or have been violated. Similarly, the IRS could determine that our disposal of the fair value option of Brighthouse Financial, Inc.&#8217;s common stock in the debt-for-equity exchange should be treated as a taxable transaction to MetLife, Inc. Furthermore, as part of the IRS&#8217;s policy, the IRS did not determine whether the distribution or the debt-for-equity exchange satisfies certain conditions that are necessary to qualify for non-recognition treatment. Rather, the private letter ruling is based on representations by us and Brighthouse that these conditions have been satisfied. The tax opinion addressed the satisfaction of these conditions. The tax opinion is not binding on the IRS or the courts, and the IRS or a court may take a contrary position. In addition, the tax counsel relied on certain representations and covenants delivered by us and Brighthouse. 
+
+If the IRS ultimately determines that the distribution is taxable, the distribution could be treated as a taxable dividend or capital gain to MetLife shareholders who received shares of Brighthouse Financial, Inc. common stock in the distribution for U.S. federal income tax purposes, and such shareholders could incur significant U.S. federal income tax liabilities if the 2017 tax year is still open with respect to such shareholders under the applicable statute of limitation. In addition, if the IRS ultimately determines that the distribution is taxable, we and Brighthouse could incur significant U.S. federal income tax liabilities, and either we or Brighthouse could have an indemnification obligation to the other, depending on the circumstances. 
+
+Even if the spin-off distribution otherwise qualifies for non-recognition of gain or loss under Section 355 of the Code, it may be taxable to us, but not our shareholders, under Section 355(e) of the Code if 50% or more (by vote or value) of our common stock or Brighthouse Financial, Inc.&#8217;s common stock is acquired as part of a plan or series of related transactions that include the distribution. 
+
+Cross-Border Trade and Investments 
+
+The U.S., the EU and the U.K. maintain and enforce a variety of economic sanctions against designated countries and their nationals around the world, which can result in disruptions in cross-border activity. In particular, U.S., EU and U.K. sanctions on Russia have expanded as a result of the war in Ukraine. These sanctions have expanded restrictions on transactions with the Russian Central Bank and other specified Russian government entities, dealing in Russian sovereign debt, engaging in certain debt and equity transactions, and engaging in transactions related to all new investment in the Russian Federation. Trade and investment in China may also be impacted by U.S. sanctions, outbound investment controls, and tariff policies. The U.S. government has previously issued restrictions targeting certain activity involving specified Chinese securities and technology. 
+
+The Organisation for Economic Co-operation and Development has proposed policies aiming to modernize global tax systems, including a global 15% minimum effective tax rate (&#8220;Pillar Two&#8221;) for multinational companies, including MetLife. A number of countries have either enacted Pillar Two rules or are evaluating whether to enact such rules. As most of our operations are in jurisdictions with a tax rate above 15%, we do not currently expect these rules to have a material impact on us. 
+
+Competition 
+
+The life insurance industry remains highly competitive. See &#8220;Management&#8217;s Discussion and Analysis of Financial Condition and Results of Operations &#8212; Industry Trends &#8212; Competitive Pressures.&#8221; We face competition based on factors such as service, product features, scale, price, financial strength, claims-paying ratings, credit ratings, e-business capabilities and name recognition, performance against ESG metrics, technology, changes in regulation and taxes and other factors. We compete globally with a large number of insurance companies and non-insurance financial services companies such as banks, broker-dealers and asset managers. We compete for individual consumers, employer and other group customers, as well as agents and other distributors of insurance and investment products. Some of our competitors offer a broader array of products, have more competitive pricing or, with respect to other insurance companies, have higher claims paying ability ratings. In the U.S. and Japan, we compete with a large number of domestic and foreign-owned life insurance companies, many of which offer products in categories on which we focus. Elsewhere, we compete with the foreign insurance operations of large U.S. insurers and with global insurance groups and local companies. Because we and others underwrite many group insurance products annually, our group purchasers may be able to obtain more favorable terms from competitors rather than renewing coverage with us. 
+
+Insurers are focused on their core businesses, specifically in markets where they can achieve scale. They are increasingly seeking alternative sources of revenue focusing on monetization of assets, and fee-based services. They are also looking for opportunities to offer comprehensive solutions which include value-added services along with traditional products. 
+
+Financial market volatility will impact insurers&#8217; capital positions, which may strain the competitive environment and lead to industry consolidation. We believe adaptability to market changes, as well as financial strength, technological efficiency and organizational agility, will most significantly differentiate competitors in our industry. We believe we are well positioned to succeed in any environment. 
+
+The Company distributes many of its products through a variety of third-party distribution channels, including banks and broker-dealers. We believe potential distribution partners carefully consider the financial strength of the company whose products they sell. Bank and broker-dealer consolidation could increase competition for access to distributors. 
+
+We face intense competition for employees. We must attract and retain highly skilled people with knowledge of our business and industry experience to support our business. See &#8220;&#8212; Human Capital Resources.&#8221; We continue to seek to grow our career agency forces in selected global markets. We also continue efforts to enhance the efficiency and production of our sales representatives. These initiatives may not succeed in attracting and retaining productive agents. See &#8220;&#8212; Segments and Corporate &#38; Other&#8221; for information on sales distribution. 
+
+Numerous aspects of our business are heavily regulated. Legislative and other changes affecting the regulatory environment can affect our competitive position within the life insurance industry and within the broader financial services industry. See &#8220;&#8212; Regulation.&#8221; 
+
+Human Capital Resources 
+
+At December 31, 2024, we had approximately 45,000 employees. 
+
+As a financial services company, meeting our business objectives requires that we rely significantly on our global workforce, leveraging a wide variety of professional, technical, management, business, and other skills and expertise, to create value for our stakeholders. Our priorities include a purpose driven and inclusive culture, talent and skill development, benefits and wellbeing, compensation, and attracting and retaining talent. These factors impact the readiness of the organization to support business needs. 
+
+&#8226; Purpose driven and inclusive culture: We cultivate a purpose driven and inclusive culture that serves as a driving force for meeting our business objectives through: 
+
+&#9702; Global forums where executive and senior leaders across the organization connect to further shape and align to our strategy, build capabilities and provide feedback on our operations, culture and future; 
+
+&#9702; Let&#8217;s Talk Live! monthly, Chief Executive Officer-driven global town halls where information is shared with all employees and employees are given the opportunity to ask questions of leadership; 
+
+&#9702; MyVoice, MetLife&#8217;s annual employee survey that provides our employees with an opportunity to share their perspectives and informs action-oriented solutions; and 
+
+&#9702; Speak Up, MetLife&#8217;s online tool that, together with its Ethics &#38; Fraud Hotline, enable associates to report any concern or violation that impacts employees, customers, or MetLife, without fear of retaliation. 
+
+&#9702; MetLife Foundation that supports a broad range of volunteerism efforts aimed at addressing the needs our communities. 
+
+&#8226; Talent and skill development: Through our Growing@MetLife campaign, employees can leverage our digitally enabled learning platform known as MyLearning, our AI Academy to learn about the responsible use of AI through courses and other resources, and our internal global talent marketplace known as MyPath to enhance and expand their skills through experiential and cross-functional learning. To further personalize employee development, our Coaching@MetLife program certifies employees globally as internal coaches. Coaching sessions have focused on topics including skills development, career exploration, problem solving and job transitions. 
+
+&#8226; Benefits and wellbeing: We offer to our employees compensation and inclusive benefits programs that provide resources to help maintain their physical, mental and financial wellbeing, as well as guidance to pursue development opportunities and learning experiences that are tailored to individual career aspirations. MetLife&#8217;s company-paid and company-subsidized healthcare, disability, life insurance and retirement benefits are tailored to the needs of each market and competitive paid time off, as well as parental leave programs, are provided in all markets. 
+
+&#8226; Compensation: We have a pay-for-performance philosophy that directly links an employee&#8217;s compensation to their performance and to MetLife&#8217;s performance. We also provide market-aligned compensation opportunities to attract, motivate, engage and retain talent and are committed to continuing to review our practices. 
+
+&#8226; Attracting and retaining talent: We provide a talent relationship management platform to help employees and potential employees find positions at MetLife that align to their career interests. We enable career development and training for existing employees by giving them access to tools, resources and forums that expand professional relationships. We support retention of our employees through a variety of means, such as maintaining employee recognition programs, focusing on employee health and wellness, and offering our total compensation and benefit programs. 
+
+Information About Our Executive Officers 
+
+Set forth below is information regarding the executive officers of MetLife, Inc. MLIC and MetLife Group, Inc. are affiliates of MetLife, Inc.: 
+
+##TABLE_START Name Age Position with MetLife and Business Experience Michel A. Khalaf 61 &#8226; President, Chief Executive Officer and Director of MetLife, Inc. (May 2019 &#8211; present) &#8226; President, U.S. Business, of MetLife, Inc. (July 2017 &#8211; April 2019) John D. McCallion 51 &#8226; Executive Vice President and Chief Financial Officer of MetLife, Inc. and Head of MetLife Investment Management (September 2023 &#8211; present) 
+
+&#8226; Executive Vice President and Chief Financial Officer of MetLife, Inc. (November 2019 &#8211; August 2023) 
+
+&#8226; Executive Vice President and Chief Financial Officer and Treasurer of MetLife, Inc. (July 2019 &#8211; November 2019) 
+
+&#8226; 
+
+Executive Vice President and Chief Financial Officer of MetLife, Inc. (August 2018 &#8211; July 2019) 
+
+&#8226; Executive Vice President and Chief Financial Officer and Treasurer of MetLife, Inc. (May 2018 &#8211; August 2018) 
+
+&#8226; Executive Vice President and Treasurer of MetLife, Inc. (July 2016 &#8211; April 2018) 
+
+Marlene Debel 58 &#8226; 
+
+Executive Vice President and Chief Risk Officer of MetLife, Inc. and Head of MetLife Insurance Investments (September 2023 &#8211; present) 
+
+&#8226; 
+
+Executive Vice President and Chief Risk Officer of MetLife, Inc. (May 2019 &#8211; August 2023) 
+
+&#8226; Executive Vice President and Head of Retirement &#38; Income Solutions of MetLife, Inc. (March 2018 &#8211; May 2019) &#8226; Executive Vice President and Chief Financial Officer, U.S. Business, of MetLife, Inc. (July 2016 &#8211; March 2018) Bill Pappas 55 &#8226; Executive Vice President, Global Technology and Operations, of MetLife, Inc. (November 2019 &#8211; present) &#8226; Head of Global Operations, Bank of America, a financial services company (February 2016 &#8211; November 2019) Ramy Tadros 49 &#8226; Regional President, U.S. Business, of MetLife, Inc. and Head of MetLife Holdings (September 2023 &#8211; present) &#8226; 
+
+President, U.S. Business, of MetLife, Inc. (May 2019 &#8211; August 2023) 
+
+&#8226; Executive Vice President and Chief Risk Officer of MetLife, Inc. (September 2017 &#8211; April 2019) 
+
+Shurawl Sibblies 
+
+53 &#8226; Executive Vice President and Chief Human Resources Officer of MetLife, Inc. (August 2024 &#8211; present) 
+
+&#8226; Executive Vice President, Colleague Strategic Partner, American Express Company (January 2020 &#8211; June 2024) Monica M. Curtis 42 &#8226; Executive Vice President, Chief Legal Officer, and Head of Government Relations of MetLife, Inc. (January 2025 &#8211; present) 
+
+&#8226; 
+
+Executive Vice President and Chief Legal Officer of MetLife, Inc. (June 2023 &#8211; December 2024) 
+
+&#8226; Senior Vice President and Chief Counsel &#8211; Litigation, Special Investigations Unit, and M&#38;A of Metropolitan Life Insurance Company and MetLife Group, Inc. (September 2022 &#8211; June 2023) &#8226; 
+
+Senior Vice President, Deputy General Counsel &#8211; Head of Litigation, Hartford Financial Services Group, Inc. (September 2020 &#8211; September 2022) &#8226; Vice President, Associate General Counsel &#8211; Head of Coverage Law, Hartford Financial Services Group, Inc. (December 2018 &#8211; September 2020) ##TABLE_END
+
+Trademarks 
+
+We have a worldwide trademark portfolio that we consider important in the marketing of our products and services, including, among others, the trademark &#8220;MetLife.&#8221; We also have trademarks, such as the &#8220;PROVIDA&#8221; trademark, we have acquired with businesses. We believe that our rights in our trademarks are well protected. 
+
+Available Information 
+
+MetLife encourages investors and others to frequently visit its website (https://www.metlife.com), including its Investor Relations web pages (https://investor.metlife.com). MetLife announces significant financial and other information to its investors and the public on its Investor Relations web pages in news releases, public conference calls and webcasts, fact sheets, and other documents and media. MetLife, Inc. makes available free of charge on its Investor Relations web pages the reports and other information it files with or furnishes to the SEC as soon as reasonably practicable after they are filed with or furnished to the SEC, including annual reports on Form 10-K, quarterly reports on Form 10-Q, current reports on Form 8-K, any amendments to each of those reports, proxy statements, and other disclosure. The SEC maintains an internet website (https://www.sec.gov) that contains this and other information regarding issuers that file electronically with the SEC, including MetLife, Inc. 
+
+The information on MetLife&#8217;s website is not incorporated by reference into this Annual Report on Form 10-K or in any other report or document MetLife submits to the SEC, and any references to MetLife&#8217;s website are intended to be inactive textual references only. 
+

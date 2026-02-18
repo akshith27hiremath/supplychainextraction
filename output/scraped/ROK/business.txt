@@ -1,0 +1,71 @@
+=== SEC 10-K FILING ===
+Company: Rockwell Automation Inc.
+Ticker: ROK
+Industry: Industrials - Automation
+Section: Business Description (Item 1)
+Fiscal Year End: 20250930
+Filing Date: 2025-11-12
+========================
+
+ Item 1. Business 
+
+General 
+
+Rockwell Automation, Inc. (Rockwell Automation or the Company) is the world&#8217;s largest company dedicated to industrial automation and digital transformation. We understand and simplify our customers&#8217; complex production challenges and deliver the most valued solutions that combine technology and industry expertise. As a result, we make our customers more resilient, agile, and sustainable, creating more ways to win. See Item 7. Management&#8217;s Discussion and Analysis of Financial Condition and Results of Operations (MD&#38;A) for additional information on our business and long-term strategy. 
+
+The Company continues the business founded as the Allen-Bradley Company in 1903. The privately-owned Allen-Bradley Company was a leading North American manufacturer of industrial automation equipment when the former Rockwell International Corporation (RIC) purchased it in 1985. 
+
+The Company was incorporated in Delaware in connection with a tax-free reorganization completed on December 6, 1996, pursuant to which we divested our former aerospace and defense businesses (the A&#38;D Business) to The Boeing Company (Boeing). In the reorganization, RIC contributed all of its businesses, other than the A&#38;D Business, to the Company and distributed all capital stock of the Company to RIC&#8217;s shareowners. Boeing then acquired RIC. 
+
+As used herein, the terms &#8220;we&#8221;, &#8220;us&#8221;, &#8220;our&#8221;, &#8220;Rockwell Automation&#8221;, or the &#8220;Company&#8221; include wholly-owned and controlled majority-owned subsidiaries and predecessors unless the context indicates otherwise. Information included in this Annual Report on Form 10-K refers to our continuing businesses unless otherwise indicated. 
+
+Whenever an Item of this Annual Report on Form 10-K refers to information in our Proxy Statement for our Annual Meeting of Shareowners to be held on February 10, 2026 (the Proxy Statement), or to information under specific captions in Item 7. MD&#38;A , or in Item 8. Financial Statements and Supplementary Data (the Consolidated Financial Statements), the information is incorporated in that Item by reference. All date references to years and quarters refer to our fiscal year and quarters, unless otherwise stated. 
+
+Operating Segments 
+
+We have three operating segments: Intelligent Devices, Software &#38; Control, and Lifecycle Services. The Intelligent Devices segment includes drives, motion, advanced material handling, safety, sensing, industrial components, and configured-to-order products. The Software &#38; Control segment includes control and visualization software and hardware, digital twin, simulation and information software, and network and security infrastructure. The Lifecycle Services segment includes digital consulting, professional services including engineered-to-order solutions, recurring services including cybersecurity, safety, remote monitoring, and asset management, and the Sensia joint venture. 
+
+Our operating segments share common sales, supply chain, and functional support organizations and conduct business globally. Major markets served by all segments consist of discrete end markets (e.g., Automotive including Electric Vehicle and Battery, Semiconductor, and e-Commerce &#38; Warehouse Automation), hybrid end markets (e.g., Food &#38; Beverage, Life Sciences, and Tire), and process end markets (e.g., Energy, Mining, and Chemicals). See Note 20 in the Consolidated Financial Statements for additional information on our operating segments. 
+
+Geographic Information 
+
+We do business in more than 100 countries around the world. The largest sales outside the United States on a country of destination basis are in Canada, China, Italy, the United Kingdom, and Mexico. See Item 1A. Risk Factors for a discussion of risks associated with our global operations. 
+
+Competition 
+
+Our competitors range from large, diversified corporations that may also have business interests outside of industrial automation to smaller companies that offer a limited portfolio of industrial automation products, solutions, and services. Factors that influence our competitive position include the breadth and performance of our product, solution and services portfolio, technology differentiation, industry and application expertise, installed base, partner ecosystem, global presence and price. Major competitors include Siemens AG, ABB Ltd, Schneider Electric SA, Emerson Electric Co., Mitsubishi Electric Corp., Honeywell International Inc., and Dassault Systemes. 
+
+Distribution 
+
+See Item 7. MD&#38;A for information on our market access strategy, including distributor concentrations. 
+
+Employees 
+
+See Item 7. MD&#38;A for information on our employees, including information related to attracting, developing, and retaining highly qualified employees. 
+
+Raw Materials 
+
+We purchase a wide range of equipment, components, finished products, and materials used in our business. The raw materials essential to the manufacture of our products generally are available at competitive prices. We have a broad base of suppliers and subcontractors. We depend upon the ability of our suppliers and subcontractors to meet performance and quality specifications and delivery schedules. See Item 1A. Risk Factors for a discussion of risks associated with our reliance on third-party suppliers. 
+
+Backlog 
+
+See Item 7. MD&#38;A for information on our order backlog. 
+
+Environmental Protection Requirements 
+
+Information about the effect of compliance with environmental protection requirements and resolution of environmental claims is contained in Note 17 in the Consolidated Financial Statements. See Item 1A. Risk Factors for a discussion of risks associated with liabilities and costs related to environmental remediation. 
+
+Patents, Licenses, and Trademarks 
+
+We own or license numerous patents and patent applications related to our hardware and software products, solutions, and services. While in the aggregate our patents and licenses are important in the operation of our business, we do not believe that loss or termination of any one of them would materially affect our business or financial condition. We have received various claims of patent infringement and requests for patent indemnification. We believe that none of these claims or requests will have a material adverse effect on our financial condition. See Item 1A. Risk Factors for a discussion of risks associated with our intellectual property. 
+
+The Company&#8217;s name and its registered trademark &#8220;Rockwell Automation &#174; &#8221; and other trademarks such as &#8220;Allen-Bradley &#174; &#8221;, &#8220;A-B &#174; &#8221;, &#8220;PlantPAx &#174; Process Automation System&#8482;&#8221;, and &#8220;Connected Enterprise &#174; &#8221; are important to all of our business segments. In addition, we own other important trademarks that we use, such as &#8220;ControlLogix &#174; &#8221; and &#8220;CompactLogix &#174; &#8221; for our control systems, &#8220;PowerFlex &#174; &#8221; for our AC drives, &#8220;FactoryTalk &#174; &#8221;, &#8220;Plex Systems &#174; &#8221;, and &#8220;Fiix &#174; &#8221; for our software and cloud offerings, &#8220;Clearpath &#174; &#8221; and &#8220;Otto &#174; &#8221; for our mobile robots, and &#8220;Verve &#174; &#8221; for our asset inventory system and vulnerability management solution. 
+
+Seasonality 
+
+Our business segments are not subject to significant seasonality. However, the calendarization of our results can vary and may be affected by the seasonal spending patterns of our customers due to their annual budgeting processes and their working schedules. 
+
+Available Information 
+
+We maintain a website at https://www.rockwellautomation.com . Our annual reports on Form 10-K, quarterly reports on Form 10-Q, current reports on Form 8-K, and any amendments to such reports filed or furnished pursuant to Section 13(a) or 15(d) of the Securities Exchange Act of 1934 (the Exchange Act), as well as our annual reports to shareowners and Section 16 reports on Forms 3, 4, and 5, are available free of charge on this site through the &#8220;Investors&#8221; link as soon as reasonably practicable after we file or furnish these reports with the SEC. All reports we file with the SEC are also available free of charge via EDGAR through the SEC&#8217;s website at https://www.sec.gov . Our Guidelines on Corporate Governance and charters for our Board committees are also available on our website. The information contained on and linked from our website is not incorporated by reference into this Annual Report on Form 10-K. 
+

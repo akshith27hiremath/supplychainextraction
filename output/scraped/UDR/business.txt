@@ -1,0 +1,600 @@
+=== SEC 10-K FILING ===
+Company: UDR Inc.
+Ticker: UDR
+Industry: Real Estate - Residential
+Section: Business Description (Item 1)
+Fiscal Year End: Unknown
+Filing Date: 2025-02-18
+========================
+
+ Item 1. BUSINESS
+
+General
+
+UDR is a self-administered real estate investment trust, or REIT, that owns, operates, acquires, renovates, develops, redevelops, disposes of, and manages multifamily apartment communities in targeted markets located in the United States. At December 31, 2024, our consolidated real estate portfolio consisted of 169 communities located in 21 markets, consisting of 55,696 completed apartment homes, which are held directly or through our subsidiaries, including the Operating Partnership and the DownREIT Partnership, and consolidated joint ventures. In addition, we have an ownership interest in 10,860 completed or to-be-completed apartment homes through unconsolidated joint ventures or partnerships, including 6,436 apartment homes owned by entities in which we hold preferred equity investments. At December 31, 2024, the Company was not developing any communities, although the Company was incurring and capitalizing costs directly related to predevelopment activities in preparation of future development commencements. During the year ended December 31, 2024, the Company completed the development of two communities located in Tampa, Florida and Addison, Texas, with a total of 415 apartment homes.
+
+UDR has elected to be taxed as a REIT under the Internal Revenue Code of 1986, as amended, which we refer to in this Report as the &#8220;Code.&#8221; To continue to qualify as a REIT, we must continue to meet certain tests which, among other things, generally require that our assets consist primarily of real estate assets, our income be derived primarily from real estate assets, and that we distribute at least 90% of our REIT taxable income (other than our net capital gains) to our stockholders annually. As a REIT, we generally will not be subject to U.S. federal income taxes at the corporate level on our net income to the extent we distribute such net income to our stockholders annually. In 2024, we declared total distributions of $1.70 per common share and paid dividends of $1.695 per common share.
+
+##TABLE_START &#8203; 
+
+&#8203; 
+
+&#8203; 
+
+&#8203; 
+
+&#8203; 
+
+&#8203; 
+
+&#8203; 
+
+&#8203; 
+
+&#160; 
+
+Dividends 
+
+&#160; 
+
+Dividends 
+
+&#8203; 
+
+&#8203; 
+
+Declared in 
+
+&#8203; 
+
+Paid in 
+
+&#8203; 
+
+&#8203; 
+
+&#8203; 
+
+First Quarter
+
+&#8203; 
+
+$
+
+0.4250 
+
+&#8203; 
+
+$
+
+0.4200 
+
+Second Quarter
+
+&#8203; 
+
+&#160;
+
+0.4250 
+
+&#8203; 
+
+&#160;
+
+0.4250 
+
+Third Quarter
+
+&#8203; 
+
+&#160;
+
+0.4250 
+
+&#8203; 
+
+&#160;
+
+0.4250 
+
+Fourth Quarter
+
+&#8203; 
+
+&#160;
+
+0.4250 
+
+&#8203; 
+
+&#160;
+
+0.4250 
+
+Total
+
+&#8203; 
+
+$
+
+1.7000 
+
+&#8203; 
+
+$
+
+1.6950 
+
+##TABLE_END &#8203; 
+
+UDR was formed in 1972 as a Virginia corporation. In June 2003, we changed our state of incorporation from Virginia to Maryland. Our corporate offices are located at 1745 Shea Center Drive, Suite 200, Highlands Ranch, Colorado and our telephone number is (720) 283-6120. Our website is www.udr.com . The information contained on our website, including any information referred to in this Report as being available on our website, is not a part of or incorporated into this Report.
+
+As of December 31, 2024, there were 189.8 million units in the Operating Partnership (&#8220;OP Units&#8221;) outstanding, of which 176.6 million OP Units (including 0.1 million of general partnership units), or 93.0%, were owned by UDR and 13.2 million OP Units, or 7.0%, were owned by outside limited partners. As of December 31, 2024, there were 32.4 million units in the DownREIT Partnership (&#8220;DownREIT Units&#8221;) outstanding, of which 23.0 million, or 71.0%, were owned by UDR and its subsidiaries and 9.4 million, or 29.0%, were owned by outside limited partners. The consolidated financial statements of UDR include the noncontrolling interests of the unitholders in the Operating Partnership and DownREIT Partnership.
+
+Human Capital Management 
+
+&#8203; 
+
+We strive to attract and retain high-performing talent. As of December 31, 2024, our Company had 1,419 full-time associates and 13 part-time associates, all of whom are dedicated to the success of our organization. Within this workforce, 1,007 associates are focused on roles directly associated with our communities, while the remaining associates contribute to various corporate functions. Our commitment extends to the entire employee lifecycle, encompassing recruitment, onboarding, development, engagement, and retention. Our overarching objective is to enhance the associate experience, foster diversity, and maintain a motivated and committed workforce that fuels our growth and talent retention. This dedication to our UDR culture, values, and behaviors directly influences improved engagement, productivity, and the overall success of our organization.
+
+&#8203; 
+
+We strive to create a culture focused on a philosophy of collaboration, trust, and innovation where every individual feels welcomed, valued, proud, and empowered to do their best work. By prioritizing and enhancing the associate experience, we aim to enhance engagement levels, leading to increased customer satisfaction, higher employee retention, and superior results. We report to our Board of Directors at least annually with respect to our human capital initiatives, including evaluations and analyses.
+
+&#8203; 
+
+Associate Compensation 
+
+&#8203; 
+
+Attracting, nurturing, and retaining top-tier, diverse talent across our organization is essential to our long-term success. An integral part of this process is our commitment to fair and attractive compensation practices. We continue to utilize general market, as well as industry and geographically specific public compensation data to make informed decisions and adjust our salary ranges accordingly, so we can remain competitive and attract and retain top talent. We seek to stay up to date with the latest trends in the job market in order to provide fair and competitive compensation packages for our associates. Our compensation programs are designed to include performance-driven bonuses. These metrics are presented annually to our executive leadership and our Board of Directors for oversight purposes.
+
+&#8203; 
+
+Associate Growth and Development 
+
+&#8203; 
+
+We firmly believe that ongoing development is essential for associate job satisfaction, effectiveness, career progression, and retention. New associates participate in a comprehensive two-day onboarding process that covers our culture, values, mission, and administrative procedures. In 2024, we piloted a new onboarding roadmap to support onboarding new operations associates and decrease time to productivity. In addition, we offer a wide range of training opportunities tailored to individual needs.
+
+&#8203; 
+
+Throughout 2024, the talent development team assessed the current training curriculum, audited the quality of existing content, and began documenting opportunities for improvement. As we look to the future, our long-term strategy will focus on UDR-developed content that supports the enhancement of skills and competencies at all levels and emphasizes personalized learning paths, ongoing development opportunities, and career progression. 
+
+&#8203; 
+
+During 2024, we introduced two digital customer experience service training courses and subsequent leader guides to approximately 1,200 associates to improve overall customer service skills and increase resident satisfaction and loyalty. In addition, more than 450 UDR associates completed a DiSC assessment, which is a personality tool that measures preferences and tendencies, not skill or ability. Finally, in 2024 more than 400 leaders across the Company participated in in-person experiential training, leveraging hands-on learning activities to improve team effectiveness, trust, communication, and collaboration.
+
+&#8203; 
+
+In total, over 6,000 training courses are available to our associates, spanning topics such as leasing skills, property maintenance, customer service, project management, and leadership development. In 2024, our associates collectively invested 38,225 hours in training, averaging 27 hours per full time associate. By the end of 2024, 90% of associates had completed annual IT security training, fair housing, harassment, workplace violence, diversity and inclusion, and business ethics training.
+
+&#8203; 
+
+Certifications play a crucial role in career progression in the apartment industry. We actively encourage our associates to pursue professional certifications that align with their interests and benefit the Company. These certifications range from master's degree programs to certified property manager programs or technical licenses. We offer partial tuition reimbursement to support associates in attaining these certifications. 
+
+&#8203; 
+
+Additionally, in 2024, the Company put greater focus on organizational development and succession planning to help ensure UDR has the right talent in the right positions to drive success and growth, as well as business continuity during leadership transitions.
+
+&#8203; 
+
+Diversity and Inclusion 
+
+&#8203; 
+
+We prioritize respect, fairness, and the promotion of diverse perspectives, which contribute to our Company's growth and success. Our commitment extends to fostering a diverse and inclusive workplace environment that facilitates the development and advancement of all associates.
+
+&#8203; 
+
+As of December 31, 2024, our workforce is comprised of 61% male and 39% female associates, with an ethnic composition of 51% White, 27% Hispanic/Latino, 13% Black, 3% Asian, and 6% Other. Our management team (including resident services managers and more senior job classifications) reflects a gender balance of 59% male and 41% female, with an ethnic breakdown of 60% White and 40% non-White. Over the three-year period ending December 31, 2024, 533 promotions occurred, with 45% of those promoted to resident services manager, director, or more senior job classifications being female and 42% non-White.
+
+&#8203; 
+
+Our commitment to promoting diversity and inclusion remains as we strive to create a healthy and diverse work environment and attract candidates from all backgrounds, ethnicities, and genders.
+
+&#8203; 
+
+Associate Engagement and Outreach 
+
+&#8203; 
+
+Throughout 2024, we listened to our associates through quarterly pulse surveys, and leveraging associate feedback implemented several measures aimed at improving communication, making data-driven decisions, and promoting collaboration between our operations and corporate teams. We will continue to enhance our active listening strategy to drive continuous improvement across our business. 
+
+&#8203; 
+
+We believe that our associates should be active in their communities, and we support their efforts. In 2024, we introduced an enhanced volunteer policy that continues to provide associates with up to eight paid hours annually for volunteer activities. Previously, volunteer opportunities were limited to one or two company-sponsored events per year with designated organizations. The updated policy now allows associates the flexibility to volunteer at any time throughout the year with a charitable organization of their choice. Through the policy, UDR provided 1,050 hours of paid time off to associates for volunteer work with over 30 local organizations. We also organized food, clothing, and blood drives, as well as initiatives to promote non-profit organizations and causes, fostering a culture of giving back.
+
+&#8203; 
+
+Employee Health, Wellness and Benefits 
+
+&#8203; 
+
+The health, wellness, and safety of our associates are paramount to UDR. We maintain an inclusive culture by prioritizing the well-being of our associates. 
+
+&#8203; 
+
+In 2024, we upgraded our Employee Assistance Program (EAP) and increased enrollment by 10%. Our EAP includes counseling services, educational resources, and tools, including workshops and seminars on stress management, nutrition, and well-being for associates, partners, and teen-aged dependents. We also invested in virtual and in-person wellness fairs aimed at providing associates learning opportunities on topics ranging from stress management and mental health to financial fitness. We continue to leverage our Lifestyle Spending Account, which provides associates with $1,000 annually to spend as they choose bolstering associate wellness and satisfaction.
+
+&#8203; 
+
+Our commitment to associate benefits is underscored by a third-party benefits survey, conducted in 2024, where 84% of respondents stated they understood their benefits and 64% believed that UDR offered a benefit package that is satisfactory relative to other companies in the industry.
+
+&#8203; 
+
+Reporting Segments 
+
+We report in two segments: Same-Store Communities and Non-Mature Communities/Other .
+
+Our S ame-Store Communities segment represents those communities acquired, developed, and stabilized prior to January 1, 2023, and held as of December 31, 2024. These communities were owned and had stabilized occupancy and operating expenses as of the beginning of the prior year, there is no plan to conduct substantial redevelopment activities, and the communities are not classified as held for disposition at year end. A community is considered to have stabilized occupancy once it achieves 90% occupancy for at least three consecutive months.
+
+Our Non-Mature Communities/Other segment represents those communities that do not meet the criteria to be included in Same-Store Communities, including, but not limited to, recently acquired, developed and redeveloped communities, and the non-apartment components of mixed use properties. For additional information regarding our operating segments, see Note 16, Reportable Segments , in the Notes to the UDR Consolidated Financial Statements included in this Report.
+
+Business Objectives 
+
+Our principal business objective is to maximize the economic returns of our apartment communities in a sustainable manner to provide our stockholders with the greatest possible total return and value. To achieve this objective, we intend to continue to pursue the following goals and strategies:
+
+##TABLE_START &#9679; own and operate a diversified portfolio of apartments in targeted markets in the United States, which are characterized by strong total income growth, high working age population growth, relatively robust rental versus single-family home affordability and favorable demand/supply ratio for multifamily housing, thus enhancing stability and predictability of returns to our stockholders; ##TABLE_END##TABLE_START &#9679; manage real estate cycles by taking an opportunistic approach to buying, selling, renovating, redeveloping, and developing apartment communities; ##TABLE_END##TABLE_START &#9679; empower our associates to manage our communities efficiently and effectively to improve resident satisfaction; ##TABLE_END##TABLE_START &#9679; measure and reward associates based on specific performance targets; and ##TABLE_END##TABLE_START &#9679; manage our capital structure with the intent of lowering our relative cost of capital to enhance profitability and predictability of liquidity, earnings and dividends. ##TABLE_END 
+
+2024 Highlights
+
+Commitment to Shareholders 
+
+&#9679; In July 2024, the Company marked its 52 nd year as a REIT and, in October 2024, paid its 208 th consecutive quarterly dividend. The Company&#8217;s annualized declared 2024 dividend of $1.70 represented a 1.2% increase over the previous year.
+
+Earnings Results 
+
+##TABLE_START &#183; 
+
+Net income attributable to common stockholders was $84.8 million as compared to $439.5 million in the prior year. The primary drivers for the decrease were lower gains from dispositions of real estate as we sold fewer assets in 2024 when compared to the same period in 2023, and lower interest income and other income/(expense) primarily driven by a $37.3 million non-cash loan reserve partially offset by higher notes receivable balances. These were partially offset by higher total net operating income (&#8220;NOI&#8221;).
+
+##TABLE_END##TABLE_START &#9679; Total revenues increased 2.7% over the prior year primarily due to overall market rent growth and communities acquired and completion of developments during 2024 and 2023, partially offset by dispositions of real estate in 2024 and 2023. ##TABLE_END 
+
+##TABLE_START &#183; 
+
+We achieved Same-Store revenue growth of 2.3% and Same-Store NOI growth of 1.5%.
+
+##TABLE_END Investing and Developments 
+
+##TABLE_START &#183; 
+
+We completed the development of two communities located in Tampa, Florida and Addison, Texas, with a total of 415 apartment homes.
+
+##TABLE_END##TABLE_START &#183; 
+
+We recognized a gain of $16.9 million from the sale of an operating community located in Arlington, Virginia.
+
+##TABLE_END##TABLE_START &#183; 
+
+We received distributions totaling $102.4 million from the Company&#8217;s unconsolidated joint ventures and partnerships. 
+
+##TABLE_END##TABLE_START &#9679; We contributed $35.0 million to four joint ventures that own and operate four operating communities with a total of 818 apartment homes. ##TABLE_END 
+
+##TABLE_START &#183; 
+
+We funded an additional $32.2 million to two of our notes receivable investments . 
+
+##TABLE_END
+
+Balance Sheet 
+
+##TABLE_START &#183; 
+
+We issued $300.0 million of 5.125% medium-term notes due September 1, 2034. The net proceeds were used to pay down outstanding indebtedness under our commercial paper program.
+
+##TABLE_END##TABLE_START &#183; 
+
+We amended our Revolving Credit Facility to extend the maturity date to August 31, 2028, with two six-month extension options and amended our Term Loan to include a twelve-month extension option.
+
+##TABLE_END##TABLE_START &#183; 
+
+We amended our Working Capital Credit Facility to extend the maturity date from January 12, 2025, to January 12, 2026.
+
+##TABLE_END ESG Report 
+
+We published our 2024 ESG Report on our website, which discloses our environmental and social initiatives, programs, and performance. The report&#8217;s ESG disclosures were, to the extent applicable, prepared in accordance with the Global Reporting Initiative (GRI) Standards (core), the Sustainability Accounting Standards Board (SASB) standards, and the Task Force for Climate-related Financial Disclosure (TCFD) framework.
+
+&#8203; 
+
+Refer to Item 7, Management&#8217;s Discussion and Analysis of Financial Condition and Results of Operations, for further information on the Company&#8217;s activities in 2024.
+
+&#8203; 
+
+Our Strategic Vision 
+
+Our strategic vision is to be the multifamily public REIT of choice for investors. We intend to realize this vision by executing on our strategic objectives, which are:
+
+##TABLE_START 1. Maintaining a Diversified Portfolio and Allocating Capital to Accretive Investment Opportunities ##TABLE_END##TABLE_START 2. Maintaining a Strong Balance Sheet ##TABLE_END##TABLE_START 3. Consistently Driving Operating Excellence ##TABLE_END##TABLE_START 4. Advancing a Strong Corporate Culture and Striving for High Resident Satisfaction ##TABLE_END 
+
+Maintaining a Diversified Portfolio and Allocating Capital to Accretive Investment Opportunities 
+
+We believe greater portfolio diversification, as defined by geographic concentration, location within a market (i.e., urban or suburban) and property quality (i.e., A or B), reduces the volatility of our same-store growth throughout the real estate cycle, appeals to a wider renter and investor audience, lessens the market risk associated with owning a homogenous portfolio, and provides more opportunities for accretive external growth when appropriate. Diversified characteristics of our portfolio include:
+
+##TABLE_START &#9679; our consolidated apartment portfolio includes 169 communities located in 21 markets throughout the U.S., including both coastal and sunbelt locations; ##TABLE_END##TABLE_START &#9679; our communities that are located proximate to each other within a market provide enhanced economics; and ##TABLE_END##TABLE_START &#9679; our mix of urban/suburban communities is approximately 30%/70% and our mix of A/B quality properties is approximately 44%/56%. ##TABLE_END 
+
+We are focused on increasing our presence in markets with favorable job formation and income growth, high propensity to rent, strong relative affordability for rental versus homeownership, and a favorable demand/supply ratio for multifamily housing. Portfolio investment decisions consider internal analyses and third-party research.
+
+Acquisitions and Dispositions 
+
+When evaluating potential acquisitions, we consider a wide variety of factors, including:
+
+##TABLE_START &#9679; high working age population growth, relatively robust rental versus single-family home affordability, measured long-term new supply growth, overall potential for strong total income growth; ##TABLE_END##TABLE_START &#9679; the tax and regulatory environment of the market in which the property is located; ##TABLE_END
+
+##TABLE_START &#9679; geographic location, including proximity to jobs, entertainment, transportation, and our existing communities which can deliver significant economies of scale; ##TABLE_END##TABLE_START &#9679; our climate assessments for the market and sub-market in which the property is located; ##TABLE_END##TABLE_START &#9679; construction quality, condition, design and sustainability features of, or the potential to implement sustainability initiatives at, the property; ##TABLE_END##TABLE_START &#9679; current and projected cash flow of the property and the ability to increase cash flow; ##TABLE_END##TABLE_START &#9679; ability of the property&#8217;s projected returns to exceed our cost of capital; ##TABLE_END##TABLE_START &#9679; potential for capital appreciation of the property; ##TABLE_END##TABLE_START &#9679; ability to increase the value and profitability of the property through operations and redevelopment; ##TABLE_END##TABLE_START &#9679; terms of resident leases, including the potential for rent increases; ##TABLE_END##TABLE_START &#9679; occupancy and demand by residents for properties of a similar type in the vicinity; ##TABLE_END##TABLE_START &#9679; prospects for liquidity through sale, financing or refinancing of the property; and ##TABLE_END##TABLE_START &#9679; competition from existing multifamily communities and the potential for the construction of new multifamily properties in the area. ##TABLE_END 
+
+We regularly monitor our assets to increase the quality and performance of our portfolio. Factors we consider in deciding whether to dispose of a property include:
+
+##TABLE_START &#9679; whether it is in a market targeted for divestment or a reduction in investment; ##TABLE_END##TABLE_START &#9679; current market price for an asset compared to projected economics for that asset; ##TABLE_END##TABLE_START &#9679; potential increases in new construction in the market area; ##TABLE_END##TABLE_START &#9679; areas with low job growth prospects; ##TABLE_END##TABLE_START &#9679; near- and long-term capital expenditure needs for the asset; and ##TABLE_END##TABLE_START &#9679; operating efficiencies. ##TABLE_END 
+
+The following table summarizes our apartment community acquisitions and dispositions and our consolidated year-end ownership position for the past five years ( dollars in thousands ):
+
+##TABLE_START &#8203; 
+
+&#8203; 
+
+&#8203; 
+
+&#8203; 
+
+&#8203; 
+
+&#8203; 
+
+&#8203; 
+
+&#8203; 
+
+&#8203; 
+
+&#8203; 
+
+&#8203; 
+
+&#8203; 
+
+&#8203; 
+
+&#8203; 
+
+&#8203; 
+
+&#8203; 
+
+&#8203; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+Homes acquired
+
+&#160; 
+
+&#8203; 
+
+(a)
+
+&#8203; 
+
+1,889 
+
+&#8203; 
+
+&#8203; 
+
+&#160;
+
+&#8203; 
+
+5,426 
+
+&#160;
+
+&#8203; 
+
+1,642 
+
+Homes disposed 
+
+&#160; 
+
+&#8203; 
+
+&#8203; 
+
+&#8203; 
+
+1,604 
+
+(b)
+
+&#8203; 
+
+&#160;
+
+&#8203; 
+
+&#160;
+
+&#8203; 
+
+Homes owned at December 31, 
+
+&#160; 
+
+&#8203; 
+
+55,696 
+
+&#160;
+
+&#8203; 
+
+55,550 
+
+&#160;
+
+&#8203; 
+
+54,999 
+
+&#160;
+
+&#8203; 
+
+53,229 
+
+&#160;
+
+&#8203; 
+
+48,283 
+
+Total real estate owned, at cost
+
+&#8203; 
+
+$ 
+
+16,213,363 
+
+&#8203; 
+
+$
+
+16,023,859 
+
+&#8203; 
+
+$
+
+15,570,072 
+
+&#8203; 
+
+$
+
+14,740,803 
+
+&#8203; 
+
+$
+
+13,071,472 
+
+##TABLE_END 
+
+##TABLE_START (a) In January 2024, the Company acquired its joint venture partner&#8217;s common equity interest in a 173 apartment home operating community. The community was previously owned by a consolidated joint venture of the Company. ##TABLE_END##TABLE_START (b) Includes 1,328 apartment homes from the partial sale of four operating communities to a newly formed joint venture. ##TABLE_END 
+
+Development Activities 
+
+Our objective in developing a community is to create value while improving the quality of our portfolio. How demographic trends, economic drivers, and multifamily fundamentals and valuations have trended over the long-term 
+
+and our portfolio strategy generally govern our review process on where and when to allocate development capital. At December 31, 2024, the Company was not developing any communities, although the Company was incurring and capitalizing costs directly related to predevelopment activities in preparation of future development commencements. During the year ended December 31, 2024, the Company completed the development of two communities located in Tampa, Florida and Addison, Texas, with a total of 415 apartment homes.
+
+Redevelopment Activities 
+
+Our objective in redeveloping a community is twofold: we aim to grow rental rates while also producing a higher yielding and more valuable asset through asset quality improvement. During the year ended December 31, 2024, we incurred $51.4 million in major renovations, which included major structural changes and/or architectural revisions to existing buildings. As of December 31, 2024, the Company had no communities at which it was conducting substantial redevelopment activities .
+
+Joint Venture and Partnership Activities 
+
+We have entered into, and may continue in the future to enter into, joint ventures (including limited liability companies or partnerships) through which we own an indirect economic interest of less than 100% of the community or communities owned directly by such joint ventures. Our decision to either hold an apartment community in fee simple or have an indirect interest in the community through a joint venture is based on a variety of factors and considerations, including: (i) the economic and tax terms required by the seller of land or a community; (ii) our desire to diversify our portfolio of communities by market, submarket and product type; (iii) our desire at times to preserve our capital resources to maintain liquidity or balance sheet strength; and (iv) our projections, in some circumstances, that we will achieve higher returns on our invested capital or reduce our risk if a joint venture vehicle is used. Each joint venture agreement is individually negotiated, and our ability to operate and/or dispose of a community in our sole discretion may be limited to varying degrees depending on the terms of the joint venture agreement.
+
+Maintaining a Strong Balance Sheet 
+
+We maintain a capital structure that we believe allows us to proactively source potential investment opportunities in the marketplace. We have structured our debt maturity schedule to be able to opportunistically access both secured and unsecured debt markets when appropriate.
+
+As part of our plan to finance our activities, we utilize proceeds from debt and equity offerings and refinancings to extend maturities, pay down existing debt, fund development and redevelopment activities, and acquire apartment communities.
+
+Consistently Driving Operational Excellence 
+
+Investment in new technologies continues to drive operating efficiencies in our business and helps us to better meet the changing needs of our business and our residents. Our residents can conduct business with us 24 hours a day, 7 days a week, including completing online leasing applications and renewals and submitting maintenance or other requests throughout our portfolio using our web-based resident internet portal or, increasingly, a smart-device application.
+
+As a result of transforming our operations through technology, residents&#8217; satisfaction has improved, and our operating teams have become more efficient. Web-based technologies have also resulted in declining marketing and advertising costs, improved cash management, and better pricing management of our available apartment homes.
+
+Advancing a Strong Corporate Culture and Ensuring High Resident Satisfaction 
+
+Refer to Human Capital Management section above , for further information on the Company&#8217;s corporate culture.
+
+&#8203; 
+
+Competitive Conditions
+
+Competition for new residents is generally intense across our markets. Some competing communities offer amenities that our communities do not have. Competing communities can use rental concessions or lower rents to obtain temporary competitive advantages. Also, some competing communities are larger or newer than our communities. The competitive position of each community is different depending upon many factors, including sub-market supply and 
+
+demand. In addition, other real estate investors compete with us to acquire existing properties, redevelop existing properties, and to develop new properties. These competitors include insurance companies, pension and investment funds, public and private real estate companies, investment companies and other public and private apartment REITs, some of which may have greater resources, or lower capital costs, than we do.
+
+We believe that, in general, we are well-positioned to compete effectively for residents and investments. We believe our competitive advantages include:
+
+##TABLE_START &#9679; a fully integrated organization with property management, development, redevelopment, acquisition, marketing, sales and financing expertise; ##TABLE_END##TABLE_START &#9679; scalable operating and support systems, which include automated systems to meet the changing needs of our residents and to effectively focus on our internet-based marketing efforts; ##TABLE_END##TABLE_START &#9679; access to diversified sources of capital; ##TABLE_END##TABLE_START &#9679; geographic diversification with a presence in 21 markets across the country; and ##TABLE_END##TABLE_START &#9679; significant presence in many of our major markets that allows us to be a local operating expert. ##TABLE_END 
+
+Moving forward, we will continue to improve lease management, improve expense control, increase resident retention efforts and align employee incentive plans with metrics that impact our bottom-line performance. We believe this plan of operation, coupled with the portfolio&#8217;s strengths in targeting renters across a geographically diverse platform, should position us for continued operational upside.
+
+Communities
+
+At December 31, 2024, our consolidated real estate portfolio included 169 communities with a total of 55,696 completed apartment homes. The overall quality of our portfolio relative to other properties generally enables us to charge higher rents and to attract residents with higher levels of disposable income who are more likely to absorb such rents.
+
+At December 31, 2024, the Company was not developing any communities, although the Company was incurring and capitalizing costs directly related to predevelopment activities in preparation of future development commencements. During the year ended December 31, 2024, the Company completed the development of two communities located in Tampa, Florida and Addison, Texas, with a total of 415 apartment homes.
+
+At December 31, 2024, the Company had no communities at which it was conducting substantial redevelopment activities .
+
+Same-Store Community Comparison
+
+We believe that one pertinent quantitative measurement of the performance of our portfolio is tracking the results of our Same-Store Communities&#8217; NOI, which is total rental revenue, less rental and other operating expenses excluding property management. Our Same-Store Community population is comprised of operating communities which we own and have stabilized occupancy, revenues and expenses as of the beginning of the prior year.
+
+Net income attributable to common stockholders was $84.8 million as compared to $439.5 million in the prior year. The primary drivers for the decrease were lower gains from dispositions of real estate as we sold fewer assets in 2024 when compared to the same period in 2023, and lower interest income and other income/(expense) primarily driven by a $37.3 million non-cash loan reserve partially offset by higher notes receivable balances. These were partially offset by higher total net operating income (&#8220;NOI&#8221;).
+
+For the year ended December 31, 2024, our Same-Store NOI increased by $15.3 million compared to the prior year. Our Same-Store Community properties provided 92.4% of our total NOI for the year ended December 31, 2024. The increase in NOI for the 51,428 Same-Store apartment homes, or 92.3% of our portfolio, was primarily driven by an increase in market rental rates and an increase in reimbursement, ancillary and fee income, partially offset by higher personnel costs, higher repair and maintenance expense, higher utilities expense, higher administration and marketing costs, and higher real estate tax expense.
+
+Revenue growth in 2025 may be impacted by adverse developments affecting the general economy, inclusive of economic conditions as a result of a recession, reduced occupancy rates, increased rental concessions, new supply, increased bad debt and other factors which may adversely impact our ability to increase rents.
+
+Tax Matters
+
+UDR has elected to be taxed as a REIT under the Code. To continue to qualify as a REIT, UDR must continue to meet certain tests that, among other things, generally require that our assets consist primarily of real estate assets, our income be derived primarily from real estate assets, and that we distribute at least 90% of our REIT taxable income (other than net capital gains) to our stockholders annually. Provided we maintain our qualification as a REIT, we generally will not be subject to U.S. federal income taxes at the corporate level on our net income to the extent such net income is distributed to our stockholders annually. Even if we continue to qualify as a REIT, we will continue to be subject to certain federal, state and local taxes on our income and property.
+
+We may utilize our taxable REIT subsidiary (&#8220;TRS&#8221;) to engage in activities that REITs may be prohibited from performing, including the provision of management and other services to third parties and the conduct of certain nonqualifying real estate transactions. Our TRS generally is taxable as a regular corporation, and therefore, subject to federal, state and local income taxes.
+
+Inflation
+
+Inflation primarily impacts our results of operations as a result of wage pressures and increases in utilities and repair and maintenance costs. In addition, inflation could also impact our general and administrative expenses, the interest on our debt if variable or refinanced in a high-inflationary environment, our cost of capital, and our cost of development, redevelopment, maintenance or other operating activities. However, the majority of our apartment leases have initial terms of 12 months or less, which in an inflationary environment, and absent other factors such as increased supply, generally enables us to compensate for inflationary effects by increasing rents on our apartment homes. Although an extreme or sustained escalation in costs could have a negative impact on our residents and their ability to absorb rent increases, we do not believe this had a material impact on our results for the year ended December 31, 2024 .
+
+Environmental Matters
+
+Various environmental laws govern certain aspects of the ongoing operation of our communities. Such environmental laws include those regulating the existence of asbestos-containing materials in buildings, management of surfaces with lead-based paint (and notices to residents about the lead-based paint), use of active underground petroleum storage tanks, and waste-management activities. The failure to comply with such requirements could subject us to a government enforcement action and/or claims for damages by a private party.
+
+To date, compliance with federal, state and local environmental protection regulations has not had a material effect on our capital expenditures, earnings or competitive position. We have a property management plan for hazardous materials. As part of the plan, Phase I environmental site investigations and reports have been completed for each property we acquire. In addition, all proposed acquisitions are inspected prior to acquisition. The inspections are conducted by qualified environmental consultants, and we review the issued report prior to the purchase or development of any property. Nevertheless, it is possible that the environmental assessments will not reveal all environmental liabilities, or that some material environmental liabilities exist of which we are unaware. In some cases, we have abandoned otherwise economically attractive acquisitions because the costs of removal or control of hazardous materials have been prohibitive or we have been unwilling to accept the potential risks involved. We do not believe we will be required to engage in any large-scale abatement at any of our properties. We believe that through professional environmental inspections and testing for asbestos, lead paint and other hazardous materials, coupled with a relatively conservative posture toward accepting known environmental risk, we can minimize our exposure to potential liability associated with environmental hazards.
+
+Federal legislation requires owners and landlords of residential housing constructed prior to 1978 to disclose to potential residents or purchasers of the communities any known lead paint hazards and imposes treble damages for failure to provide such notification. In addition, lead based paint in any of the communities may result in lead poisoning in children residing in that community if chips or particles of such lead based paint are ingested, and we may be held liable under state laws for any such injuries caused by ingestion of lead based paint by children living at the communities.
+
+We are unaware of any environmental hazards at any of our properties that individually or in the aggregate may have a material adverse impact on our operations or financial position. We have not been notified by any governmental authority, and we are not otherwise aware, of any material non-compliance, liability, or claim relating to environmental liabilities in connection with any of our properties. We do not believe that the cost of continued compliance with applicable environmental laws and regulations will have a material adverse effect on us or our financial condition or results of operations. Future environmental laws, regulations, or ordinances, however, may require additional remediation of existing conditions that are not currently actionable. Also, if more stringent requirements are imposed on us in the future, the costs of compliance could have a material adverse effect on our results of operations and our financial condition.
+
+Insurance
+
+We carry comprehensive general liability coverage on our communities, with limits of liability we believe to be customary within the multi-family apartment industry to insure against liability claims and related defense costs. We are also insured, with limits of liability we believe to be customary within the multi-family apartment industry, against the risk of direct physical damage on a replacement cost basis, including loss of rental income during the reconstruction period.
+
+Supplemental U.S. Federal Income Tax Considerations 
+
+&#8203; 
+
+The following discussion supplements and updates the disclosures under &#8220;Material U.S. Federal Income Tax Consequences&#8221; in the prospectus dated February 14, 2023, contained in our Registration Statement on Form S-3 filed with the SEC on February 14, 2023. Capitalized terms herein that are not otherwise defined shall have the same meaning as when used in such disclosures.
+
+&#8203; 
+
+##TABLE_START &#9679; The second bullet in the second paragraph under the heading &#8220;Taxation of UDR - Income Tests&#8221; is clarified to acknowledge an exception to the related party tenant test for a tenant that is a taxable REIT subsidiary and either (i) at least 90% of the total leased space of the property is leased to unrelated tenants and the rent paid by the taxable REIT subsidiary is substantially comparable to the rent paid by the unrelated tenants for comparable space, or (ii) the property leased to the taxable REIT subsidiary is a lodging facility or a health care facility and certain other requirements are satisfied. ##TABLE_END##TABLE_START &#9679; T he third prong of the definition of &#8220;hedging transaction&#8221; in the fourth paragraph under the heading &#8220;Taxation of UDR - Income Tests&#8221; is hereby clarified to establish that in order to qualify as a &#8220;hedging transaction&#8221; that will be excluded from gross income for purposes of the 75% and 95% gross income tests, a new transaction entered into to hedge the income or loss from prior hedging transactions where the property or indebtedness which was the subject of the prior hedging transaction was extinguished or disposed of must be clearly identified as specified in Treasury regulations before the close of the day on which it was acquired, originated, or entered into. ##TABLE_END##TABLE_START &#9679; The penultimate paragraph under the heading &#8220;Taxation of UDR - Asset Tests&#8221; is clarified to acknowledge that the cure provision for de minimis violations applies to violations of the 5% asset test as well. ##TABLE_END##TABLE_START &#9679; The second sentence of the third paragraph under the heading &#8220;Taxation of Stockholders - Taxation of Non-U.S. Stockholders - Capital Gains Dividends&#8221; and the entirety of the fourth paragraph under the heading &#8220;Taxation of Stockholders - Taxation of Non-U.S. Stockholders - Dispositions of UDR Stock&#8221; are hereby clarified to establish that the exemption from FIRPTA for a &#8220;qualified foreign pension fund&#8221; also may apply to a &#8220;qualified controlled entity,&#8221; but in each case only if the qualified foreign pension fund or qualified controlled entity satisfies certain requirements to be a &#8220;qualified holder.&#8221; Moreover, Treasury regulations provide that a foreign partnership of which all of the interests are held by qualified holders, including through one or more partnerships, may certify its status as such and will generally not be treated as a non-U.S. person for purposes of withholding under FIRPTA. ##TABLE_END##TABLE_START &#9679; The second and third sentences of first paragraph under the heading &#8220;Taxation of Stockholders -Taxation of Tax-Exempt Stockholders&#8221; are hereby clarified to establish that dividend distributions from a REIT to a U.S. tax-exempt entity generally should not give rise to UBTI unless, (i) the tax-exempt entity hold its shares in the REIT as &#8220;debt-financed property,&#8221; or (ii) the tax-exempt entity is a &#8220;qualified trust&#8221; that holds more than 10% by value of the interests in the REIT and the REIT is a &#8220;pension-held REIT.&#8221; Additionally, income from the sale of our stock generally shall not give rise to UBTI unless the tax-exempt entity holds ##TABLE_END
+
+##TABLE_START our stock as (i) &#8220;debt-financed property&#8221; or (ii) inventory or property held primarily for sale to customers in the ordinary course of a trade or business. ##TABLE_END##TABLE_START &#9679; The second paragraph under the heading &#8220;Taxation of Stockholders - Taxation of Tax-Exempt Stockholders&#8221; is hereby revised to apply to just tax-exempt stockholders that are exempt from U.S. federal income taxation under Sections 501(c) (7), (c)(9) and (c)(17) of the Code. ##TABLE_END 
+
+Available Information
+
+We file electronically with the Securities and Exchange Commission our annual reports on Form 10-K, quarterly reports on Form 10-Q, and current reports on Form 8-K, pursuant to Section 13(a) or 15(d) of the Securities Exchange Act of 1934. You may obtain a free copy of our annual reports on Form 10-K, quarterly reports on Form 10-Q, and current reports on Form 8-K, and amendments to those reports on the day of filing with the SEC on our website at www.udr.com , or by sending an e-mail message to ir@udr.com. 
+
+&#8203; 
+
+##TABLE_START 

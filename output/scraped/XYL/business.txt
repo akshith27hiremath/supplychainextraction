@@ -1,0 +1,345 @@
+=== SEC 10-K FILING ===
+Company: Xylem Inc.
+Ticker: XYL
+Industry: Unknown
+Section: Business Description (Item 1)
+Fiscal Year End: 20241231
+Filing Date: 2025-03-03
+========================
+
+ ITEM 1. BUSINESS 
+
+Business Overview 
+
+Xylem is a leading global water technology company with 2024 revenues of $8.6 billion and approximately 23,000 employees worldwide. We design, manufacture and service engineered products and solutions across a wide variety of critical applications primarily in the water sector. Our broad portfolio of products, services and solutions addresses customer needs of scarcity, resilience, quality, and affordability across the water cycle, from the delivery, treatment, measurement and use of drinking water, to the collection, testing, analysis and treatment of wastewater, to the return of water to the environment. 
+
+We have differentiated market positions in core applications including transport and dewatering, process water and wastewater treatment, analytics, smart metering, digital software solutions and comprehensive services. Setting us apart is a unique set of global assets that include: 
+
+&#8226; Market-leading brands, some of which have been in use for more than 100 years 
+
+&#8226; Global distribution networks consisting of direct sales forces and independent channel partners serving a diverse customer base in approximately 150 countries 
+
+&#8226; A substantial global installed base of products and solutions across the water cycle that provides for steady parts, replacement and service revenue 
+
+&#8226; A strong history of providing innovative products, solutions, services and business models to customers 
+
+&#8226; A dedicated, experienced, qualified and technologically advanced group of employees focused on safely satisfying our customers' requirements to transport, treat or measure clean water or wastewater and measure energy usage 
+
+&#8226; A strong financial position and cash generation profile that enables us to fund strategic organic and inorganic growth initiatives, and consistently return capital to shareholders 
+
+&#8226; A demonstrated commitment to corporate governance, social and environmental sustainability and delivering a positive impact to our customers, communities and employees 
+
+Except as otherwise indicated or unless the context otherwise requires, &#8220;Xylem,&#8221; &#8220;we,&#8221; &#8220;us,&#8221; &#8220;our&#8221; and &#8220;the Company&#8221; refer to Xylem Inc. and its subsidiaries. 
+
+Our Industry 
+
+Our vision is to create a world in which water issues are no longer a constraint to health, prosperity and sustainable development. Our purpose is to empower our customers and communities to build a more water secure world. 
+
+Our planet faces serious water challenges. Less than 1% of the total water available on earth is fresh water, and the supply is threatened by factors such as the draining of aquifers, increased pollution and the effects of climate change. Demand for fresh water is rising rapidly due to population growth, industrial expansion, and increased agricultural development, with consumption estimated to double every 20 years. It is expected that there will be a 40% gap between global water supply and demand by 2030. Even in developed countries with sufficient clean water supply, existing water supply infrastructure is aging and often inefficient. In the U.S., deteriorating pipe systems, theft or inaccurate meters result in approximately one out of every six gallons of treated and transported water being lost prior to reaching the end customer. This problem of "non-revenue" water is a major financial challenge of many utilities globally, especially in developing markets where non-revenue water can represent 10% to 60% or more of net water produced and the treatment and energy costs to transport water is substantial. These and other challenges create opportunities for growth in the global water industry. We estimate the total addressable market size of the global water industry, excluding operational expenditures related to labor, energy, and chemicals, to be approximately $750 billion. 
+
+Global water needs cannot be met without streamlining the water industry&#8217;s cost structure with technologies that fundamentally change the provision and management of water. We compete in areas that are pivotal to improving "water affordability," "water quality," and "resilience", while reducing the impact of "water scarcity". "Water affordability" refers to the more efficient delivery, use and treatment of clean water and wastewater. "Water quality" refers to the suitability of water for a particular use based on its physical, chemical and biological characteristics. "Resilience" refers to the management of water-related risks, including climate change mitigation, and the resilience of water infrastructure. "Water scarcity" refers to the management of the limited supply of water due to climate change, overpopulation and pollution. Our customers often face all four of these challenges, ranging from inefficient and aging water distribution networks and energy-intensive or unreliable water and wastewater management 
+
+systems (requiring improvements in water affordability); droughts and pollution which limit the amount of water readily available (causing water scarcity); or exposure to natural disasters such as floods (requiring improvements in resilience). Additionally, we also provide solutions to enhance communications and efficiency, improve safety and conserve resources to customers in the water sector. Delivering value in these areas creates significant opportunity for the Company. 
+
+The Global Water Industry Value Chain 
+
+The water industry value chain includes Equipment, Technology and Services companies, like Xylem, that address the unique challenges and demands of a diverse customer base. This customer base includes water and wastewater utilities that supply, treat and monitor clean water or transport, treat and analyze wastewater or storm water through an infrastructure network, and engineering, procurement and construction ("EPC") firms and third party contractors, that work with utilities to design and build water and wastewater infrastructure networks, as depicted below. Utilities and other customers require products, solutions, services, technology and application expertise from their Equipment, Technology and Services providers to address trends such as rising pollution, stricter regulations, increasing operational costs and the increased outsourcing of process knowledge. In addition to utilities, Equipment, Technology and Service companies also provide distinct technologies and application expertise and services to a wide array of entities, including farms, mines, power plants, industrial facilities (such as food and beverage and pharmaceutical manufacturers) and residential and commercial customers seeking to address similar trends. 
+
+Water Industry Supply Chain 
+
+Business Strategy 
+
+Our overarching strategy is to help customers solve the world's greatest water challenges with innovative products, services and solutions to deliver sustainable economic, social and environmental benefits. The following strategic pillars guide where and how we focus our efforts and resources to implement this strategy: 
+
+&#8226; Customer Centricity. We are putting the needs and experiences of our customers at the forefront of everything we do. By listening to our customers and understanding their challenges, we aim to deliver innovative solutions that not only meet but exceed their expectations. This approach helps us build strong, lasting relationships and helps align our products and services with customer needs. We leverage the 80/20 principle to focus on the most impactful opportunities to drive value for our customers. Additionally, we seek to create synergies across our businesses to enhance customer value and streamline operations. We are committed to simplifying how we do business and equipping our sales teams with the tools, training, and insights needed to engage customers effectively. We emphasize transactional excellence to aim for every customer interaction to be seamless, efficient, and value-driven. We aspire for our customers to be enthusiastic advocates for our brand. 
+
+&#8226; Profitable Growth. We prioritize profitable growth to drive long-term success. By applying the 80/20 principle, we focus on the most impactful opportunities to create significant value. We aim to expand our market share, optimize our product portfolio, and drive revenue growth through strategic investments and partnerships. By implementing strategic pricing, we maximize profitability and enhance our competitive position. Additionally, we are dedicated to building high-margin, recurring revenue in growing markets, intelligent solutions, and services. Our goal is to deliver consistent financial performance that benefits our shareholders and supports our long-term vision, building a stable and prosperous future for the company. 
+
+&#8226; Operational Excellence. We are committed to being a leading operator by continuously improving our processes, systems, and capabilities to enhance efficiency and effectiveness. By applying the 80/20 principle to streamline our business, we aim to enhance throughput, reduce inventory, and improve product quality. Implementing lean continuous improvement practices allows us to reduce waste and enhance the speed and ease of doing business, making our operations more efficient and effective. We are dedicated to modernizing our systems to support productivity for growth and maintain operations that are agile and responsive. Through our Xylem Management System and Goal Deployment Process, we align our efforts with strategic objectives, driving disciplined execution and operational excellence. This commitment to excellence helps us remain competitive and enables us to respond quickly to changing market and customer demands. Ultimately, we aim to run our company with discipline, maintaining operations that are streamlined and consistently aligned with our strategic goals. 
+
+&#8226; Sustainability Leadership. We strive to be a sustainability leader by integrating sustainability into our business strategy, with a strong emphasis on advancing favorable long-term financial and sustainability outcomes for our customers through our solutions. We also aim to minimize our environmental impact, promote resource conservation, and support customers and the communities we serve together. Our priorities are focused in three areas: decarbonizing the water sector, accelerating corporate water stewardship, and advancing WASH (Water, Sanitation, and Hygiene) access and capacity building. Additionally, we are partnering with venture impact funds, philanthropic organizations, customers, and suppliers to develop long-term commercial opportunities in new markets. Our sustainability leadership, including the skill-based volunteering by employees, provides Xylem with distinct advantages in competitive talent markets. 
+
+&#8226; High-Impact Culture. We continuously refine Xylem&#8217;s operating model to better serve our customers and create value for our shareholders. Our organizational culture is fundamental to those objectives. We have activated our high-impact culture through three high-impact behaviors: inspired to innovate, accountable to deliver, and empowered to lead. These behaviors drive our employees to learn and innovate every day, to know their role in contributing to our purpose and strategy, and to deliver on our commitments to our customers and communities. Within the framework of these behaviors, we encourage a collaborative and inclusive work environment and are keenly focused on simplifying our organization and processes to drive daily and break-through efficiency and innovation. 
+
+Our strategic plan firmly embeds sustainability at the heart of our competitive advantage and unique business model, and aligns each of our five core strategic pillars to the overarching goal of integrating sustainability into everything we do. 
+
+While our strategy will evolve in response to the changing world, our four values are the enduring principles that go to the heart of who we are and guide how we conduct ourselves each day: Respect, Responsibility, Integrity and Creativity. 
+
+Business Segments, Distribution and Competitive Landscape 
+
+We have four reportable business segments that are aligned around the critical market applications they provide: Water Infrastructure, Applied Water, Measurement and Control Solutions and Water Solutions and Services. See Note 21, &#8220;Segment and Geographic Data,&#8221; in our consolidated financial statements for financial information about segments and geographic areas. 
+
+The table and descriptions below provide an overview of our business segments: 
+
+##TABLE_START Market Applications 2024 Revenue (in millions) % Revenue Major Products Primary Brands Water Infrastructure Transport $ 1,498 59 % &#8226; Water and wastewater pumps 
+
+&#8226; Filtration, disinfection and biological treatment equipment 
+
+&#8226; Flygt 
+
+&#8226; Ionpure 
+
+&#8226; Vortisand 
+
+&#8226; Wallace &#38; Tiernan 
+
+&#8226; Wedeco 
+
+Treatment 1,057 41 % $ 2,555 100 % &#160; &#160; Applied Water Building Solutions $ 997 56 % &#8226; Pumps 
+
+&#8226; Valves 
+
+&#8226; Heat exchangers 
+
+&#8226; Controls 
+
+&#8226; Dispensing equipment systems 
+
+&#8226; Rule 
+
+&#8226; Bell &#38; Gossett 
+
+&#8226; Flojet 
+
+&#8226; Goulds Water Technology 
+
+&#8226; Jabsco 
+
+&#8226; Lowara 
+
+&#8226; Standard Xchange 
+
+Industrial Water 796 44 % $ 1,793 100 % Measurement and Control Solutions Smart Metering and Other $ 1,519 81 % &#8226; Smart meters 
+
+&#8226; Network communication devices 
+
+&#8226; Data analytics 
+
+&#8226; Test instruments 
+
+&#8226; Controls 
+
+&#8226; Sensor devices 
+
+&#8226; Software &#38; managed services 
+
+&#8226; Critical infrastructure services 
+
+&#8226; Sensus 
+
+&#8226; Smith Blair 
+
+&#8226; WTW 
+
+&#8226; YSI 
+
+&#8226; Xylem Vue 
+
+Analytics 352 19 % $ 1,871 100 % &#160; &#160; Water Solutions and Services 
+
+Capital and other 
+
+$ 1,355 58 % &#8226; Preventative maintenance services 
+
+&#8226; Rapid response mobile services 
+
+&#8226; Digitally enabled/outsourced solutions 
+
+&#8226; Process and wastewater treatment systems 
+
+&#8226; Environmental remediation 
+
+&#8226; Odor and corrosion control 
+
+&#8226; Filtration 
+
+&#8226; Reverse osmosis 
+
+&#8226; Continuous deionization 
+
+&#8226; Mobile dewatering equipment and rental services 
+
+&#8226; AquaPro 
+
+&#8226; WaterOne 
+
+&#8226; Ion Pure 
+
+&#8226; Flygt 
+
+&#8226; Pure Technologies 
+
+&#8226; Godwin 
+
+Services 
+
+988 42 % $ 2,343 100 % ##TABLE_END
+
+Water Infrastructure 
+
+Through two closely linked applications, transport and treatment, our Water Infrastructure segment primarily supports the process that collects water from a source, treats it and distributes it to users, and then treats and returns the wastewater responsibly to the environment. 
+
+The customer base consists of two primary end markets: utility and industrial. The utility market includes public, private and public-private entities that support water, wastewater and storm water networks. The industrial market includes customers that require similar water and wastewater infrastructure applications to support various industrial operations. 
+
+Water Infrastructure sells through a combination of direct channels, indirect channels and service capabilities. Both utility and industrial facility customers increasingly require our teams&#8217; global but locally proficient expertise to use our equipment in their specific applications. Several trends are increasing demand for this application expertise: (i) the need for efficient transport and treatment solutions due to the increase in water scarcity, (ii) the increase in both the type and amount of contaminants found in the water supply, (iii) the need to increase system resilience and efficiencies due to aged infrastructure and affordability, (iv) increasing environmental regulations, and (v) the need to reduce carbon emissions generated from transporting and treating water. 
+
+Given the highly fragmented nature of the water industry, the Water Infrastructure segment competes with a large number of businesses and no one business competes across all the markets Water Infrastructure serves. We differentiate ourselves in the market by focusing on product and service performance, quality and reliability, innovation, speed to market with new or disruptive technologies and business models, application expertise, brand reputation, energy efficiency, product security, product life-cycle cost, timeliness of delivery, effectiveness of our distribution channels, customers' experience and our global installed base. Our key competitors in the Water Infrastructure segment include De Nora, Grundfos, KSB Inc., ProMinent, Sulzer Ltd., Trojan (Veralto Corporation), and Veolia. 
+
+Applied Water 
+
+Applied Water encompasses the uses of water to serve a diverse set of customers in the building solutions and industrial water end markets. Residential consumers represent the end users in the residential market, while owners and managers of properties such as apartment buildings, retail stores, institutional buildings, restaurants, schools/universities, hospitals and hotels are examples of end users in the commercial market. The industrial market includes original equipment manufacturers, exploration and production firms, agricultural customers, and developers and managers of industrial facilities, such as chemical manufacturers, marine, food and beverage companies, data centers and car washes. 
+
+In the Applied Water segment, end markets vary widely and, as a result, specialized distribution partners are often preferred. As such, the Applied Water segment provides the majority of its sales through strong indirect channels with the remaining sales going through our global direct sales channels. We have long-standing relationships with many of the leading independent distributors in the markets we serve and we provide incentives to distributors, such as specialized loyalty and training programs. 
+
+Population growth and urbanization, climate and regulation on energy efficiency, and digitalization enabling self-service and preventive maintenance are macro growth drivers of these markets, driving the need for housing, food, community services and retail goods within growing city centers. 
+
+Competition in the Applied Water segment focuses on brand reputation, application expertise, product delivery, performance and energy efficiency, quality and reliability, and price. We compete by offering innovative and high-quality products, coupled with world-class application expertise. We believe our distribution through well-established channels and our reputation for quality significantly enhance our market position. Our ability to deliver innovative product offerings has enabled us to compete effectively, to cultivate and maintain customer relationships and to serve and expand into many niche and new markets. Our key competitors in the Applied Water segment include Franklin Electric Co., Inc, Grundfos, Pentair plc, and Wilo SE. 
+
+Measurement and Control Solutions 
+
+Measurement and Control Solutions develops advanced technology solutions that enable intelligent use, optimization and conservation of critical water and energy resources. The segment delivers communications, smart metering, measurement and control capabilities, and critical infrastructure technologies that allow customers to more effectively use their distribution networks for the delivery, monitoring and control of critical resources such as water, electricity and natural gas. We also provide analytical instrumentation used to measure and analyze water quality, flow and level in clean water, wastewater and outdoor water environments. Additionally, we offer software and services including cloud-based analytics, and remote monitoring and data management. 
+
+At the heart of our leading technologies are automation, data management and decision support. Our communications networks enable customers to automate and optimize meter reading, bill customers, monitor flow rates and detect and enable rapid response to changing and unsafe conditions. In short, our communications offerings provide insight into operations and enable our customers to manage the entire scope of their operations remotely through their networks and to optimize their operational costs. At the center of our offering is the FlexNet communication network, which provides a common communications platform and infrastructure for essential metering services. This two-way communication technology remotely connects a wide variety of smart points in a given network with protocols, frequently on Federal Communications Commission ("FCC") licensed spectrum in the U.S., to enable reliable, resilient and secure transmissions. These technologies allow our customers to remotely and continuously monitor their water and energy distribution infrastructure, prioritize and manage maintenance, and use data to optimize many aspects of their networks. Our digital software solutions complement these offerings with intelligent applications that help utility decision-makers manage and maintain their networks more effectively in real time. 
+
+The majority of our sales in the U.S. are conducted through strong, long-standing relationships with leading distributors and dedicated channel partners for the water and energy markets. Internationally, direct sales are often made in markets without established distribution channels; however, some distribution channels are used in more developed markets. A direct sales approach, with key account management, is employed for large utilities and government programs. 
+
+Macro growth drivers include increasing regulation, aging infrastructure and worldwide movement towards smart grid implementation and advanced metering infrastructure (&#8220;AMI"). Water scarcity and conservation, as well as the need to prevent revenue loss (via inaccurate meter readings, leaks or theft) are among the drivers of smart meter and leak detection technologies. 
+
+Our Sensus-branded meters are well positioned in the smart metering sector, the fastest growing sector of the global meter industry. We set ourselves apart in the industry by focusing on our communication network, innovation, new product development and service offerings that deliver tangible savings from efficiency of operating costs in meter reading and billing, and reduction of non-revenue water through improved meter accuracy, reduced theft and identification of leaks. Our YSI and WTW-branded instruments have a strong position in the analytical instrumentation market and provide critical readings of various water quality, level and flow parameters for customers. We provide a differentiated offering in the reliability and accuracy of our products often in rugged, remote and hazardous locations. Our key competitors in the Measurement and Control Solutions segment include Badger Meter, Echologics (Mueller Water Products), Hach (Veralto Corporation), Itron, Kamstrup, Landis+Gyr, Neptune (Roper), and Teledyne. 
+
+Water Solutions and Services 
+
+Our Water Solutions and Services segment provides tailored services and solutions, in collaboration with customers, including on&#8209;demand water, outsourced water, recycle/reuse, specialty dewatering and emergency response service alternatives, to improve operational reliability, performance and environmental compliance. Key offerings within this segment also include equipment systems for industrial needs (influent water, boiler feed water, ultrahigh purity, process water, wastewater treatment, and recycle/reuse), full-scale outsourcing of operations and maintenance, and municipal services, including odor and corrosion control services, and pipeline assessment services, as well as leak detection, condition assessment and asset management and pressure monitoring solutions. The Water Solutions and Services segment also includes sales and rental of specialty dewatering pumps, scalable products, and related equipment, technology and services, which provide the safe removal or draining of groundwater and surface water from construction sites or other industrial sites, and bypass pumping for the repair of aging utility infrastructure, as well as emergency water transport and removal during severe weather events. 
+
+Our Water Solutions and Services segment reaches customers across various municipalities as well as industrial vertical markets such as life sciences, microelectronics, food and beverage, chemical processing, and power 
+
+generation. In order to reach these customers, we leverage our application expertise in process water and wastewater treatment, our internal and external partners, and extensive service branch networks across the globe, including a rental fleet of transfer and treatment assets. 
+
+Macro growth drivers include water scarcity, emerging contaminants, increasing regulation surrounding climate and energy efficiency, pressure to optimize energy efficiency and other operational cost, and demand arising from emergency response needs. Our key competitors in the Water Solutions and Services segment include Ecolab, MPW Industrial Services, Ovivo, Sunbelt Rentals and United Rentals. 
+
+Geographic Profile 
+
+The table below illustrates the annual revenue and percentage of revenue by geographic area for each of the three years ended December 31. 
+
+##TABLE_START Revenue (in millions) 2024 2023 2022 $ Amount % of Total $ Amount % of Total $ Amount % of Total United States $ 4,862 &#160; 57 &#160; % $ 3,956 54 % $ 2,573 47 % Western Europe 1,745 &#160; 20 &#160; % 1,655 22 % 1,411 26 % Emerging Markets (a) 1,274 &#160; 15 &#160; % 1,182 16 % 1,074 19 % Other 681 &#160; 8 &#160; % 571 8 % 464 8 % Total $ 8,562 &#160; $ 7,364 $ 5,522 ##TABLE_END
+
+(a) Emerging Markets includes results from the following regions: Eastern Europe, the Middle East and Africa, Latin America and Asia Pacific (excluding Japan, Australia and New Zealand, which are included in "Other") 
+
+Supply and Seasonality 
+
+We have a global manufacturing and assembly footprint, with production facilities in Europe, North America, Latin America, Asia and the Middle East. All of our businesses require various parts and raw materials, the availability and prices of which may fluctuate. Parts and raw materials commonly used in our products include motors, fabricated parts, castings, magnets, bearings, seals, batteries, printed circuit boards ("PCBs") and electronic components, including semiconductors, as well as commodities, including steel, brass, nickel, copper, aluminum, rare earth minerals, and plastics. While we may recover some cost increases through operational improvements, we are still exposed to pricing risk, including due to duty and tariff assessments by the U.S. or other governments on foreign imports. We attempt to control costs through fixed-priced contracts with suppliers and various other programs, such as our global procurement initiative. 
+
+Our business relies on third-party suppliers, contract manufacturing and commodity markets to secure raw materials, parts and components used in our products. We typically acquire materials and components through a combination of blanket and scheduled purchase orders to support our materials requirements. For many of our products we have existing alternate sources of supply, or such sources may be readily available. 
+
+We have experienced price volatility and supply constraints when materials have not been available from multiple sources. From time to time, we acquire certain inventory in anticipation of supply constraints or enter into longer-term pricing commitments with suppliers to improve the priority, price and availability of supply. 
+
+Our business segments experience a modest level of seasonality in their operations. This seasonality is dependent on factors such as customers' capital spending, as well as the effects of climate change and weather conditions, including heavy flooding, prolonged droughts and fluctuations in temperatures or weather patterns, all of which can positively or negatively impact portions of our business. 
+
+Customers 
+
+Our business is not dependent on any single customer or a few customers, the loss of which would have a material adverse effect on our Company. No individual customer accounted for more than 5% of our consolidated revenues in 2024, 2023 or 2022. 
+
+Backlog 
+
+Backlog includes orders on hand as well as contractual customer agreements at the end of the period. Delivery schedules vary from customer to customer based on their requirements. Annual or multi-year contracts are subject to rescheduling and cancellation by customers due to the long-term nature of the contracts. As such, beginning total backlog, plus orders, minus revenues, will not equal ending total backlog due to contract adjustments, foreign 
+
+currency fluctuations, and other factors. Typically, capital projects require longer lead production cycles and deployment schedules, and delays occur from time to time. Total backlog was $5,070 million at December 31, 2024 and $5,088 million at December 31, 2023. We anticipate that approximately 50% of the backlog at December 31, 2024 will be recognized as revenue during 2025. 
+
+Research and Development 
+
+Research and development (&#8220;R&#38;D&#8221;) is a key foundation of our growth strategy and we focus on the design and development of products, services, solutions and application know-how that address anticipated customer needs and emerging trends. Our engineers are involved in new product, service and solution development as well as improvement of existing products, services and solutions to increase customer value. Our businesses invest substantial resources into R&#38;D. We anticipate we will continue to develop and invest in our R&#38;D capabilities to promote a steady flow of innovative, high-quality and reliable products and integrated solutions to further strengthen our position in the markets we serve. In addition to investments made in software development, which were capitalized, we incurred $230 million, $232 million, and $206 million as a result of R&#38;D investment spending in 2024, 2023 and 2022, respectively. 
+
+We have R&#38;D and development capabilities around the world. R&#38;D activities are initially conducted in our technology centers, located in conjunction with some of our major manufacturing facilities to enable an efficient and robust development process. We have several global technical centers and local development teams around the world where we are supporting global needs and accelerating the customization of our products, services and solutions to address local needs. In some cases, our R&#38;D activities are conducted at our piloting and testing facilities and at strategic customer sites. These piloting and testing facilities enable us to serve our strategic markets globally. As part of expanding our bandwidth and to increase our access to technology, we have built innovation eco-system partnerships with academic institutions as well as other technology firms, start-up accelerators and venture capital organizations. 
+
+Capitalized Software 
+
+We offer software as a product or service directly to external customers, which is included within "Other intangible assets, net" on our Consolidated Balance Sheets. As of December 31, 2024 and 2023 we had net capitalized software used in sales and services to external customers of $185 million and $209 million, respectively. 
+
+Intellectual Property 
+
+We generally seek patent protection for inventions that we believe will improve our competitive position and are not suitable to be kept as a trade secret. While we own, control or license a significant number of patents, trade secrets, proprietary information, trademarks, trade names, copyrights and other intellectual property rights which, in the aggregate, are important to our business, management believes that our business, as a whole, as well as each of our business segments, is not materially dependent on any one intellectual property right or related group of such rights. 
+
+Patents, patent applications and license agreements expire or terminate over time by operation of law, in accordance with their terms or otherwise. As the portfolio of our patents, patent applications and license agreements has evolved over time, we do not expect the expiration of any specific patent to have a material adverse effect on our financial position or results of operations. 
+
+Governmental Regulations 
+
+Environmental Regulations 
+
+Our global operations are subject to various laws and regulations governing the environment and climate change, such as those promulgated by the U.S. Environmental Protection Agency and similar state and foreign environmental agencies, including related to the discharge of pollutants and the management and disposal of hazardous substances. While environmental and climate change laws and regulations are subject to change, such changes can be difficult to predict reliably and the timing of potential changes is uncertain. We do not believe, based on current circumstances, that compliance costs pursuant to such regulations will have a material adverse effect on our financial position or results of operations. However, the effect of future legislative or regulatory changes could be material to our financial condition or results of operations. 
+
+We continue to be dedicated to environmental and sustainability programs to minimize the use of natural resources, reduce the utilization and generation of hazardous materials from our processes, and remediate identified environmental concerns. We are currently engaged in site investigations and remediation activities to address environmental cleanup from past operations at a number of current and former manufacturing facilities. We do not 
+
+anticipate these liabilities will have a material adverse effect on our consolidated financial position or results of operations. At December 31, 2024, we had estimated and accrued $4 million related to environmental matters. 
+
+Other Regulations 
+
+As a company with global operations, we are subject to complex U.S. federal, state and local and foreign laws, regulations and permits in the countries where we conduct business, including related to trade, such as tariffs, imports and exports; anti-bribery and corruption; antitrust and competition; data security and privacy, such as the EU General Data Protection Regulation (&#8220;GDPR&#8221;) and the China Personal Information Protection Law ('PIPL"); use of regulated radio spectrum, including that of the U.S. FCC; lobbying activity; health and safety; the environment; air emissions; potable and non-potable water; wastewater discharge; and the generation, handling, storage, use, transport, treatment and disposal of non-hazardous and hazardous materials and wastes, among other matters. We have policies and procedures in place to promote compliance with these laws, regulations and permits. Additional information about the impact of government regulations on Xylem&#8217;s business is included in Item 1A. &#8220;Risk Factors&#8221; under the headings Risks Related to Geopolitical, Macroeconomic and Industry Factors, Risks Related to Our Business and Operations, Risks Related to Financial and Tax, and Risks Related to Legal and Regulatory. 
+
+Sustainability 
+
+At Xylem, sustainability is at the center of who we are and what we do &#8211; from our own operations to the solutions we provide to customers that impact communities around the world. As a leading global water technology company, we address some of the world&#8217;s most urgent sustainability challenges - responsible stewardship of our shared water resources and resiliency of communities to climate change. Technology is playing an increasingly important role in helping the world solve water issues. We have a long history of innovation, and we are focusing on the powerful capabilities of smart technology, integrated management and data analytics. 
+
+We believe our financial performance and commitment to sustainability go hand in hand. Xylem approaches sustainability as a way to generate economic value while also creating value for our customers and society, thus meeting the needs of both. Accordingly, in 2019, we evolved our approach to leverage sustainability in our decision making toward long-term value creation for our shareholders, customers, employees and communities in which we operate and we announced a comprehensive slate of 2025 sustainability goals. Additionally, in 2024, we announced several new ambitious 2030 commitments. We also remain committed to reach Net Zero greenhouse gas ("GHG") emissions across our value chain before 2050. This commitment reinforces our alignment with sector-wide efforts to reduce carbon footprints and advance sustainability. Following the 2023 acquisition of Evoqua, we updated our emissions baseline and 2030 science-based targets, which have been approved by the Science Based Target initiative (SBTi). 
+
+As we look beyond 2025, we have established three high-impact pillars of our sustainability efforts aligned with our strategy and long-term value creation, that deliver sustainable outcomes across our value chain, as well as where we believe we can uniquely provide outsized impact for our customers and communities. These pillars include Decarbonizing the Water Sector, by providing solutions that support energy efficiency and reduced emissions for our customers; Accelerating Water Stewardship, by enabling leading practices in effective water management; and Advancing Water and Sanitation Hygiene (WASH) for All, by providing innovative solutions to increase services to underserved communities around the world. For each pillar, we have set forth 2030 goals aligned to both practices to deliver impact for our customers and communities. 
+
+In setting our sustainability strategy and goals, we are aligned with the United Nations Sustainable Development Goals ("UNSDGs"), not only to substantiate our contribution to achieving global objectives, but also to be transparent in our communication to stakeholders by providing details on our responsibility to build a sustainable future. Our sustainability strategy and an update on our progress towards achieving our goals are outlined in our annual Sustainability Report, which is aligned with the Global Reporting Initiative and the Sustainability Accounting Standards Board frameworks. 
+
+To further enhance our understanding and management of risks and opportunities related to sustainability, we are committed to continuous progress aligned with the core principles of the United Nations Global Compact, CEO Water Mandate, Race to Zero, Women&#8217;s Empowerment Principles, and the Human Rights Campaign Foundation&#8217;s Global Business Coalition, among others. 
+
+In 2023, we entered into a five-year revolving credit facility (the "2023 Credit Facility") with Citibank, N.A., as Administrative Agent, and a syndicate of lenders. The 2023 Credit Facility includes a pricing grid that determines the applicable margin based on Xylem's credit rating, with a further adjustment based on Xylem's achievement of certain sustainability related key performance indicators (the "KPIs"). Facility fees under the 2023 Credit Facility are also adjusted based on Xylem's credit rating and the KPIs. In 2022, we announced investments in CNote&#8217;s Impact Cash&#8482; platform, a mechanism through which we invest and deposit cash at scale in community finance institutions that strengthen and transform underserved communities. In 2021, in partnership with Goldman Sachs, we continued our work towards further integrating our business and finance strategies with sustainability by creating a cash account tied to performance of select 2025 Sustainability goals. In 2020, Xylem completed a $1 billion Green Bond offering in senior unsecured notes, consisting of $500 million of 1.950% senior notes due in January 2028 and $500 million of 2.250% senior notes due in January 2031. The proceeds of this offering were allocated to green projects that help improve water accessibility, water affordability, and water systems resilience. Additionally, during the first quarter of 2021, we issued a special grant to certain employees of less than 0.1 million ESG performance share units. 
+
+Human Capital 
+
+Our colleagues around the globe are united by our purpose &#8211; to empower our customers and communities to build a more water-secure world &#8211; and, as such, are key to the Company&#8217;s success and execution of our strategy. We seek to foster a high-impact culture &#8211; that is, one in which our colleagues are inspired to innovate, empowered to lead, and accountable to deliver &#8211; creating an environment that is purpose-driven, people-centered, respectful and inclusive. We believe that our overall success and long-term growth depend, in part, on our continued ability to attract and retain highly skilled colleagues, with a diverse variety of backgrounds, experiences, and perspectives, the reflect our customers and communities, including senior leaders and individuals with skills in our strategic competencies, such as engineering, innovation, digital technologies, sales excellence, sustainability and product and project management, as well as production, field service and technical services talent. The market for individuals with these competencies remains competitive, but we believe our culture and purpose are differentiators in attracting and retaining talent. 
+
+As of December 31, 2024, Xylem employed approximately 23,000 employees worldwide. We have approximately 9,200 employees in the U.S., 7,900 in western Europe, and 5,200 in the emerging markets, with the remaining 900 in other geographies in which we operate. Approximately 12% of our U.S. colleagues are represented by labor unions. Outside the United States, certain of our colleagues are represented by work councils. We believe that our relations with our employees are good, including with those represented by labor unions and/or works councils. 
+
+We conduct regular employee surveys and listening sessions to understand our employees&#8217; perspectives, identify areas for additional focus and establish action plans. This includes specific feedback from our colleagues through short pulse surveys that provide insights into employee engagement, customer focus, company culture and organizational effectiveness. In addition, we periodically conduct ad hoc surveys to gain insights into other relevant topics, including well-being, safety and professional development. 
+
+Our Purpose and Values 
+
+Our purpose is to empower our customers and communities to build a more water-secure world and, together with our values, provides the foundation for how we want to grow as a company and behave as an industry leader and as ethical corporate citizens. We devote our technology, time and talent to advance the smarter use of water in service of our purpose and our colleagues are guided by our core values, respect, responsibility, integrity and creativity. 
+
+Inclusion and Belonging 
+
+We are committed to a workplace that creates a sense of belonging for everyone: where all our colleagues feel involved, respected, valued, heard, connected, able to bring their authentic selves to the workplace, and empowered to do their best work. We believe that Xylem is strongest when we embrace the power of belonging and inclusion to drive innovation, to make us more competitive, to positively impact employee and customer satisfaction and the Company&#8217;s performance, and to better serve the communities in which we operate, creating value for our shareholders and other stakeholders. 
+
+Our commitment to fostering this environment starts with our Board of Directors (&#8220;Board&#8221;) and senior leadership team, who represent a broad spectrum of backgrounds, identities and perspectives. We believe that the diversity of backgrounds, experiences and perspectives of our Board and senior leadership team enhances our ability to evolve and execute our business strategy and to attract and retain the best talent. 
+
+Key strategies anchoring our efforts to become a more innovative and inclusive organization &#8211; and incorporate broader experiences, backgrounds, skill sets, and perspectives into our work &#8211; include expanding sourcing channels and prioritizing candidate slates that include a diversity of backgrounds, experiences, and perspectives, when filling professional roles to increase the pool of qualified candidates considered. All of our hiring, retention and promotion decisions are merit-based. 
+
+We offer Employee Network Groups, which are voluntary, employee-led groups formed by colleagues with a common affinity, such as gender, race, sexual orientation and gender identity, military status or other attributes. Each Employee Network Group is sponsored and supported by one or more senior leaders and all groups are open to all employees regardless of any diversity attributes with which they may identify. Collectively, approximately 4,500 colleagues participate as members of our network groups. 
+
+Health and Safety 
+
+Protecting the safety, health and well-being of our colleagues is one of our highest priorities and also regularly assessed in our business reviews. We have a strong Environmental, Health and Safety program that focuses on governance, risk reduction, training and education, and leadership accountability to provide our colleagues with safe and healthy workplaces. 
+
+Based on employee survey feedback, we regularly augment our holistic well-being strategies, including the expansion of our Employee Assistance Program support across the globe, mental health awareness training and additional mental health resources as well as student loan repayment support. 
+
+Compensation and Benefits 
+
+Xylem strives to provide our colleagues with competitive compensation and benefits offerings and takes a total rewards approach that integrates programs for compensation, benefits, recognition and well-being. Individual program components may differ by country, role or level. Our compensation programs are driven by our commitment to fair and equitable compensation as well as alignment to a pay-for-performance culture. We conduct an annual pay equity assessment based on gender and U.S. minority classifications and make pay adjustments as appropriate based on the results. 
+
+We seek to align our compensation to support execution of our strategy and drive our high-impact culture. Accordingly, in 2021, the Company expanded its sustainability-linked compensation for our senior leaders, as well as a broader group of executives, through a special, one-time grant of performance share units with goals that are based on five of our strategically transformative 2025 Sustainability goals. We continue to expand our long-term incentive program to reach deeper in the organization to recognize key talent and top performers, and to attract and retain digital talent. 
+
+We continue to balance in-person, remote and hybrid work based on business needs to attract top talent. While the approaches differ by country and role, for office-based colleagues, we generally have a hybrid working approach. To support our colleagues with this working approach, we provide high-touch global onboarding and continue to enhance collaboration technologies. 
+
+Career Development 
+
+We are committed to enhancing colleagues&#8217; capabilities needed for the Company to win in the marketplace. We also are focused on internal talent movement across functions, geographies and businesses. Through our high-impact culture and continuous improvement program, we nurture and grow a continuous improvement and learning mindset throughout all areas of the Company. 
+
+We have a broad range of talent development programs and experiences to facilitate the continued professional growth and leadership development of our colleagues and to strengthen our succession plans. These programs span across all levels, businesses and functions, including entry-level talent recruitment programs, development programs for emerging leaders, people leader training and executive leadership development. We also provide on-demand/self-paced learning through our recently enhanced learning management system. 
+
+We prioritize employee engagement through regular, year-round discussions focused on performance feedback and development, opportunities to work on special projects, and volunteer activities involving Watermark, our corporate responsibility program, as well as Xylem Ignite, our youth engagement program. In 2024, approximately 79% of our colleagues participated in employee-led volunteerism, including through Watermark, enhancing the Company&#8217;s commitment to employee development, retention, recruiting and collaboration in the communities where we live and work. Our Employee Network Groups support the development of our colleagues by offering formal and informal leadership opportunities. 
+
+Labor Relations 
+
+Xylem recognizes the work of labor organizations, works councils and trade unions to better the lives of working people. Accordingly, Xylem respects the legal rights of its employees to join or to refrain from joining such organizations. An employee&#8217;s decision to join or not join a labor organization will in no way result in any discrimination against that employee. Xylem informs managers at all levels of the importance of respecting the rights of colleagues to organize or be represented. We work to establish favorable employment conditions that promote positive relationships between our colleagues and their managers, facilitate communication among our colleagues and support their development. 
+
+Available Information 
+
+We are required to file annual, quarterly and current reports, proxy statements and other information with the SEC. Our annual reports on Form 10-K, quarterly reports on Form 10-Q, current reports on Form 8-K, proxy statements and amendments to those reports are available free of charge on our website www.xylem.com as soon as reasonably practicable after such reports are electronically filed with or furnished to the SEC. The information on our website is not, and shall not be deemed to be, a part hereof or incorporated into this or any of our other filings with the SEC. 
+
+In addition, the public may read or copy any materials filed with the SEC, free of charge, at www.sec.gov. 
+

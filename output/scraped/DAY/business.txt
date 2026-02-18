@@ -1,0 +1,209 @@
+=== SEC 10-K FILING ===
+Company: Dayforce Inc.
+Ticker: DAY
+Industry: Professional Services - HR Software
+Section: Business Description (Item 1)
+Fiscal Year End: 20241231
+Filing Date: 2025-02-28
+========================
+
+ Item 1. Bu siness. 
+
+Overview 
+
+Dayforce, Inc. is a global human capital management (&#8220;HCM&#8221;) software company. Dayforce, our flagship Cloud HCM platform, provides a full suite of HCM functionality, including global human resources (&#8220;HR&#8221;), payroll and tax, workforce management, benefits, and talent intelligence functionality. In addition to Dayforce, we sell Powerpay, a Cloud HR and payroll solution for the Canadian small business market, through both direct sales and established partner channels. We also continue to support customers using our legacy North America solutions and customers using our acquired solutions in the Asia Pacific Japan ("APJ") region. We invest in maintenance and necessary updates with the legacy technology to support our customers and continue to migrate them to Dayforce. Revenue from our recurring solutions includes investment income generated from holding customer funds, also referred to as float revenue or float. 
+
+The following five strategic growth levers drive our long-term perspectives, near-term decision making, and stockholder alignment: 
+
+&#8226; Acquiring new customers in the markets where we have seen success to-date; 
+
+&#8226; Extending the Dayforce platform, thereby allowing us to deliver more value to our current and prospective customers; 
+
+&#8226; Expanding within the enterprise segment; 
+
+&#8226; Accelerating our global expansion both by serving local customers in new geographies, and by extending our scope to service global multinational customers; and finally, 
+
+&#8226; Driving incremental value for our customers by innovating in adjacent markets around our core HCM suite, such as the Dayforce Wallet and Dayforce Flex Work. 
+
+Products and Solutions 
+
+Dayforce 
+
+Dayforce is a single application that provides continuous real-time calculations across all modules to enable, for example, payroll administrators access to data through the entire pay period, and managers access to real-time data to optimize work schedules. Our Dayforce platform is used by organizations to optimize management of the entire employee lifecycle, including attracting, hiring, engaging, paying, and developing their people. In 2024, we received several accolades for our Dayforce solution, including: 
+
+&#8226; Named as a Leader in the 2024 Gartner&#174; Magic Quadrant&#153; for Cloud HCM Suites for 1,000+ Employee Enterprises for the fifth consecutive year. 
+
+&#8226; Scored highest in both North American Compliance Suite 1,000-2,500 and North American Compliance Suite 2,500+ Use Cases in the Gartner 2024 Critical Capabilities report for Cloud HCM Suites for Enterprises with 1,000+ Employees. 
+
+&#8226; Earned a 2024 Top HR Products of the Year Award from Human Resources Executive Magazine for Dayforce Career Explorer. 
+
+&#8226; Placed on the Constellation ShortList&#153; within four categories: Workforce Management Suites, HCM Suites with a North American Focus, Global HCM Suites, and Payroll for North American SMBs. 
+
+&#8226; Placed highest on the value realization axis within the Hackett Group&#8217;s inaugural Digital World Class Matrix&#153;. 
+
+&#8226; Named a Leader in both the PEAK Matrix&#174; Assessment 2024 for People Analytics and in the Nucleus Research WFM Technology Value Matrix 2024. 
+
+&#160; 
+
+4 | 2024 Form 10-K 
+
+&#160; 
+
+Index to Financial Statements 
+
+Our Dayforce platform is continuously evolving to address the needs of organizations. In 2024, Dayforce Co-Pilot, an artificial intelligence (&#8220;AI&#8221;) assistant personalized to answer contextual questions, summarize data, and provide step-by-step guidance, was made generally available to all customers. In 2024, we also announced the anticipated 2025 availability of several capabilities in the Dayforce platform, including Dayforce AI agents which are in production and in the final stages of testing and refinement, and Dayforce Demand Forecasting which is currently under development, that are designed to continue leveraging AI and AI enhanced machine learning algorithms, respectively, to help organizations improve productivity and planning. Please refer to Part I, Item 1A, &#8220;Risk Factors&#8221; for further discussion of our uses of AI and AI-related risks, including possible adverse developments and potential barriers to adoption. 
+
+Human Resources 
+
+Dayforce Human Resources provides HR professionals, managers, and employees a single, complete record for all of their HR information. Our HR functionality is centered on a comprehensive, flexible workflow engine that streamlines and automates administrative tasks. The component maintains a record of critical forms for the employee, such as signed workplace policy agreements, Occupational Safety and Health Administration regulations, and direct deposit information. 
+
+In addition to its primary record-keeping functionality, Dayforce HR comes with an organizational management system that allows managers to view the profiles of their team members, which includes contact and time off details, as well as pay, benefits, and performance data. It is also accessible to employees, who can view the organizational chart, appropriate information about other employees in the organization, and their own pay and time details. There are several self-service options available in the product as well, such as change of address or adding a dependent, making it easy for employees to keep their profiles up to date. 
+
+Payroll and Tax 
+
+Dayforce empowers employers to manage their global payroll needs within a single system. Through our Dayforce platform, payroll administrators with localized payroll functionality are able to make updates to time and pay in real-time. Dayforce supports payroll in over 200 countries and territories around the world, while providing employers with a centralized global view of their payroll data. This global payroll model is powered by a combination of company-owned and partner unified payroll engines with an automated data exchange that affords employees and administrators to have a consistent, intuitive single user experience. Native payroll is available in certain countries across North America, APJ, and Europe, the Middle East, and Africa ("EMEA"), where Dayforce&#8217;s continuous calculation engine offers flexibility, accuracy, and efficiency in the payroll process. In these native markets, we also manage the movement and remittance of taxes to tax authorities on behalf of our customers. With a flexible rules-based configuration and regional partnerships, Dayforce helps organizations with regulation and compliance concerns regardless of where employees work or live. We are continuing to innovate and expand payroll functionality into new markets to enhance the customer experience for large enterprises operating globally. 
+
+In addition to customers who use our payroll services, certain customers use our tax filing services on a stand-alone basis. We recently modernized the technology platforms used to provide stand-alone tax services. Beginning in 2023, with the technology migration complete, we classified recurring revenues from stand-alone tax customers as Dayforce recurring revenue. 
+
+Workforce Management 
+
+Dayforce Workforce Management helps organizations equitably manage their workforces, improve operational efficiency, and enhance compliance by configuring the system to meet complex employment and working time rules and policies. Through Dayforce Workforce Management, customers are offered time and attendance, absence management, scheduling, task management, and labor planning. A variety of options are available for organizations to capture time and attendance data such as physical clocks and the mobile application. 
+
+Dayforce Wallet 
+
+Dayforce Wallet is a digital payment solution that gives employees instant access to their net earnings through on-demand pay requests. With Dayforce Wallet, employees&#8217; funds are loaded onto a paycard, which generates interchange fee revenue when used. As of December 31, 2024, over 1,350 customers were live on Dayforce Wallet. 
+
+&#160; 
+
+5 | 2024 Form 10-K 
+
+&#160; 
+
+Index to Financial Statements 
+
+Benefits 
+
+Dayforce Benefits assists benefits administrators from enrollment to ongoing benefits administration, including eligibility, open enrollment and Affordable Care Act ("ACA") management. Our proprietary Benefits Decision Support scoring system guides employees through a self-service experience, giving information about each of the available benefit plans and the impact of plan options, to help them choose the best option for their specific needs. 
+
+The system integrates with hundreds of benefits carriers, contains a library of qualifiers to help define eligibility rules, and leverages real-time connections to payroll and HR to inform eligibility and calculate employee deductions. In addition, we offer Benefits Intelligence, which leverages enrollment data to get visibility into elections at the plan and option levels to help administrators analyze their program. 
+
+Talent Intelligence 
+
+Dayforce Talent Intelligence, a suite of next generation talent acquisition and talent management solutions powered by AI and driven by data, helps organizations recruit, hire, retain, and develop their workforce. Dayforce Talent Intelligence transforms talent management and recruitment strategies by using AI in conjunction with talent data from across the employee lifecycle to provide organizations insights that enable them to make more efficient, accurate, and fair talent decisions. Talent Intelligence can also objectively measure workforce demographics while identifying inequity in everything from payroll to promotion opportunities to help employers create actionable policy changes. Customers can leverage Talent Intelligence tools for recruiting, onboarding, engagement, performance management, succession planning, compensation management, and employee career planning and skills development. 
+
+Powerpay 
+
+Powerpay is a Cloud platform that provides scalable and straightforward payroll and HR solutions. We offer Powerpay for Canadian organizations with fewer than 100 employees. 
+
+Other 
+
+We also offer payroll and payroll-related services using legacy technology and on-premise technology from our acquired businesses in APJ. We invest in maintenance and necessary updates to support our customers. However, we generally stopped selling our legacy North America payroll solutions to new customers in the United States ("U.S.") and Canada, and we intend to stop actively selling our acquired on-premise payroll solutions to new customers on a stand-alone basis. In addition to customers who use our legacy payroll services, prior to modernizing the technology platforms utilized for stand-alone tax services, certain customers used our legacy tax filing services on a stand-alone basis through 2022. 
+
+Services and Support 
+
+We offer a broad portfolio of services to enable customer success. We believe it is important to work closely with our customers to understand their needs and deliver technology solutions and support that address them. We continue to increase our global reach in supporting and serving our customers. As part of our international strategy, we work with partners to perform services in certain geographies where we do not currently have international operations or the particular service required by our customers. 
+
+Implementation and Professional Services 
+
+Our internal implementation team leverages proprietary onboarding technology for new customer activation and professional services work. Our internal team is supplemented by third party services partners and system integration partners (&#8220;SI&#8221;). Our implementation services include solution configuration and activation for new customers. Professional services include add-on implementation services for existing customers, ongoing product configuration changes when the customer does not have the resources to do it themselves, product usage consulting and a variety of additional services, such as report writing, usage audits, and process improvement. 
+
+&#160; 
+
+6 | 2024 Form 10-K 
+
+&#160; 
+
+Index to Financial Statements 
+
+Customer Support 
+
+Our global customer support organization provides 24/7 application support from locations across North America, APJ, and EMEA. Our support function is organized into teams of representatives with deep product and domain expertise across our platform. These teams are aligned to groups of customers based on geography and product type to provide a combination of deep product and industry knowledge, consistent relationships, and high availability. 
+
+Customers 
+
+Dayforce is scalable and designed to serve organizations with more than 100 employees. The Dayforce customer base has increased from 482 as of December 31, 2012 to 6,876 customers on the platform as of December 31, 2024 representing approximately 7.62 million global employees. We define a customer as a single organization, such as a company, a non-profit association, an educational institution, or government entity. Our customer count and number of global employees excludes data from the acquisitions of Ascender, Adam HCM, and eloomi. We also have approximately 38,000 Powerpay customer accounts. No single customer accounted for more than 2% of our revenues during the year ended December 31, 2024. 
+
+Selling and Marketing 
+
+We sell our Cloud solutions through a direct sales force and a variety of third-party channels, organized by customer size and geography. We market Dayforce to organizations with more than 100 employees. We market Powerpay to organizations with fewer than 100 employees in Canada. The majority of our revenue growth comes from new Cloud customers. 
+
+Technology, Hosting, and Research and Development (&#8220;R&#38;D&#8221;) 
+
+Technology and innovation are at the core of Dayforce, Inc. Our innovation and development process are customer driven. We work directly with customers to understand their needs and deliver solutions that address their challenges while taking into consideration the entire user experience. We are committed to protecting the information of our customers, our employees, and our contractors, along with other business data. 
+
+Our R&#38;D team is responsible for the design, development, and testing of our applications. We believe our modern Cloud technology stack, agile design and development methodologies, and efficient software deployment process enable us to innovate quickly in response to industry trends. We host our Cloud-based applications and serve our customers from facilities operated by third-party providers, primarily Microsoft Azure. While we control and have access to our infrastructure and all components of our network, we do not control the operation of these third-party facilities. 
+
+Dayforce National Trust Bank 
+
+Dayforce National Trust Bank (&#8220;DNTB&#8221;), our wholly-owned national trust bank chartered and regulated by the Office of Comptroller of the Currency (the "OCC"), acts as trustee for our U.S. payroll trust. Our payroll trust structure provides bankruptcy-remoteness protection for client funds pending remittance to their employees, tax authorities, and other payees. 
+
+Intellectual Property 
+
+Our success and ability to compete depends in part upon our intellectual property. We primarily rely on copyright, trade secret, and trademark laws; trade secret protection; internal policies and technical controls; and confidentiality, non-disclosure or license agreements with our employees, customers, partners, and others to protect our intellectual property rights. 
+
+Competition 
+
+The market for HCM technology solutions is highly competitive and subject to changing technology and shifting client needs. We compete with firms that provide both integrated and point solutions for HCM, as well as with local providers in each jurisdiction that we operate. Globally, we compete with legacy payroll service providers, as well as Cloud-enabled client-server HCM providers. We also face competition from modern HCM providers, whose solutions have been specifically built as single application platforms in the Cloud. In addition, we face competition from large, long-established enterprise application software vendors. 
+
+&#160; 
+
+7 | 2024 Form 10-K 
+
+&#160; 
+
+Index to Financial Statements 
+
+Competition in the global HCM market is primarily based on product and service quality, including ease of use and accessibility of technology, breadth of offerings, reputation, and price. We believe that we are competitive in each of these areas and that our single application always-on technology and product innovations, combined with our commitment to service and our geographic reach, distinguishes us from our competitors. 
+
+Seasonality 
+
+We have in the past and expect in the future to experience seasonal fluctuations in our revenues and new customer contracts with the fourth quarter historically being our strongest quarter for new customer contracts, renewals, and customer go-lives. Although the growth of our Cloud solutions and the ratable nature of our fees makes this seasonality less apparent in our overall results of operations, we expect our revenue to fluctuate quarterly and to be higher in the fourth and first quarters of each year. Fourth quarter revenue seasonality is primarily driven by year-end processing fees and Dayforce customer go-lives; and first quarter revenue seasonality is primarily driven by revenue earned for printing of year-end tax packages. 
+
+Human Capital 
+
+Our people are core to our business as a leading HCM solutions provider. Our Chief People Officer, together with our internal senior leadership committee, is responsible for developing and executing our human capital strategy. Our Chief People Officer and CEO regularly update our Board of Directors, the Corporate Governance and Nominating Committee, and the Compensation Committee on human capital matters and seek their input on subjects such as employee development, succession planning and executive compensation programs, as appropriate. 
+
+Employee Base and Benefits 
+
+As of December 31, 2024, we had more than 9,600 employees globally. In addition to our corporate employees, we launched Dayforce Flex Work in 2024, through which we hire shift workers to fill shift opportunities provided by our customers. 
+
+The wide range of compensation and benefits we provide to our corporate employees enhance the workplace experience. In addition to salaries, these benefits (which vary by country and region) include annual bonuses, equity awards, a global employee stock purchase program, retirement savings plans, healthcare and insurance benefits, fertility and family building benefits, health savings and flexible savings spending accounts, time away from work, parental leave, flexible and remote work options, employee assistance programs, and tuition reimbursement. The shift workers employed through the Dayforce Flex Work program are eligible for a different set of benefits than our corporate employees. 
+
+Culture and Engagement 
+
+We believe that promoting a culture of openness and belonging within our entire workforce helps our employees to succeed, helps our company attract and retain talented employees, and strengthens our ability to perform as a team. We have eight employee resource groups and global Connect Communities, which are open to all employees, on a voluntary basis, who want additional opportunities to foster inclusion, connect with colleagues, and share different perspectives. Further, we are committed to providing meaningful professional development opportunities to our entire workforce. We maintain a culture of continuous learning and empowerment through programs open to our entire workforce that include professional skills training, leadership development, and job shadowing and job rotation opportunities. 
+
+The health, safety, and wellbeing of our employees is a cornerstone of our employee culture, as it helps create an environment where all of our employees can grow and contribute. We host global events and provide resources in observance of Mental Health Awareness Month, and we offer two paid wellness days to all employees, in addition to other permitted leave. In addition, our global emergency threat monitoring and mass communications system helps to foster connectivity and support for our employees both during and after natural disasters and other dangerous events. 
+
+Our ability to attract and retain top talent remains critical to our continued success as a business, and our employee Net Promoter Score in 2024 was above 55. 
+
+&#160; 
+
+8 | 2024 Form 10-K 
+
+&#160; 
+
+Index to Financial Statements 
+
+Tech for Good 
+
+We believe that Tech for Good and responsible innovation can have a positive impact on all stakeholders, including our employees. Our Dayforce Wallet product provides individuals with on-demand access to their earned pay, which enables them to better cover both everyday expenses as well as any urgent or unplanned costs.&#8239; Our Career Explorer product provides our employees and our customers&#8217; employees access to data-driven career pathing, gives them information about open internal roles that match their interests and abilities, and provides actionable steps to help them reach their career goals. 
+
+Dayforce Cares 
+
+We are committed to giving back to the communities in which we live and work. Through our employee-led charity Dayforce Cares, we provide financial support to individuals and families struggling with basic needs and quality of life across the U.S. and Canada and to local youth organizations in Mauritius. Since its inception, the foundation has given over $7 million in grants to over 5,000 people in need. 
+
+Available Information 
+
+Our annual reports on Form 10-K, quarterly reports on Form 10-Q, current reports on Form 8-K, proxy and information statements, Section 16 reports, and amendments to reports and any registration statements filed or furnished pursuant to Sections 13(a), 14 and 15(d) of the Exchange Act are available, free of charge at http://investors.dayforce.com as soon as reasonably practicable after we file such material with, or furnish it to, the SEC, and are also available on the SEC&#8217;s website at http://www.sec.gov. 
+
+Our certificate of incorporation, our bylaws, charters of our Acquisition and Finance, Audit, Compensation, and Corporate Governance and Nominating Committees of our Board of Directors (the &#8220;Board&#8221;), our Corporate Governance Guidelines, and our Code of Conduct, as well as any waivers from and amendments to our Code of Conduct are available on our website at https://investors.dayforce.com/corporate-governance/governance-documents. Our website and the information contained on, or that can be accessed through, the website is not deemed to be incorporated by reference into, and is not considered part of, this Form 10-K. 
+
+&#160; 
+
+9 | 2024 Form 10-K 
+
+&#160; 
+
+Index to Financial Statements 
+

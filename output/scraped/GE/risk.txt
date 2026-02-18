@@ -1,0 +1,10 @@
+=== SEC 10-K FILING ===
+Company: GE Aerospace
+Ticker: GE
+Industry: Industrials - Aerospace
+Section: Risk Factors (Item 1A)
+Fiscal Year End: 20241231
+Filing Date: 2025-02-03
+========================
+
+ Item 1A. Risk Factors 26-33 

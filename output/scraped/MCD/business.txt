@@ -1,0 +1,11 @@
+=== SEC 10-K FILING ===
+Company: McDonald's Corporation
+Ticker: MCD
+Industry: Consumer Discretionary - Restaurants
+Section: Business Description (Item 1)
+Fiscal Year End: 20241231
+Filing Date: 2025-02-25
+========================
+
+ Item 1 Business Page 3 
+

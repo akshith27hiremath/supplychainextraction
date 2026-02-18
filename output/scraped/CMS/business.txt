@@ -1,0 +1,413 @@
+=== SEC 10-K FILING ===
+Company: CMS Energy Corporation
+Ticker: CMS
+Industry: Utilities - Electric
+Section: Business Description (Item 1)
+Fiscal Year End: 20241231
+Filing Date: 2025-02-11
+========================
+
+ Item 1. Business 
+
+General 
+
+CMS Energy 
+
+CMS Energy was formed as a corporation in Michigan in 1987 and is an energy company operating primarily in Michigan. It is the parent holding company of several subsidiaries, including Consumers, an electric and gas utility, and NorthStar Clean Energy, primarily a domestic independent power producer and marketer. Consumers&#8217; customer base consists of a mix of primarily residential, commercial, and diversified industrial customers. NorthStar Clean Energy, through its subsidiaries and equity investments, is engaged in domestic independent power production, including the development and operation of renewable generation, and the marketing of independent power production. 
+
+CMS Energy manages its businesses by the nature of services each provides, and operates principally in three business segments: electric utility; gas utility; and NorthStar Clean Energy, its non&#8209;utility operations and investments. Consumers&#8217; consolidated operations account for the substantial majority of CMS Energy&#8217;s total assets, income, and operating revenue. CMS Energy&#8217;s consolidated operating revenue was $7.5 billion in 2024 and 2023, and $8.6 billion in 2022. 
+
+For further information about operating revenue, income, and assets and liabilities attributable to all of CMS Energy&#8217;s business segments and operations, see Item 8. Financial Statements and Supplementary Data&#8212;CMS Energy Consolidated Financial Statements and Notes to the Consolidated Financial Statements. 
+
+Consumers 
+
+Consumers has served Michigan customers since 1886. Consumers was incorporated in Maine in 1910 and became a Michigan corporation in 1968. Consumers owns and operates electric generation and distribution facilities and gas transmission, storage, and distribution facilities. It provides electricity and/or natural gas to 6.8 million of Michigan&#8217;s 10 million residents. Consumers&#8217; rates and certain other aspects of its business are subject to the jurisdiction of the MPSC and FERC, as well as to NERC reliability standards, as described in CMS Energy and Consumers Regulation. 
+
+Consumers&#8217; consolidated operating revenue was $7.2 billion in 2024 and 2023, and $8.2 billion in 2022. For further information about operating revenue, income, and assets and liabilities attributable to Consumers&#8217; electric and gas utility operations, see Item 8. Financial Statements and Supplementary Data&#8212;Consumers Consolidated Financial Statements and Notes to the Consolidated Financial Statements. 
+
+Consumers owns its principal properties in fee, except that most electric lines, gas mains, and renewable generation projects are located below or adjacent to public roads or on land owned by others and are accessed by Consumers through easements, leases, and other rights. Almost all of Consumers&#8217; properties are subject to the lien of its First Mortgage Bond Indenture. For additional information on Consumers&#8217; properties, see Business Segments&#8212;Consumers Electric Utility&#8212;Electric Utility Properties and Consumers Gas Utility&#8212;Gas Utility Properties. 
+
+In 2024, Consumers served 1.9 million electric customers and 1.8 million gas customers in Michigan&#8217;s Lower Peninsula. Presented in the following map are Consumers&#8217; service territories: 
+
+##TABLE_START 
+
+Electric service territory Gas service territory Combination electric and gas service territory ##TABLE_END
+
+CMS Energy and Consumers&#8212;The Triple Bottom Line 
+
+For information regarding CMS Energy&#8217;s and Consumers&#8217; purpose and impact on the &#8220;triple bottom line&#8221; of people, planet, and prosperity, see Item 7. Management&#8217;s Discussion and Analysis of Financial Condition and Results of Operations&#8212;Executive Overview. 
+
+Business Segments 
+
+Consumers Electric Utility 
+
+Electric Utility Operations: Consumers&#8217; electric utility operations, which include the generation, purchase, distribution, and sale of electricity, generated operating revenue of $5.1 billion in 2024, $4.7 billion in 2023, and $5.4 billion in 2022. Consumers&#8217; electric utility customer base consists of a mix of primarily residential, commercial, and diversified industrial customers in Michigan&#8217;s Lower Peninsula. 
+
+Presented in the following illustration is Consumers&#8217; 2024 electric utility operating revenue of $5.1 billion by customer class: 
+
+Consumers&#8217; electric utility operations are not dependent on a single customer, or even a few customers, and the loss of any one or even a few of Consumers&#8217; largest customers is not reasonably likely to have a material adverse effect on Consumers&#8217; financial condition. 
+
+In 2024, Consumers&#8217; electric deliveries were 37 billion kWh, which included ROA deliveries of four billion kWh, resulting in net bundled sales of 33 billion kWh. In 2023, Consumers&#8217; electric deliveries were 36 billion kWh, which included ROA deliveries of three billion kWh, resulting in net bundled sales of 33 billion kWh. 
+
+Consumers&#8217; electric utility operations are seasonal. The consumption of electric energy typically increases in the summer months, due primarily to the use of air conditioners and other cooling equipment. 
+
+Presented in the following illustration are Consumers&#8217; monthly weather-normalized electric deliveries (deliveries adjusted to reflect normal weather conditions) to its customers, including ROA deliveries, during 2024 and 2023: 
+
+Consumers&#8217; 2024 summer peak demand was 8,030 MW, which included ROA demand of 603 MW. For the 2023-2024 winter season, Consumers&#8217; peak demand was 5,594 MW, which included ROA demand of 410 MW. As required by MISO reserve margin requirements, Consumers owns or controls, through long-term PPAs, short-term capacity purchases, and auction capacity purchases, all of the capacity required to supply its projected firm peak load and necessary reserve margin for summer 2025. 
+
+Electric Utility Properties: Consumers owns and operates electric generation and distribution facilities. For details about Consumers&#8217; electric generation facilities, see the Electric Utility Generation and Supply Mix section that follows this Electric Utility Properties section. Consumers&#8217; distribution system consists of: 
+
+&#8226; 270 miles of high-voltage distribution overhead lines operating at 138 kV 
+
+&#8226; four miles of high-voltage distribution underground lines operating at 138 kV 
+
+&#8226; 4,646 miles of high-voltage distribution overhead lines operating at 46 kV and 69 kV 
+
+&#8226; 18 miles of high-voltage distribution underground lines operating at 46 kV 
+
+&#8226; 81,924 miles of electric distribution overhead lines 
+
+&#8226; 9,775 miles of underground distribution lines 
+
+&#8226; 1,098 substations with an aggregate transformer capacity of 28 million kVA 
+
+Consumers is interconnected to the interstate high-voltage electric transmission system owned by METC and operated by MISO. Consumers is also interconnected to neighboring utilities and to other transmission systems. 
+
+Electric Utility Generation and Supply Mix: Consumers&#8217; Clean Energy Plan details its strategy to meet customers&#8217; long-term energy needs. The Clean Energy Plan was most recently revised and approved by the MPSC in 2022. Under Michigan&#8217;s integrated resource planning process, Consumers will file updates 
+
+to its Clean Energy Plan in 2026. Together with updates to its renewable energy plan that Consumers filed in November 2024, these updated plans will serve as Consumers&#8217; blueprint to meeting the requirements of the 2023 Energy Law that was enacted in Michigan in November 2023. 
+
+Under its Clean Energy Plan, Consumers will eliminate the use of coal in owned generation in 2025. Specifically, Consumers retired the D.E. Karn coal-fueled generating units in June 2023 and plans to retire the J.H. Campbell coal-fueled generating units in 2025. In order to continue providing controllable sources of electricity to customers while expanding its investment in renewable energy, Consumers purchased the Covert Generating Station, a natural gas-fueled generating facility with 1,200 MW of nameplate capacity, in May 2023. Consumers has also contracted to purchase 400 MW of capacity from battery storage facilities, which will be located in Michigan&#8217;s Lower Peninsula and are expected to be operational by 2027. 
+
+In November 2024, Consumers filed updates to its renewable energy plan, proposing an addition of up to 9,000 MW of both purchased and owned solar energy resources and up to 2,800 MW of new, competitively bid wind capacity. These actions will enable Consumers to achieve 60 percent renewable energy by 2035 and 100 percent clean energy by 2040. For further information on Consumers&#8217; progress towards reducing carbon emissions and towards meeting the requirements of the 2023 Energy Law, see Item 7. Management&#8217;s Discussion and Analysis of Financial Condition and Results of Operations&#8212;Executive Overview and Outlook&#8212;Consumers Electric Utility Outlook and Uncertainties. 
+
+Presented in the following table are details about Consumers&#8217; 2024 electric generation and supply mix: 
+
+##TABLE_START Name and Location (Michigan) Number of Units and Year Entered Service 2024 Generation Capacity (MW) 1 
+
+2024 Electric Supply (GWh) Coal steam generation J.H. Campbell 1 &#38; 2 &#8211; West Olive 2 
+
+2 Units, 1962-1967 540 2,718 J.H. Campbell 3 &#8211; West Olive 2,3 
+
+1 Unit, 1980 791 5,214 1,331 7,932 Oil/Gas steam generation D.E. Karn 3 &#38; 4 &#8211; Essexville 2 Units, 1975-1977 1,200 96 Hydroelectric Ludington &#8211; Ludington 6 Units, 1973 1,112 4 
+
+(458) 5 
+
+Conventional hydro generation 35 Units, 1906-1949 75 366 1,187 (92) Gas combined cycle Covert Generating Station &#8211; Covert 
+
+3 Units, 2004 1,089 7,159 Jackson &#8211; Jackson 1 Unit, 2002 534 2,001 Zeeland &#8211; Zeeland 3 Units, 2002 520 3,963 2,143 13,123 Gas combustion turbines Zeeland (simple cycle) &#8211; Zeeland 2 Units, 2001 314 1,733 Wind generation Crescent Wind Farm &#8211; Hillsdale County 2021 150 369 Cross Winds &#174; Energy Park &#8211; Tuscola County 
+
+2014-2019 232 721 Gratiot Farms Wind Project &#8211; Gratiot County 2020 150 364 Heartland Farms Wind Project &#8211; Gratiot County 2023 200 432 Lake Winds &#174; Energy Park &#8211; Mason County 
+
+2012 101 262 833 2,148 Solar generation Solar Gardens &#8211; Allendale, Cadillac, and Kalamazoo 2016-2021 5 7 Battery storage capacity Batteries &#8211; Grand Rapids, Cadillac, Kalamazoo, and Standish 4 Units, 2021-2022 3 &#8212; Total owned generation 7,016 24,947 Purchased power 6 
+
+Coal generation &#8211; T.E.S. Filer City 63 230 Gas generation &#8211; MCV Facility 7 
+
+1,240 8,440 Other gas generation 153 1,222 Wind generation 384 996 Solar generation 803 1,152 Other renewable generation 194 990 2,837 13,030 Net interchange power 8 
+
+&#8212; (2,715) Total purchased and interchange power 2,837 10,315 Total supply 9,853 35,262 Less distribution and transmission loss 2,065 Total net bundled sales 33,197 ##TABLE_END
+
+1 With the exception of wind and solar generation, the amount represents generation capacity during the summer months (planning year 2024 capacity as reported to MISO and limited by interconnection service limits). For wind and solar generation, the amount represents installed capacity during the summer months. 
+
+2 Consumers plans to retire these generating units in 2025. 
+
+3 Represents Consumers&#8217; share of the capacity of the J.H. Campbell 3 unit, net of the 6.69&#8209;percent ownership interest of the Michigan Public Power Agency and Wolverine Power Supply Cooperative, Inc, each a non &#8209; affiliated company. 
+
+4 Represents Consumers&#8217; 51&#8209;percent share of the capacity of Ludington. DTE Electric holds the remaining 49&#8209;percent ownership interest. 
+
+5 Represents Consumers&#8217; share of net pumped-storage generation. The pumped-storage facility consumes electricity to pump water during off-peak hours for storage in order to generate electricity later during peak&#8209;demand hours. 
+
+6 Represents purchases under long-term PPAs. 
+
+7 For information about Consumers&#8217; long-term PPA related to the MCV Facility, see Item 8. Financial Statements and Supplementary Data&#8212;Notes to the Consolidated Financial Statements&#8212;Note 3, Contingencies and Commitments&#8212;Contractual Commitments. 
+
+8 Represents the net amount of generation offered to and purchased from the MISO energy market. 
+
+Presented in the following table are the sources of Consumers&#8217; electric supply for the last three years: 
+
+##TABLE_START GWh Years Ended December 31 2024 2023 2022 Owned generation Gas 14,856 11,221 6,684 Coal 7,932 6,884 10,217 Renewable energy 2,521 1,993 2,217 Oil 96 2 4 Net pumped storage 1 
+
+(458) (349) (370) Total owned generation 24,947 19,751 18,752 Purchased power 2 
+
+Gas generation 9,662 7,244 7,182 Renewable energy generation 3,138 2,585 2,441 Coal generation 230 318 500 Nuclear generation 3 
+
+&#8212; &#8212; 2,692 Net interchange power 4 
+
+(2,715) 4,532 3,943 Total purchased and interchange power 10,315 14,679 16,758 Total supply 35,262 34,430 35,510 ##TABLE_END
+
+1 Represents Consumers&#8217; share of net pumped-storage generation. During 2024, the pumped-storage facility consumed 1,721 GWh of electricity to pump water during off-peak hours for storage in order to generate 1,263 GWh of electricity later during peak-demand hours. 
+
+2 Represents purchases under long-term PPAs. 
+
+3 Represents purchases from a nuclear generating facility that closed in May 2022. 
+
+4 Represents the net amount of generation offered to and purchased from the MISO energy market. 
+
+During 2024, 42 percent of the electric energy Consumers provided to customers was generated by its natural gas&#8209;fueled generating units, which burned 107 Bcf of natural gas and produced a combined total of 14,856 GWh of electricity. 
+
+In order to obtain the gas it needs for electric generation fuel, Consumers&#8217; electric utility purchases gas from the market near the time of consumption, at prices that allow it to compete in the electric wholesale market. For the Covert Generating Station and Jackson and Zeeland plants, Consumers utilizes an agent that owns firm transportation rights to each plant to purchase gas from the market and transport the gas to the facilities. For units 3 &#38; 4 of D.E. Karn, Consumers holds gas transportation contracts to transport to the plant gas that Consumers or an agent purchase from the market. 
+
+During 2024, Consumers acquired 29 percent of the electricity it provided to customers through long-term PPAs and the MISO energy market. Consumers offers its generation into the MISO energy market on a day-ahead and real-time basis and bids for power in the market to serve the demand of its customers. Consumers supplements its generation capability with purchases from the MISO energy market. 
+
+At December 31, 2024, Consumers had future commitments to purchase capacity and energy under long-term PPAs with various generating plants. These contracts require monthly capacity payments based on the plants&#8217; availability or deliverability. The payments for 2025 through 2047 are estimated to total $7.0 billion and, for each of the next five years, $0.7 billion annually. These amounts may vary depending 
+
+on plant availability and fuel costs. For further information about Consumers&#8217; future capacity and energy purchase obligations, see Item 7. Management&#8217;s Discussion and Analysis of Financial Condition and Results of Operations&#8212;Capital Resources and Liquidity&#8212;Other Material Cash Requirements and Item 8. Financial Statements and Supplementary Data&#8212;Notes to the Consolidated Financial Statements&#8212;Note 3, Contingencies and Commitments&#8212;Contractual Commitments. 
+
+During 2024, 22 percent of the electric energy Consumers provided to customers was generated by its coal-fueled generating units, which burned four million tons of coal and produced a combined total of 7,932 GWh of electricity. In order to obtain the coal it needs, Consumers enters into physical coal supply contracts. 
+
+At December 31, 2024, Consumers had future commitments to purchase coal during 2025 until the retirement of its last coal generating unit; payment obligations under these contracts totaled $24 million. Most of Consumers&#8217; rail-supplied coal contracts have fixed prices, although some contain market-based pricing. At December 31, 2024, Consumers had 100 percent of its remaining 2025 expected coal requirements under contract, as well as a 20 &#8209; day supply of coal on hand. 
+
+In conjunction with its coal supply contracts, Consumers leases a fleet of railcars and has transportation contracts with various companies to provide rail services for delivery of purchased coal to Consumers&#8217; generating facilities. Consumers&#8217; coal transportation contracts are future commitments and expire on various dates through 2025; payment obligations under these contracts totaled $65 million at December 31, 2024. 
+
+Electric Utility Competition: Consumers&#8217; electric utility business is subject to actual and potential competition from many sources, in both the wholesale and retail markets, as well as in electric generation, electric delivery, and retail services. 
+
+Michigan law allows electric customers in Consumers&#8217; service territory to buy electric generation service from alternative electric suppliers in an aggregate amount capped at ten percent of Consumers&#8217; sales, with certain exceptions. At December 31, 2024, electric deliveries under the ROA program were at the ten&#8209;percent limit. Fewer than 300 of Consumers&#8217; electric customers purchased electric generation service under the ROA program. For additional information, see Item 7. Management&#8217;s Discussion and Analysis of Financial Condition and Results of Operations&#8212;Outlook&#8212;Consumers Electric Utility Outlook and Uncertainties. 
+
+Consumers also faces competition or potential competition associated with industrial customers relocating all or a portion of their production capacity outside of Consumers&#8217; service territory for economic reasons; municipalities owning or operating competing electric delivery systems; and customer self-generation. Consumers addresses this competition in various ways, including: 
+
+&#8226; aggressively controlling operating, maintenance, power supply, and fuel costs and passing savings on to customers 
+
+&#8226; providing renewable energy options and energy waste reduction programs 
+
+&#8226; providing competitive rate-design options, particularly for large energy-intensive customers 
+
+&#8226; offering tariff-based incentives that support economic development 
+
+&#8226; monitoring activity in adjacent geographical areas 
+
+Consumers Gas Utility 
+
+Gas Utility Operations: Consumers&#8217; gas utility operations, which include the purchase, transmission, storage, distribution, and sale of natural gas, generated operating revenue of $2.1 billion in 2024, $2.4 billion in 2023, and $2.7 billion in 2022. Consumers&#8217; gas utility customer base consists of a mix of primarily residential, commercial, and diversified industrial customers in Michigan&#8217;s Lower Peninsula. 
+
+Presented in the following illustration is Consumers&#8217; 2024 gas utility operating revenue of $2.1 billion by customer class: 
+
+Consumers&#8217; gas utility operations are not dependent on a single customer, or even a few customers, and the loss of any one or even a few of Consumers&#8217; largest customers is not reasonably likely to have a material adverse effect on Consumers&#8217; financial condition. 
+
+In 2024, deliveries of natural gas through Consumers&#8217; pipeline and distribution network, including off-system transportation deliveries, totaled 362 Bcf, which included GCC deliveries of 27 Bcf. In 2023, deliveries of natural gas through Consumers&#8217; pipeline and distribution network, including off-system transportation deliveries, totaled 375 Bcf, which included GCC deliveries of 31 Bcf. Consumers&#8217; gas utility operations are seasonal. The consumption of natural gas increases in the winter, due primarily to colder temperatures and the resulting use of natural gas as heating fuel. Consumers injects natural gas into storage during the summer months for use during the winter months. During 2024, 47 percent of the natural gas supplied to all customers during the winter months was supplied from storage. 
+
+Presented in the following illustration are Consumers&#8217; monthly weather-normalized natural gas deliveries (deliveries adjusted to reflect normal weather conditions) to its customers, including GCC deliveries, during 2024 and 2023: 
+
+Gas Utility Properties: Consumers&#8217; gas transmission, storage, and distribution system consists of: 
+
+&#8226; 2,342 miles of transmission lines 
+
+&#8226; 15 gas storage fields with a total storage capacity of 309 Bcf and a working gas volume of 154 Bcf 
+
+&#8226; 28,368 miles of distribution mains 
+
+&#8226; eight compressor stations with a total of 153,393 installed and available horsepower 
+
+Under its Methane Reduction Plan, Consumers has set a goal of net-zero methane emissions from its natural gas delivery system by 2030. Consumers plans to reduce methane emissions from its system by about 80 percent, from 2012 baseline levels, by accelerating the replacement of aging pipe, rehabilitating or retiring outdated infrastructure, and adopting new technologies and practices. The remaining emissions will likely be offset by purchasing and/or producing renewable natural gas. For further information on Consumers&#8217; progress towards its net-zero methane emissions goal, see Item 7. Management&#8217;s Discussion and Analysis of Financial Condition and Results of Operations&#8212;Executive Overview. 
+
+Gas Utility Supply: In 2024, Consumers purchased 85 percent of the gas it delivered to its full-service sales customers. The remaining 15 percent was purchased from authorized GCC suppliers and delivered by Consumers to customers in the GCC program. Presented in the following illustration are the supply arrangements for the gas Consumers delivered to GCC and GCR customers during 2024: 
+
+Firm city-gate and firm gas transportation contracts are those that define a fixed amount, price, and delivery time frame. Consumers&#8217; firm gas transportation contracts are with Panhandle Eastern Pipe Line Company and Trunkline Gas Company, LLC, each a non&#8209;affiliated company. Under these contracts, Consumers purchases and transports gas to Michigan for ultimate delivery to its customers. Consumers&#8217; firm gas transportation contracts expire on various dates through 2028 with planned contract volumes providing 36 percent of Consumers&#8217; total forecasted gas supply requirements for 2025. Consumers purchases the balance of its required gas supply under firm city-gate contracts and through authorized suppliers under the GCC program. 
+
+Gas Utility Competition: Competition exists in various aspects of Consumers&#8217; gas utility business. Competition comes from GCC and transportation programs; system bypass opportunities for new and existing customers; and from alternative fuels and energy sources, such as propane, oil, and electricity. 
+
+NorthStar Clean Energy&#8212;Non-utility Operations and Investments 
+
+NorthStar Clean Energy, through various subsidiaries and certain equity investments, is engaged in domestic independent power production, including the development and operation of renewable generation, and the marketing of independent power production. NorthStar Clean Energy&#8217;s operating revenue was $316 million in 2024, $297 million in 2023, and $445 million in 2022. 
+
+Independent Power Production: Presented in the following table is information about the independent power plants in which CMS Energy had an ownership interest at December 31, 2024: 
+
+##TABLE_START Location Ownership Interest (%) Primary Fuel Type Gross Capacity (MW) 1 
+
+2024 Net Generation (GWh) Dearborn, Michigan 100 Natural gas 770 5,655 Jackson County, Arkansas 
+
+100 Solar 180 363 Gaylord, Michigan 100 Natural gas 134 20 Paulding County, Ohio 2 
+
+100 Wind 100 270 Comstock, Michigan 100 Natural gas 76 245 Delta Township, Michigan 2 
+
+100 Solar 24 40 Phillips, Wisconsin 3 
+
+100 Solar 3 4 Paulding County, Ohio 100 Solar and storage 3 &#8212; Coke County, Texas 
+
+51 Wind 525 1,786 Filer City, Michigan 50 Coal 73 230 New Bern, North Carolina 50 Wood waste 50 261 Flint, Michigan 50 Wood waste 40 96 Grayling, Michigan 50 Wood waste 38 164 Total 2,016 9,134 ##TABLE_END
+
+1 Represents the intended full-load sustained output of each plant. The amount of capacity relating to CMS Energy&#8217;s ownership interest was 1,658 MW and net generation relating to CMS Energy&#8217;s ownership interest was 7,883 GWh at December 31, 2024. 
+
+2 NorthStar Clean Energy has entered into an agreement to sell a noncontrolling interest in this plant in 2025. 
+
+3 NorthStar Clean Energy has entered into an agreement to sell this plant in 2025. 
+
+The operating revenue from independent power production was $69 million in 2024, $64 million in 2023, and $58 million in 2022. 
+
+Energy Resource Management: CMS ERM purchases and sells energy commodities in support of NorthStar Clean Energy&#8217;s generating facilities with a focus on optimizing the independent power production portfolio. In 2024, CMS ERM marketed one Bcf of natural gas and 7,475 GWh of electricity. Electricity marketed by CMS ERM was generated by independent power production of NorthStar Clean Energy and by unrelated third parties. CMS ERM&#8217;s operating revenue was $247 million in 2024, $233 million in 2023, and $387 million in 2022. 
+
+NorthStar Clean Energy Competition: NorthStar Clean Energy competes with other energy developers, energy retailers, and independent power producers. The needs of this market are driven by current electric demand and available generation, as well as projections of future electric demand and available generation. 
+
+CMS Energy and Consumers Regulation 
+
+CMS Energy, Consumers, and their subsidiaries are subject to regulation by various federal, state, and local governmental agencies, including those described in the following sections. If CMS Energy, Consumers, or their subsidiaries failed to comply with applicable laws and regulations, they could become subject to fines, penalties, or disallowed costs, or be required to implement additional compliance, cleanup, or remediation programs, the cost of which could be material. For more information on the potential impacts of government regulation affecting CMS Energy, Consumers, and their subsidiaries, see Item 1A. Risk Factors, Item 7. Management&#8217;s Discussion and Analysis of Financial Condition and Results of Operations&#8212;Outlook, and Item 8. Financial Statements and Supplementary Data&#8212;Notes to the Consolidated Financial Statements&#8212;Note 2, Regulatory Matters. 
+
+FERC and NERC 
+
+CMS Energy and its affiliates and subsidiaries are subject to regulation by FERC in a number of areas. FERC regulates certain aspects of Consumers&#8217; electric business, including, but not limited to, compliance with FERC accounting rules, wholesale electric and transmission rates, operation of licensed hydroelectric generating plants, corporate mergers and the sale and purchase of certain assets, issuance of securities, and conduct among affiliates. FERC also regulates the tariff rules and procedures administered by MISO and other independent system operators/regional transmission organizations, including rules governing wholesale electric markets and interconnection of new generating facilities to the transmission system. FERC, in connection with NERC and with regional reliability organizations, also regulates generation and transmission owners and operators, load-serving entities, and others with regard to reliability of the bulk power system. 
+
+FERC also regulates limited aspects of Consumers&#8217; gas business, principally compliance with FERC capacity release rules, shipping rules, the prohibition of certain buy/sell transactions, and the price-reporting rule. 
+
+FERC also regulates holding company matters, interlocking directorates, and other issues affecting CMS Energy. In addition, similar to FERC&#8217;s regulation of Consumers&#8217; electric and gas businesses, FERC has jurisdiction over several independent power plants, PURPA-qualifying facilities, and exempt wholesale generators in which NorthStar Clean Energy has ownership interests, as well as over NorthStar Clean Energy itself, CMS ERM, CMS Gas Transmission, and DIG. 
+
+MPSC 
+
+Consumers is subject to the jurisdiction of the MPSC, which regulates public utilities in Michigan with respect to retail utility rates, accounting, utility services, certain facilities, certain asset transfers, corporate mergers, and other matters. 
+
+The Michigan Attorney General, ABATE, the MPSC Staff, residential customer advocacy groups, environmental organizations, and certain other parties typically participate in MPSC proceedings concerning Consumers. These parties often challenge various aspects of those proceedings, including the prudence of Consumers&#8217; policies and practices, and seek cost disallowances and other relief. The parties also have appealed significant MPSC orders. 
+
+Rate Proceedings: For information regarding open rate proceedings, see Item 7. Management&#8217;s Discussion and Analysis of Financial Condition and Results of Operations&#8212;Outlook and Item 8. Financial Statements and Supplementary Data&#8212;Notes to the Consolidated Financial Statements&#8212;Note 2, Regulatory Matters. 
+
+Other Regulation 
+
+The U.S. Secretary of Energy regulates imports and exports of natural gas and has delegated various aspects of this jurisdiction to FERC and the U.S. Department of Energy&#8217;s Office of Fossil Fuels. 
+
+The U.S. Department of Transportation&#8217;s Office of Pipeline Safety regulates the safety and security of gas pipelines through the Natural Gas Pipeline Safety Act of 1968 and subsequent laws. 
+
+The Transportation Security Administration, an agency of the U.S. Department of Homeland Security, regulates certain activities related to the safety and security of natural gas pipelines. 
+
+Energy Legislation 
+
+In November 2023, Michigan enacted the 2023 Energy Law, which among other things: 
+
+&#8226; raised the renewable energy standard from the present 15 &#8209; percent requirement to 50 percent by 2030 and 60 percent by 2035; renewable energy generated anywhere within MISO can be applied to meeting this standard, with certain limitations 
+
+&#8226; set a clean energy standard of 80 percent by 2035 and 100 percent by 2040; low- or zero-carbon emitting resources, such as nuclear generation and natural gas generation coupled with carbon capture, are considered clean energy sources under this standard 
+
+&#8226; authorized the MPSC to grant extensions of the clean energy or renewable energy standards deadlines if compliance is not practically feasible, would be excessively costly to customers, or would cause reliability issues 
+
+&#8226; increased the energy waste reduction requirement for electric utilities to achieve annual reductions in customers&#8217; electricity use from the present one&#8209;percent reduction requirement to 1.5 percent beginning in 2026; beyond this requirement, the law set a goal of a two&#8209;percent reduction and required that such goal be incorporated in an electric utility&#8217;s integrated resource plan modeling scenarios 
+
+&#8226; increased the energy waste reduction requirement for gas utilities to achieve annual reductions in customers&#8217; gas use from the present 0.75&#8209;percent reduction requirement to 0.875 percent beginning in 2026 
+
+&#8226; enhanced existing incentives for energy efficiency programs and returns earned on new clean or renewable PPAs 
+
+&#8226; created a new energy storage standard that requires electric utilities to file plans by 2029 to obtain new energy storage that will contribute to a Michigan target of 2,500 MW based on their pro rata share 
+
+&#8226; expanded the statutory cap on distributed generation resources to ten percent 
+
+&#8226; expanded the MPSC&#8217;s scope of considerations in integrated resource plans to include affordability, greenhouse gas emissions, environmental justice considerations, the effects on human health, and other environmental concerns 
+
+&#8226; provided the MPSC siting authority over large renewable energy projects 
+
+Consumers filed updates to its renewable energy plan in November 2024 and plans to file updates to its Clean Energy Plan in 2026. Together, these updated plans will serve as Consumers&#8217; blueprint to meeting the requirements of the 2023 Energy Law by focusing on increasing the generation of renewable energy, deploying energy storage, helping customers use less energy, and offering demand response programs to reduce demand during critical peak times. 
+
+CMS Energy and Consumers Environmental Strategy and Compliance 
+
+CMS Energy and Consumers are committed to protecting the environment; this commitment extends beyond compliance with applicable laws and regulations. Consumers&#8217; Clean Energy Plan details its long-term strategy for delivering safe, reliable, affordable, clean, and equitable energy to its customers. While Consumers&#8217; existing Clean Energy Plan, established under Michigan&#8217;s integrated resource planning process, provides a path towards meeting the requirements of the 2023 Energy Law, Consumers will file updates to the plan in 2026 to expand and solidify that path. Additionally, Consumers filed updates to its renewable energy plan in November 2024 to propose plans to meet the increased renewable energy standard. Together, these plans will enable Consumers to achieve 60 percent renewable energy by 2035 and 100 percent clean energy by 2040 and will also contribute to Consumers&#8217; achievement of its net-zero emissions goals. 
+
+Under its Methane Reduction Plan, Consumers has set a goal of net-zero methane emissions from its natural gas delivery system by 2030. Consumers plans to reduce methane emissions from its system by about 80 percent, from 2012 baseline levels, by accelerating the replacement of aging pipe, rehabilitating or retiring outdated infrastructure, and adopting new technologies and practices. The remaining emissions will likely be offset by purchasing and/or producing renewable natural gas. For additional information on Consumers&#8217; Methane Reduction Plan, see Item 7. Management&#8217;s Discussion and Analysis of Financial Condition and Results of Operations&#8212;Outlook&#8212;Consumers Gas Utility Outlook and Uncertainties&#8212;Gas Environmental Outlook. 
+
+Encompassing both its electric and gas businesses, Consumers has set a net-zero greenhouse gas emissions target by 2050. This goal incorporates greenhouse gas emissions from Consumers&#8217; natural gas delivery system, including suppliers and customers, and has an interim goal of reducing customer emissions by 25 percent by 2035. Consumers expects to meet this goal through carbon offset measures, renewable natural gas, energy efficiency and demand response programs, and the adoption of cost-effective emerging technologies once proven and commercially available. 
+
+CMS Energy&#8217;s and Consumers&#8217; commitment to protecting the environment extends to advancing the principles of environmental justice in current and future operations. These principles center on protecting communities impacted by the companies&#8217; operations, especially those communities that are most vulnerable and may have suffered disparate impacts of environmental harm. 
+
+Advancing environmental justice comes in a variety of forms. For example, Consumers has conducted an environmental justice analysis to help understand the environmental impacts of its clean energy transformation. Similarly, Consumers is using an environmental justice screening tool provided by the State of Michigan in the planning of improvements to the electric and gas distribution system, including prioritizing investments in more vulnerable communities. 
+
+A core tenet of environmental justice is inviting the input of the stakeholders in the local communities where CMS Energy and Consumers operate and invest. The companies are committed to maintaining a transparent dialogue when developing projects, whether in new or existing areas of operation. 
+
+CMS Energy, Consumers, and their subsidiaries are subject to various federal, state, and local environmental regulations for solid waste management, air and water quality, and other matters. Consumers expects to recover costs to comply with environmental regulations in customer rates but cannot guarantee this result. For additional information concerning environmental matters, see Item 1A. Risk Factors, Item 7. Management&#8217;s Discussion and Analysis of Financial Condition and Results of 
+
+Operations&#8212;Outlook, and Item 8. Financial Statements and Supplementary Data&#8212;Notes to the Consolidated Financial Statements&#8212;Note 3, Contingencies and Commitments. 
+
+CMS Energy has recorded a $48 million liability for its subsidiaries&#8217; obligations associated with Bay Harbor and Consumers has recorded a $60 million liability for its obligations at a number of former MGP sites. For additional information, see Item 1A. Risk Factors and Item 8. Financial Statements and Supplementary Data&#8212;Notes to the Consolidated Financial Statements&#8212;Note 3, Contingencies and Commitments. 
+
+Costs related to the construction, operation, corrective action, and closure of solid waste disposal facilities for coal ash are significant. Consumers&#8217; coal ash disposal areas are regulated under Michigan&#8217;s solid waste rules and by the EPA&#8217;s rules regulating CCRs. To address some of the requirements of these rules, Consumers has converted all of its fly ash handling systems to dry systems. In addition, Consumers&#8217; ash facilities have programs designed to protect the environment and are subject to quarterly EGLE inspections. Consumers&#8217; estimate of capital and cost of removal expenditures to comply with regulations relating to ash disposal is $237 million from 2025 through 2029. Consumers&#8217; future costs to comply with solid waste disposal regulations may vary depending on future legislation, litigation, executive orders, treaties, or rulemaking. 
+
+For further information concerning estimated capital expenditures related to environmental matters, see Item 7. Management&#8217;s Discussion and Analysis of Financial Condition and Results of Operations&#8212;Outlook&#8212;Consumers Electric Utility Outlook and Uncertainties&#8212;Electric Environmental Outlook. 
+
+Insurance 
+
+CMS Energy and its subsidiaries, including Consumers, maintain insurance coverage generally similar to comparable companies in the same lines of business. The insurance policies are subject to terms, conditions, limitations, and exclusions that might not fully compensate CMS Energy or Consumers for all losses. A portion of each loss is generally assumed by CMS Energy or Consumers in the form of deductibles and self-insured retentions that, in some cases, are substantial. As CMS Energy or Consumers renews its policies, it is possible that some of the present insurance coverage may not be renewed or obtainable on commercially reasonable terms due to restrictive insurance markets. 
+
+Human Capital 
+
+CMS Energy and Consumers employ a highly trained and skilled workforce comprised of union and non&#8209;union employees. Presented in the following table are the number of employees of CMS Energy and Consumers: 
+
+##TABLE_START December 31 2024 2023 2022 CMS Energy, including Consumers Full-time and part-time employees 8,324 8,356 9,073 Consumers Full-time and part-time employees 8,090 8,144 8,879 ##TABLE_END
+
+At December 31, 2024, unions represented 44 percent of CMS Energy&#8217;s employees and 46 percent of Consumers&#8217; employees. The UWUA represents Consumers&#8217; operating, maintenance, construction, and customer contact center employees. The USW represents Zeeland plant employees. The UWUA and USW agreements expire in 2025. 
+
+The safety of co-workers, customers, and the general public is a priority of CMS Energy and Consumers. Accordingly, CMS Energy and Consumers have worked to integrate a set of safety principles into their business operations and culture. These principles include complying with applicable safety, health, and security regulations and implementing programs and processes aimed at continually improving safety and security conditions. On an annual basis, CMS Energy and Consumers set various safety goals tied to the OSHA recordable incident rate and high-risk injuries. The companies&#8217; OSHA recordable incident rate was 1.71 in 2024 and 1.48 in 2023. The target recordable incident rate for 2025 is 1.00, which, if achieved, would place Consumers within the first quartile of its EEI peer group. High-risk injuries encompass all recordable and non-recordable incidents with the potential for serious injury or fatality. In 2024, the companies recorded 11 high-risk injuries, achieving their goal of less than 13 high-risk injuries. 
+
+Within the utility industry, there is strong competition for rare, high-demand talent, including those related to electric line work, renewable energy generation, technology, and data analytics. In order to address this competition and to be able to meet their human capital needs, CMS Energy and Consumers provide compensation and benefits that are competitive with industry peers. Furthermore, CMS Energy and Consumers have developed a comprehensive talent strategy, the People Strategy, to attract, develop, and retain highly skilled co-workers. The strategy focuses on three areas, which are summarized below. The first two areas listed below focus on creating an environment that attracts and retains top talent and ensuring that all co-workers can thrive and contribute to the companies&#8217; mission and purpose. 
+
+&#8226; Cultivating a Purpose-driven Culture: This goal aims to ensure all co-workers understand how their work contributes to CMS Energy&#8217;s and Consumers&#8217; key strategic goals. 
+
+&#8226; Creating a Breakthrough Employee Experience: A breakthrough employee experience is one that instills pride and ownership in one&#8217;s work. To measure progress toward a breakthrough employee experience, CMS Energy and Consumers assess engagement, empowerment, and diversity, equity, and inclusion efforts using the companies&#8217; culture index. For the year ended December 31, 2024, the companies attained scores of: 
+
+&#9702; 72 percent positive sentiment for engagement, up 11 percentage points from 2023 
+
+&#9702; 65 percent positive sentiment for empowerment, up 17 percentage points from 2023 
+
+&#9702; 73 percent positive sentiment for diversity, equity, and inclusion, up eight percentage points from 2023 
+
+CMS Energy and Consumers aim to continuously improve these scores every year. 
+
+&#8226; Building Skill Sets at Scale: With an overarching goal of ensuring co-workers have the right skills to succeed, CMS Energy and Consumers measure progress in this area through achievement of workforce planning and hiring milestones and through a first-time skill attainment index to evaluate the effectiveness of training. CMS Energy and Consumers develop skill sets in co &#8209; workers through a variety of means, including union apprenticeship programs and yearly trainings for newly required skills. 
+
+This talent strategy allows CMS Energy and Consumers to shape co-workers&#8217; experience and enable leaders to coach and develop co &#8209; workers, source talent, and anticipate and adjust to changing skill sets in the business environment. 
+
+Diversity, Equity, and Inclusion 
+
+As a part of their People Strategy, CMS Energy and Consumers employ a broad and holistic diversity, equity, and inclusion strategy focused on embracing differences. The strategy is aimed at integrating principles of equity and inclusion into every process and co &#8209; worker experience. To measure their success, CMS Energy and Consumers utilize select questions in the annual engagement survey to create a diversity, equity, and inclusion index. For the year ended December 31, 2024, the diversity, equity, and inclusion index score was 73 percent. 
+
+CMS Energy and Consumers are committed to building an inclusive workplace that embraces the diverse makeup of the communities that they serve. The following table presents the composition of CMS Energy&#8217;s and Consumers&#8217; workforce: 
+
+##TABLE_START December 31, 2024 CMS Energy, including Consumers Consumers Percent female employees 26 % 26 % Percent racially or ethnically diverse employees 14 14 Percent employees with disabilities 5 5 Percent veteran employees 10 10 ##TABLE_END
+
+Co &#8209; workers are also empowered to engage in business employee resource groups and events that encourage candid conversations around diversity, equity, and inclusion. These activities enhance personal growth, build stronger connections among co-workers, and contribute to a more inclusive workplace. There are seven business employee resource groups available to all co &#8209; workers; these groups are: 
+
+&#8226; Women in Energy, working toward an inclusive place for all women in the fields they have chosen, from front line to management 
+
+&#8226; the Minority Advisory Panel, promoting a culture of diversity and inclusion among all racial and ethnic minorities through education, leadership, development, and networking 
+
+&#8226; the Veterans Advisory Panel, supporting former and active military personnel and assisting in recruiting and retaining veterans through career development 
+
+&#8226; Genergy, a multigenerational group designed to bridge the gap of learning, networking, and mentoring across the generations of the workforce 
+
+&#8226; the Pride Alliance of Consumers Energy, promoting an inclusive environment that is safe, supportive, and respectful for lesbian, gay, bi-sexual, and transgender persons and allies 
+
+&#8226; Capable, aimed at removing barriers and creating pathways to meaningful work for co-workers of all abilities 
+
+&#8226; Interfaith, a space for co &#8209; workers of all backgrounds to gather and celebrate their unique beliefs, creating an environment of understanding and respect for all faiths, religions, and spiritual beliefs, including those with no faith affiliation 
+
+Information About CMS Energy&#8217;s and Consumers&#8217; Executive Officers 
+
+Presented in the following table are the company positions held during the last five years for each of CMS Energy&#8217;s and Consumers&#8217; executive officers as of February 11, 2025: 
+
+##TABLE_START Name, Age, Position(s) Period Garrick J. Rochow (age 50) 
+
+CMS Energy President, CEO, and Director 12/2020 &#8211; Present Executive Vice President 1/2020 &#8211; 12/2020 Consumers President, CEO, and Director 12/2020 &#8211; Present Executive Vice President 1/2020 &#8211; 12/2020 NorthStar Clean Energy Chairman of the Board, CEO, and Director 12/2020 &#8211; Present Rejji P. Hayes (age 50) 
+
+CMS Energy Executive Vice President and CFO 5/2017 &#8211; Present Consumers Executive Vice President and CFO 5/2017 &#8211; Present NorthStar Clean Energy Executive Vice President, CFO, and Director 5/2017 &#8211; 6/2024 EnerBank Chairman of the Board and Director 10/2018 &#8211; 10/2021 Tonya L. Berry (age 52) 
+
+CMS Energy Senior Vice President 2/2022 &#8211; Present Consumers Senior Vice President 2/2022 &#8211; Present Vice President 11/2018 &#8211; 2/2022 Brandon J. Hofmeister (age 48) 
+
+CMS Energy Senior Vice President 7/2017 &#8211; Present Consumers Senior Vice President 7/2017 &#8211; Present NorthStar Clean Energy Senior Vice President 9/2017 &#8211; 6/2024 ##TABLE_END
+
+##TABLE_START Name, Age, Position(s) Period Shaun M. Johnson (age 46) 
+
+CMS Energy Senior Vice President and General Counsel 5/2019 &#8211; Present Consumers Senior Vice President and General Counsel 5/2019 &#8211; Present NorthStar Clean Energy Senior Vice President, General Counsel, and Director 4/2019 &#8211; 6/2024 EnerBank Senior Vice President and General Counsel 8/2018 &#8211; 6/2020 LeeRoy Wells, Jr. (age 46) 
+
+CMS Energy Senior Vice President 12/2020 &#8211; Present Consumers Senior Vice President 12/2020 &#8211; Present Vice President 8/2017 &#8211; 12/2020 Scott B. McIntosh (age 49) 
+
+CMS Energy Vice President, Controller, and CAO 9/2021 &#8211; Present Vice President and Controller 6/2021 &#8211; 9/2021 Vice President 9/2015 &#8211; 6/2021 Consumers Vice President, Controller, and CAO 9/2021 &#8211; Present Vice President and Controller 6/2021 &#8211; 9/2021 Vice President 9/2015 &#8211; 6/2021 NorthStar Clean Energy Vice President, CAO, and Director 6/2024 &#8211; Present Vice President, Controller, and CAO 9/2021 &#8211; 6/2024 Vice President and Controller 6/2021 &#8211; 9/2021 Vice President 9/2015 &#8211; 6/2021 ##TABLE_END
+
+There are no family relationships among executive officers and directors of CMS Energy or Consumers. The list of directors and their biographies will be included in CMS Energy&#8217;s and Consumers&#8217; definitive proxy statement for their 2025 Annual Meetings of Shareholders to be held May 2, 2025. The term of office of each of the executive officers extends to the first meeting of the Board after the next annual election of Directors of CMS Energy and Consumers (to be held on May 2, 2025). 
+
+Available Information 
+
+CMS Energy&#8217;s internet address is www.cmsenergy.com. CMS Energy routinely posts important information on its website and considers the Investor Relations section, www.cmsenergy.com/investor-relations, a channel of distribution for material information. Information contained on CMS Energy&#8217;s website is not incorporated herein. CMS Energy&#8217;s and Consumers&#8217; annual reports on Form 10&#8209;K, quarterly reports on Form 10&#8209;Q, current reports on Form 8 &#8209; K, and any amendments to those reports filed pursuant to Section 13(a) or 15(d) of the Exchange Act are accessible free of charge on CMS Energy&#8217;s website. These reports are available soon after they are electronically filed with the SEC. Also on CMS Energy&#8217;s website are CMS Energy&#8217;s and Consumers&#8217;: 
+
+&#8226; Corporate Governance Principles 
+
+&#8226; Articles of Incorporation 
+
+&#8226; Bylaws 
+
+&#8226; Charters and Codes of Conduct (including the Charters of the Audit Committee, Compensation and Human Resources Committee, Finance Committee, and Governance, Sustainability and Public Responsibility Committee, as well as the Employee, the Board, and Third Party Codes of Conduct) 
+
+CMS Energy will provide this information in print to any stockholder who requests it. 
+
+The SEC maintains an internet site that contains reports, proxy and information statements, and other information regarding issuers that file electronically with the SEC. The address is www.sec.gov. 
+

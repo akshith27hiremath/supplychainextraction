@@ -1,0 +1,14 @@
+=== SEC 10-K FILING ===
+Company: Wells Fargo & Company
+Ticker: WFC
+Industry: Financial Services - Banking
+Section: Risk Factors (Item 1A)
+Fiscal Year End: 20241231
+Filing Date: 2025-02-25
+========================
+
+ ITEM 1A. RISK FACTORS ##TABLE_END
+
+Information in response to this Item 1A can be found in this report under Item 1 and in the 2024 Annual Report to Shareholders under &#8220;Financial Review &#8211; Risk Factors.&#8221; That information is incorporated into this item by reference. 
+
+##TABLE_START 

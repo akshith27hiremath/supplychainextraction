@@ -1,0 +1,11 @@
+=== SEC 10-K FILING ===
+Company: McDonald's Corporation
+Ticker: MCD
+Industry: Consumer Discretionary - Restaurants
+Section: Risk Factors (Item 1A)
+Fiscal Year End: 20241231
+Filing Date: 2025-02-25
+========================
+
+ Item 1A Risk Factors Page 28 
+

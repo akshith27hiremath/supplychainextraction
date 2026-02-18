@@ -1,0 +1,303 @@
+=== SEC 10-K FILING ===
+Company: T. Rowe Price Group Inc.
+Ticker: TROW
+Industry: Financial Services - Asset Management
+Section: Business Description (Item 1)
+Fiscal Year End: 20241231
+Filing Date: 2025-02-14
+========================
+
+ Item 1. Business. 
+
+T. Rowe Price Group, Inc. ("T. Rowe Price Group", "T. Rowe Price", "the firm", "we", "us", or "our") is a financial services holding company that provides global investment advisory services through its subsidiaries to investors worldwide. We are driven by our purpose: to identify and actively invest in opportunities to help people thrive in an evolving world. With more than 85 years of experience, we provide a broad range of investment solutions across equity, fixed income, multi-asset, and alternative capabilities for clients around the world&#8212; from individuals to advisors to institutions to retirement plan sponsors. We also provide certain investment advisory clients with related administrative services, including distribution, mutual fund transfer agent, accounting, and shareholder services; participant recordkeeping and transfer agent services for defined contribution retirement plans; brokerage; trust services; and non-discretionary advisory services through model delivery. We take an active, independent approach to investing, offering our dynamic perspective and meaningful partnership, so our clients can feel more confident. 
+
+The late Thomas Rowe Price, Jr., founded our firm in 1937, and the common stock of T. Rowe Price Associates, Inc. was first offered to the public in 1986. The T. Rowe Price Group, Inc. corporate holding company structure was established in 2000. Our common stock trades on the NASDAQ Global Select Market under the symbol "TROW". 
+
+Our core capabilities have enabled us to deliver excellent operating results since our initial public offering. We maintain a strong corporate culture focused on delivering superior long-term investment performance and world-class service to our clients. We distribute our broad array of active investment solutions through a diverse set of distribution channels and vehicles to meet the needs of our clients globally. These vehicles include an array of U.S. mutual funds, collective investment trusts, exchange-traded funds, subadvised funds, separately managed accounts, and other sponsored products. The other sponsored products include: open-ended investment products offered to investors outside the U.S., products offered through variable annuity life insurance plans in the U.S., affiliated private investment funds, business development companies, an interval fund, and collateralized loan obligations. 
+
+The investment management industry has been evolving and industry participants are facing several challenging trends including passive investments taking market share from traditional active strategies; continued downward fee pressure; demand for new investment vehicles to meet client needs; and an ever-changing regulatory landscape. 
+
+Despite these challenging trends, we believe there are significant opportunities that align to our core capabilities. Our ongoing financial strength and discipline allows us to respond to these opportunities with several strategic, multi-year initiatives that are designed to strengthen our long-term competitive position and to: 
+
+&#8226; Sustain our leadership position in retirement. 
+
+&#8226; Access growth of the U.S. wealth management channel through improved vehicle capabilities, technology, specialist sales, and content. 
+
+&#8226; Focus on further global growth in select high-opportunity countries where we have existing business by investing more in resources, products, and marketing. 
+
+&#8226; Broaden our reach in the private and alternatives market by leveraging our distribution channels and expanding our investment capabilities. 
+
+&#8226; Enhance our relationships with clients and renew our individual investor base by investing in our ability to provide exceptional service and unique offerings. 
+
+&#8226; Strengthen our distribution technology to enhance the digital client experience and client reporting. 
+
+&#8226; Attract and retain top talent and enable effective hybrid collaboration. 
+
+&#8226; Nurture our brand globally and leverage it effectively across channels and geographies. 
+
+&#8226; Deliver strong financial results and balance sheet strength for our stockholders over the long term. 
+
+Page 2 
+
+&#160; &#160; 
+
+ASSETS UNDER MANAGEMENT (AUM). 
+
+Our consolidated net revenues and net income are derived largely from investment advisory services provided by our subsidiaries, primarily T. Rowe Price Associates (TRPA), T. Rowe Price Investment Management (TRPIM), Oak Hill Advisors (OHA), and T. Rowe Price International Ltd (TRPIL). Our revenues depend largely on the total value and composition of our assets under management. Accordingly, fluctuations in financial markets and in the composition of assets under management impact our revenues and results of operations. 
+
+At December 31, 2024, we had $1,606.6 billion in assets under management, an increase of $162.1 billion from the end of 2023. This increase in assets under management was driven by market appreciation, net of distributions not reinvested, of $205.3 billion, offset by net cash outflows of $43.2 billion. 
+
+In 2024, our target date retirement products experienced net cash inflows of $16.3 billion. The assets under management in our target date retirement products totaled $475.6 billion at December 31, 2024, or 29.6% of our managed assets at December 31, 2024, compared to 28.3% at the end of 2023. 
+
+The following charts show our AUM (in billions) by asset class, client type, geography, and account type as of December 31 for the prior three years: 
+
+##TABLE_START Equity 
+
+Institutional (3) 
+
+Fixed Income, including money market 
+
+Retail (4) 
+
+Multi-Asset (1) 
+
+Alternatives (2) 
+
+##TABLE_END
+
+(1) The underlying AUM of the multi-asset portfolios have been aggregated and presented in this category and not reported in the equity and fixed income rows. 
+
+(2) The alternatives asset class includes strategies authorized to invest more than 50% of its holdings in private credit, leveraged loans, mezzanine, real assets/CRE, structured products, stressed/distressed, non-investment grade CLOs, special situations, business development companies, or that have absolute return as its investment objective. Generally, only those strategies with longer than daily liquidity are included. Unfunded capital commitments of $16.2 billion at December 31, 2024, $11.6 billion at December 31, 2023, and $10.5 billion at December 31, 2022 are not reflected in AUM above. 
+
+(3) Institutional includes assets sourced from institutions along with defined contribution assets that are sourced through intermediaries and our full-service recordkeeping business. 
+
+(4) Retail includes assets sourced through our direct-marketed business and financial intermediaries. 
+
+Page 3 
+
+&#160; &#160; 
+
+##TABLE_START United States U.S. Defined Contribution APAC, EMEA, Canada Other Retirement Other Accounts ##TABLE_END
+
+Additional information concerning our assets under management, results of operations, and financial condition during the past three years is contained in Part II, Item 7. Management&#8217;s Discussion and Analysis of Financial Condition and Results of Operations as well as our consolidated financial statements, which are included in Item 8. of this Form 10-K. 
+
+INVESTMENT MANAGEMENT SERVICES. 
+
+Investment Capabilities 
+
+We manage a broad range of investment strategies in equity, fixed income, multi-asset, and alternatives across sectors, styles and regions. Our strategies are designed to meet the varied and changing needs and objectives of investors and are delivered across a range of vehicles. We also offer specialized advisory services, including management of stable value investment contracts, customized multi-asset solutions, and a distribution management service for the disposition of equity securities our clients receive from third-party venture capital investment pools. 
+
+Page 4 
+
+&#160; &#160; 
+
+The following tables set forth our broad investment capabilities as of December 31, 2024. 
+
+##TABLE_START Equity Growth Core Value Concentrated Integrated (Quantitative &#38; Fundamental) Impact U.S.: All-Cap, Large-Cap, Mid-Cap, Small-Cap, Sectors Large-Cap, Mid-Cap, Small-Cap Large-Cap, Mid-Cap, Small-Cap Large-Cap (Value) Large-Cap (Growth &#38; Value, Lower Volatility), Multi-Cap, Small-Cap Large-Cap Global / International: All-Cap, Large-Cap, Small-Cap, Sectors, Regional Large-Cap Large-Cap, Regional Large-Cap, Regional Large-Cap (Core) Large-Cap ##TABLE_END
+
+##TABLE_START Fixed Income Cash Low Duration High Yield / Bank Loans Government Securitized Investment Grade Credit U.S.: Taxable Money, Tax-Exempt Money Stable Value, Short-Term Bond, Short Duration Income, Ultra-Short Term Bond Credit Opportunities, Floating Rate, High Yield Inflation Protection, Treasury Securitized Credit, CLO, GNMA Investment Grade, Corporate Income Bond Global / International: N/O N/O Euro High Yield, High Income, Global High Yield Global Government Bond N/O Euro Investment Grade Corporate, Global Investment Grade Corporate ##TABLE_END
+
+##TABLE_START Multi-Sector Dynamic Suite Emerging Markets Municipal (Tax-Free) Impact U.S.: QM Bond, Core Bond, Core Plus, Investment Grade Core, Total Return N/O N/O High Yield, Intermediate Muni, Intermediate, Long-Term, Short/Intermediate N/O Global / International: Global Multi-Sector, Global Aggregate, International Bond, Euro Aggregate Dynamic Credit, Dynamic Global Bond, Dynamic Global Bond Investment Grade, Dynamic Emerging Markets Bond Bond, Corporate, Corporate High Yield, Investment Grade, Local Currency, Asia Credit N/O Global Impact Credit ##TABLE_END
+
+N/O - Not offered 
+
+##TABLE_START Multi-Asset U.S. / Global / International: Target Date, Custom Target Date Target Allocation Global Allocation Global Income Managed Volatility Custom Solutions Real Assets Retirement Income ##TABLE_END
+
+##TABLE_START Alternatives U.S. / Global / International: Private Credit Leveraged Loans Mezzanine Real Assets / CRE Structured Products Stressed / Distressed CLOs - Non-Investment Grade Special Situations MA Alternatives ##TABLE_END
+
+Page 5 
+
+&#160; &#160; 
+
+Our research staff conducts fundamental and quantitative security analysis primarily from offices located in the U.S. and U.K. with additional staff based in Australia, China, Hong Kong, Japan, and Singapore. We also use research provided by brokerage firms and security analysts in a supportive capacity and information received from private economists, political observers, commentators, government experts, and market analysts. 
+
+We introduce new strategies, investment vehicles, or other products to complement and expand our investment offerings, to respond to competitive developments in the financial marketplace, and to meet the changing needs of our clients. A new strategy is solely dependent on our belief we have the appropriate investment management expertise and its objective will be useful to investors over a long period. 
+
+We typically provide seed capital for certain investment products to begin building an investment performance history in advance of the portfolio receiving sustainable client assets. The length of time we hold our seed capital investment will vary for each investment product as it is highly dependent on how long it takes to generate cash flows into the product from unrelated investors or, in the case of certain alternative products, the investment term. Generally, we ensure the investment product has a sustainable level of assets from unrelated shareholders before we consider redemption of our seed capital investment in order to maintain the product's net asset value or its performance record. At December 31, 2024, we had seed capital investments in our products of $1.3 billion. Additionally, we invest our capital in certain alternative products we manage to further align our interest with those of our clients. These investments are commonly referred to as co-investments and totaled $0.3 billion at December 31, 2024. 
+
+We may also close or limit investments to new investors across investment products in order to maintain the integrity of the investment strategy and to protect the interests of its existing shareholders and investors. At present, the following strategies, which represent about 7% of total assets under management at December 31, 2024, are generally closed to new investors: 
+
+##TABLE_START Strategy Year closed U.S. Small-Cap Core 2013 Capital Appreciation 2014 ##TABLE_END
+
+Distribution Channels and Products 
+
+We distribute our products across a diversified client base across five primary distribution channels in three broad geographical regions: Americas; Europe, Middle East and Africa ("EMEA"); and Asia Pacific ("APAC"). We service clients in 54 countries around the world. Investors domiciled outside the U.S. represented about 9% of total assets under management at the end of 2024. 
+
+The following table outlines the five distribution channels and products through which our assets under management are sourced as of December 31, 2024. 
+
+Page 6 
+
+&#160; &#160; 
+
+##TABLE_START Vehicle Retail Institutional Americas financial intermediaries EMEA &#38; APAC financial intermediaries Individual U.S. investors on a direct basis U.S. Defined Contribution Institutional investors U.S. Mutual Funds x x x x Collective Investment Trusts x x Exchange-Traded Funds x x x College Savings Plans x x Model Portfolios x x x (6) 
+
+Separately Managed Accounts (SMAs) (1) 
+
+x x Subadvised Accounts x x Separate Accounts x x x 
+
+SICAVs (2) / FCPs (3) 
+
+x x Canadian Pooled Funds x x 
+
+OEICs (4) 
+
+x x 
+
+Japanese ITMs (5) 
+
+x x Australian Unit Trusts x x Private Funds x Collateralized Loan Obligations x Business Development Company (BDC) x x ##TABLE_END
+
+(1) Includes both model delivery and manager traded SMAs, . (2) Soci&#233;t&#233; d'Investissement &#224; Capital Variable (Luxembourg), (3) Fonds Commun de Placement (Luxembourg), (4) Open-Ended Investment Company (U.K.), (5) Japanese Investment Trust Management Funds, (6) Provided through our ActivePlus and Retirement Advisory Service Portfolios. 
+
+INVESTMENT ADVISORY FEES. 
+
+We derive substantially all of our net revenue from investment advisory fees that are earned pursuant to agreements with our sponsored products and clients. Nearly 57% of our investment advisory fees are earned from our sponsored U.S. mutual funds, with the remaining investment advisory fees earned from our collective investment trusts, subadvised funds, separately managed accounts, and other sponsored products. The other sponsored investment portfolios include: open-ended investment products offered to investors outside the U.S., products offered through variable annuity life insurance plans in the U.S., exchange traded funds, affiliated private investment funds, business development companies, and sponsored collateralized loan obligations. 
+
+Our investment advisory fees are generally computed using the value of assets under management at a contracted annual fee rate or an effective fee rate for those products with a tiered-fee rate structure. For the majority of our revenue, the value of the assets under management used to calculate the fees are based on a daily valuation. The contracted fee rate(s) applied to the fund or account&#8217;s assets under management will vary depending on the services provided, the asset class, and vehicle. For example, fee rates are typically higher for equities and alternatives compared to multi-asset and fixed income products. Additionally, fees rates are typically higher for commingled vehicles including U.S. mutual funds, private investment funds and collective investment trusts compared to separately managed accounts and subadvised funds. 
+
+Investment management agreements typically provide the ability for termination upon relatively short notice with little or no penalty. Specifically, our sponsored U.S. mutual fund investment management agreements must be approved, and fees are annually reviewed by the Boards of the respective funds, including a majority of directors who are not interested persons of the funds or of T. Rowe Price Group (as defined in the Investment Company Act of 1940). Additionally, fund shareholders must approve material changes to these investment management agreements. Each agreement automatically terminates in the event of its assignment (as defined in the Investment Company Act) and, generally, either party may terminate the agreement without penalty after a 60-day notice. The termination of one or more of the U.S. mutual fund agreements could have a material adverse effect on our results of operations. 
+
+Page 7 
+
+&#160; &#160; 
+
+We also earn performance-based investment advisory fees on certain separately managed accounts and affiliated private investment funds. These performance-based fees are recognized and reported separately in the consolidated income statement when performance returns exceed the stated hurdle at the end of the performance period, which can lead to an uneven recognition pattern in a given year. 
+
+We distribute certain of our sponsored products outside the U.S. through distribution agents and other financial intermediaries. The fees we earn for distributing and marketing these products are part of the investment advisory fees earned for managing the product assets. We recognize any related distribution fees paid to financial intermediaries in distribution and servicing costs. 
+
+CAPITAL ALLOCATION-BASED INCOME. 
+
+We recognize income earned from general partner interests in certain affiliated private investment funds that are entitled to a disproportionate allocation of income, also referred to as carried interest. We record our proportionate share of the investment funds' income assuming the funds were liquidated at each reporting date pursuant to each investment fund's governing agreements. The income will fluctuate period-to-period and the realization of accrued carried interest occurs over a number of years. A portion of this income is allocated to certain employees that have non-controlling interests in the entities that hold the general partner's investments. 
+
+ADMINISTRATIVE, DISTRIBUTION, AND SERVICING FEES. 
+
+Administrative Services 
+
+We provide certain ancillary administrative services to our investment advisory clients. These administrative services are provided by several of our subsidiaries and include mutual fund transfer agent, fund/portfolio accounting, distribution, and shareholder services; recordkeeping services for defined contribution retirement plans investing in our sponsored vehicles and vehicles outside the T. Rowe Price complex; transfer agent services for defined contribution retirement plans investing in our sponsored U.S. mutual funds; brokerage; trust services; and non-discretionary advisory services. 
+
+Distribution and Servicing 
+
+Our subsidiary, T. Rowe Price Investment Services, is the principal distributor of our U.S. mutual funds and contracts with third-party financial intermediaries who distribute these share classes. Certain of the U.S. mutual funds offer Advisor Class and R Class shares that are distributed to investors and defined contribution retirement plans, respectively. These share classes pay 12b-1 fees of 25 and 50 basis points, respectively, out of fund assets, for distribution, administration, and personal services. In addition, U.S. mutual funds offered to investors through variable annuity life insurance plans have a share class that pays a 12b-1 fee of 25 basis points. We pay all of the 12b-1 fees earned to financial intermediaries who source assets under management into these share classes and provide distribution, administration, and personal services on our behalf. 
+
+REGULATION. 
+
+All aspects of our business are subject to extensive federal, state, and foreign laws and regulations. These laws and regulations are primarily intended to benefit or protect our clients and product shareholders. They generally grant supervisory agencies and bodies broad administrative powers, including the power to limit or restrict the conduct of our business if we fail to comply with laws and regulations. Possible sanctions that may be imposed on us, if we fail to comply, include the suspension of individual employees, limitations on engaging in certain business activities for specified periods of time, revocation of our investment adviser and other registrations, censures, and fines. Furthermore, the regulations to which we are subject continue to change over time, resulting in uncertainty for our business as we must adapt to new laws and regulatory regimes and could significantly increase our reporting, disclosure and compliance obligations, including for cybersecurity and climate-related disclosures. 
+
+As a global company which offers its products to customers in a variety of jurisdictions, our subsidiaries are registered with or licensed by various U.S. and/or non-U.S. regulators. We are subject to various securities/financial services, compliance, corporate governance, disclosure, privacy, cybersecurity, technology, anti-bribery and anti-corruption, anti-money laundering, anti-terrorist financing, and economic, trade and sanctions laws and regulations, both domestically and internationally, as well as to various cross-border rules and regulations, and the data 
+
+Page 8 
+
+&#160; &#160; 
+
+protection laws and regulations of numerous jurisdictions, including the General Data Protection Regulation (&#8220;GDPR&#8221;) of the European Union (&#8220;EU&#8221;) and the California Consumer Privacy Act (&#8220;CCPA&#8221;). We also must comply with complex and changing tax regimes in the jurisdictions where we operate our business. 
+
+The following table shows the securities and financial services regulator to certain of our subsidiaries: 
+
+&#160; 
+
+##TABLE_START Regulator T. Rowe Price Entity Within the U.S. Securities &#38; Exchange Commission &#160;- T. Rowe Price Associates &#160;- T. Rowe Price Hong Kong &#160;- T. Rowe Price International &#160;- T. Rowe Price Japan &#160;- T. Rowe Price Australia &#160;- T. Rowe Price Singapore &#160;- T. Rowe Price (Canada) &#160;- T. Rowe Price Advisory Services &#160;- T. Rowe Price Investment Management &#160;- Oak Hill Advisors &#160;- Oak Hill Advisors (Europe) &#160;- OHA (UK) &#160;-OHA Private Credit Advisors 
+
+&#160;- OHA Private Credit Advisors II 
+
+All entities above are registered as investment advisers under the Investment Advisers Act of 1940, which imposes substantive regulation around, among other things, fiduciary duties to clients, transactions with clients, effective compliance programs, conflicts of interest, advertising, recordkeeping, reporting, and disclosure requirements. 
+
+State of Maryland, Office of Financial Regulation &#160;- T. Rowe Price Trust Company Outside the U.S. Financial Conduct Authority &#160;- T. Rowe Price International &#160;- T. Rowe Price UK 
+
+&#160;- Oak Hill Advisors (Europe) 
+
+&#160;- OHA (UK) Securities and Futures Commission &#160;- T. Rowe Price Hong Kong &#160;- Oak Hill Advisors (Hong Kong) Monetary Authority of Singapore &#160;- T. Rowe Price Singapore Several provincial securities commissions in Canada &#160;- T. Rowe Price (Canada) Commission de Surveillance du Secteur Financier &#160;- T. Rowe Price (Luxembourg) Management S&#224;rl &#160;- OHA Services S&#224;rl Australian Securities and Investments Commission &#160;- T. Rowe Price Australia &#160;- Oak Hill Advisors (Australia) Pty Japan Financial Services Agency &#160;- T. Rowe Price Japan 
+
+Swiss Financial Market Supervisory Authority 
+
+&#160;- T. Rowe Price (Switzerland) ##TABLE_END
+
+Serving the needs of retirement savers is an important focus of our business. Such activities are subject to regulators such as the U.S. Department of Labor, and applicable laws and regulations including the Employee Retirement Income Security Act of 1974 ("ERISA"). 
+
+Registrations 
+
+&#8226; Our subsidiaries providing transfer agent services, T. Rowe Price Services and T. Rowe Price Retirement Plan Services, are registered under the Securities Exchange Act of 1934. 
+
+&#160; 
+
+&#8226; T. Rowe Price Investment Services (TRPIS) is an SEC registered introducing broker-dealer and member of the Financial Industry Regulatory Authority ("FINRA") and the Securities Investor Protection Corporation. This 
+
+Page 9 
+
+&#160; &#160; 
+
+subsidiary is the principal underwriter and distributor for our sponsored U.S. mutual funds and exchange-traded funds, and may also offer and make recommendations for certain funds that are not offered to the general public such as privately placed funds. Investors may open a brokerage account with TRPIS in order to buy and sell securities. Pershing, a third-party clearing broker and an affiliate of BNY Mellon, maintains our brokerage&#8217;s customer accounts and clears all transactions. 
+
+&#160; 
+
+&#8226; T. Rowe Price Associates and certain subsidiaries are registered as commodity trading advisors and/or commodity pool operators with the Commodity Futures Trading Commission and are members of the National Futures Association. 
+
+Net Capital Requirements 
+
+Certain subsidiaries are subject to net capital requirements, including those of various federal, state, and international regulatory agencies. Each of our subsidiary's net capital, as defined, meets or exceeds all minimum requirements as of December 31, 2024. 
+
+&#160; 
+
+For further discussion of the potential impact of current or proposed legal or regulatory requirements, please see the Legal and Regulatory risk factors included in Item 1A. of this Form 10-K. 
+
+COMPETITION. 
+
+As a member of the financial services industry, we are subject to substantial competition in all aspects of our business. A significant number of proprietary and other sponsors&#8217; investment products are sold to the public by other investment management firms, broker-dealers, mutual fund companies, banks, and insurance companies. We compete with brokerage and investment banking firms, insurance companies, banks, traditional and alternative asset management companies, hedge funds, and other financial institutions and funds in all aspects of our business and in every country in which we offer our products and services. Some of these financial institutions have greater resources, may have more developed brand awareness in particular markets, or offer additional services to clients than we do. We compete with other providers of investment advisory services based primarily on the availability and objectives of the investment products offered, investment performance, fees and related expenses, and the scope and quality of investment advice and other client services. 
+
+We have and will continue to face significant competition from passive oriented investment strategies. As a result, such products have taken market share from active managers. While we cannot predict how much market share these competitors will continue to gain, we believe there will always be demand for good active management investment products. 
+
+In order to maintain and enhance our competitive position, we may review acquisition and venture opportunities and, if appropriate, engage in discussions and negotiations that could lead to an acquisition transaction or other financial relationships with another entity. 
+
+HUMAN CAPITAL. 
+
+At T. Rowe Price, our people are our greatest asset. Our culture of collaboration, diversity and inclusion enables us to identify and challenge our best ideas to arrive at well-informed decisions for our clients. To attract and retain the highest quality talent, we invest in the associate experience and develop talent and succession plans; deliver individual and firmwide training and development opportunities for our associates to learn and grow; and provide strong, competitive, and regionally specific benefits and programs that promote the health and wellness of our associates. 
+
+As of December 31, 2024, we employed 8,158 associates, an increase of 3.2% from the 7,906 associates employed at the end of 2023. We add temporary and part-time personnel to complement our staff from time to time to meet periodic and special project demands, primarily for technology and collective investment fund administrative services. 
+
+Page 10 
+
+&#160; &#160; 
+
+Investing In Our People 
+
+To help our clients achieve their long-term investment goals, we help our associates achieve their long-term career goals. We continuously seek to identify new opportunities for our associates to expand their experience and grow their skills while cultivating an environment that allows them to be and bring their best selves to work every day. As a result of our associates developing these skills, we can promote from within. We fill approximately one-third of our open positions with internal applicants, and most of our portfolio managers have been promoted from within. We facilitate the professional development of our associates by advancing their knowledge, skills, and experience; providing them access to in-person, virtual, and online training programs; and offering a generous tuition reimbursement program. Our comprehensive learning platform allows associates to grow in ways that matter to them, while offering customized and bespoke learning paths to build critical capabilities that advance our business priorities. 
+
+We encourage associates to participate in one of the four mentorship programs offered by the firm, which include mentoring, reciprocal mentoring, and mentor circle programs. Launched in 2022 and continuously enhanced, T. Rowe Price&#8217;s mentorship program enrollment has grown across the firm. 
+
+We believe a critical driver of our firm&#8217;s future growth is our ability to cultivate leaders. Our leaders balance business credibility, accountability, and leadership capability to maximize potential, drive client value, and activate our culture. Reflecting this, we offer leadership experiences that include a series of leadership speaker events and access to virtual and in-person leadership development programs led by professors at leading universities and institutions. 
+
+Attracting and Retaining Talent 
+
+We recruit and engage candidates with different backgrounds and experiences who bring new perspectives. Our talent acquisition team continually enhances our recruitment and outreach strategies for all qualified applicants. Our talent strategy has garnered recognitions, including Forbes&#8217; World&#8217;s Best Employers, World's Most Admired Companies from Fortune, Top Workplaces Culture Excellence from Energage, and America's Most Responsible Companies from Newsweek, among others. 
+
+We publish our Equal Employment Opportunity ("EEO") data on our website at https://www.troweprice.com/content/dam/trowecorp/Pdfs/eeo-fact-sheet.pdf. In addition, we publish our annual sustainability report, which includes transparency into our data, a copy of which can be found on our website at https://www.troweprice.com/corporate/us/en/what-we-do/esg-approach/esg-corporate.html. 
+
+Offering Benefits to Further Our Commitment 
+
+We offer employee benefit solutions, including both health care and retirement benefits, where applicable; fitness club reimbursement; life insurance; and an Employee Assistance Program to support well-being. Benefit competitiveness and design is assessed for a given country, and offerings reflect our global principles and local market practice. For example, retirement programs are uniquely designed to support associates in meeting retirement goals while also reflecting regional and country-specific practices in APAC, EMEA, and North America. 
+
+Focus on Family 
+
+We have always emphasized the importance of spending quality time away from work. In addition to generous vacation time, the firm offers fully paid maternity leave for birth mothers and fully paid parental leave to all new mothers and fathers. We also provide adoption assistance to associates looking to expand their families. In the U.S., the UK, and Canada, we offer our associates backup childcare and elder care. We also launched an APAC Family Program working group designed to support working parents and caregivers throughout the region in the workplace. 
+
+AVAILABLE INFORMATION. 
+
+We intend to use our website, troweprice.com, as means of disclosing material non-public information and for complying with our disclosure obligations under Regulation FD. These disclosures will be included in the Investor Relations section of our website, investors.troweprice.com. We make our annual reports on Form 10-K, quarterly reports on Form 10-Q, current reports on Form 8-K, and amendments to those reports filed or furnished pursuant to 
+
+Page 11 
+
+&#160; &#160; 
+
+Section 13(a) of the Exchange Act, available free of charge in this section of our website as soon as reasonably practicable after they have been filed with the SEC. In addition, our website includes the following information: 
+
+&#8226; our financial statement information from our periodic SEC filings in the form of XBRL data files that may be used to facilitate computer-assisted investor analysis; 
+
+&#8226; corporate governance information including our governance guidelines, committee charters, senior officer code of ethics and conduct, and other governance-related policies; 
+
+&#8226; other news and announcements that we may post from time to time that investors might find useful or interesting, including our monthly assets under management disclosure and periodic investor presentations; and 
+
+&#8226; opportunities to sign up for email alerts and RSS feeds to have information pushed in real time. 
+
+Accordingly, investors should monitor this section of our website, in addition to following our press releases, SEC filings, and public webcasts, all of which will be referenced on the website. Unless otherwise expressly stated, the information found on our website is not incorporated into this or any other report we file with, or furnish to, the SEC. Specifically, information in our sustainability report is not incorporated by reference into this Form 10-K. 
+
+The SEC maintains a website that contains the materials we file with the SEC at www.sec.gov. 
+

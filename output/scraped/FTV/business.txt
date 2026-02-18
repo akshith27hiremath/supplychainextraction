@@ -1,0 +1,225 @@
+=== SEC 10-K FILING ===
+Company: Fortive Corporation
+Ticker: FTV
+Industry: Industrials - Industrial Technology
+Section: Business Description (Item 1)
+Fiscal Year End: 20241231
+Filing Date: 2025-02-25
+========================
+
+ ITEM 1. BUSINESS 
+
+General 
+
+Fortive Corporation is a provider of essential technologies for connected workflow solutions across a range of attractive end-markets. Our strategic segments - Intelligent Operating Solutions, Precision Technologies, and Advanced Healthcare Solutions - include well-known brands with leading positions in their markets. Our businesses design, develop, manufacture, and service professional and engineered products, software, and services, building upon leading brand names, innovative technologies, and significant market positions. We are headquartered in Everett, Washington and have a workforce of more than 18,000 research and development, manufacturing, sales, distribution, service, and administrative professionals in more than 50 countries around the world. 
+
+On September 4, 2024, we announced our intention to separate our Precision Technologies segment business into an independent publicly-traded company (the &#8220;Separation&#8221;), which will be named Ralliant. The Separation will create (i) a technology solutions company, retaining the Fortive name, with a portfolio of the brands currently operating under Fortive&#8217;s Intelligent Operating Solutions and Advanced Healthcare Solutions business segments, focused on resilient, high-quality recurring growth by delivering productivity and safety to customers, and (ii) a global technology company consisting of our brands currently operating under the Precision Technologies segment with a focus on precision instruments and highly engineered products essential for breakthrough innovation and aligned to powerful secular trends. The Separation is intended to qualify as a tax-free spin-off for Fortive shareholders for U.S. federal income tax purposes. The Company is targeting completion of the Separation early in the third quarter of 2025, subject to the satisfaction of certain conditions, including, among others, final approval of Fortive&#8217;s Board of Directors, satisfactory completion of financing, receipt of a favorable opinion of legal counsel and/or a private letter ruling from the U.S. Internal Revenue Service with respect to the tax treatment of 
+
+Table of Contents 
+
+the transaction for U.S. federal income tax purposes, the effectiveness of a Form 10 registration statement filed with the SEC, and other regulatory approvals. 
+
+Fortive Corporation is a Delaware corporation and was incorporated in 2015 in connection with the separation of Fortive from Danaher Corporation (&#8220;Danaher&#8221; or &#8220;Former Parent&#8221;) on July 2, 2016 as an independent, publicly-traded company, listed on the New York Stock Exchange. 
+
+In this Annual Report, the terms &#8220;Fortive&#8221; or the &#8220;Company&#8221; refer to either Fortive Corporation or to Fortive Corporation and its consolidated subsidiaries, as the context requires. Unless otherwise indicated, all amounts in this Annual Report refer to continuing operations. 
+
+Fortive Business System 
+
+Our teams across our operating companies are united by our culture of continuous improvement &#8211; characterized by the high expectations, inclusion, humility, and transparency embodied in the Fortive Business System (&#8220;FBS&#8221;). This cultural foundation is reinforced by the rigor of our disciplined operating cadence. FBS enables us to operate our businesses with a focus on relentless execution, powered by our mindset and a set of tools and best practices consistently applied across our portfolio. We are committed to delivering on our financial commitments and engaging our leaders and teams to accelerate and sustain progress in every aspect of the business, including new product development and commercialization, finance, human capital management, and sustainability. We are continually evolving FBS to meet the changing needs of our portfolio and incorporating new technology enablers, like artificial intelligence and machine learning, to drive faster growth, more productivity, and greater impact. The execution of our disciplined acquisition strategy is strengthened by the value FBS creates and is a critical component of how we achieve sustained results over time. 
+
+Purpose and Values 
+
+We are guided by our shared purpose to deliver essential technology for the people who accelerate progress. We strive to accelerate transformation in high-impact fields, such as workplace safety, engineering, and healthcare, delivering high-tech solutions and high impact for engineers, scientists, frontline workers, and patients around the world. 
+
+Our values guide how we deliver every day for our stakeholders: 
+
+We build extraordinary teams for extraordinary results. 
+
+We believe we are more together, and we all have something unique to offer as we come together to solve problems no one could solve alone, committed to a strong and inclusive culture. 
+
+Customer success inspires our innovation . 
+
+We believe our most important breakthroughs are the ones that help our customers succeed, and we strive to break down barriers and forge new paths to world-changing innovations to move our customers forward. 
+
+Kaizen is our way of life . 
+
+We know we can always do and be better. Our commitment to continuous improvement, grounded in our FBS inspires us to approach our work with curiosity. We are always growing and learning. 
+
+We compete for our shareholders . 
+
+We believe in prioritizing trust, sustainability, and positive impact to create long-term value for all of our stakeholders, including our shareholders, our employees, our customers and our communities. 
+
+Reportable Segments 
+
+We operate and report our results in three segments, Intelligent Operating Solutions, Precision Technologies, and Advanced Healthcare Solutions, each of which is further described below. 
+
+Intelligent Operating Solutions 
+
+Our Intelligent Operating Solutions segment provides advanced instrumentation, software and services to tens of thousands of customers enabling their mission-critical workflows. These offerings include electrical test &#38; measurement, facility and asset lifecycle software applications, connected worker safety and compliance solutions across a range of vertical end markets, including manufacturing, process industries, healthcare, utilities and power, communications and electronics, among others. 
+
+Table of Contents 
+
+Typical users of these safety, productivity and sustainability solutions include electrical engineers, electricians, electronic technicians, EHS professionals, network technicians, facility managers, first-responders, and maintenance professionals. 
+
+Products and services within our Intelligent Operating Solutions segment are marketed under a variety of leading brands, including ACCRUENT, FLUKE, GORDIAN, INDUSTRIAL SCIENTIFIC, INTELEX, PRUFTECHNIK, and SERVICECHANNEL. 
+
+Precision Technologies 
+
+On September 4, 2024, we announced our intention to separate our Precision Technologies segment into an independent publicly traded company, subject to the satisfaction of certain conditions, including, among others, final approval of Fortive&#8217;s Board of Directors, satisfactory completion of financing, receipt of a favorable opinion of legal counsel and/or a private letter ruling from the U.S. Internal Revenue Service with respect to the tax treatment of the transaction for U.S. federal income tax purposes, the effectiveness of a Form 10 registration statement filed with the SEC, and other regulatory approvals. 
+
+Our Precision Technologies segment helps solve tough technical challenges to speed breakthroughs in a wide range of applications, from food and beverage production and manufacturing to next-generation electric vehicles and clean energy, as our customers seek new test solutions to enable the electrification and connectivity of everything. Our expertise in materials, methods and measurements are reflected in our electrical test &#38; measurement and sensing and material technologies offered to a broad set of customers and vertical end markets, including industrial, power and energy, automotive, medical equipment, food and beverage, aerospace and defense, semiconductor, and other general industries. Customers for these products and services include design engineers for advanced electronic devices and equipment, process and quality engineers focused on improved process capability and productivity, facility maintenance managers driving increased uptime, and other customers for whom precise measurement, reliability, and compliance are critical in their applications. 
+
+Products and services in our Precision Technologies segment are marketed under a variety of brands, including ANDERSON-NEGELE, GEMS, SETRA, HENGSTLER-DYNAPAR, QUALITROL, PACIFIC SCIENTIFIC, KEITHLEY and TEKTRONIX. 
+
+Advanced Healthcare Solutions 
+
+Our Advanced Healthcare Solutions segment supplies critical workflow solutions enabling healthcare providers to deliver exceptional patient care more efficiently. Our offerings include instrument sterilization solutions, instrument tracking, biomedical test tools, radiation detection and safety monitoring, and end-to-end clinical productivity software and solutions. Our healthcare offerings help ensure critical safety standards are met, instruments and operating rooms are working at peak performance, and complex procedures are followed accurately in these mission-critical healthcare environments. 
+
+Products and services in our Advanced Healthcare Solutions segment are marketed under a variety of brands, including ASP, CENSIS, CENSITRAC, EVOTECH, FLUKE BIOMEDICAL, LANDAUER, PROVATION, RAYSAFE, and STERRAD. 
+
+************************************ 
+
+The following discussion includes information common to all of our segments. 
+
+Materials 
+
+Our manufacturing operations employ a wide variety of raw materials, including electronic components, steel, plastics and other petroleum-based products, aluminum, and copper. Prices of oil and gas affect our costs for freight and utilities. We purchase raw materials from a large number of independent sources around the world. Tariffs affect our costs for impacted materials or components we import into the United States. Based on allocation of annual spend among our various suppliers, no single supplier is material. However, some components that require particular specifications or qualifications are dependent on a single supplier or a limited number of suppliers that can readily provide such components. We utilize a number of techniques to address potential disruption in and other risks relating to our supply chain, including in certain cases the use of safety stock, alternative materials that meet the quality and regulatory requirements, and qualification of multiple supply sources. While the remediation efforts taken by certain jurisdictions in response to events, such as the COVID-19 pandemic and the disruptions from the Ukraine/Russia conflict, have raised material and shipping costs, our supply chain was responsive to these dynamics, and we implemented solutions, including through FBS and working collaboratively with our suppliers, to effectively support our operations, and help countermeasure production material shortages and distribution limitations. For a further discussion of risks related to the materials and components required for our operations, please refer to &#8220;Item 1A. Risk Factors.&#8221; 
+
+Table of Contents 
+
+Intellectual Property 
+
+We own numerous patents, trademarks, copyrights, and trade secrets and hold licenses to use intellectual property owned by others. Although in aggregate our intellectual property is important to our operations, we do not consider any single patent, trademark, copyright, trade secret, or license to be of material importance to any segment or to the business as a whole. From time to time, we engage in litigation to protect our intellectual property rights. For a discussion of risks related to our intellectual property, please refer to &#8220;Item 1A. Risk Factors.&#8221; All capitalized brands and product names throughout this document are trademarks owned by, or licensed to, Fortive. 
+
+Competition 
+
+We believe that we are a leader in many of our served markets. Although our businesses generally operate in highly competitive markets, our competitive position cannot be determined accurately in the aggregate or by segment, since none of our competitors offer all of the same product and service lines or serve all of the same markets as we do. Because of the range of the products and services we sell and the variety of markets we serve, we encounter a wide variety of competitors, including larger companies or divisions of larger companies with substantial sales, marketing, research, and financial capabilities, as well as well-established regional competitors who are more specialized than we are in particular markets. We face increased competition in a number of our served markets as a result of the entry of competitors based in low-cost manufacturing locations, and increasing consolidation in particular markets. The number of competitors varies by product and service line. Our management believes that we have a market leadership position in most of the markets we serve. Key competitive factors vary among our businesses and product and service lines, but include the specific factors noted above with respect to each particular business and typically also include price, quality, performance, delivery speed, applications expertise, distribution channel access, service and support, technology and innovation, breadth of product, service and software offerings, and brand name recognition. For a discussion of risks related to competition, please refer to &#8220;Item 1A. Risk Factors.&#8221; 
+
+Seasonal Nature of Business 
+
+General economic conditions impact our business and financial results, and certain of our businesses experience seasonal and other trends related to the industries and end markets that they serve. For example, sales of capital equipment and sterilization consumables are often stronger in the fourth calendar quarter and sales to OEMs are often stronger immediately preceding and following the launch of new products. However, as a whole, we are not subject to material seasonality. 
+
+Human Capital Management 
+
+Fortive is a global team, over 18,000 strong, energized by a powerful purpose. Our people strategy centers on empowering inclusive teams working together to solve problems no one could solve alone. We intentionally seek out different skills, backgrounds, and voices to deliver results for our customers and fulfill our employee promise &#8211; For you. For us. For growth. Our people strategy is defined by this inclusive growth culture and is advanced through FBS and our career development and reward systems. We continually measure, review, and refine our people strategy through measured employee experience processes. These key elements enable us to accelerate progress for our customers, our teams, and the world. 
+
+Inclusive Growth Culture 
+
+We are more together. Our inclusive growth culture sets the tone for Fortive&#8217;s people strategy and drives Fortive&#8217;s success. 
+
+We know that a workforce empowered by inclusivity, continuous improvement, and FBS creates extraordinary long-term value for our customers, people and shareholders. We are focused on cultivating an inclusive workplace where everyone can contribute to their fullest potential, attracting and retaining top talent from a wide variety of candidate sources, and sustaining policies and practices to ensure that no group is inadvertently disadvantaged. Fortive is committed to adhering to EEO (equal employment opportunity) principles. All people are evaluated through a neutral merit-based process. We do not consider race, ethnicity, gender, or any other protected trait in our hiring, promotional, or other processes. 
+
+Our Board of Directors, along with the Compensation Committee, also oversee our inclusive growth culture practices as an integral part of our people strategy and measurement actions. 
+
+We are committed to continued transparency by publicly sharing our workforce representation and inclusion results through our website (where we provide our EEO-1 report), and our annual Sustainability Report. 
+
+Table of Contents 
+
+Business, Career Development, and Reward Systems 
+
+Our culture of continuous improvement inspires us to keep experimenting, growing, and learning. Our career development and reward systems advance our people strategy by attracting, growing, and retaining the exceptional people we need now and in the future. These business and career development systems strengthen our ability to deliver our employee value proposition, build our employer brand, drive professional growth for our people and results for our customers. 
+
+Our Performance and Development processes drive results and career growth for our global teams. Performance for Growth rigorously deploys our strategies into cascaded goals throughout the organization, while Development for Growth translates our beliefs and values into desired leader competencies, at all levels of the organization. Together, these provide a roadmap for the way we work, deliver results, and build high-performing teams. 
+
+Additionally, we design our Total Rewards programs to attract and retain talented, curious people with a growth mindset and a passion for innovation, collaboration, and continuous improvement. We offer leading programs that inspire and reward superior performance, are equitable, and foster an inclusive, diverse, and healthy global workforce. 
+
+We also invest in our people at every level through our growth and development experiences. These experiences range from leadership learning and FBS immersion to hands-on skill building in each of our three FBS pillars&#8212;growth, lean, and leadership. Collectively, these experiences build skills, strengthen performance, and prepare our people for challenging opportunities and outsized impact. 
+
+With our strong and evolving portfolio, our people have the opportunity to accelerate their career across multiple industries, meaningfully contributing to customer success and impact in the world. 
+
+Employee Experience and Feedback 
+
+Our promise to employees is &#8210; For you. For us. For growth. To achieve this promise, our leaders at all levels of the organization actively seek feedback with quarterly touchpoints to strengthen our inclusive growth culture. 
+
+In our last comprehensive census survey in Q4 2024, over 85% of our global team responded, delivering continued strength in overall engagement and inclusion and belonging at high ratings of 76% and 84%, respectively. Our results continue to inform both management and our Board of Directors on appropriate actions to enhance our culture and overall employee experience. 
+
+Government Contracts 
+
+Although the majority of our revenue in 2024 was from customers other than governmental entities, each of our segments has agreements relating to the sale of products and services to government entities. As a result, we are subject to various statutes and regulations that apply to companies doing business with governments and government-owned entities. For a discussion of risks related to government contracting requirements, please refer to &#8220;Item 1A. Risk Factors.&#8221; 
+
+Regulatory Matters 
+
+We face extensive government regulation both within and outside the United States relating to the development, manufacture, marketing, sale, and distribution of our products, software, and services. The following sections describe certain significant regulations that we are subject to. These are not the only regulations that our businesses must comply with. For a description of the risks related to the regulations that our businesses are subject to, please refer to &#8220;Item 1A. Risk Factors.&#8221; 
+
+Medical Device Regulations 
+
+Many of our products in the Advanced Healthcare Solutions segment are classified as medical devices and are subject to restrictions under domestic and foreign laws, rules, regulations, self-regulatory codes, circulars, and orders, including, but not limited to, the U.S. Food, Drug, and Cosmetic Act (the &#8220;FDCA&#8221;). The FDCA requires these products, when sold in the United States, to be safe and effective for their intended uses and to comply with the regulations administered by the U.S. Food and Drug Administration (&#8220;FDA&#8221;). The FDA regulates the design, development, research, preclinical and clinical testing, introduction, manufacture, advertising, labeling, packaging, marketing, distribution, import and export, and record keeping for such products. 
+
+Medical devices can be marketed only for the indications for which they are cleared or approved. After a device has received 510(k) clearance for a specific intended use, any change or modification that significantly affects its safety or effectiveness, such as a significant change in the design, materials, method of manufacture, or intended use, may require a new 510(k) clearance and payment of an FDA user fee. 
+
+Table of Contents 
+
+Market access, sales, and marketing of medical devices in non-U.S. countries are subject to foreign regulatory requirements that vary widely from country to country. For example in the European Economic Area (&#8220;EEA&#8221;), a medical device must meet the Medical Devices Directive&#8217;s (&#8220;MDD&#8221;) Essential Requirements or, for new devices placed on the market after May 26, 2021, the Medical Devices Regulation&#8217;s (&#8220;MDR&#8221;) General Safety and Performance Requirements as well as other requirements set out in the MDD/MDR, depending on the device&#8217;s risk class. Before placing a medical device on the EEA market, the manufacturer must prepare a declaration of conformity, certifying that the device complies with the MDD/MDR, and must then affix the CE mark. The notified body typically audits and examines the device&#8217;s technical documentation, and the quality system for the manufacture, design, and final inspection of the relevant device before issuing a CE certificate. Following the issuance of this CE certificate, manufacturers may prepare the declaration of conformity and affix the CE mark to the devices covered by this CE certificate. Similar requirements apply in the UK. For access to the UK market, manufacturers must obtain a UKCA Certificate and affix a UKCA mark to their medical devices. 
+
+Any medical devices we manufacture and distribute are subject to pervasive and continuing regulation by the FDA and certain state and certain other comparable foreign authorities. As a medical device manufacturer, our manufacturing facilities are subject to inspection on a routine basis by the FDA and other comparable foreign authorities as well as audits by our notified body. We are required to adhere to the Current Good Manufacturing Practices requirements, as set forth in the Quality Systems Regulation, as well as other applicable standards which require manufacturers, including third-party manufacturers, to follow stringent design, testing, control, documentation, and other quality assurance procedures during all phases of the design and manufacturing process. 
+
+We must also comply with global post-market surveillance regulations, including adverse event reporting requirements, which require that we review and report to the FDA and other comparable foreign authorities any incident in which our products may have caused or contributed to a death or serious injury. We must also report any incident in which our product has malfunctioned if that malfunction would likely cause or contribute to a death or serious injury if it were to recur. 
+
+Labeling and promotional activities are subject to scrutiny by the FDA and other comparable foreign authorities and, in certain circumstances, by the Federal Trade Commission and other comparable foreign regulators. Medical devices approved or cleared by the FDA, foreign regulators, or our notified body may not be promoted for undocumented, unapproved, or uncleared uses, otherwise known as &#8220;off-label&#8221; promotion. The FDA, other U.S. agencies, and other comparable foreign authorities actively enforce the laws and regulations prohibiting the promotion of off-label uses. 
+
+Other Healthcare Laws 
+
+We are subject to various healthcare related laws regulating fraud and abuse, research and development, pricing and sales and marketing practices, and the privacy and security of health information. In particular, the U.S. Federal Anti-Kickback Statute prohibits persons from knowingly and willfully soliciting, offering, receiving, or providing remuneration (including any kickback or bribe), directly or indirectly, in exchange for or to induce either the referral of an individual, or the furnishing or arranging for a good or service, for which payment may be made in whole or in part under a federal healthcare program, such as Medicare or Medicaid. A person or entity does not need to have actual knowledge of the statute or specific intent to violate it in order to have committed a violation. Similar laws and regulations apply in many foreign countries. 
+
+The Health Insurance Portability and Accountability Act of 1996 (&#8220;HIPAA&#8221;) prohibits knowingly and willfully (1) executing, or attempting to execute, a scheme to defraud any healthcare benefit program, including private payors, or (2) falsifying, concealing, or covering up a material fact or making any materially false, fictitious, or fraudulent statement in connection with the delivery of or payment for healthcare benefits, items, or services. In addition, HIPAA, as amended by the Health Information Technology for Economic and Clinical Health Act of 2009, also restricts the use and disclosure of patient identifiable health information, mandates the adoption of standards relating to the privacy and security of patient identifiable health information, and requires the reporting of certain security breaches with respect to such information. Similar to the U.S. Federal Anti-Kickback Statute, a person or entity does not need to have actual knowledge of the healthcare fraud statute implemented under HIPAA or specific intent to violate it in order to have committed a violation. Similar laws and regulations apply in many foreign countries. 
+
+The False Claims Act imposes liability on any person or entity that, among other things, knowingly presents, or causes to be presented, a false or fraudulent claim for payment by a federal healthcare program, knowingly makes, uses, or causes to be made or used, a false record or statement material to a false or fraudulent claim, or knowingly makes a false statement to avoid, decrease, or conceal an obligation to pay money to the U.S. federal government. The qui tam provisions of the False Claims Act allow a private individual to bring actions on behalf of the federal government alleging that the defendant has submitted a false claim to the federal government, and to share in any monetary recovery. In addition, the government may assert that a claim including items and services resulting from a violation of the U.S. Federal Anti-Kickback Statute constitutes a false or fraudulent claim for purposes of the civil False Claims Act. Similar laws and regulations apply in many foreign countries. 
+
+Table of Contents 
+
+Federal consumer protection and unfair competition laws broadly regulate marketplace activities and activities that potentially harm consumers. Analogous U.S. state laws and regulations, such as state anti-kickback and false claims laws, also may apply to our business practices, including but not limited to, research, distribution, sales and marketing arrangements, and claims involving healthcare items or services reimbursed by any third-party payor, including private insurers. Further, there are state laws that require medical device manufacturers to comply with the voluntary compliance guidelines and the relevant compliance guidance promulgated by the U.S. federal government, or otherwise restrict payments that may be made to healthcare providers and other potential referral sources; state laws and regulations that require manufacturers to file reports relating to pricing and marketing information, which requires tracking gifts and other remuneration and items of value provided to healthcare professionals and entities; state and local laws requiring the registration of sales representatives; and state laws governing the privacy and security of health information in certain circumstances, many of which differ from each other in significant ways and often are not preempted by HIPAA. Similar laws and regulations apply in many non-U.S. countries. 
+
+Anti-Bribery and Anti-Corruption Laws 
+
+Given the international scope of operation, we are subject to various U.S. and non-U.S. laws outlawing bribes, kickbacks, payoffs, and other improper payments. In particular, the U.S. Foreign Corrupt Practices Act (&#8220;FCPA&#8221;), the UK Bribery Act, and other similar laws in other jurisdictions prohibit companies, their officers and employees, and their intermediaries from making improper payments to public officials to influence those officials or secure an improper advantage in order to obtain or retain business. In the past several years, there has been a substantial increase in the enforcement of these global anti-bribery and anti-corruption laws. Our operations throughout the world, including in developing countries with heightened risks of corruption, and interactions with individuals who are considered public officials under these laws, such as healthcare professionals in countries with state-run healthcare systems, expose us to the risk of violating these laws. Violations of these laws or even allegations of violations of these laws could pose reputational risks, subject us to investigations and related litigation, cause disruptions to our business, and result in monetary fines and damages and other sanctions. 
+
+Data Privacy and Security Laws 
+
+As a global organization, we are subject to data privacy and security laws, regulations, and customer-imposed controls in numerous jurisdictions as a result of having access to and processing confidential, personal, and/or sensitive data in the course of our business. 
+
+Data privacy and security laws are rapidly evolving. In particular, a broad privacy law in California, the California Consumer Privacy Act (&#8220;CCPA&#8221;), which came into effect in January 2020 and was amended by the California Privacy Rights Act effective January 2023, has some of the same features as the GDPR (discussed below) and has prompted several other states to enact or consider similar legislation. 
+
+Across the European Economic Area, the General Data Protection Regulation (&#8220;GDPR&#8221;), and similar laws in the United Kingdom and Switzerland impose strict requirements on how we process personal data, including, among other things, in certain circumstances a requirement for prompt notification of data breaches to supervisory authorities and/or to data subjects, with the risk of significant fines for non-compliance. Regulators throughout Europe also require additional safeguards to facilitate the transfer of personal information outside of Europe. 
+
+Several other countries, such as China, Russia, and Brazil, have passed, and other countries are considering passing, laws that meaningfully expand the compliance requirements around confidential, personal, and/or sensitive data that we may have access to or process in the course of our business. In China and Russia, privacy and security laws may require a copy of personal data relating to citizens to be maintained on local servers and impose additional data transfer restrictions. Brazil&#8217;s Lei Geral de Prote&#231;&#227;o de Dados (&#8220;LGPD&#8221;) increases compliance requirements related to privacy, data protection, and information security for businesses that are located or do business within Brazil. Although the LGPD shares similarities with the GDPR, it also contains a number of unique features, including specific legal bases not found in the GDPR that allow an organization to process personal data and specific requirements for the role or appointment of a data protection officer. In these countries and elsewhere, the laws applicable to data privacy and security may require changes to business practices or additional investment for compliance purposes. 
+
+Environmental Laws and Regulations 
+
+Our operations and properties are subject to laws and regulations relating to environmental protection, including those governing air emissions, water discharges and waste management, and workplace health and safety. For a discussion of the environmental laws and regulations that our operations, products, and services are subject to and other environmental contingencies, please refer to Note 13 to the consolidated financial statements included in this Annual Report. For a discussion of risks related to compliance with environmental and health and safety laws and risks related to past or future releases of, or exposures to, hazardous substances, please refer to &#8220;Item 1A. Risk Factors.&#8221; 
+
+Table of Contents 
+
+Export/Import Regulations 
+
+We sell products and services to customers all over the world and are required to comply with various U.S. export/import control and economic sanctions laws, such as: 
+
+&#8226; the International Traffic in Arms Regulations administered by the U.S. Department of State, Directorate of Defense Trade Controls, which, among other things, impose license requirements on the export from the United States of defense articles and defense services listed on the United States Munitions List; 
+
+&#8226; the Export Administration Regulations administered by the U.S. Department of Commerce, Bureau of Industry and Security, which, among other things, impose licensing requirements on the export, in-country transfer, and re-export of certain dual-use goods, technology, and software (which are items that have both commercial and military or proliferation applications); 
+
+&#8226; the regulations administered by the U.S. Department of Treasury, Office of Foreign Assets Control, which implement economic sanctions imposed against designated countries, governments, and persons based on United States foreign policy and national security considerations; and 
+
+&#8226; the import regulations administered by U.S. Customs and Border Protection. 
+
+Other nations&#8217; governments have implemented similar export/import control and economic sanction regulations, which may affect our operations or transactions subject to their jurisdictions. Together these controls and regulations may impose licensing requirements on exports of certain technology and software from the U.S. and may impact our ability to transact business in certain countries or with certain customers. We have developed compliance programs and training to prevent violations of these programs and regulations, and we regularly monitor changes in the law and regulations. Changes in these or other import or export laws and regulations may restrict or further restrict our ability to sell certain products and solutions and may require us to develop additional compliance programs and training. For a discussion of risks related to export/import control and economic sanctions laws, please refer to &#8220;Item 1A. Risk Factors.&#8221; 
+
+Competition Laws 
+
+Our global operations are subject to complex and changing antitrust and competition laws and regulations, including conflicting laws and regulations in different jurisdictions that have increased the cost of conducting our global operations. We have implemented policies and procedures designed to ensure compliance with applicable global laws and regulations, but there can be no assurance of complete and consistent compliance with all laws and regulations given the complex and evolving policies implemented by governments around the world. If we are found to have violated laws and regulations, it could materially adversely affect our business, reputation, results of operations and financial condition. 
+
+Whistleblower Laws 
+
+We operate in jurisdictions, such as the U.S. and European Union, with significant legal protection compliance for whistleblowers who make compliance reports about potential violations internally and to government authorities. Non-compliance with the Whistleblower Directive can result in fines and other penalties against entities. In the U.S., the Securities and Exchange Commission and the Department of Justice can provide monetary awards to whistleblowers that report securities law violations that are subsequently pursued. U.S. laws, such as the False Claims Act, also include strong financial incentives for whistleblowers to bring lawsuits against companies with healthcare products and services such as Fortive. In addition, the False Claims Act permits whistleblowers to bring a lawsuit on behalf of the government and share in any monetary recovery, even if the government decides not to intervene in the case. 
+
+International Operations 
+
+Our products and services are available in markets worldwide, and our principal markets outside the United States are in Europe and Asia. We also have operations around the world, and this geographic diversity allows us to draw on the skills of a worldwide workforce, provides greater stability to our operations, allows us to drive economies of scale, provides revenue streams that may help offset economic trends that are specific to individual economies, and offers us an opportunity to access new markets for products. In addition, we believe that our future growth depends in part on our ability to continue developing products and sales models that successfully target high-growth markets. 
+
+The manner in which our products and services are sold outside the United States differs by business and by region. Most of our sales in non-U.S. markets are made by our subsidiaries located outside the United States, though we also sell directly from the United States into non-U.S. markets through various representatives and distributors and, in some cases, directly. In countries with low sales volumes, we generally sell through representatives and distributors. 
+
+Table of Contents 
+
+Available Information 
+
+We maintain an internet website at www.fortive.com where we make available free of charge our annual reports on Form 10-K, quarterly reports on Form 10-Q, and current reports on Form 8-K and amendments to those reports, filed or furnished pursuant to Section 13(a) or 15(d) of the Exchange Act, as soon as reasonably practicable after filing such material with, or furnishing such material to, the SEC. Our internet website and the information contained in, or linked from, that website are not incorporated by reference into this Form 10-K. 
+

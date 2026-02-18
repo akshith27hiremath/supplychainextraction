@@ -1,0 +1,375 @@
+=== SEC 10-K FILING ===
+Company: LyondellBasell Industries N.V.
+Ticker: LYB
+Industry: Materials - Commodity Chemicals
+Section: Business Description (Item 1)
+Fiscal Year End: 20241231
+Filing Date: 2025-02-27
+========================
+
+ Items 1 and 2. Business and Properties. 
+
+OVERVIEW 
+
+LyondellBasell Industries N.V. is a global, independent chemical company and was incorporated, as a Naamloze Vennootschap, under Dutch law on October 15, 2009. Unless otherwise indicated, the &#8220;Company,&#8221; &#8220;we,&#8221; &#8220;our,&#8221; &#8220;us&#8221; and &#8220;LyondellBasell&#8221; are used in this report to refer to the businesses of LyondellBasell Industries N.V. and its consolidated subsidiaries. 
+
+We participate globally across the petrochemical value chain and are an industry leader in many of our product lines. Our chemicals businesses consist primarily of large processing plants that convert large volumes of liquid and gaseous hydrocarbon feedstocks into plastic resins and other chemicals. Our chemical products tend to be basic building blocks for other chemicals and plastics. Our plastic products are used in large volumes as well as smaller specialty applications. Our customers use our plastics and chemicals to manufacture a wide range of products that people use in their everyday lives including food packaging, home furnishings, automotive components, paints and coatings. Our refining business consists of our Houston refinery, which processes crude oil into refined products such as gasoline and distillates. We also develop and license chemical and polyolefin process technologies and manufacture and sell polyolefin catalysts. 
+
+Our financial performance is influenced by the supply and demand for our products, the cost and availability of feedstocks and commodity products, global and regional production capacity, our operational efficiency and our ability to control costs. We have a strong operational focus and, as a large volume producer of commodities, continuously strive to differentiate ourselves through safe, reliable and low-cost operations in all of our businesses. We purchase large quantities of natural gas, electricity and steam which we use as energy to fuel our facilities and purchase large quantities of natural gas liquids and crude oil derivatives which we use as feedstocks. The relatively low cost of natural gas-derived raw materials in the U.S. versus the global cost of crude oil-derived raw materials has had a positive influence on the profitability of our North American operations. 
+
+In March 2023, we introduced our new strategy to deliver sustainable solutions and profitable long-term growth. 
+
+Our strategy aims to drive focus, differential growth and value creation through three strategic pillars: 
+
+Growing and upgrading the core &#8212;We expect to reshape our business portfolio to support growth, increase resiliency and drive higher returns. We will leverage our legacy strengths in technology, cost management, operational excellence and our global reach to focus on businesses with leading positions in growing markets with advantaged feedstocks and attractive returns. 
+
+Building a profitable Circular &#38; Low Carbon Solutions (&#8220;CLCS&#8221;) business &#8212;We expect our CLCS business will grow to become a leader in meeting the rapidly growing demand for sustainable solutions at scale. We are building a comprehensive platform for sourcing recycled and renewable feedstocks while leveraging our innovative technologies and our existing asset base to serve our customers&#8217; needs for sustainable materials. Our CLCS business is a part of our O&#38;P-Americas and O&#38;P-Europe, Asia, International segments. 
+
+Stepping up performance and culture &#8212;We aim to unlock significant opportunities by reshaping our culture toward a more comprehensive focus on continuous value creation, including the transformation of our Advanced Polymer Solutions business. 
+
+Our strategy is supported by an experienced leadership team, an optimized organizational structure and an ownership mindset; our strong cash generation and an investment-grade balance sheet; our advantaged cost position and global scale; our robust Value Enhancement Program (&#8220;VEP&#8221;); and our disciplined approach to capital allocation. 
+
+Table of Conten ts 
+
+SEGMENTS 
+
+We manage our operations through six operating segments. Our reportable segments are: 
+
+&#8226; Olefins and Polyolefins-Americas (&#8220;O&#38;P-Americas&#8221;). Our O&#38;P-Americas segment produces and markets olefins and co-products, polyethylene and polypropylene. 
+
+&#8226; Olefins and Polyolefins-Europe, Asia, International (&#8220;O&#38;P-EAI&#8221;). Our O&#38;P-EAI segment produces and markets olefins and co-products, polyethylene and polypropylene. 
+
+&#8226; Intermediates and Derivatives (&#8220;I&#38;D&#8221;). Our I&#38;D segment produces and markets propylene oxide and its derivatives; oxyfuels and related products; and intermediate chemicals, such as styrene monomer, and acetyls. 
+
+&#8226; Advanced Polymer Solutions (&#8220;APS&#8221;). Our APS segment produces and markets compounding and solutions, such as polypropylene compounds, engineered plastics, masterbatches, engineered composites, colors and powders. 
+
+&#8226; Refining . Our Refining segment refines heavy, high-sulfur crude oil and other crude oils of varied types and sources available on the U.S. Gulf Coast into refined products, including gasoline and distillates. 
+
+&#8226; Technology . Our Technology segment develops and licenses chemical and polyolefin process technologies and manufactures and sells polyolefin catalysts. 
+
+Financial information about our business segments and geographical areas can be found in Note 20 to the Consolidated Financial Statements. Information about the locations where we produce our primary products can be found under &#8220;Description of Properties.&#8221; No single customer accounted for 10% or more of our total revenues in 2024, 2023 or 2022. 
+
+Olefins and Polyolefins Segments Generally 
+
+We are one of the leading worldwide producers of olefins and polyethylene (&#8220;PE&#8221;) and we are the world&#8217;s second largest producer of polypropylene (&#8220;PP&#8221;). We manage our olefin and polyolefin business in two reportable segments, O&#38;P-Americas and O&#38;P-EAI. 
+
+Olefins and Co-products &#8212;Ethylene is the most significant petrochemical in terms of worldwide production volume and is the key building block for PE and many other chemicals and plastics. Ethylene is produced by steam cracking hydrocarbons such as ethane, propane, butane and naphtha. This production results in co-products such as aromatics and other olefins, including propylene and butadiene. Ethylene and its co-products are fundamental to many parts of the economy, including the production of consumer products, packaging, housing and automotive components and other durable and nondurable goods. Olefins and co-products sales accounted for approximately 10%, 9% and 9% of our consolidated revenues in 2024, 2023 and 2022, respectively. 
+
+Polyolefins &#8212;Polyolefins such as PE and PP are polymers derived from olefins including ethylene and propylene. Polyolefins are the most widely used thermoplastics in the world and are found in applications and products that enhance the everyday quality of life. Our products are used in consumer, automotive and industrial applications ranging from food and beverage packaging to housewares and construction materials. 
+
+Polyethylene &#8212;We produce high density polyethylene (&#8220;HDPE&#8221;), low density polyethylene (&#8220;LDPE&#8221;) and linear low-density polyethylene (&#8220;LLDPE&#8221;). PE sales accounted for approximately 19%, 18% and 19% of our consolidated revenues in 2024, 2023 and 2022, respectively. 
+
+Polypropylene &#8212;We produce PP homopolymers and copolymers. PP sales accounted for approximately 16%, 14% and 15% of our consolidated revenues in 2024, 2023 and 2022, respectively. 
+
+Olefins and Polyolefins-Americas Segment 
+
+Overview &#8212;Our O&#38;P-Americas segment produces and markets olefins and co-products, polyethylene and polypropylene. 
+
+Sales &#38; Marketing / Customers &#8212;Most of the ethylene we produce is consumed internally as a raw material in the production of PE and other derivatives, with the balance sold to third party customers, primarily under multi-year contracts. 
+
+Table of Conten ts 
+
+Our propylene production is used as a raw material in the production of PP and propylene oxide and derivatives of those products, and we regularly purchase propylene from third parties because our internal needs exceed our internal production. In addition to purchases of propylene, we purchase ethylene for resale, when necessary, to satisfy customer demand above our own production levels. Volumes of any of these products purchased for resale can vary significantly from period to period and are typically most significant during extended outages of our own production, such as during planned maintenance. However, purchased volumes have not historically had a significant impact on profits, except to the extent that they replace our lower-cost production. We also consume PP in our PP compounding business, which is included in our APS segment. 
+
+Most of the ethylene and propylene production from our Channelview, Corpus Christi and La Porte, Texas facilities is shipped via a pipeline system, which has connections to numerous U.S. Gulf Coast consumers. This pipeline system extends from Corpus Christi to Mont Belvieu, Texas. In addition, exchange agreements with other ethylene and co-products producers allow access to customers who are not directly connected to this pipeline system. Some ethylene is shipped by railcar from our Clinton, Iowa facility to our Morris, Illinois facility and some is shipped directly to customers. Propylene from Clinton and Morris is generally shipped by marine vessel, barge, railcar or truck. 
+
+Our PP and PE production is typically sold through our sales organization to an extensive base of established customers and distributors servicing both the domestic and export markets either under annual contracts or on a spot basis. We have sales offices in various locations in North America and our polyolefins are primarily transported in North America by railcar or truck. Export sales are primarily to customers in Latin America. 
+
+Joint Venture Relationships &#8212;We have a 50% interest in Louisiana Integrated PolyEthylene JV LLC (&#8220;Louisiana Joint Venture&#8221;) which provides us with capacity of approximately 770 thousand tons of ethylene and 445 thousand tons of low density and linear-low density PE production per year. We operate the joint venture assets and market the polyethylene off-take for all partners through our global sales team. We also participate in a joint venture in Mexico, which provides us with capacity of approximately 290 thousand tons of PP production per year. We do not hold a majority interest in or have operational control of this joint venture. The capacities are based on our percentage ownership of the joint venture&#8217;s total capacity. 
+
+Raw Materials &#8212;Raw material cost is the largest component of the total cost to produce ethylene and its co-products. The primary raw materials used in our Americas olefin facilities are natural gas liquids (&#8220;NGLs&#8221;) and heavy liquids. Heavy liquids include crude oil-based naphtha and other refined products, as well as condensate, a very light crude oil resulting from natural gas production. NGLs include ethane, propane and butane. The use of heavy liquid raw materials results in the production of significant volumes of co-products such as propylene, butadiene and benzene, as well as gasoline blending components, while the use of NGLs results in the production of fewer co-products. 
+
+Our ability to pass on raw material price increases to our customers is dependent on market-driven demand for olefins and polyolefins. Sales prices for products sold in the spot market are determined by market forces. Our contract prices are influenced by product supply and demand conditions, spot prices, indices published in industry publications and, in some instances, cost recovery formulas. 
+
+Technological advances for extracting shale-based oil and gas have led to an increased supply of NGLs, providing a cost advantage over heavy liquids, particularly in the U.S. A plant&#8217;s flexibility to consume a wide range of raw materials generally provides an advantage over plants that are restricted in their processing capabilities. Our Americas facilities can process significant quantities of either heavy liquids or NGLs. We estimate that in the U.S. we can produce up to approximately 90% of our total ethylene output using NGLs. Changes in the raw material feedstock mix utilized in the production process will result in variances in production capacities among products. We believe our raw material flexibility in the U.S. is a key advantage in our production of ethylene and its co-products. 
+
+Industry Dynamics / Competition &#8212;With respect to olefins and polyolefins, competition is based on price and, to a lesser extent, on product quality, product delivery, reliability of supply, product performance and customer service. Profitability is affected not only by supply and demand for olefins and polyolefins, but also by raw material costs and price competition among producers, which may intensify due to, among other things, the addition of new capacity. In general, demand is a function of economic growth, including the regional dynamics that underlie global growth trends. 
+
+We compete in North America with other large marketers and producers, including global chemical companies, chemical divisions of large oil companies and regional marketers and producers. 
+
+Table of Conten ts 
+
+Based on published capacity data and including our proportionate share of joint ventures, we believe as of December 31, 2024, we were: 
+
+&#8226; the third largest producer of ethylene in North America, with ethylene capacity of 6.2 million tons per year; 
+
+&#8226; the third largest producer of PE in North America with capacity of 4.1 million tons per year; and 
+
+&#8226; the largest producer of PP in North America, with capacity of 1.9 million tons per year, including approximately 290 thousand tons of Catalloy capacity. 
+
+Olefins and Polyolefins-Europe, Asia, International Segment 
+
+Overview &#8212;Our O&#38;P-EAI segment produces and markets olefins and co-products, polyethylene and polypropylene. 
+
+Sales &#38; Marketing / Customers &#8212;Our ethylene production is primarily consumed internally as a raw material in the production of polyolefins, and we purchase additional ethylene as needed to meet our production needs. Our propylene production is used as a raw material in the production of PP and propylene oxide and derivatives of those products, and we regularly purchase propylene from third parties because our internal needs exceed our internal production. 
+
+With respect to PP and PE, our production is typically sold through our sales organization to an extensive base of established customers under annual contracts or on a spot basis and is also sold through distributors. Our polyolefins are primarily transported in Europe by railcar or truck. 
+
+Our regional sales offices are in various locations, including The Netherlands, Hong Kong, China, India and the United Arab Emirates. We also operate through a worldwide network of local sales and representative offices in Europe and Asia. Our joint ventures described below typically manage their domestic sales and marketing efforts independently, and we typically operate as their agent for all or a portion of their exports. 
+
+Joint Venture Relationships &#8212;We participate in several manufacturing joint ventures in Saudi Arabia, China, Poland, South Korea, and Thailand. We do not hold majority interests in any of these joint ventures, nor do we have operational control. These joint ventures provide us with annual production capacity of approximately 1.8 million tons of PP, approximately 1.3 million tons of olefins and approximately 760 thousand tons of PE. These capacities are based on our percentage ownership interest in the joint ventures&#8217; total capacities. 
+
+We generally license our polyolefin process technologies and supply catalysts to our joint ventures through our Technology segment. Some of our joint ventures are able to source cost advantaged raw materials from their local shareholders. 
+
+Raw Materials &#8212;Raw material cost is the largest component of the total cost for the production of olefins and co-products. The primary raw material used in our European olefin facilities is naphtha; however, we also have the capability to displace up to half of our European assets&#8217; naphtha needs with other feedstocks, such as liquified petroleum gases. We have flexibility to vary the raw material mix and process conditions in our plants in order to maximize profitability as market prices for both feedstocks and products change. 
+
+The principal raw materials used in the production of polyolefins are propylene and ethylene. In Europe, we have the capacity to produce approximately 60% of the propylene requirements for our European PP production and all of the ethylene requirements for our European PE production. Propylene and ethylene requirements that are not produced internally are generally acquired pursuant to long-term contracts with third party suppliers or via spot purchases. 
+
+Our ability to pass through the increased cost of raw materials to customers is dependent on global market demand for olefins and polyolefins. In general, the pricing for purchases and sales of most products is determined by global market forces, including the impacts of foreign exchange rates relative to the pricing of the underlying raw materials, most of which are priced in U.S. dollars. There can be a lag between raw material price changes and contract product price changes that will cause volatility in our product margins. 
+
+Industry Dynamics / Competition &#8212;With respect to olefins and polyolefins, competition is based on price, product quality, product delivery, reliability of supply, product performance and customer service. We compete with regional and multinational chemical companies and divisions of large oil companies. The petrochemical market has been affected by the price volatility of naphtha, the primary feedstock for olefins in the region. 
+
+Table of Conten ts 
+
+Based on published capacity data and including our proportionate share of our joint ventures, we believe as of December 31, 2024, we were: 
+
+&#8226; the third largest producer of ethylene in Europe with an ethylene capacity of 1.9 million tons per year; 
+
+&#8226; the largest producer of PE in Europe with 2.1 million tons per year of capacity; and 
+
+&#8226; the largest producer of PP in Europe with 2.5 million tons per year of capacity, including approximately 280 thousand tons of Catalloy capacity. 
+
+Other &#8212;In 2024, we announced a strategic review of some of our European assets with the goal of strengthening our future profitability. The review focuses on our non-core European assets including five facilities in our O&#38;P-EAI segment located in France, Germany, the United Kingdom, Spain, and Italy. Additionally, it encompasses the European propylene oxide (&#8220;PO&#8221;) joint venture in the Netherlands, which is included in our I&#38;D segment. Europe remains a core market for us; the five sites under strategic review contribute approximately 30% of the production capacity for the O&#38;P-EAI segment. The review is ongoing, and we remain committed to safe and efficient operations as well as delivering on our customer commitments. 
+
+Intermediates and Derivatives Segment 
+
+Overview &#8212;Our I&#38;D segment produces and markets PO and its derivatives, oxyfuels and related products, and intermediate chemicals such as styrene monomer (&#8220;SM&#8221;), and acetyls. 
+
+PO and Derivatives&#8212; We produce PO through two distinct technologies, one of which yields tertiary butyl alcohol (&#8220;TBA&#8221;) as the co-product and the other of which yields SM as the co-product. The two technologies are mutually exclusive with dedicated assets for manufacturing either PO/TBA or PO/SM. PO is an intermediate commodity chemical and is a precursor of polyols, propylene glycol, propylene glycol ethers and butanediol. PO and derivatives are used in a variety of durable and consumable items with key applications such as polyurethanes used for insulation, automotive/furniture cushioning, coatings, surfactants, synthetic resins and several other household usages. In 2023, we started up a PO/TBA plant in Houston, Texas, which has the capacity to produce 470 thousand tons of PO and 1.0 million tons of TBA per year. 
+
+Oxyfuels and Related Products &#8212;We produce two distinct ether-based oxyfuels, methyl tertiary butyl ether (&#8220;MTBE&#8221;) and ethyl tertiary butyl ether (&#8220;ETBE&#8221;). These oxyfuels are produced by converting the TBA co-product of PO into isobutylene and reacting with methanol or ethanol to produce either MTBE or ETBE. Both are used as high-octane gasoline components that help gasoline burn cleaner and reduce automobile emissions. Other TBA derivatives, which we refer to as &#8220;C4 chemicals,&#8221; are largely used to make synthetic rubber and other gasoline additives. 
+
+Intermediate Chemicals &#8212;We produce other commodity chemicals that utilize ethylene as a key component feedstock, including SM, and acetyls. SM is utilized in various applications such as plastics, expandable polystyrene for packaging, foam cups and containers, insulation products and durables and engineering resins. Our acetyls products comprise methanol, glacial acetic acid (&#8220;GAA&#8221;) and vinyl acetate monomer (&#8220;VAM&#8221;). Natural gas (methane) is the feedstock for methanol, some of which is converted to GAA. A portion of the GAA is reacted with ethylene to create VAM, an intermediate chemical used in fabric or wood treatments, pigments, coatings, films and adhesives. 
+
+Sales &#38; Marketing / Customers &#8212;We sell our PO and derivatives through multi-year sales and processing agreements as well as spot sales. Some of our sales agreements have cost plus pricing terms. PO and derivatives are transported by barge, marine vessel, pipeline, railcar and tank truck. 
+
+We sell our oxyfuels and related products under market and cost-based sales agreements and in the spot market. Oxyfuels are transported by barge, marine vessel and tank truck and are used as octane blending components worldwide outside of the U.S. due to their blending characteristics and emission benefits. C4 chemicals, such as high-purity isobutylene, are sold to producers of synthetic rubber and other chemical products primarily in the U.S. and Europe, and are transported by railcar, tank truck, pipeline and marine shipments. The sales of oxyfuels and related products accounted for approximately 13%, 14% and 11% of our consolidated revenues in 2024, 2023 and 2022, respectively. 
+
+Intermediate chemicals are shipped by barge, marine vessel, pipeline, railcar and tank truck. SM is sold globally into regions such as North America, Europe, Asia and South America export markets through spot sales and commercial contracts. Within acetyls, methanol is consumed internally to make GAA, used as a feedstock for oxyfuels and related products and also sold directly into the merchant commercial market. GAA is converted with ethylene to produce VAM which is sold worldwide under multi-year commercial contracts and on a spot basis. 
+
+Table of Conten ts 
+
+Sales of our PO and derivatives, oxyfuels and related products, and intermediate chemicals are made by our marketing and sales personnel, and also through distributors in the Americas, Europe, the Middle East, Africa and the Asia-Pacific region. 
+
+Joint Venture Relationships &#8212;We have two PO joint ventures with Covestro AG, one in the U.S. and one in Europe. We operate all production facilities for the PO joint ventures. Our proportional production capacity provided through these joint ventures is approximately 160 thousand tons of PO and approximately 340 thousand tons of SM. We do not share marketing or product sales for these PO joint ventures. As disclosed above, our European PO JV is included in our European strategic review. 
+
+We also have two joint venture manufacturing relationships in China with China Petroleum &#38; Chemical Corporation (&#8220;Sinopec&#8221;). The first joint venture provides us with production capacity of approximately 50 thousand tons of PO per year. The second joint venture provides us with annual production capacity of approximately 140 thousand tons of PO and 300 thousand tons of SM. We market our share of the joint ventures&#8217; production in the Chinese market. These capacities are based on our operational share of the joint ventures&#8217; total capacities. 
+
+Raw Materials &#8212;The cost of raw materials is the largest component of total production cost for PO, its co-products and its derivatives. Propylene, isobutane or mixed butane, ethylene and benzene are the primary raw materials used in the production of PO and its co-products. The market prices of these raw materials historically have been related to the price of crude oil, NGLs and natural gas, as well as supply and demand for the raw materials. 
+
+In the U.S., we obtain a large portion of our propylene, benzene and ethylene raw materials needed for the production of PO and its co-products from our O&#38;P-Americas segment and to a lesser extent from third parties. Raw materials for the non-U.S. production of PO and its co-products are obtained from our O&#38;P-EAI segment and from third parties. We consume a significant portion of our internally produced PO in the production of PO derivatives. 
+
+The raw material requirements not sourced internally are purchased at market-based prices from numerous suppliers in the U.S. and Europe with which we have established contractual relationships, as well as in the spot market. 
+
+For the production of oxyfuels, we purchase our ethanol feedstock requirements from third parties, and obtain our methanol from both internal production and external sources. Carbon monoxide and methanol are the primary raw materials required for the production of GAA. We source carbon monoxide from internal production, which can be complemented by purchases from external sources as needed. The methanol required for our downstream production of acetyls is internally sourced from our methanol plants in La Porte, Texas, and Channelview, Texas. Natural gas is the primary raw material required for the production of methanol. 
+
+In addition to ethylene, acetic acid is a primary raw material for the production of VAM. We obtain all our requirements for acetic acid and ethylene from our internal production. Historically, we have used a large percentage of our acetic acid production to produce VAM. 
+
+Industry Dynamics / Competition &#8212;With respect to product competition, the market is influenced and based on a variety of factors, including product quality, price, reliability of supply, technical support, customer service and potential substitute materials. Profitability is affected by the worldwide level of demand along with price competition, which may intensify due to, among other things, new industry capacity and industry outages. Demand growth could be impacted by further development of alternative bio-based methodologies. Our major worldwide competitors include other multinational chemical and refining companies as well as some regional marketers and producers. 
+
+Based on published capacity data and including our proportionate share of our joint ventures, we believe as of December 31, 2024, we were: 
+
+&#8226; the second largest producer of PO worldwide; and 
+
+&#8226; the largest producer of oxyfuels worldwide. 
+
+Other &#8212;In May 2024, we sold our U.S. Gulf Coast-based ethylene oxide &#38; derivatives (&#8220;EO&#38;D&#8221;) business along with the production facility located in Bayport, TX. See Note 20 to the Consolidated Financial Statements for additional information. 
+
+Table of Conten ts 
+
+Advanced Polymer Solutions Segment 
+
+Overview &#8212;Our APS segment produces and markets compounding and solutions, such as polypropylene compounds, engineered plastics, masterbatches, engineered composites, colors and powders. 
+
+Our polypropylene compounds are produced from blends of polyolefins and additives and are largely focused on automotive applications. Engineered plastics and engineered composites add value for more specialized high-performance applications used across a variety of industries. Masterbatches are compounds that provide differentiated properties when combined with commodity plastics used in packaging, agriculture and durable goods applications. Specialty powders are largely used to mold toys, industrial tanks and sporting goods. Performance colors provide powdered, pelletized and liquid color concentrates for the plastics industry. 
+
+Sales &#38; Marketing / Customers &#8212;Our products are sold through our regional sales organizations to a broad base of established customers and distributors. These products are transported to our customers primarily by either truck or bulk rail. 
+
+Joint Venture Relationships &#8212;We participate in several manufacturing joint ventures in Saudi Arabia, Indonesia and Thailand. We hold majority interests and have operational control of the joint ventures in Indonesia. We do not hold majority interests in any of the remaining joint ventures, nor do we have operational control. These joint ventures provide us with production capacity of approximately 70 thousand tons of compounding and solutions. These capacities are based on our percentage ownership interest in the joint ventures&#8217; total capacities. 
+
+Raw Materials &#8212;The principal materials used in the production of our products are polypropylene, polyethylene, polystyrene, nylon and titanium dioxide. Raw materials required for the production of our products are obtained from our wholly owned or joint venture facilities and from a number of major plastic resin producers or other suppliers at market-based prices. 
+
+Our ability to pass through the increased cost of raw materials to customers is dependent on global market demand. In general, the pricing for purchases and sales of most products is determined by global market forces. 
+
+Industry Dynamics / Competition &#8212;With respect to product competition, the market is influenced and based on a variety of factors, including product development, price, product quality, product delivery, reliability of supply, product performance and customer service. We compete with regional and multinational marketers and producers of plastic resins and compounds. As polypropylene compounds are largely utilized in the automotive industry, we are also exposed to the volatility of this industry, which has significantly decreased since 2019. 
+
+Refining Segment 
+
+Overview &#8212;The primary products of our Refining segment are refined products made from heavy, high-sulfur crude oil and other crude oils of varied types and sources available on the U.S. Gulf Coast. These refined products include gasoline and distillates. 
+
+Sales &#38; Marketing / Customers &#8212;The Houston refinery&#8217;s products are primarily sold in bulk to other refiners, marketers, distributors and wholesalers at market-related prices. Most of the Houston refinery&#8217;s products are sold under contracts with a term of one year or less or are sold in the spot market. The Houston refinery&#8217;s products generally are transported to customers via pipelines and terminals owned and operated by other parties. The sales of refined products accounted for approximately 20%, 22% and 22% of our consolidated revenues in 2024, 2023 and 2022, respectively. 
+
+Raw Materials &#8212;Our Houston refinery, which is located on the Houston Ship Channel in Houston, Texas, has a crude oil processing capacity of approximately 268 thousand barrels per day on a calendar day basis (normal operating basis), or approximately 292 thousand barrels per day on a stream day basis (maximum achievable over a 24-hour period). The Houston refinery is a full conversion refinery designed to refine heavy, high-sulfur crude oil. This crude oil is more viscous and denser than traditional crude oil and contains higher concentrations of sulfur and heavy metals, making it more difficult to refine into gasoline and other high-value fuel products. As a result, high-sulfur crude oil has historically been less costly to purchase than light, low-sulfur crude oil. U.S. production is predominantly light sweet crude and much of the heavy crude used in production has generally been imported from Canada, Mexico and other global producers, and has at times been subject to supply disruptions. 
+
+Table of Conten ts 
+
+We purchase the crude oil used as a raw material for the Houston refinery on the open market on a spot basis and under a number of supply agreements with regional producers, generally with terms varying from three months to one year. 
+
+Industry Dynamics / Competition &#8212;Our refining competitors are major integrated oil companies, refineries owned or controlled by foreign governments and independent domestic refiners. Based on published data, as of November 2024, there were 126 operable crude oil refineries in the U.S., and total U.S. refinery capacity was approximately 18 million barrels per day. During 2024, the Houston refinery processed an average of approximately 237 thousand barrels per day of heavy crude oil. 
+
+Our refining operations compete for the purchases of crude oil based on price and quality. Supply disruptions could impact the availability and pricing. We compete in gasoline and distillate markets as a bulk supplier of fungible products satisfying industry and government specifications. Competition is based on price and location. 
+
+The markets for fuel products tend to be volatile as well as cyclical due to supply and demand fundamentals and changing crude oil and refined product prices. Crude oil prices are impacted by worldwide political events, the economics of exploration and production and refined products demand. Prices and demand for fuel products are influenced by seasonal and short-term factors such as weather and driving patterns, as well as by longer term issues such as the economy, environmental concerns, energy conservation and alternative fuels. Industry fuel products supply is dependent on short-term industry operating capabilities and on long-term refining capacity. 
+
+A crack spread is a benchmark indication of refining margins based on the processing of a specific type of crude oil into an assumed selection of major refined products. The Houston refinery generally tracks the Maya 2-1-1 crack spread, which represents the difference between the current month U.S. Gulf Coast price of two barrels of Maya crude oil as set by Petr&#243;leos Mexicanos and one barrel each of U.S. Gulf Coast Reformulated Blendstock for Oxygen Blending Gasoline and of U.S. Gulf Coast Ultra Low Sulfur Diesel. While these benchmark refining spreads are generally indicative of the level of profitability at the Houston refinery and similarly configured refineries, there are many other factors specific to our refinery, other refineries and the industry in general, such as the price of other crude oils used in processing and the value of refinery by-products, which influence operating results. Refinery by-products are products other than gasoline and distillates that represent about one-third of the total product volume, and include coke, sulfur, and lighter materials such as NGLs and crude olefins streams. The cost of Renewable Identification Numbers (&#8220;RINs&#8221;), which are renewable fuel credits mandated by the U.S. Environmental Protection Agency (the &#8220;EPA&#8221;), can also affect profitability. 
+
+Other &#8212;In 2022 we announced our plan to exit the refining business as it was determined to be the best strategic and financial path forward for the Company. We commenced shutdown activities in January 2025 and anticipate our refinery exit will be substantially completed in the first quarter of 2025. 
+
+Technology Segment 
+
+Overview &#8212;Our Technology segment develops and licenses chemical and polyolefin process technologies and manufactures and sells polyolefin catalysts. We market our process technologies and our polyolefin catalysts to external customers and also use them in our own manufacturing operations. Over the past three years, approximately 20% of our catalyst sales were sold internally to other segments. 
+
+Our polyolefin process licenses are structured to provide a standard core technology, with individual customer needs met by adding customized modules that provide the required capabilities to produce the defined production grade slate and plant capacity. In addition to the basic license agreement, a range of services can also be provided, including project assistance, training, assistance in starting up the plant and ongoing technical support after start-up. We may also offer marketing and sales services. In addition, licensees may continue to purchase polyolefin catalysts that are consumed in the production process, generally under long-term catalyst supply agreements with us. 
+
+Research and Development &#8212;Our research and development (&#8220;R&#38;D&#8221;) activities are designed to improve our existing products and processes, and discover and commercialize new materials, catalysts and processes. These activities focus on product and application development, process development, catalyst development and fundamental polyolefin-focused research. 
+
+Table of Conten ts 
+
+In 2024, 2023 and 2022, our R&#38;D expenditures were $135 million, $130 million and $124 million, respectively. A portion of these expenses are related to technical support and customer service and are allocated to the other business segments. In 2024, 2023 and 2022 approximately 45% to 50% of all R&#38;D costs were allocated to business segments other than Technology. 
+
+GENERAL 
+
+Intellectual Property 
+
+We maintain an extensive patent portfolio and continue to file new patent applications in the U.S. and other countries. As of December 31, 2024, we owned approximately 6,200 patents and patent applications worldwide. Our patents and trade secrets cover our processes, products and catalysts and are significant to our competitive position, particularly with regard to PO, intermediate chemicals, petrochemicals, polymers and our process technologies. While we believe that our intellectual property provides competitive advantages, we do not regard our businesses as being materially dependent upon any single patent, trade secret or trademark. Some of our production capacity operates under licenses from third parties. 
+
+Environmental 
+
+Most of our operations are affected by national, state, regional and local environmental laws. Matters pertaining to the environment are discussed in Part I, Item 1A. Risk Factors ; Part I, Item 3. Legal Proceedings ; Part II, Item 7. Management&#8217;s Discussion and Analysis of Financial Condition and Results of Operation s; and Notes 2 and 17 to the Consolidated Financial Statements. 
+
+We have made, and intend to continue to make, the expenditures necessary for compliance with applicable laws and regulations relating to environmental, health and safety matters. In 2024, we incurred capital expenditures of $269 million for health, safety and environmental compliance purposes and improvement programs. We estimate incurring approximately $250 million annually in 2025 and 2026 for similar expenditures. 
+
+While capital expenditures or operating costs for environmental compliance, including compliance with potential legislation and potential regulation related to climate change, cannot be predicted with certainty, we do not believe they will have a material effect on our competitive position in the near term. 
+
+In the future, climate change may physically impact our facilities and supply chain, however, we do not believe these potential impacts are material in the near-term. 
+
+Sustainability 
+
+Our sustainability goals center on addressing three global challenges: ending plastic waste, taking climate action and advancing a thriving society. 
+
+Ending Plastic Waste&#8212; We have a goal to produce and market at least two million metric tons of recycled and renewable-based polymers annually by 2030 representing approximately 20% of our 2024 global sales of polyethylene and polypropylene. 
+
+We continue to invest upstream to secure plastic waste material and evaluate opportunities to expand mechanical and chemical recycling capacity globally through investments and commercial agreements. In 2024, we laid the foundation for the MoReTec-1 plant, our first industrial-scale chemical recycling plant at our site in Wesseling, Germany which will use our proprietary MoReTec technology to convert post-consumer plastic waste into feedstock for producing new plastic materials. This plant has the flexibility to operate under 100% renewable power and enables a high plastic to plastic yield while reducing greenhouse gas emissions compared to virgin fossil fuel based processes. Targeted startup for this facility is set for 2026. 
+
+Taking Climate Action&#8212; Our climate ambitions include our goal to reduce absolute scope 1 and 2 greenhouse gas ("GHG") emissions by 42% and absolute scope 3 emissions by 30% by 2030 relative to a 2020 baseline, as well as achieve net zero scope 1 and 2 emissions by 2050. 
+
+Table of Conten ts 
+
+Certain GHG emissions reduction initiatives planned for implementation by 2030 are linked to existing asset turnaround schedules for our largest sites. In 2024, our Wesseling site in Germany implemented process heat recovery projects, electrification of a large process turbine and optimization of steam demand which includes the phase-out of coal use. These initiatives are expected to reduce our scope 1 emissions by approximately 130 thousand metric tons annually compared to 2020 levels. 
+
+In 2024, we secured power purchase agreements with an aggregate generation capacity that will enable us to meet our goal of procuring at least 50 percent of our electricity from renewable sources by 2030, based on 2020 procured levels. These agreements are expected to generate an estimated 5.0 million megawatt hours of renewable electricity annually, reducing our scope 2 emissions by more than 1.8 million metric tons of carbon emissions. 
+
+Ceasing operations at the Houston refinery in the first quarter of 2025 is expected to reduce our scope 1 and scope 2 GHG emissions by more than 3 million metric tons annually and our scope 3 emissions by approximately 40 million metric tons annually. We are evaluating multiple options to transform the site for future growth, including chemical recycling to process plastic waste, renewable cracker feedstocks such as renewable distillates and bio-based feedstocks, and repurposing on-site infrastructure to support growth and circular and low carbon product innovation. 
+
+We are also engaging with our suppliers of feedstock, raw materials, and logistics services to better understand the GHG emissions associated with our procured goods and services and to identify potential collaborative opportunities to reduce emissions throughout our value chain. 
+
+Our ambition to achieve net zero scope 1 and 2 emissions by 2050 will require the development of enabling technologies such as cracker electrification, hydrogen utilization, carbon capture and storage (&#8220;CCS&#8221;), carbon utilization and other innovative solutions across our manufacturing footprint. Additionally, the transition to net zero requires robust infrastructure, policy support, and market demand for low-carbon products. We advocate for government-backed frameworks to de-risk investments in renewable energy, hydrogen, and CCS. 
+
+Advancing a Thriving Society &#8212;By working to advance a thriving society, we make a positive impact far beyond our company and deliver long-term value for our stakeholders. We are creating solutions for everyday sustainable living, working to ensure the safety and well-being of our colleagues by holding ourselves to the highest standards, embracing different backgrounds and perspectives, promoting equity and respect among our global colleagues and within our communities, and aligning our suppliers&#8217; values with our own. 
+
+Capital Budget&#8212; We estimate capital spending to support our sustainability goals, including investments in emissions reduction and our CLCS business, will represent approximately 25% of our total capital expenditures over the next two years. 
+
+Human Capital 
+
+Our success as a company is tied to the passion, knowledge, collaboration, and talent of our global team. Our strategic pillar to Step up Performance and Culture focuses on leading our cultural transformation, embedding equity and promoting inclusion and growing the capabilities and skills of our people through our global learning and development programs. 
+
+Stepping up Performance and Culture &#8212;In 2024, we focused on educating employees on our competencies and further embedding them in our processes and systems across the enterprise. Aligned with our purpose, commitments and values, the competencies form the &#8220;how&#8221; we behave daily to achieve our strategic goals and improve our culture. As part of this culture transformation, we concentrated on reinforcing the strategy enabling attributes of our culture in order to a create a culture where employees are highly engaged and inspired to innovate and deliver business results. 
+
+Diversity, Equity and Inclusion &#8212;Our goal is to create a company where fairness, equity and a sense of belonging are experienced by all, propelling individual and collective success. By increasing inclusion, we build high performing teams that can effectively innovate and collaborate. All of which enable us to contribute to our financial outcomes and help to achieve our business goals. 
+
+Table of Conten ts 
+
+Demographics &#8212;As of December 31, 2024, we had approximately twenty thousand employees. Our employee demographics, excluding student employees, consisted of: 
+
+U.S. Underrepresented population (&#8220;URP&#8221;) is based on reporting for the U.S. Equal Employment Opportunity Commission and includes employees who self-identify as Hispanic or Latino, Black or African American, Asian or Pacific Islander, Indian, Alaskan Native, Native Hawaiian or two or more races. Employees who self-identify as White or Caucasian are considered U.S. Non-Underrepresented. 
+
+Diversity (Representation) &#8212;Cultivating a diverse workforce has a powerful impact on our culture and performance by broadening perspectives and experiences and helps to promote inclusive and impactful results. We also take into consideration Dutch laws with respect to gender ambitions (both male and female) for senior management, including requirements to set appropriate and ambitious gender diversity targets. We currently have an aspirational goal to have at least 33% female senior leaders and at least 33% male senior leaders, globally, by 2032. In 2024, women served in 25% of global senior leadership roles and in the U.S., 22% of senior leaders were from underrepresented populations. 
+
+Equity (Fairness ) &#8212;Our efforts on equity are focused on ensuring that our systems and processes are fair to all employees. Our goal in this area is for all employees to believe they are being treated fairly. In 2024, we completed a pay equity review and performance analysis that involved approximately 13,700 employees, comparing pay for like jobs and focusing on base pay for gender (globally) and ethnicity (U.S. only). Consistent with prior findings, the review reflected that pay is generally administered fairly. 
+
+Inclusion (Belonging) &#8212;Like equity, we desire a culture where all of our employees feel they are included and belong. To drive change, we introduced new competencies, including one dedicated to promoting inclusion. We focus our inclusion efforts on learning and education, outreach and our eight global employee networks. In 2024, we launched two new networks and achieved 22% participation, an increase from 18% in 2023. Network programming is strongly tied to career development and business and community impact. 
+
+Global Talent Development and Engagement&#8212; We provide opportunities for growth through on the job training and other more formal development programs. In 2024, we further expanded our LYB University, which includes formal learning and development resources to empower our employees to grow their capabilities. Through our leadership development framework, we had approximately 400 leaders participate in a structured leadership development program tailored to different stages in their career. 
+
+Safety, Employee Health and Well-Being &#8212;We are committed to providing a safe workplace, free from recognized hazards, and we comply with all applicable health and safety laws and recognized standards to achieve a goal of zero incidents, zero injuries and zero accidents. We cultivate a GoalZERO mindset with clear standards, regular communication, training, and targeted campaigns and events, including our annual Global Safety Day. 
+
+Table of Conten ts 
+
+Code of Conduct and Human Rights Policy &#8212;Our Code of Conduct establishes our expectations on topics such as respect in the workplace, anti-corruption, conflicts of interest, trade compliance, anti-trust and competition law, insider trading, sanctions, misconduct and political donations. It is available in seventeen languages on our company website. New employees are trained on the Code of Conduct, and all employees receive annual refresher training. We also have a human rights policy that establishes our standards for workforce health and safety; prevention of discrimination, harassment and retaliation; diversity and inclusion; workplace security; working conditions and fair wages; freedom of association; freely chosen employment; and child labor protections. 
+
+Table of Conten ts 
+
+INFORMATION ABOUT OUR EXECUTIVE OFFICERS 
+
+Our executive officers as of February 27, 2025 were as follows: 
+
+##TABLE_START 
+
+Name and Age 
+
+Significant Experience 
+
+Peter Vanacker, 58 Chief Executive Officer since May 2022. President, Chief Executive Officer and Chair of the Executive Committee of Neste Corporation, a renewable products company From September 2018 to May 2022. Chief Executive Officer and Managing Director of the CABB Group, a global supplier of fine and specialty chemicals from April 2015 to August 2018. Tracey Campbell, 58 Executive Vice President, Sustainability and Corporate Affairs since October 2022. Vice President, Public Affairs from November 2020 to September 2022. Director, Polyolefins Asia Pacific from July 2018 to October 2020. Trisha Conley, 53 Executive Vice President, People and Culture since February 2023. Senior Vice President, People Development of Renewable Energy Group, a renewable energy company, from August 2020 to January 2023. Vice President of Human Resources, Fuels North America and Head of Country (United States) for Downstream Human Resources at BP, a global energy provider, from July 2015 to July 2020. Kim Foley, 58 Executive Vice President, Global Olefins &#38; Polyolefins and Refining since August 2024. Executive Vice President, Global Olefins &#38; Polyolefins, Refining and Supply Chain from March 2024 to August 2024. Executive Vice President, Intermediates and Derivatives and Refining from October 2022 to March 2024. Senior Vice President, HSE, Global Engineering and Turnarounds from August 2020 to September 2022. Vice President, Health, Safety and Environment from October 2019 to July 2020. Dale Friedrichs, 61 
+
+Executive Vice President, Operational Excellence and HSE since October 2022. 
+
+Interim Executive Vice President, People and Culture from October 2022 to February 2023. 
+
+Senior Vice President, Human Resources and Global Projects from August 2020 to September 2022. 
+
+Vice President, Human Resources from October 2019 to July 2020. 
+
+Vice President, Health, Safety, Environment and Security from February 2017 to October 2019. 
+
+##TABLE_END
+
+Table of Conten ts 
+
+##TABLE_START 
+
+Name and Age 
+
+Significant Experience 
+
+Jeffrey Kaplan, 56 Executive Vice President and General Counsel since October 2022. Executive Vice President, Legal &#38; Public Affairs and Chief Legal Officer from March 2015 to September 2022. Aaron Ledet, 50 Executive Vice President, Intermediates &#38; Derivatives and Supply Chain since August 2024. Executive Vice President, Intermediates &#38; Derivatives from March 2024 to August 2024. Senior Vice President, Olefins &#38; Polyolefins Americas from October 2022 to March 2024. Director Olefins &#38; Optimization Americas from January 2022 to October 2022. Senior Director Olefins &#38; Feedstocks from May 2021 to December 2021. Director Olefins &#38; Optimization Americas from October 2020 to May 2021. Senior Director Advanced Polymer Solutions US/Canada Region from October 2018 to October 2020. Michael McMurray, 60 Executive Vice President and Chief Financial Officer since November 2019. Senior Vice President and Chief Financial Officer at Owens Corning, a global manufacturer of insulation, roofing and fiberglass composites, from August 2012 to November 2019. Torkel Rhenman, 61 Executive Vice President, Advanced Polymer Solutions since October 2022. Executive Vice President, Intermediates &#38; Derivatives, and Refining from August 2020 to September 2022. Executive Vice President, Intermediates &#38; Derivatives from July 2019 to July 2020. James Seward, 57 Executive Vice President and Chief Innovation Officer since October 2022. Senior Vice President, Research &#38; Development, Technology and Sustainability from August 2020 to September 2022. Senior Vice President, Technology Business, Sustainability, and Olefins &#38; Polyolefins, Europe, Asia and International Joint Venture Management from September 2018 to July 2020. Yvonne van der Laan, 53 Executive Vice President, Circular and Low Carbon Solutions since October 2022. Senior Director, Global Circularity from May 2022 to September 2022. Director, Olefins &#38; Optimizations, Europe from September 2019 to April 2022. Vice President, Industry &#38; Bulk Cargo for the Port of Rotterdam, the largest seaport in Europe, from February 2016 to September 2019. ##TABLE_END
+
+Table of Conten ts 
+
+Description of Properties 
+
+Our principal manufacturing facilities as of December 31, 2024 are set forth below and are identified by the principal segment or segments using the facility. All of the facilities are wholly owned, except as otherwise noted. 
+
+##TABLE_START Location Segments Americas Bayport (Pasadena), Texas (1) 
+
+I&#38;D Bayport (Pasadena), Texas O&#38;P-Americas Channelview, Texas O&#38;P-Americas Channelview, Texas (1)(2) 
+
+I&#38;D Chocolate Bayou (Alvin), Texas O&#38;P-Americas Clinton, Iowa O&#38;P-Americas Corpus Christi, Texas O&#38;P-Americas Edison, New Jersey Technology Houston, Texas Refining La Porte, Texas (3) 
+
+O&#38;P-Americas La Porte, Texas (3) 
+
+I&#38;D Lake Charles, Louisiana O&#38;P-Americas Lake Charles, Louisiana (4) 
+
+O&#38;P-Americas Matagorda (Bay City), Texas O&#38;P-Americas Morris, Illinois O&#38;P-Americas Victoria, Texas&#8224; O&#38;P-Americas Europe Botlek, Rotterdam, The Netherlands&#8224; I&#38;D Ferrara, Italy O&#38;P-EAI and Technology Fos-sur-Mer, France&#8224; I&#38;D Frankfurt, Germany&#8224; O&#38;P-EAI and Technology Knapsack, Germany&#8224; O&#38;P-EAI and APS Kerpen, Germany APS Ludwigshafen, Germany&#8224; Technology Moerdijk, The Netherlands&#8224; O&#38;P-EAI Wesseling, Germany O&#38;P-EAI ##TABLE_END
+
+&#8224; The facility is located on leased land. 
+
+(1) The Bayport PO/TBA plants and the Channelview PO/SM I plant are held by the U.S. PO joint venture between Covestro and Lyondell Chemical Company. These plants are located on land leased by the U.S. PO joint venture. 
+
+(2) Equistar Chemicals, LP operates a polybutadiene unit, which is owned by an unrelated party and is located within the Channelview facility on property leased from Equistar Chemicals, LP. 
+
+(3) The La Porte facilities are on contiguous property. 
+
+(4) The Lake Charles facility is owned by the Louisiana Integrated PolyEthylene JV LLC joint venture and is located on land owned by the joint venture. 
+
+Other Locations and Properties 
+
+We maintain executive offices in London, the United Kingdom; Rotterdam, The Netherlands; Houston, Texas and Hong Kong, China. We maintain research facilities in Lansing, Michigan; Channelview, Texas; Cincinnati, Ohio; Ferrara, Italy and Frankfurt, Germany. Our Asia-Pacific headquarters are in Hong Kong. We also have technical support centers in Rotterdam, The Netherlands; Mumbai, India; Poznan, Poland; and Shanghai, China. We have various sales facilities worldwide. 
+
+Table of Conten ts 
+
+Website Access to SEC Reports 
+
+Our Internet website address is http://www.LyondellBasell.com . Information contained on our Internet website is not part of this report on Form 10-K. 
+
+Our Annual Reports on Form 10-K, Quarterly Reports on Form 10-Q, Current Reports on Form 8-K and any amendments to these reports filed or furnished pursuant to Section 13(a) or 15(d) of the Securities Exchange Act of 1934 are available on our website, free of charge, as soon as reasonably practicable after such reports are filed with, or furnished to, the U.S. Securities and Exchange Commission (&#8220;SEC&#8221;). Alternatively, these reports may be accessed at the SEC&#8217;s website at http:/www.sec.gov. 
+

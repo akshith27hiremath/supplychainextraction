@@ -1,0 +1,15 @@
+=== SEC 10-K FILING ===
+Company: Synchrony Financial
+Ticker: SYF
+Industry: Financial Services - Consumer Finance
+Section: Risk Factors (Item 1A)
+Fiscal Year End: 20241231
+Filing Date: 2025-02-07
+========================
+
+ Item 1A. 
+
+Risk Factors 
+
+60 - 81 , 101 - 106 
+

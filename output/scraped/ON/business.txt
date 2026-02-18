@@ -1,0 +1,309 @@
+=== SEC 10-K FILING ===
+Company: ON Semiconductor Corporation
+Ticker: ON
+Industry: Technology - Semiconductors
+Section: Business Description (Item 1)
+Fiscal Year End: 20241231
+Filing Date: 2025-02-10
+========================
+
+ Item 1. Business 
+
+Overview 
+
+ON Semiconductor Corporation, together with its wholly and majority-owned subsidiaries, which operate under the onsemi TM brand ("onsemi," "we," "us," "our," or the "Company"), was incorporated under the laws of the State of Delaware in 1992. 
+
+We provide intelligent power and intelligent sensing solutions with a primary focus towards automotive and industrial markets to help our customers solve challenging problems and create cutting-edge products for a better future. We are utilizing our extensive range of power technologies to help address the growing power demands of AI and data centers. Our intelligent power technologies enable the electrification of the automotive industry that allows for lighter and longer-range electric vehicles, empowers efficient fast-charging systems and propels sustainable energy for the highest efficiency solar strings and industrial power. Our intelligent power solutions for the automotive industry allow our customers to exceed range targets with lower weight and reduce system cost through efficiency. Our intelligent sensing technologies support the next generation industry, allowing for smarter factories and buildings while also enhancing the automotive mobility experience with imaging and depth sensing that make advanced vehicle safety and automated driving systems possible. 
+
+We believe the evolution of the automotive industry, with advancements in autonomous driving, ADAS, vehicle electrification, and the increase in electronics content for vehicle platforms, is reshaping the boundaries of transportation. Through sensing integration, we believe our intelligent power solutions achieve superior efficiencies compared to our peers. This integration allows lower temperature operation and reduced cooling requirements while saving costs and minimizing weight. In addition, our power solutions deliver power with less die per module, achieving higher range for a given battery capacity. 
+
+As of December 31, 2024, we were organized into three operating and reportable segments: the Power Solutions Group ("PSG"), the Analog and Mixed-Signal Group ("AMG") and the Intelligent Sensing Group ("ISG"). During the first quarter of 2024, we reorganized the existing divisions within certain of our operating and reportable segments and renamed the Advanced Solutions Group ("ASG") reportable segment to AMG. See Note 3: ''Segments and Revenue'' in the notes to our audited consolidated financial statements included elsewhere in this Form 10-K for additional information regarding the segment reorganization. 
+
+Business Strategy Developments 
+
+Our primary focus continues to be on revenue growth with stable gross margin by capturing high-growth megatrends in our focused end-markets of automotive and industrial infrastructure. We design products in highly-differentiated markets focused on customer needs while optimizing and right-sizing our manufacturing footprint to support growth with new product development and maintain gross margins through efficiencies. We are focused on achieving efficiencies in our operating and capital expenditures, capital allocation on research and development investments and resources to accelerate growth in high-margin products. 
+
+2025 Acquisition 
+
+On January 14, 2025, we completed the previously announced acquisition of the Silicon Carbide Junction Field-Effect Transistor ("SiC JFET") technology business from Qorvo US, Inc., and certain of its subsidiaries, for $118.8 million in cash, subject to working capital adjustments. We believe the acquisition complements our EliteSiC power portfolio within the PSG reportable segment and enables us to help address the need for high energy efficiency and power density in the AC-DC stage in power supply units for AI data centers. 
+
+2024 Activities 
+
+2024 Business Realignment 
+
+In an effort to streamline resources, drive organizational efficiencies, consolidate our global corporate footprint, and align with our "Fab Right" manufacturing strategy, we continued our business realignment efforts during 2024. Under this plan, approximately 1,200 employees were notified of their employment termination and around 300 additional employees were reassigned or asked to relocate to another site. During the year ended December 31, 2024, we recorded severance costs, asset impairments and other related charges of approximately $75.7 million, $37.8 million and $16.3 million, respectively. See Note 7: ''Restructuring, Asset Impairments and Other Charges, net'' in the notes to our audited consolidated financial statements included elsewhere in this Form 10-K for additional information. We continue to evaluate employee positions and locations for 
+
+potential operating improvements and efficiencies. 
+
+Share Repurchases 
+
+During the year ended December 31, 2024, we repurchased approximately 9.1 million shares of our common stock for an aggregate purchase price of approximately $650 million, which excludes fees, commissions and excise taxes. See Note 10: ''Earnings Per Share and Equity'' in the notes to our audited consolidated financial statements included elsewhere in this Form 10-K for additional information. 
+
+2023 Activities 
+
+2023 Business Realignment 
+
+During 2023, we realigned our operating models in AMG (formerly "ASG"), Corporate information technology ("IT") organization and certain manufacturing locations in order to streamline our operations, achieve organizational efficiencies and consolidate resources into fewer, common sites across the world to align with the next phase of our multi-year "Fab Right" manufacturing strategy. Under this plan, approximately 1,900 employees were notified of their employment termination. We incurred severance costs and related charges of approximately $59.1 million related to these actions in 2023. See Note 7: ''Restructuring, Asset Impairments and Other Charges, net'' in the notes to our audited consolidated financial statements included elsewhere in this Form 10-K for additional information. 
+
+1.625% Notes maturity and repayment 
+
+On October 16, 2023, we repaid $119.6 million of the remaining outstanding principal amount of the 1.625% Notes in cash and settled the excess over the principal amount by issuing 4.5 million shares of our common stock. Under the previously executed bond hedge agreements, we also repurchased an equivalent number of shares of our common stock, for no additional consideration, to effectively offset the issuance of shares. 
+
+Credit Agreement 
+
+On June 22, 2023, we entered into a new Credit Agreement to replace the Revolver due 2024, which was set to mature on June 28, 2024. We drew $375.0 million against the Revolving Credit Facility and repaid the entire outstanding balance under the Revolver due 2024. We had previously repaid $125.0 million of the outstanding balance under the Revolver due 2024 during the first quarter of 2023. 
+
+0.50% Convertible Senior Notes due 2029 
+
+On February 28, 2023, we completed the offering of $1.5 billion aggregate principal amount of our 0.50% Notes and utilized the net proceeds along with cash generated from operations (i) to repay $1,086.0 million of the outstanding indebtedness under the Term Loan &#8220;B&#8221; Facility and the related transaction fees and expenses, (ii) to pay $171.5 million net cost of the related convertible note hedges after such costs were offset by the proceeds from the sale of warrants, and (iii) for general corporate purposes. 
+
+See Note 9: ''Long-Term Debt'' in the notes to our audited consolidated financial statements included elsewhere in this Form 10-K for additional information. 
+
+2022 Acquisitions and Divestitures 
+
+On December 31, 2022, we completed the acquisition of EFK along with certain other assets and liabilities from GLOBALFOUNDRIES U.S. Inc. ("GFUS") for total consideration of $406.3 million. We paid GFUS $236.3 million, $100.0 million and $70.0 million during 2023, 2020 and 2019, respectively. 
+
+During 2022, in line with our "Fab Right" strategy, we divested four wafer manufacturing facilities in Oudenaarde, Belgium, South Portland, Maine, Pocatello, Idaho and Niigata, Japan. We entered into wafer supply agreements with the respective buyers of these facilities to help minimize disruptions in our ability to meet customer demand for our products. 
+
+See Note 5: ''Acquisitions and Divestitures'' in the notes to our audited consolidated financial statements included elsewhere in this Form 10-K for additional information. 
+
+Revenue-Generating Activities 
+
+onsemi generates revenue primarily from the sale of semiconductor products to distributors and direct customers. We also generate revenue, to a much lesser extent, from product development agreements and manufacturing services provided to customers. We believe that our ability to offer a broad range of products, combined with our global manufacturing and logistics network, provides our customers with single source purchasing. In 2025, we expect to include SiC JFET in our product portfolio within the PSG segment. 
+
+The following table illustrates the product technologies under each of our segments based on our operating strategy: 
+
+##TABLE_START PSG AMG ISG 2024 Revenue (%) 47% 37% 16% SiC products Analog products Actuator Drivers Discrete products ASIC products CMOS image sensors MOSFET products Logic and Isolation products Image Signal Processors Power Module products Non-Volatile Memory products Single Photon Detectors Foundry products/services Short-Wavelength Infrared products Gate Driver products Indirect Time of Flight sensors LSI products ##TABLE_END
+
+See Note 3: ''Segments and Revenue'' in the notes to our audited consolidated financial statements included elsewhere in this Form 10-K for other information regarding our segments, their revenue and gross profit derived from each segment. 
+
+Products and Technology 
+
+The following provides certain information regarding the products and technologies for each of our operating segments. 
+
+PSG 
+
+PSG offers a wide array of discrete, module and integrated semiconductor products that perform multiple application functions, including power switching, signal conditioning, and circuit protection. The trends driving growth within our end-user markets are primarily higher power efficiency and power density in power applications, the need for greater functionality, and faster data transmission rates in all communications. Enhancement of the current electrical infrastructure driven by demand for green energy, electrification of powertrains in EVs and HEVs, and increased power demands from AI drive demand for onsemi&#8217;s highly efficient power switching products. The recent increase in the use of WBG MOSFETs and diodes, including SiC and IGBT, is further expanding the use of semiconductor products. 
+
+AMG 
+
+AMG designs and develops analog, mixed-signal, Power Management ICs, Sensor Interface devices, Power Conversion, Signal Chain, and Voltage Regulation devices for a broad base of end-users in the automotive, industrial, computing and mobile end-markets. We implement a platform-based design approach to rapidly proliferate product portfolios. AMG offers technology that provides our customers system-level differentiation, such as multi-phase controllers, gate drivers, DC-DC converters, AC-DC converters, ultrasonic sensors, inductive sensors, audiology digital signal processors, analog front ends, Bluetooth Low Energy, wired connectivity, Amplifiers, LDOs, Logic, EEPROMs, Isolation and more. 
+
+ISG 
+
+ISG designs and develops CMOS image sensors, image signal processors, single photon detectors, including SiPM, SPAD arrays and short-wavelength infrared products, as well as actuator drivers for autofocus and image stabilization for a broad base of end-users in the different end-markets. Our broad range of product offerings delivers excellent pixel performance, sensor functionality and camera systems capabilities in which high quality visual imagery is becoming increasingly important to our customers and their end-users, particularly in automotive and factory automation and in applications powered by AI. 
+
+Customers 
+
+We sell our products to distributors and direct customers for ultimate use in a variety of end-products in different end-markets. In general, we have maintained long-term relationships with our key customers, and our sales agreements are renewable periodically and contain certain terms and conditions with respect to payment, delivery, warranty and supply. During 2024, certain long-term supply agreements with strategic end-customers were modified upon mutual agreement. These agreements are subject to our standard terms and conditions, and generally include minimum purchase commitments and provisions allowing for renegotiation upon mutual agreement. 
+
+We generally warrant that products sold to our customers will, at the time of shipment, be free from defects in workmanship and materials and conform to our approved specifications. Our standard warranty extends for a period of two years from the date of delivery, except in the case of image sensor products, which are warrantied for one year from the date of delivery. Unless otherwise agreed in writing, customers may cancel orders 120 days prior to shipment for standard products without penalty and, for custom products, prior to shipment, provided they pay onsemi's actual costs incurred as of the date we receive the cancellation notice. The loss of one of our large customers would have a material adverse effect on the operations of the respective segment and may have a material adverse effect on our consolidated results of operations. 
+
+Distributors 
+
+Sales to distributors accounted for approximately 53%, 52% and 58% of our revenue in 2024, 2023 and 2022, respectively. We had one distributor whose revenue accounted for approximately 10% of the total revenue for the year ended December 31, 2024. There were no distributors whose revenue exceeded 10% or more of total revenue for the year ended December 31, 2023. We had one distributor whose revenue accounted for approximately 12% of the total revenue for the year ended December 31, 2022. Our distributors resell our products to OEMs, contract manufacturers, and other end-customers. Sales to distributors are typically made pursuant to agreements that provide return rights and stock rotation provisions permitting limited levels of product returns. 
+
+Direct Customers 
+
+Sales to direct customers accounted for approximately 47%, 48% and 42% of our revenue in 2024, 2023 and 2022, respectively. Large multi-nationals and selected regional OEMs, which are significant in specific markets, form our core direct customers. Generally, these customers do not have the right to return our products following a sale other than pursuant to our warranty. 
+
+For additional information regarding agreements with our customers, see "Markets," "Resources," "Risk Factors - Trends, Risks and Uncertainties Related to Our Business" and Note 2: ''Significant Accounting Policies'' under the heading "Revenue Recognition" in the notes to our audited consolidated financial statements, included elsewhere in this Form 10-K. 
+
+Markets 
+
+Product Development 
+
+onsemi is focused on innovation to create intelligent power and sensing technologies that solve the most challenging customer problems. Our product development efforts are directed towards the following: 
+
+&#8226; addressing the need for solutions to manage and optimize the growing power demands and distribution within AI data centers; 
+
+&#8226; powering the electrification of the automotive industry with our intelligent power technologies that allow for lighter and longer-range electric vehicles and enable efficient fast-charging systems; 
+
+&#8226; propelling the sustainable energy evolution with our intelligent power technologies for the highest efficiency solar strings, industrial power and storage systems; 
+
+&#8226; enhancing the automotive mobility experience with our intelligent sensing technologies with imaging and depth sensing that make advanced vehicle safety and automated driving systems possible; and 
+
+&#8226; enabling automation and data exchange (Industry 4.0) with our intelligent sensing technologies for smarter factories and buildings. 
+
+While our new product development efforts continue to be focused on building solutions in areas that appeal to customers in focused market segments and across multiple high-growth applications, it is our practice to regularly re-evaluate our research and development spending, to assess the deployment of resources and to review the funding of high-growth technologies. We deploy people and capital with the goal of maximizing the return for our research and development investments by targeting innovative products and solutions for high-growth applications that we believe position us to outperform the industry. 
+
+End-Markets 
+
+We serve a broad base of end-user markets, with a primary focus towards automotive and industrial. The following table sets forth our principal end-markets, the estimated percentage (based in part on information provided by our distributors) of our revenue generated from each end-market during 2024, and sample applications for our products. Other includes the end-markets of computing, consumer, networking, communication, etc. 
+
+##TABLE_START Automotive Industrial Other 2024 Revenue (%) 55% 
+
+25% 
+
+20% Sample applications EV Energy &#38; EV Charging Infrastructure AI / Data Center ADAS Industrial Automation 5G Base Stations Power Management Security &#38; Surveillance Graphics Cards Powertrain Machine Vision Gaming, Home Entertainment Systems, &#38; Set Top Boxes In-Vehicle Networking Smart Cities &#38; Buildings Routers Body &#38; Interior Hearing Health, Diagnostic, Therapy, &#38; Monitoring Notebooks, Laptops, Desktop PCs &#38; Tablets Lighting Power Solutions USB Type-C Sensors AR/VR White Goods Engine Control Motor Control Power Supplies Robotics Smart Phones ##TABLE_END
+
+Competition 
+
+&#160; 
+
+We face significant competition from major international semiconductor companies, as well as smaller companies focused on specific market niches. Because some of our components include functionality that in some cases may be integrated into more complex ICs, we also face competition from manufacturers of ICs, ASICs and fully-customized ICs, as well as customers who develop their own IC products. See "Risk Factors&#8212;Trends, Risks and Uncertainties Related to Our Business" included elsewhere in this Form 10-K for additional information. 
+
+Some of our competitors have greater financial and other resources to pursue development, engineering, manufacturing, marketing and distribution of their products and may generally be better situated to withstand adverse economic or market conditions. The semiconductor industry has experienced, and may continue to experience, significant consolidation among companies and vertical integration among customers. The following discusses the effects of competition on our three operating segments: 
+
+PSG 
+
+Our competitive strengths include core competencies such as leading-edge fabrication technologies, micro and module packaging expertise, breadth of product line and IP portfolio, high-quality, cost-effective manufacturing and supply chain management. Our commitment to continuous innovation allows us to provide a broad range of semiconductor solutions to our customers who differentiate in power density and power efficiency, the key performance characteristics driving our markets. 
+
+New products and package innovation that enable enhanced performance over existing portfolios drive competition. Of particular importance in the onsemi portfolio are the intelligent power technologies based on silicon and silicon carbide, wide band gap technologies, which we use to design, manufacture, and deliver to our customers as bare die, packaged discrete solutions or power module solutions. In addition to our power technologies, we believe our integrated circuit, signal and protection technologies have significant performance advantages over our competition. PSG&#8217;s primary competitors include: 
+
+Infineon Technologies AG ("Infineon"), STMicroelectronics N.V. ("STMicroelectronics"), Wolfspeed Inc., ROHM Semiconductor and Nexperia BV. 
+
+AMG 
+
+&#160; 
+
+AMG principally competes on design experience, manufacturing capability, depth and quality of IP, ability to service customer needs from the design phase to the shipping of a completed product, length of design cycle, longevity of technology support and experience of sales and technical support personnel. Our competitive position with respect to the above is enhanced by long-standing relationships with leading direct customers. 
+
+Our ability to compete successfully depends on internal and external variables. These variables include, but are not limited to, the timeliness with which we can develop new products and technologies, product performance and quality, manufacturing yields and availability of supply, customer service, pricing, industry trends and general economic trends. Competitors for certain of AMG's products and solutions include: Texas Instruments Incorporated, Analog Devices, Inc., Infineon, STMicroelectronics, Renesas Electronics Corporation, Monolithic Power Systems Inc. and NXP Semiconductors N.V. 
+
+ISG 
+
+ISG differentiates itself from the competition through deep technical knowledge and close customer relationships to drive leading-edge sensing performance primarily in machine vision applications. ISG has significant imaging experience and was one of the earliest to commercialize CMOS active pixel sensors and introduce CMOS technology in many of our markets. ISG has leveraged this expertise into market-leading positions in automotive and industrial applications, which allow us to offer technical and end-user applications knowledge to help customers develop innovative sensing solutions across a broad range of end-user needs. 
+
+Competitors for certain of ISG's products and solutions include: Sony Semiconductor Manufacturing Corporation, Samsung Electronics Co., Ltd., and Omnivision Technologies Inc. 
+
+Sales, Marketing and Distribution 
+
+We have global distribution centers in China, the Philippines and Singapore. Global and regional distribution channels further support our customers' needs for quick response and service. We offer efficient, cost-effective global applications support from our technical information centers and solution engineering centers, allowing for applications that are developed in one region of the world to be instantaneously available throughout all other regions. 
+
+Backlog 
+
+Our sales are made primarily pursuant to orders that are booked as far as 52 weeks in advance of delivery. Generally, prices and quantities are fixed at the time of booking. Backlog as of a given date consists of existing orders and forecasted demand from our customers, in each case scheduled to be shipped in the current or future period. Backlog is influenced by several factors, including market demand, pricing and customer order patterns in reaction to product lead times. In the semiconductor industry, backlog quantities and shipment schedules under outstanding purchase orders are frequently revised to reflect changes in customer needs. 
+
+Resources 
+
+Raw Materials 
+
+Our manufacturing processes use many raw materials, including silicon wafers, SiC wafers, laminate substrates, gold, copper, lead frames, mold compound, ceramic packages and various chemicals and gases, as well as other production supplies used in our manufacturing processes. We seek to obtain our raw materials and supplies in a timely, planned manner from our suppliers to allow for our manufacturing cycle to align with the timing of our customer demands. However, suppliers may extend lead times, limit supplies or increase prices due to capacity constraints or other factors beyond our control. 
+
+Manufacturing and Design Operations 
+
+We currently have domestic design operations in Arizona, California, Idaho, New York, Oregon, Pennsylvania, Rhode Island and Texas. We also have foreign design operations in Belgium, Canada, China, the Czech Republic, Germany, India, Ireland, Israel, Italy, Japan, South Korea, the Philippines, Romania, Singapore, the Slovak Republic, Slovenia, Switzerland, Taiwan and the United Kingdom. We operate front-end wafer fabrication facilities in the United States, the Czech Republic, Japan, South Korea, and Malaysia and back-end assembly and test site facilities in Canada, China, Malaysia, the Philippines, Vietnam and the United States. In addition to these front-end and back-end manufacturing operations, our facility in Hudson, New Hampshire manufactures SiC crystal boules and our facilities in Ro&#382;nov pod Radho&#353;t&#283;m, the Czech Republic and Bucheon, South Korea manufacture silicon and SiC wafers that are used by a number of our facilities. 
+
+The table below sets forth information with respect to the manufacturing facilities we operate either directly or pursuant to joint ventures, the reportable segments that use such facilities, and the approximate gross square footage of each site's building, which includes, among other things, manufacturing, laboratory, warehousing, office, utility, support and unused areas. 
+
+##TABLE_START Location Reportable Segment Size (sq. ft.) Front-end Facilities: &#160; &#160; East Fishkill, New York AMG, ISG and PSG 2,724,137 Gresham, Oregon &#160; AMG and PSG &#160; 558,457 Ro&#382;nov pod Radho&#353;t&#283;m, Czech Republic AMG and PSG 450,755 Seremban, Malaysia (Site 2) (3) 
+
+&#160; AMG, ISG and PSG &#160; 133,061 Bucheon, South Korea AMG and PSG 1,113,938 Mountaintop, Pennsylvania AMG and PSG 437,000 Aizuwakamatsu, Japan AMG and PSG 734,482 Nampa, Idaho (1) (2) 
+
+ISG 166,268 Hudson, New Hampshire (1) 
+
+PSG 272,036 Back-end Facilities: &#160; &#160; Burlington, Canada (1) 
+
+AMG 95,440 Leshan, China (3) 
+
+&#160; AMG and PSG &#160; 416,339 Seremban, Malaysia (Site 1) (3) 
+
+&#160; AMG, ISG and PSG &#160; 328,275 Carmona, Philippines (3) 
+
+&#160; AMG and PSG &#160; 926,367 Tarlac City, Philippines (3) 
+
+AMG and PSG 381,764 Shenzhen, China (1) 
+
+PSG 275,463 Bien Hoa, Vietnam (3) 
+
+&#160; AMG and PSG &#160; 294,418 Cebu, Philippines (3) 
+
+AMG and PSG 228,460 Suzhou, China (3) 
+
+AMG and PSG 452,639 ##TABLE_END
+
+(1) These facilities are leased. 
+
+(2) This facility is used for both front-end and back-end operations. 
+
+(3) These facilities are located on leased land. 
+
+For additional information regarding acquisitions and divestitures, see Note 5: ''Acquisitions and Divestitures'' in the notes to our audited consolidated financial statements included elsewhere in this Form 10-K. 
+
+All of our manufacturing facilities are fully owned and operated by us, except our assembly and test operations facility located in Leshan, China, which is owned by Leshan-Phoenix Semiconductor Company Limited, a joint venture company in which we own 80% of the outstanding equity interests ("Leshan"). The financial and operating results of Leshan have been consolidated in our financial statements. Our joint venture partner is Leshan Radio Company Ltd. ("Leshan Radio"), formerly a Chinese state-owned enterprise. Pursuant to the joint venture agreement between us and Leshan Radio, requests for production capacity are made to the board of directors of Leshan by each shareholder of the joint venture. Each request represents a purchase commitment, provided that any shareholder may elect to pay the cost associated with the unused capacity (which is generally equal to the fixed cost of the capacity) in lieu of satisfying the commitment. We purchased 80% of Leshan's production capacity in each of 2024, 2023 and 2022, and are currently committed to purchase approximately 80% of Leshan's expected production 
+
+capacity in 2025. 
+
+We use third-party contractors for some of our manufacturing activities, primarily for wafer fabrication and the assembly and testing of finished goods. Our agreements with these contract manufacturers typically require us to forecast product needs and commit to purchase services consistent with these forecasts. In some cases, longer-term commitments are required in the early stages of the relationship. These manufacturers collectively accounted for approximately 33% of our total manufacturing input costs in 2024, 36% in 2023 and 43% in 2022. 
+
+For information regarding risks associated with our foreign operations, see "Risk Factors &#8212; Trends, Risks and Uncertainties Related to Our Business" included elsewhere in this Form 10-K. 
+
+Patents, Trademarks, Copyrights and Other Intellectual Property Rights 
+
+&#160; 
+
+We market our products under worldwide trademarks, including the ON Semiconductor, ON, onsemi, and various product names and logos, and, in the United States and internationally, we rely primarily on a combination of patents, trademarks, copyrights, trade secrets, employee and non-disclosure agreements and licensing agreements to protect our IP. We acquired, licensed or sublicensed a significant amount of IP, including patents and patent applications, in connection with our acquisitions, and we have numerous United States and foreign patents issued, allowed and pending. We do not consider our business substantially dependent on any single onsemi patent. Our policy is to protect our products and processes by asserting our IP rights where appropriate and prudent and by obtaining patents, copyrights and other IP rights used in connection with our business when practicable and appropriate. We believe the duration of our IP rights is adequate to protect our products and processes. 
+
+For information regarding risks associated with intellectual property, see "Risk Factors &#8212; Trends, Risks and Uncertainties Related to Intellectual Property" included elsewhere in this Form 10-K. 
+
+Seasonality 
+
+We are currently experiencing fluctuations in our operating results due to general industry and macroeconomic conditions as well as within the semiconductor industry. However, we believe our business is driven more by content gains within applications and secular growth drivers and not solely by macroeconomic and industry cyclicality. For information regarding risks associated with the cyclicality and seasonality of our business, see "Risk Factors&#8212;Trends, Risks and Uncertainties Related to Our Business" included elsewhere in this Form 10-K. 
+
+Government Regulation 
+
+Our manufacturing operations are subject to various United States and foreign environmental and worker health and safety laws and regulations. These laws and regulations include those relating to emissions and discharges into the air and water, the management and disposal of hazardous substances, the release of hazardous substances into the environment at or from our facilities and at other sites and the investigation and remediation of contamination. As with other companies engaged in like businesses, the nature of our operations exposes us to the risk of liabilities and claims, regardless of fault, with respect to such matters, including personal injury claims and civil and criminal fines. 
+
+We believe that our operations are in material compliance with applicable environmental and health and safety laws and regulations. The costs we incurred in complying with applicable environmental regulations for the year ended December 31, 2024 were not material, and we do not currently expect the cost of complying with existing environmental and health and safety laws and regulations, together with any liabilities for currently known environmental conditions, to have a material adverse effect on our capital expenditures or earnings or on our competitive position in any one year. It is possible, however, that future developments, including changes in laws and regulations, government policies, customer specification, personnel and physical property conditions, including currently undiscovered contamination, could lead to material costs, and such costs may have a material adverse effect on our future business or prospects. See Note 13: ''Commitments and Contingencies'' in the notes to our audited consolidated financial statements included elsewhere in this Form 10-K for information on certain environmental matters. 
+
+We are also subject to numerous United States and foreign laws and regulations, including, without limitation, tariffs, trade sanctions, trade barriers, trade embargoes, regulations relating to import-export control, technology transfer restrictions, the International Traffic in Arms Regulation promulgated under the Arms Export Control Act ("ITAR"), the Foreign Corrupt Practices Act ("FCPA"), and the anti-boycott provisions of the U.S. Export Administration Act. Additionally, United States and foreign governmental authorities have taken, and may continue to take, administrative, legislative or regulatory action that 
+
+could impact our operations. 
+
+We believe that our operations are in material compliance with applicable trade regulations relating to import-export control, technology transfer restrictions, ITAR, FCPA, the anti-boycott provisions of the U.S. Export Administration Act, and similar applicable laws and regulations. The costs we incurred in complying with applicable trade regulations for the year ended December 31, 2024 were not material, and we do not currently expect the cost of complying with existing trade laws and regulations to have a material adverse effect on our capital expenditures or earnings or on our competitive position in any one year. It is possible, however, that future developments, including changes in laws and regulations or government policies, could lead to material costs, and such costs may have a material adverse effect on our future business or prospects. For information regarding risks associated with import-export control regulations and similar applicable laws and regulations, see "Risk Factors&#8212;Trends, Risks and Uncertainties Related to Our Business" included elsewhere in this Form 10-K. 
+
+Environmental, Social and Governance Initiatives 
+
+onsemi strives to be a responsible corporate citizen. We uphold ethical standards in our business practices and policies, and we believe that sustainable corporate practices and consistent attention to environmental, social and governance priorities will help enhance long-term value for our stockholders. 
+
+onsemi strives to protect and respect its environment and energy resources for future generations throughout its operations, including wafer fabrication, assembly, test, support operations, and through its value chain. We have a goal to achieve net zero emissions by 2040, supported by our climate change policy, which highlights the focus areas for climate change-related actions. In 2024, our near-term greenhouse gas emissions targets were validated by the Science Based Targets initiative. We have formulated a strategy and are taking initial steps towards the achievement of our targets. 
+
+We work together with our customers, peers, partners and suppliers to promote continual improvement in human rights, labor, environment, health and safety, anti-corruption, ethics and management system standards within our operations and our supply chain. We proactively comply with the Responsible Business Alliance (&#8220;RBA&#8221;) Code of Conduct, which is aimed at eliminating forced labor, slavery and human trafficking and conflict minerals, pursuant to our involvement with the Responsible Minerals Initiative. 
+
+Our Board of Directors (the "Board of Directors" or the "Board") and management regularly evaluate our corporate responsibility policies, including our Code of Business Conduct and other corporate social responsibility policies and programs, to help ensure an effective outcome and adherence by our employees, suppliers, vendors and partners. 
+
+Human Capital Resources 
+
+Core Principles 
+
+Our success depends on our ability to attract, train, retain and motivate our employees involved in the design, development, manufacturing and support of new and existing products and services. We value the diversity of our workforce and work consciously to create growth and development opportunities for our employees, embracing different perspectives and fostering an inclusive work environment. As we are a member of the RBA, its principles are fundamental to our corporate culture and core values and are reflected in our commitments to our employees, customers, communities and other stakeholders. These principles include providing a safe and positive work environment for our employees that emphasizes learning, professional development and respect for individuals and ethical conduct. 
+
+Headcount 
+
+As of December 31, 2024, we had approximately 26,400 regular full-time employees and approximately 90 part-time and temporary employees in facilities located in 33 countries. Approximately 15% of our regular full-time employees are located in the United States and Canada, 12% in Europe and Middle Eastern countries and 73% in Asia Pacific and Japan, with approximately 72% engaged in manufacturing, 2% in research and development, 4% in customer service or other aspects of sales and marketing, and 22% in other roles. Approximately 230 of our domestic employees (or approximately 1% of our United States-based employees) are covered by a collective bargaining agreement, and all of these employees are located at our Mountain Top, Pennsylvania manufacturing facility. Certain of our foreign employees are covered by collective bargaining arrangements (e.g., those in China, Vietnam, Japan, the Czech Republic and Belgium) or similar arrangements or are represented by workers councils. 
+
+Compensation, Benefits, Health, Safety and Wellness 
+
+Our compensation philosophy is focused on delivering competitive compensation with total rewards based on corporate affordability in a way that enables attraction, retention, and recognition of performance. We provide our employees and their families with access to flexible and convenient health and wellness programs, including benefits that secure them during events that may require time away from work or that impact their financial well-being. We use a combination of total rewards and other programs (which vary by region and salary grade) to attract and retain our employees, including: annual performance bonuses; stock awards, including an employee stock purchase plan; retirement support; healthcare and insurance benefits; business travel and disability insurance; health savings and flexible spending accounts; flexible work schedules, vacation and paid time off; parental leave; paid counseling assistance; education assistance; and on-site services, such as health centers and fitness centers. 
+
+Career Growth and Development 
+
+We invest resources in professional development and growth as a means of improving employee motivation, performance and retention. Our talent development programs provide employees with the resources they need to help achieve their career goals, build management skills and lead their organizations. We have established a leadership pathway model as a tool for employees to practice and apply learning as part of their development. 
+
+Turnover 
+
+We monitor employee turnover rates by region and globally. The average tenure of our employees is approximately 11 years and approximately 42% of our employees have been employed by us for more than ten years. We believe our compensation philosophy, along with the career growth and development opportunities we offer, promotes longer employee tenure and reduces voluntary turnover. 
+
+Information about Our Executive Officers 
+
+Certain information concerning our executive officers as of February 10, 2025 is set forth below. 
+
+##TABLE_START Name Age Position Hassane El-Khoury 45 President, Chief Executive Officer and Director Thad Trent 57 Executive Vice President, Chief Financial Officer and Treasurer Simon Keeton 51 Group President, PSG Sudhir Gopalswamy 55 Group President, ISG and AMG ##TABLE_END
+
+All of our executive officers are also officers of SCI LLC. The present term of office for the officers named above will generally expire on the earliest of their retirement, resignation or removal. There are no family relationships among our executive officers. 
+
+Hassane El-Khoury. Mr. El-Khoury was appointed as President, Chief Executive Officer and Director of onsemi in December 2020. Prior to joining onsemi, he spent 13 years at Cypress Semiconductor Corporation, a semiconductor design and manufacturing company ("Cypress"), serving as Chief Executive Officer from August 2016 to April 2020. During his time at Cypress, he held various positions spanning business unit management, product development, applications engineering and business development. Additionally, Mr. El-Khoury currently serves as Chairman of the board of directors of Leia Inc. He holds a Bachelor of Science in electrical engineering from Lawrence Technological University and a Master's of Engineering Management from Oakland University. 
+
+Thad Trent . Mr. Trent was appointed Executive Vice President, Chief Financial Officer and Treasurer of onsemi in February 2021. Mr. Trent has held several leadership roles throughout his career, and he currently serves on the board of directors of Leia Inc. He previously served as Chief Financial Officer at Cypress ("Cypress CFO") responsible for strategic planning, accounting, investor relations, tax, corporate development and information technology. He first joined Cypress in 2005, and served as Cypress CFO from June 2014 until its sale to Infineon in April 2020. Under his leadership, Cypress&#8217; revenue increased from $723 million to $2.5 billion, and the enterprise value increased five times during his five-year tenure as Cypress CFO. He is a seasoned finance professional with progressive leadership and management experience with both global publicly held technology companies and startups. Mr. Trent has a proven track record of driving sustainable financial performance, transformative mergers and acquisitions, operational excellence, process efficiency, financial leadership and robust compliance and regulatory control. He earned his Bachelor of Science in business administration and finance at San Diego State University. 
+
+Simon Keeton . Mr. Keeton joined onsemi in July 2007 and is currently the Group President, PSG of onsemi. During his career, Mr. Keeton has held various management positions within onsemi. Before Mr. Keeton&#8217;s promotion to his current role on February 26, 2024, he served as Executive Vice President and General Manager, PSG starting in January 2019. Prior to that role, he was a Senior Vice President and General Manager of the MOSFET Division. From 2012 to 2016, Mr. Keeton served as Vice President and General Manager of the Integrated Circuit Division under our former Standard Products Group. Prior to that time, he served as Vice President and General Manager of the Consumer Products Division from 2009 to 2012 and as Business Unit Director of our Signals and Interface Business Unit from 2007 to 2009. Before joining onsemi, Mr. Keeton served as Strategic Planning Manager of the Digital Enterprise Group of Intel Corporation ("Intel") and held various marketing and business management roles at Vitesse Semiconductor Corporation. He earned a Bachelor of Science degree in computer engineering and a Master of Science Degree in electrical engineering from Michigan State University, and a Master of Business Adminis tration from Pepperdine University &#8211; in addition to completing an executive business program from Harvard Business School. 
+
+Sudhir Gopalswamy . Mr. Gopalswamy joined onsemi in March 2022 and is currently the Group President, ISG and AMG of onsemi. He served as Senior Vice President and General Manager, AMG from April 2023 to February 2024. Prior to April 2023 when he was appointed to lead AMG, Mr. Gopalswamy was the Chief Strategy Officer driving our corporate strategy development, annual strategic planning cycle and other key initiatives. Before joining onsemi, he served as Principal at Shamago Advisors from March 2021 to March 2022. Mr. Gopalswamy worked at Cypress from 2008 until its 2020 acquisition by Infineon. Following that acquisition, Mr. Gopalswamy was appointed Executive Vice President and Board Member of the Connected Secure Systems Division of Infineon and served in that role until March 2021. Before joining Cypress in 2008, he held leadership positions with ever-increasing scope at Intel and Conexant Systems, Inc. Mr. Gopalswamy holds a Bachelor of Science in electrical engineering from Purdue University, as well as a Master in Business Administration from Duke University, and he has also attended Stanford Directors&#8217; College at Stanford University. 
+
+&#160; 
+
+Available Information 
+
+Our website is www.onsemi.com . We make our annual report on Form 10-K, quarterly reports on Form 10-Q, current reports on Form 8-K and other reports and all amendments to those reports available, free of charge, in the "Investor Relations" section of our website as soon as reasonably practicable after we electronically file these materials with, or furnish these materials to, the SEC. Information on or accessible through our website is neither part of, nor incorporated by reference into, this Form 10-K or any other report filed with or furnished to the SEC. You can also find these materials on the SEC website at www.sec.gov . 
+

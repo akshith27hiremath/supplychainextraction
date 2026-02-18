@@ -1,0 +1,369 @@
+=== SEC 10-K FILING ===
+Company: 3M Company
+Ticker: MMM
+Industry: Industrials - Diversified
+Section: Business Description (Item 1)
+Fiscal Year End: 20241231
+Filing Date: 2025-02-05
+========================
+
+ Item 1. Business 
+
+3M Company was incorporated in 1929 under the laws of the State of Delaware to continue operations begun in 1902. The Company&#8217;s ticker symbol is MMM. As used herein, the term &#8220;3M&#8221; or &#8220;Company&#8221; includes 3M Company and its subsidiaries unless the context indicates otherwise. In this document, for any references to Note 1 through Note 23, refer to the Notes to Consolidated Financial Statements in Item 8. 
+
+Available Information : The Securities and Exchange Commission (SEC) maintains a website that contains reports, proxy and information statements, and other information regarding issuers, including the Company, that file electronically with the SEC. The public can obtain any documents that the Company files with the SEC at https://www.sec.gov. The Company files annual reports, quarterly reports, proxy statements and other documents with the SEC under the Securities Exchange Act of 1934 (Exchange Act). 
+
+3M also makes available free of charge through its website (https://investors.3M.com) the Company&#8217;s Annual Report on Form 10-K, Quarterly Reports on Form 10-Q, Current Reports on Form 8-K, and, if applicable, amendments to those reports filed or furnished pursuant to the Exchange Act as soon as reasonably practicable after the Company electronically files such material with, or furnishes it to, the SEC. 
+
+General : 3M is a diversified technology company with a global presence in the following businesses : Safety and Industrial; Transportation and Electronics; and Consumer. On April 1, 2024, 3M completed the previously announced separation of its Health Care business (see Note 2 for additional information). 3M is among the leading manufacturers of products for many of the markets it serves. Most 3M products involve expertise in product development, manufacturing and marketing, and are subject to competition from products manufactured and sold by other technologically oriented companies. 
+
+Business Segments : 3M manages its continuing operations in three business segments. The reportable segments are Safety and Industrial, Transportation and Electronics, and Consumer. 3M&#8217;s business segments bring together common or related 3M technologies, enhancing the development of innovative products and services and providing for efficient sharing of business resources. On April 1, 2024, 3M completed the previously announced separation of its Health Care business (see Note 2 for additional information). Refer to segment descriptions summarized below (Financial information and other disclosures relating to 3M&#8217;s business segments and operations in major geographic areas are provided in the Notes to Consolidated Financial Statements): 
+
+##TABLE_START Business Segment Safety and Industrial Transportation and Electronics Consumer 
+
+Underlying divisions/businesses 
+
+Refer to Note 3 for disaggregated revenue information 
+
+&#8226; Abrasives 
+
+&#8226; Automotive aftermarket 
+
+&#8226; Electrical markets 
+
+&#8226; Industrial adhesives and tapes 
+
+&#8226; Industrial specialties 
+
+&#8226; Personal safety 
+
+&#8226; Roofing granules 
+
+&#8226; Advanced materials 
+
+&#8226; Automotive and aerospace 
+
+&#8226; Commercial branding and transportation 
+
+&#8226; Display materials and systems 
+
+&#8226; Electronics materials solutions 
+
+&#8226; Consumer safety &#38; well-being 
+
+&#8226; Home and auto care 
+
+&#8226; Home improvement 
+
+&#8226; Packaging and expression 
+
+Representative revenue-generating activities, products or services &#8226; Industrial abrasives and finishing for metalworking applications 
+
+&#8226; Autobody repair solutions 
+
+&#8226; Industrial specialty products such as personal hygiene products, masking, and packaging materials 
+
+&#8226; Electrical products and materials for construction and maintenance, power distribution and electrical original equipment manufacturers (OEMs) 
+
+&#8226; Structural adhesives and tapes 
+
+&#8226; Respiratory, hearing, eye and fall protection solutions 
+
+&#8226; Natural and color-coated mineral granules for shingles 
+
+&#8226; Advanced ceramic solutions 
+
+&#8226; Attachment/bonding, films, sound and temperature management for transportation vehicles 
+
+&#8226; Premium large format graphic films for advertising and fleet signage 
+
+&#8226; Reflective signage for highway, and vehicle safety 
+
+&#8226; Light management films and electronics assembly solutions 
+
+&#8226; Chip packaging and interconnection solutions 
+
+&#8226; Semiconductor production materials 
+
+&#8226; Solutions for data centers 
+
+&#8226; Cleaning products for the home 
+
+&#8226; Consumer air quality products 
+
+&#8226; Picture hanging accessories 
+
+&#8226; Retail abrasives, paint accessories and safety products 
+
+&#8226; Stationery and office products 
+
+&#8226; Automotive appearance products 
+
+&#8226; Consumer bandages, tapes, braces and supports 
+
+Some seasonality impacts this business segment, for example back-to-school and holiday 
+
+Example brands/offerings &#8226; 3M&#8482; Cubitron&#8482; II abrasives 
+
+&#8226; Scotch-Brite&#8482; Abrasives 
+
+&#8226; Scotch &#38; Temflex Vinyl Tapes, Scotchkote Coatings, Dynatel locators, Scotchcast resins 
+
+&#8226; Collision repair and paint spray products 
+
+&#8226; Reclosable fasteners; tapes and label materials for durable goods 
+
+&#8226; Electrical infrastructure products; medium voltage cable accessories and insulation tapes 
+
+&#8226; 3M &#8482; VHB&#8482; Bonding tapes; Scotch&#174; masking, packaging and filament tapes 
+
+&#8226; Disposable respirators and fall protection products 
+
+&#8226; Scotchgard&#8482; Protector for shingles 
+
+&#8226; 3M&#8482; Nextel&#8482; Ceramic fibers and textiles 
+
+&#8226; Thinsulate&#8482; Acoustic Insulation products and automotive components 
+
+&#8226; 3M&#8482; Scotchlite&#8482; graphic films, 3M&#8482; Scotchcal&#8482; and 3M&#8482; Controltac&#8482; Commercial graphics 
+
+&#8226; 3M&#8482; Diamond Grade&#8482; DG3 reflective sheeting for transportation safety 
+
+&#8226; Electronic display enhancement films and optically clear adhesives 
+
+&#8226; Electronic interconnect products 
+
+&#8226; Command&#8482; adhesive hooks 
+
+&#8226; Filtrete&#8482; HVAC air filters 
+
+&#8226; Scotch-Brite&#8482; cleaning sponges 
+
+&#8226; Meguiar&#8217;s&#8482; car wash 
+
+&#8226; Scotch&#174; tape 
+
+&#8226; Post-it&#174; stick notes 
+
+&#8226; Nexcare&#8482; bandages 
+
+&#8226; Scotchgard&#8482; spray 
+
+Representative market trends or opportunities &#8226; Personal safety 
+
+&#8226; Connected bodyshop 
+
+&#8226; Grid modernization 
+
+&#8226; Robotics and automation 
+
+&#8226; Automotive electrification 
+
+&#8226; Data center solutions 
+
+&#8226; Extended reality 
+
+&#8226; Semiconductor 
+
+&#8226; Graphic and architectural films 
+
+&#8226; Home improvement 
+
+&#8226; Home cleaning 
+
+&#8226; Stationary 
+
+&#8226; Office supplies 
+
+&#8226; Automotive appearance 
+
+&#8226; Consumer health care 
+
+##TABLE_END 
+
+Distribution : 3M products are sold through numerous distribution channels, including directly to users and rough numerous e-commerce and traditional wholesalers, retailers, jobbers, distributors and dealers in a wide variety of trades in many countries around the world. Management believes the confidence of wholesalers, retailers, jobbers, distributors and dealers in 3M and its products &#8212; a confidence developed through long association with skilled marketing and sales representatives &#8212; has contributed significantly to 3M&#8217;s position in the marketplace and to its growth. 
+
+Resources 
+
+Human Capital: On December 31, 2024, the Company employed approximately 61,500 people (full-time equivalents), with approximately 22,500 employed in the United States and 39,000 employed internationally. The ability to recruit, retain, develop, protect, and fairly compensate its global workforce are enablers of 3M&#8217;s success. This includes four general categories of focus: Health and Safety; Development; Inclusion; and Compensation and Benefits. 
+
+Health and Safety: 
+
+3M is committed to the safety, health, and well-being of its employees. The Company continuously evaluates opportunities to raise safety and health standards, training site leaders and conducting site visits to identify and manage environmental health and safety risks; evaluating compliance with regulatory requirements and 3M policy; and maintaining a global security operation for the protection of facilities and people on 3M sites. 3M also promotes a culture of health and well-being through disease prevention programs, on-site clinical services, employee assistance programs, and comprehensive health care benefits. 
+
+Development: 
+
+Developing employees contributes to growing 3M&#8217;s business. 3M maintains talent and succession planning processes, including regular review by the Company&#8217;s chief executive officer (CEO) and reporting up through the Board of Directors. The Company provides leadership development experiences through job-based or project-based assignments, assessment and coaching, and targeted skill-development where leaders are given the opportunity to learn, apply, and share their skills. 3M also provides opportunities for all employees to learn, in addition to regular coaching and support from their supervisor. With the Company&#8217;s global online employee learning platform, employees are able to access unique, just-in-time development resources in over 15 languages to support their career aspirations and advance their skills. 
+
+Inclusion: 
+
+3M believes that bringing together people from diverse perspectives, backgrounds, and identities sparks even greater innovation, and helps 3M serve its customers. 3M maintains gender pay parity globally and is committed to continuing these efforts. Additionally, 3M focuses on attracting top talent from a variety of backgrounds and geographies and providing equal opportunities for advancement. 3M supports these values with an internal CEO Inclusion Council, a forum led by senior management to advance inclusion. Since 2020, the Company has invested $50 million to address opportunity gaps through workforce development initiatives in the communities in which its employees live and 3M business operates. 
+
+Compensation and Benefits : 
+
+3M invests in a professional and flexible work environment that promotes innovation, well-being, and rewards performance. 3M&#8217;s total compensation for employees includes a variety of components that support sustainable employment and the ability to build a strong financial future, including competitive market-based pay and comprehensive benefits. In addition to earning a base salary, eligible employees are compensated for their contributions to the Company&#8217;s goals with both short-term cash incentives and long-term equity-based incentives. Through its global pay philosophy, principles and consistent implementation, 3M is committed to providing fair and equitable pay for employees. Eligible full-time employees in the United States also have access to medical, dental, and vision plans; savings and retirement plans; a 3M employee stock purchase plan; and other resources. Some of these benefits can also be available to regular part-time employees who work at least 20 hours a week. Programs and benefits differ internationally for a variety of reasons, such as local legal requirements, market practices, and negotiations with works councils, trade unions, and other employee representative bodies. 
+
+Raw Materials : In 2024, global supply chains stabilized, with disruptions driven from more isolated factors. Overall, on a continuing operations basis, 3M experienced year-over-year market inflation in 2024 driven by key feedstocks and labor. Market price risks were partially mitigated via negotiated supply contracts and leveraging scale across supply base. 
+
+Patents, Trademarks and Licenses : The Company&#8217;s products are sold around the world under various trademarks. The Company also owns, or holds licenses to use, numerous U.S. and foreign patents. The Company&#8217;s research and development activities generate a steady stream of inventions that are covered by new patents or trade secrets. Patents applicable to specific products extend for varying periods according to the date of patent application filing or patent grant and the legal term of patents in the various countries where patent protection is obtained. The actual protection afforded by a patent, which can vary from country to country, depends upon the type of patent, the scope of its coverage and the availability of legal remedies in the country. 
+
+The Company believes that its trademarks, patents, and trade secrets provide an important competitive advantage in many of its businesses. In general, no single patent or group of related patents is in itself essential to the Company as a whole or to any of the Company&#8217;s business segments. 
+
+Government Regulation and Environmental Law Compliance : The Company&#8217;s business operations are subject to various governmental regulations in the U.S. and internationally, including, among others, those related to product liability; securities and corporate governance; antitrust and competition; intellectual property; environmental, health, and safety; tax; the U.S. Foreign Corrupt Practices Act (FCPA) and other anti-bribery and anti-corruption laws; international import and export requirements and trade sanctions compliance; laws and regulations that apply to industries served by the Company, including the False Claims Act, anti-kickback laws, and the Sunshine Act; and other matters. 
+
+3M&#8217;s manufacturing operations are affected by national, state and local environmental laws and regulations around the world. The Company places consistent emphasis on environmental responsibility. 3M has made, and plans to continue making, necessary expenditures for compliance with applicable laws and regulations. 3M is also involved in remediation actions relating to environmental matters from past operations at certain sites (refer to &#8220;Environmental Matters and Litigation&#8221; in Note 19, Commitments and Contingencies). 
+
+Environmental expenditures relating to existing conditions caused by past operations that do not contribute to current or future revenues are expensed. Reserves for liabilities for anticipated remediation costs are recorded on an undiscounted basis when they are probable and reasonably estimable, generally no later than the completion of feasibility studies, the Company&#8217;s commitment to a plan of action, or approval by regulatory agencies. Environmental expenditures for capital projects that contribute to current or future operations generally are capitalized and depreciated over their estimated useful lives. 
+
+In 2024, 3M expended approximately $170 million (excluding activity related to the former Solventum health care business) on capital projects for environmental purposes as defined below. Capital projects for environmental purposes include waste reduction and pollution control programs such as water usage reduction and water quality improvement equipment, scrubbers, containment structures, solvent recovery units and thermal oxidizers. Capital expenditures for similar projects are presently expected to approach approximately $340 million for 2025 and 2026 in aggregate. 
+
+Although an estimate of certain nearer-term capital expenditures is provided above, 3M cannot predict with certainty whether future costs of compliance with government regulations (including environmental regulations) will have a material effect on its capital expenditures, earnings or competitive position. 
+
+Information about our Executive Officers : Following is a list of the executive officers of 3M, and their age, present position, the year elected to their present position and other positions they have held during the past five years. No family relationships exist among any of the executive officers named, nor is there any undisclosed arrangement or understanding pursuant to which any person was selected as an officer. This information is presented in the table below as of the date of the 10-K filing (February 5, 2025). 
+
+##TABLE_START Name Age Present Position Year Elected to Present Position Other Positions Held during 2020 - 2024 
+
+Michael F. Roman 65 
+
+Executive Chairman of the Board 
+
+Chairman of the Board and Chief Executive Officer, 2019-2024 
+
+William M. Brown 
+
+Chief Executive Officer 
+
+Executive Chairman of the Board, L3Harris Technologies, 2021-2022 
+
+Chairman of the Board and Chief Executive Officer, L3Harris Technologies, 2019-2021 
+
+Anurag Maheshwari 
+
+Executive Vice President, Chief Financial Officer 
+
+Executive Vice President, Chief Financial Officer, Otis Worldwide Corporation, 2022-2024 
+
+Vice President, Finance, IT and Chief Transformation Officer, Otis Asia Pacific, Otis Worldwide Corporation, 2020-2022 
+
+Vice President, Investor Relations, L3 Harris Technologies and Harris Corporation, 2017-2020 
+
+John P. Banovetz 57 Executive Vice President, Chief Technology Officer and Environmental Responsibility 2021 
+
+Senior Vice President, Chief Technology Officer and Environmental Responsibility, 2021 
+
+Senior Vice President, Innovation and Stewardship and Chief Technology Officer, 2020 
+
+Wendy Bauer 
+
+Group President, Transportation &#38; Electronics Business Group 
+
+Vice President, Automotive &#38; Mfg and Retail/Consumer Goods, Amazon Web Services, 2024 
+
+Vice President, Automotive &#38; Mfg, Amazon Web Services, 2023-2024 
+
+General Manager, Automotive &#38; Mfg, Amazon Web Services, 2023 
+
+General Manager, Automotive, Amazon Web Services, 2021-2022 
+
+Global Automotive Sales Lead, Amazon Web Services, 2019-2021 
+
+Karina Chavez 51 
+
+Group President, Consumer Business Group 
+
+Senior Vice President and Chief Strategy Officer, 2021-2023 
+
+Senior Vice President, Customer Operations, 2020-2021 
+
+Global Business Director, Home Improvement Business, 2017-2020 
+
+Torie Clarke 
+
+Executive Vice President and Chief Public Affairs Officer 
+
+Independent Communications and Crisis Management Consultant, 2017-2023 
+
+Board member, The Rumsfeld Foundation, 2016-present 
+
+Zoe Dickson 51 
+
+Executive Vice President and Chief Human Resources Officer 2021 
+
+Senior Vice President, Talent, Learning and Insights, 2021 
+
+Vice President, Organization Effectiveness and Talent, Human Resources, 2020-2021 
+
+Vice President, Organization Effectiveness, Human Resources 2019-2020 
+
+Peter D. Gibbons 63 
+
+Group President, Enterprise Supply Chain 
+
+2021 Chief Executive Officer, Tirehub, 2018-2021 
+
+Chris Goralski 
+
+Group President, Safety &#38; Industrial 
+
+President, Industrial Adhesives &#38; Tapes Division, 2020-2023 
+
+Vice President, Environmental Stewardship, Research &#38; Development, 2018-2020 
+
+Mark Murphy 56 Executive Vice President, Chief Information and Digital Officer 2021 
+
+Chief Information Officer, Abbott Laboratories, 2020-2021 
+
+Global Chief Information Officer and Vice President, BTS, Abbott Laboratories, 2018-2020 
+
+Kevin H. Rhodes 62 
+
+Executive Vice President, Chief Legal Affairs Officer, and Secretary 
+
+Executive Vice President, Chief Legal Affairs Officer, 2022-2024 
+
+Senior Vice President and Deputy General Counsel, 2019-2021 
+
+##TABLE_END
+
+Cautionary Note Concerning Factors That May Affect Future Results 
+
+This Annual Report on Form 10-K, including &#8220;Management&#8217;s Discussion and Analysis of Financial Condition and Results of Operations&#8221; in Part II, Item 7, contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995. The Company may also make forward-looking statements in other reports filed with the United States Securities and Exchange Commission ("SEC"), in materials delivered to shareholders and in press releases. In addition, the Company&#8217;s representatives may from time to time make oral forward-looking statements. 
+
+Forward-looking statements relate to future events and typically address the Company&#8217;s expected future business and financial performance. Words such as &#8220;plan,&#8221; &#8220;expect,&#8221; &#8220;aim,&#8221; &#8220;believe,&#8221; &#8220;project,&#8221; &#8220;target,&#8221; &#8220;anticipate,&#8221; &#8220;intend,&#8221; &#8220;estimate,&#8221; &#8220;will,&#8221; &#8220;should,&#8221; &#8220;could,&#8221; "would," &#8220;forecast&#8221; and other words and terms of similar meaning, typically identify such forward-looking statements. In particular, these include, among others, statements relating to: 
+
+&#8226; worldwide economic, political, regulatory, international trade, geopolitical, capital markets and other external conditions and other factors beyond the Company's control, including inflation; recession; military conflicts; trade restrictions such as sanctions, tariffs, and retaliatory measures; regulatory requirements, legal actions, or enforcement; and natural and other disasters or climate change affecting the operations of the Company or its customers and suppliers, 
+
+&#8226; foreign currency exchange rates and fluctuations in those rates, 
+
+&#8226; liabilities and the outcome of contingencies related to certain fluorochemicals known as "PFAS," including liabilities related to claims, lawsuits, and government regulatory proceedings concerning various PFAS-related products and chemistries, as well as risks related to the Company's plans to exit PFAS manufacturing and work to discontinue use of PFAS across its product portfolio, 
+
+&#8226; risks related to the class-action settlement (&#8220;PWS Settlement&#8221;) to resolve claims by public water suppliers in the United States regarding PFAS, 
+
+&#8226; legal proceedings, including significant developments that could occur in the legal and regulatory proceedings described in the Company's reports on Form 10-K, 10-Q, and 8-K, 
+
+&#8226; competitive conditions and customer preferences, 
+
+&#8226; the timing and market acceptance of new product and service offerings, 
+
+&#8226; the availability and cost of purchased components, compounds, raw materials and energy due to shortages, increased demand and wages, supply chain interruptions, or natural or other disasters, 
+
+&#8226; unanticipated problems or delays with the phased implementation of a global enterprise resource planning (ERP) system, or security breaches and other disruptions to the Company's information or operational technology infrastructure, 
+
+&#8226; the impact of acquisitions, strategic alliances, divestitures, and other strategic events resulting from portfolio management actions and other evolving business strategies, 
+
+&#8226; operational execution, including the extent to which the Company can realize the benefits of planned productivity improvements, as well as the impact of organizational restructuring activities, 
+
+&#8226; financial market risks that may affect the Company's funding obligations under defined benefit pension and postretirement plans, 
+
+&#8226; the Company&#8217;s credit ratings and its cost of capital, 
+
+&#8226; tax-related external conditions, including changes in tax rates, laws, or regulations, 
+
+&#8226; matters relating to the spin-off of the Company's Health Care business, including the risk that the expected benefits will not be realized; the risk that the costs or dis-synergies will exceed the anticipated amounts; potential impacts on the Company's relationships with its customers, suppliers, employees, regulators and other counterparties; the ability to realize the desired tax treatment; the risk that any consents or approvals required will not be obtained; risks under the agreements and obligations entered into in connection with the spin-off, and 
+
+&#8226; matters relating to Combat Arms Earplugs (&#8220;CAE&#8221;) and related products, including those related to the August 2023 settlement that is intended to resolve, to the fullest extent possible, all litigation and alleged claims involving the CAE sold or manufactured by the Company's subsidiary Aearo Technologies and certain of its affiliates (&#8220;Aearo Entities&#8221;) and/or 3M (&#8220;CAE Settlement&#8221;). 
+
+The Company assumes no obligation to update or revise any forward-looking statements. Changes in such assumptions or factors could produce significantly different results. 
+
+Forward-looking statements are based on certain assumptions and expectations of future events and trends that are subject to risks and uncertainties. Actual future results and trends may differ materially from historical results or those reflected in any such forward-looking statements depending on a variety of factors. Important information as to these factors can be found in this document, including, among others, &#8220;Management&#8217;s Discussion and Analysis of Financial Condition and Results of Operations&#8221; under the headings of &#8220;Overview,&#8221; &#8220;Financial Condition and Liquidity&#8221; and annually in &#8220;Critical Accounting Estimates.&#8221; Discussion of these factors is incorporated by reference from Part I, Item 1A, &#8220;Risk Factors,&#8221; of this document, and should be considered an integral part of Part II, Item 7, &#8220;Management&#8217;s Discussion and Analysis of Financial Condition and Results of Operations.&#8221; For additional information concerning factors that may cause actual results to vary materially from those stated in the forward-looking statements, see our reports on Form 10-K, 10-Q and 8-K filed with the SEC from time to time. 
+

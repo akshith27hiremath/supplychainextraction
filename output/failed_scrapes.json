@@ -1,0 +1,79 @@
+[
+  {
+    "ticker": "BK",
+    "status": "header_only",
+    "issue": "Header only: business=12039b (51 lines), risk=445b (10 lines)",
+    "business_size": 12039,
+    "risk_size": 445
+  },
+  {
+    "ticker": "C",
+    "status": "missing",
+    "issue": "Directory not found",
+    "business_size": 0,
+    "risk_size": 0
+  },
+  {
+    "ticker": "EIX",
+    "status": "header_only",
+    "issue": "Header only: business=263b (10 lines), risk=37079b (87 lines)",
+    "business_size": 263,
+    "risk_size": 37079
+  },
+  {
+    "ticker": "GE",
+    "status": "header_only",
+    "issue": "Header only: business=250b (9 lines), risk=237b (9 lines)",
+    "business_size": 250,
+    "risk_size": 237
+  },
+  {
+    "ticker": "HAL",
+    "status": "missing",
+    "issue": "Risk file missing",
+    "business_size": 82670,
+    "risk_size": 0
+  },
+  {
+    "ticker": "HON",
+    "status": "header_only",
+    "issue": "Header only: business=9336b (92 lines), risk=258b (10 lines)",
+    "business_size": 9336,
+    "risk_size": 258
+  },
+  {
+    "ticker": "INTC",
+    "status": "header_only",
+    "issue": "Header only: business=397b (11 lines), risk=260b (9 lines)",
+    "business_size": 397,
+    "risk_size": 260
+  },
+  {
+    "ticker": "MCD",
+    "status": "header_only",
+    "issue": "Header only: business=267b (9 lines), risk=266b (9 lines)",
+    "business_size": 267,
+    "risk_size": 266
+  },
+  {
+    "ticker": "SYF",
+    "status": "header_only",
+    "issue": "Header only: business=295b (11 lines), risk=285b (11 lines)",
+    "business_size": 295,
+    "risk_size": 285
+  },
+  {
+    "ticker": "USB",
+    "status": "header_only",
+    "issue": "Header only: business=85187b (168 lines), risk=464b (10 lines)",
+    "business_size": 85187,
+    "risk_size": 464
+  },
+  {
+    "ticker": "WFC",
+    "status": "header_only",
+    "issue": "Header only: business=47906b (106 lines), risk=527b (11 lines)",
+    "business_size": 47906,
+    "risk_size": 527
+  }
+]

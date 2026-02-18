@@ -1,0 +1,173 @@
+=== SEC 10-K FILING ===
+Company: Gen Digital Inc.
+Ticker: GEN
+Industry: Technology - Cybersecurity
+Section: Business Description (Item 1)
+Fiscal Year End: 20250328
+Filing Date: 2025-05-15
+========================
+
+ Item 1. Business 
+
+Purpose and Mission 
+
+Purpose: Powering Digital Freedom. 
+
+Mission: We create innovative and easy-to-use technology solutions that help people grow, manage and secure their digital and financial lives. 
+
+Our Values 
+
+Protecting people is what inspires us, and our people are at the core of what we do. We seek to attract talent that embraces the following values: 
+
+&#8226; Customer Driven. Community Minded. We are customer obsessed and drive positive impact. 
+
+&#8226; Think Big. Be Bold. We embrace change and innovate fearlessly. 
+
+&#8226; Be Scrappy. Make it Happen. Big or small, we get things done irrespective of title or role. 
+
+&#8226; Play to Win. Together. We win for our customers, with passion and integrity. 
+
+Company Overview 
+
+Gen is a global company powering Digital Freedom with a family of trusted brands including Norton, Avast, LifeLock and more. We bring award-winning products and services in cyber safety, covering security, privacy, identity protection and financial wellness to approximately 500 million users in more than 150 countries, empowering them to live their digital lives safely, privately, and confidently today and for generations to come. 
+
+Today&#8217;s world is increasingly digital, and this has changed the way we live our lives every day. The last decade has brought increasingly impressive technological advances that have unlocked new ways to play and transact online, control smart homes, manage our life and more. The possibilities in the digital world will continue to unlock new possibilities. However, as our digital footprint expands, so do the risks and exposure. Cybercriminals use a mix of old and new tactics and technologies, including phishing, vishing, smishing, based on machine learning and generative artificial intelligence (AI) technologies, to execute highly advanced threats and attacks. We are our customers&#8217; trusted ally that they can depend on to help secure and control their digital lives so they can be free to enjoy the promise of the digital world. We are committed more than ever to protecting and empowering people&#8217;s digital lives with personalized, human-centered safety. 
+
+We are well-positioned to drive awareness of cyber safety for individuals, families, and small businesses, fueled by an increasingly connected world. We maintain a global, omni-channel sales approach, including direct, indirect and freemium acquisition and a family of brands marketing program. This program is designed to grow our customer base by increasing brand awareness and understanding of our products and services and maximizing our global reach to prospective customers. 
+
+We help prevent, detect and restore potential damages caused by cybercriminals. We also make it easy for consumers to find, buy and use our products and services. To this end, we offer both free and paid subscription-based cyber safety solutions primarily direct-to-consumer through our family of brands and indirectly through partner relationships. Most of our subscriptions are offered on annual terms, but we also provide monthly subscriptions. 
+
+As of March 28, 2025, we have approximately 500 million total users, which come from direct, indirect and freemium channels. Of these total users, we have approximately 65 million paid cyber safety customers including over 40 million direct customers with whom we have a direct billing relationship. 
+
+&#8226; Direct-to-consumer channel: We use advertising to elevate our family of brands, attract new customers and generate significant demand for our services. Our direct subscriptions are primarily sold through our e-commerce platform and mobile apps, and we have a direct billing relationship with the majority of these customers. 
+
+&#8226; Indirect partner distribution channels: We use strategic and affiliate partner distribution channels to refer prospective customers to us and expand our reach to our partners&#8217; and affiliates&#8217; customer bases. We developed and implemented a global partner sales organization that targets new, as well as existing, partners to enhance our partner distribution channels. These channels include retailers, telecom service providers, hardware original equipment manufacturers (OEMs), employee benefit providers, strategic partners, small offices, home offices and very small businesses. Physical retail and OEM partners represent a small portion of our distribution, which minimizes the impact of supply chain disruptions. 
+
+&#8226; Freemium channels: With the acquisitions of Avast and Avira, we have expanded our go-to-market with multiple freemium channels. We use free versions of our products to reach the broadest set of consumers globally and bring cyber safety to a larger audience, especially in international markets. The free solution offers a baseline of protection and presents premium functionalities based on the risk profile and specific needs of the user. The user can choose to add specific premium solutions or upgrade to suites that provide security, identity, and privacy across multiple platforms and devices, thereby becoming a paid customer. 
+
+Seasonality 
+
+As is typical for many consumer technology companies, portions of our business are impacted by seasonality. However, we believe the net impact on our business is limited. Seasonal behavior in orders primarily reflects consumer spending patterns during our fiscal third and fourth quarters, as order volume is generally higher due to the holidays in our third quarter, as well as due to follow-on holiday purchases and the U.S. tax filing season which is in our fourth quarter. Revenue generally reflects similar seasonal patterns but to a lesser extent than orders because of our subscription business model, as the majority of our in-period revenues are recognized ratably from our deferred revenue balance. 
+
+Our Strategy 
+
+Our strategy is focused on long-term profitable growth. To fuel our growth, our consumer-centric strategy is to provide comprehensive and easy-to-use integrated platforms, which we have built in-house or acquired. By combining and leveraging our family of trusted consumer brands, including offerings from Norton, Avast, LifeLock and more, we deliver an industry-leading cyber safety and trust-based solutions. 
+
+We are positioned for long-term growth and expansion. Our three primary growth levers are: 
+
+1. Extending Reach: Leveraging an omni-channel strategy and building partnerships to broaden privacy and identity protection internationally. 
+
+2. Increasing Value: Cross-selling and up-selling, and expanding security, identity and privacy solutions to address consumers&#8217; evolving needs. 
+
+3. Growing Loyalty: Increase customer loyalty and retention, as consumers move from point products protecting their devices towards all-in-one comprehensive cyber safety memberships. 
+
+The key elements of our strategy include the following: 
+
+&#8226; Extend our leadership position through new products and continued enhancement of our trust-based solutions and services: Cyber safety is a large and expanding market, which we believe provides a significant growth opportunity. Our strategy is to grow our business through innovation and acquisitions to expand the solutions and services we offer into new cohorts, territories and sectors. We believe there are many additional areas where we can both offer new solutions, as well as use our core capabilities and our integrated platform to reach new customers and markets globally. 
+
+&#8226; Grow our customer base through multiple channels: We have multiple go-to-market channels to reach new customers globally, including direct-to-customer, indirect partnerships and freemium. We intend to leverage our expertise in digital marketing, as well as existing and new strategic partnerships, to grow our customer base. We believe that continued investments in these areas, as well as our product offerings and infrastructure, will allow us to further enhance our leading brands and superior products, increase awareness of our consumer services and enhance our ability to efficiently acquire new customers. 
+
+&#8226; Continue our focus on customer retention: We continue to optimize and expand the value we provide to customers which we believe can positively impact retention. We aim to continue to increase customer engagements through actionable alerts, education on timely topics and introducing new product capabilities. We also plan to continue investing in enhancing both desktop and mobile customer experiences throughout a customer&#8217;s journey with Gen, from purchase, to onboarding and beyond. 
+
+&#8226; Increase value to existing customers: We believe strong customer satisfaction will provide us with the opportunity to engage customers in new services offerings. We maintain the Norton 360 and Avast One platforms that have multiple tiers of membership, and we continue to engage customers with standalone products to offer membership options and show the value proposition of our premium solutions. Over time, we plan to drive further growth as we add additional offerings and services for our customers. 
+
+&#8226; Draw strength from our world-class customer service support: Our global support team seeks to ensure the voice of the consumer is heard and that we put our customers first. We leverage frequent communication and feedback from our customers to continually improve our solutions and services. We embrace end-to-end customer experience and aim to continue to improve our Net Promoter Scores and overall customer satisfaction. 
+
+&#8226; Leverage our global brands to drive growth: We will work to keep building our family of trusted brands in markets globally as we strive to bring protection and empowerment to all consumers when it comes to their digital lives. According to our most recent research, Norton has 93% global brand awareness, and we are best positioned and top of mind in consumer cyber safety, according to the internal H1 2025 Gen Brand Tracker. 
+
+Our Cyber Safety Solutions and Services 
+
+Our broad portfolio of products and services is developed from consumer insights to help us bring to market real solutions to real problems and to engage and educate consumers about cyber safety. We continuously aim to release new products and features to outpace evolving threats and find synergies to integrate current and future technology acquisitions. 
+
+Our cyber safety portfolio provides protection across three key categories in multiple channels and geographies, including security and performance, identity protection, and online privacy. Leveraging our technology platforms, we integrate software and service capabilities within these three categories into comprehensive and easy-to-use products and solutions across our brands. 
+
+We have also evolved beyond traditional cyber safety to offer adjacent trust-based solutions, including digital identity and access management, digital reputation, and restoration support services. 
+
+We protect and empower consumers by providing solutions and services in two main ways: 
+
+&#8226; Comprehensive membership plans: Providing a comprehensive and all-in-one cyber safety portfolio of solutions for a membership fee. Plans are offered through Norton 360 and Avast One subscriptions, with both brands providing multiple levels of membership tiers that range from basic, mid-level, or premium tiers where identity theft and online privacy features are included. 
+
+&#8226; Point solutions: Providing individual, stand-alone products and services in security, identity and privacy, offering flexibility for consumers to choose between free or paid solutions. These products solve for a specific need, when you need it, and can add on to the value you already have. Please see below for our full set of products by category. 
+
+We are well positioned across three key cyber safety categories: 
+
+&#8226; Security and Performance (Norton, Avast, Avira, AVG, and CCleaner offerings): Our offerings provide real-time threat protection for PCs, Macs and mobile devices against malware, viruses, adware, ransomware and other online emerging threats. These offerings monitor and block unauthorized traffic from the internet to the device to help protect private and sensitive information when customers are online. Additionally, our all-in-one cybersecurity solutions help small business owners safeguard their team&#8217;s online activities, devices and customer data. Scams have also continued to become more prevalent and sophisticated and we offer a range of AI-powered features integrated into Norton Cyber Safety products to provide always-on protection from today&#8217;s most sophisticated scams across phone calls, texts, emails, and websites. Norton Scam Protection and Scam Protection Pro utilize Norton Genie AI engine to analyze the meaning of words, not just links, helping to stop hidden scam patterns that even the most careful person can miss. We also provide performance and optimization software solutions that free up space on devices, clear online tracking and help machines run faster. 
+
+&#8226; Identity Protection (U.S.: LifeLock Identity Theft Protection, Avast and AVG Secure Identity; International: Norton Identity Theft Protection, Dark Web Monitoring): In the U.S., we offer Identity Theft protection as part of our LifeLock, Avast and AVG brands.&#8239;All three products include monitoring of credit reports, the dark web and social media accounts to help safeguard our customers&#8217; personal information.&#8239;The LifeLock product also offers monitoring of financial accounts.&#8239;In the event of identity theft, we assign an Identity Restoration Specialist to work directly with customers to help restore their identities, and all plans include reimbursements for losses and expenses incurred ranging up to $3 million.&#8239;Outside the U.S., we offer Norton and have expanded Avast and AVG branded plans to additional regions. Plans include dark web monitoring in over 50 countries and monitoring of credit, social media and financial accounts, restoration support and identity theft insurance in select countries. 
+
+&#8226; Online Privacy (VPN, multiple personal data protection products, ReputationDefender): Our virtual private network (VPN) solutions offered through the Norton, Avast and AVG brands enhance security and online privacy by providing an encrypted data tunnel. This allows customers to securely transmit and access private information, such as passwords, bank details and credit card numbers, when using public Wi-Fi on PCs, Macs, and mobile iOS and Android devices.&#8239;We offer a variety of solutions under the Norton and Avast brands to protect customers&#8217; data either by keeping data anonymous while browsing online through our AntiTrack and Secure Browser products or helping customers remove data from public data broker sites through our Privacy Monitor Assistant and BreachGuard products. Norton offers a three-tiered VPN with advanced privacy and malware protection as well as AI-powered protection against sophisticated cyber threats, including scams and phishing attacks. ReputationDefender is a white glove service that helps customers manage all aspects of their personal branding online, including search results, social media sites and overall web presence. 
+
+Innovation, Research and Development 
+
+Gen has a long history of innovation, and we plan to continue to invest in research and development to drive our long-term success. 
+
+As cyber threats evolve, we are focused on delivering a portfolio that protects each element of our customers&#8217; digital lives. To do this, we engage and listen to our customers, and we embrace innovation by deploying a global research and development strategy across our cyber safety platform. Our engineering and product management teams are focused on delivering new versions of existing offerings, as well as developing entirely new offerings to drive the company&#8217;s global leadership in cyber safety. 
+
+We are committed to our innovation and research and development efforts. The Technology team at Gen is driving the company&#8217;s future technologies and innovation and helping guide the consumer cybersecurity industry. Our global technology research organization is focused on applied research projects, with the goal of rapidly creating new products to address consumer trends and grow the business, including defending consumer digital privacy and identity. We also have a global threat response and security technology organization that is comprised of our dedicated team of threat and security researchers, supported by advanced systems to innovate security technology and threat intelligence. 
+
+We have one of the world&#8217;s largest consumer cyber safety networks. Leveraging our capabilities, our global threat response team handles a wide variety of attacks, including social engineering attacks, file-based attacks, web and network-based attacks, privacy and data exfiltration attacks, identity theft attacks, algorithmic manipulation attacks, and more. 
+
+Our differentiated approach is powered by our global scale and visibility, geographically distributed cloud data platform, and advanced AI-based automation. 
+
+Industry Overview 
+
+Cyber safety is a growing market, fueled by the increase in activities online over the years as well as expected growth in the years ahead. The core markets that we participate in are security, identity and privacy. We believe the cyber safety market will continue to expand beyond these core markets and grow significantly, driven by the increasing number of people globally connected to the internet and their expanding digital lives. 
+
+The cyber threat landscape is larger and more complicated than ever before, exposing consumers to an increased risk to their digital lives. The digitization of the world and the overlap between the physical and digital world are growing at a fast pace. New technologies, smart devices, digital identities and an increasingly more connected world mean consumers will encounter a range of new cyber safety challenges. Consumer demands and behaviors are rapidly changing and driving more activities online, from shopping, socializing, working, banking, to other activities in healthcare, entertainment and so much more. Almost every aspect of a person&#8217;s life has a digital component. Unfortunately, many of those activities are left unprotected, and attackers are exploiting this larger opportunity and the inherent security and privacy vulnerabilities. Cybercriminals have not only expanded their reach, but the sophistication of digital threats and attacks are becoming increasingly more realistic and believable. The advancement of AI and large language model (LLM) technology is a key driver of this increased risk. 
+
+Cybercrime, and the ways in which cybercriminals target consumers, continue to evolve along with behaviors and technology. Cybercrime encompasses any crime committed with devices over the internet and includes crimes where (i) malicious software or unauthorized access is detected on a device, network or online account (such as email, social media, online banking, digital assets, online retail, gaming, online entertainment, etc.), and unauthorized access or connection to cloud service accounts; (ii) an individual is digitally victimized through a data breach, cyber theft, cyber extortion, or fraud (stolen personally identifiable information, identity theft, etc.); (iii) online stalking, bullying, or harassment is inflicted; or (iv) attacks related to privacy or disinformation (such as online tracking protection, identity impersonation, disinformation on social media, deepfakes, unsecured WiFi, EvilTwin attacks, etc.). 
+
+Competitive Landscape 
+
+We operate in a highly competitive and dynamic environment. We face global competition from a broad range of companies, including software vendors focusing on cyber safety solutions, operating system providers such as Apple, Google and Microsoft, and &#8216;pure play&#8217; companies that currently specialize in one or a few particular segments of the market (many of which are expanding their product portfolios into different segments). We believe the competitive factors in our market include innovation, access to a breadth of identity and consumer transaction data, broad and effective service offerings, brand recognition, technology, effective and cost-efficient customer acquisition, strong retention rate, customer satisfaction, price, convenience of purchase, ease of use, frequency of upgrades and updates and quality and reliable customer service. Our competitors may vary by offering, geography, business model and channel. 
+
+Our principal competitors are set forth below: 
+
+&#8226; Security: Our principal competitors in this segment include Apple, Bitdefender, ESET, F-Secure, Google, Kaspersky, Malwarebytes, McAfee, Microsoft, Trend Micro, and Webroot. 
+
+&#8226; Identity Protection: Our principal competitors in this segment include credit bureaus such as Equifax, Experian and TransUnion, as well as certain credit monitoring and identity theft protection solutions from others such as Allstate, Aura, Generali (Iris), Intuit (Credit Karma) and Microsoft. 
+
+&#8226; Online Privacy: Our principal competitors in this segment include Apple, Aura, Brave, DuckDuckGo, IPVanish, Kape, Mozilla and Nord Security. 
+
+&#8226; Other Competitors: In addition to competition from independent software vendors such as Bitdefender, Kaspersky, McAfee and Trend Micro, and from OS providers such as Apple, Google and Microsoft, we also face competition from other companies that currently focus on one or a few cyber safety or adjacent segments but are developing additional competing products and expanding their portfolios into new segments, such as &#8216;pure play&#8217; companies including but not limited to, 1Password, Bark, Dashlane, LastPass, Life360, Proton, and Truecaller, internet service providers, big tech platform providers, insurance companies and financial service organizations. 
+
+We believe we compete favorably with our competitors on the strength of our technology, people, product offerings and presence in all of the current key cyber safety categories. However, some of our competitors have greater financial, technical, marketing, distribution or other resources than we do, including in new cyber safety and digital life segments we may enter, which consequently affords them competitive advantages. As a result, they may be able to devote greater resources to develop, promote and sell their offerings; deliver competitive offerings at lower prices or for free; and introduce new solutions and respond to market developments and customer requirements and preferences more quickly or cost effectively than we can. In addition, for individual solutions or features, smaller, well-funded competitors may be able to innovate and adapt more nimbly to the dynamic nature of the market and shifting consumer needs. 
+
+For more information on the risks associated with our competitors, please see &#8220;Risk Factors&#8221; &#8211; Risks Related to Our Business Strategy and Industry &#8211; &#8220;We operate in a highly competitive and dynamic environment, and if we are unable to compete effectively, we could experience a loss in market share and a reduction in revenue&#8221; and &#8220;We may need to change our pricing models to compete successfully,&#8221; in Item 1A included in this Annual Report on Form 10-K. 
+
+Human Capital Management 
+
+At Gen, our mission is to build a comprehensive and easy-to-use integrated portfolio that prevents, detects and responds to cyber threats and cybercrimes in today&#8217;s digital world. Our success in helping achieve this mission depends, in large part, on the success of our employees. 
+
+&#8226; General Employee Demographics: As of March 28, 2025, we employed just under 3,500 team members in over 20 countries worldwide. With dual headquarters in Tempe, Arizona, and in Prague, Czech Republic, we have over 1,000 active employees located in the U.S. and nearly 900 active employees in the Czech Republic. None of our U.S. employees are represented by a labor union or covered by a collective bargaining agreement. 
+
+&#8226; Employee Development and Training: Our people programs are designed to provide our team members with support, resources, and opportunities they need to grow, learn and thrive in their careers. We continued to focus on learning and development in fiscal 2025, investing further in digital learning via our Learn@Gen program for all employees. Leveraging an extensive breadth of content and learning opportunities, this umbrella of offerings includes LinkedIn Learning catalog, Gen Mentorship, Academics and leadership trainings. 
+
+&#8226; Employee Engagement: We value our people and are committed to creating a positive and fulfilling experience for everyone. Feedback from our employees is critical, and we have developed an ongoing dialogue with our teams via our Engage pulse survey on a targeted topic that drives actions and improvements. 
+
+&#8226; Benefits, Health and Wellness: At Gen, we value our people and are committed to creating a positive and fulfilling experience for everyone through the programs and benefits we offer. Our employee value proposition, Life@Gen is centered on choice, flexibility and growth and encompasses the many elements of our employee experience. Our commitment to overall health and wellness is centered around having an integrated and equitable wellness program that supports body, mind and financial health. 
+
+&#8226; Human Capital Governance: We partner closely with our Board of Directors and the Compensation and Leadership Development Committee on executive compensation, our broader reward strategies and objectives related to talent management, talent acquisition, leadership development, retention and succession, and employee engagement. 
+
+Intellectual Property 
+
+Our intellectual property (IP) is an important and vital asset that enables us to develop, market, and sell our software products and services and enhance our competitive position. We are a leader among consumer cyber safety solutions in pursuing patents and currently have a portfolio of over 1,000 U.S. and international patents issued with many additional patents pending. We protect our intellectual property rights and investments in a variety of ways to safeguard our technologies and our long-term success. Our IP portfolio is spread across different entities and in multiple countries. As we continue to expand our international operations, we have developed a strategy to ensure global distribution of our IP aligns with our long-term strategic objectives, business model, and goals. We work actively in the U.S. and internationally to ensure the enforcement of copyright, trademark, trade secret and other protections that apply to our software products and services. The term of the patents we hold is, on average, in excess of ten years. 
+
+From time to time, we enter into cross-license agreements with other technology companies covering broad groups of patents; we have an additional portfolio of over 2,000 U.S. and international patents cross-licensed to us as part of our arrangement with Broadcom as a result of the asset sale of our former Enterprise Security business. We also use software from third parties in our business and generally must rely on those third parties to protect the licensed rights. This can include open source software, which is subject to limited proprietary rights. While it may be necessary in the future to seek or renew licenses relating to various aspects of our products, services, and business methods, we believe, based upon past experience and industry practice, such licenses generally can be obtained on commercially reasonable terms. The ability to maintain and protect our intellectual property rights is important to our success, but we believe our business is not materially dependent on any individual patent, copyright, trademark, trade secret, license, or other intellectual property right. 
+
+However, circumstances outside our control could pose a threat to our intellectual property rights. Effective intellectual property protection may not be available, and the efforts we have taken to protect our proprietary rights may not be sufficient or effective. Any significant impairment of our intellectual property rights could harm our business or our ability to compete. In addition, protecting our intellectual property rights is costly and time consuming. Any unauthorized disclosure or use of our intellectual property could make it more expensive to do business and harm our operating results. 
+
+In addition, a large number of patents, copyrights and trademarks are owned by other companies in the technology industry. Those companies may request license agreements, threaten litigation, or file suit against us based on allegations of infringement or other violations of intellectual property rights. 
+
+For more information on the risks associated with our intellectual property, please see &#8220;Risk Factors&#8221; in Item 1A included in this Annual Report on Form 10-K. 
+
+Governmental Regulation 
+
+We collect, use, store or disclose an increasingly high volume, and variety of personal information, including from employees and customers, in connection with the operation of our business, particularly, in relation to our identity and information protection offerings, which rely on large data repositories of personal information and consumer transactions. The personal information we process is subject to an increasing number of federal, state, local and foreign laws regarding privacy and data security. 
+
+For information on the risks associated with complying with privacy and data security laws, please see &#8220;Risk Factors&#8221; in Item 1A included in this Annual Report on Form 10-K. 
+
+Available Information 
+
+Our internet homepage is located at GenDigital.com . We make available our annual reports on Form 10-K, quarterly reports on Form 10-Q, current reports on Form 8-K, and amendments to those reports as soon as reasonably practicable after we electronically file such material with the SEC on our investor relations website located at Investor.GenDigital.com . We also use our website as a tool to disclose important information about the company and comply with our disclosure obligations under Regulation Fair Disclosure. The information contained, or referred to, on our website, including in any reports that are posted on our website, is not part of this annual report unless expressly noted. The SEC maintains a website that contains reports, proxy and information statements, and other information regarding our filings at http://www.sec.gov . 
+

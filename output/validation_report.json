@@ -1,0 +1,3425 @@
+[
+  {
+    "ticker": "A",
+    "status": "ok",
+    "business_size": 76537,
+    "risk_size": 66809,
+    "issue": null
+  },
+  {
+    "ticker": "AAPL",
+    "status": "ok",
+    "business_size": 16983,
+    "risk_size": 70333,
+    "issue": null
+  },
+  {
+    "ticker": "ABBV",
+    "status": "ok",
+    "business_size": 72362,
+    "risk_size": 60236,
+    "issue": null
+  },
+  {
+    "ticker": "ABNB",
+    "status": "ok",
+    "business_size": 21456,
+    "risk_size": 173917,
+    "issue": null
+  },
+  {
+    "ticker": "ABT",
+    "status": "ok",
+    "business_size": 34930,
+    "risk_size": 35276,
+    "issue": null
+  },
+  {
+    "ticker": "ACGL",
+    "status": "ok",
+    "business_size": 233482,
+    "risk_size": 107467,
+    "issue": null
+  },
+  {
+    "ticker": "ACN",
+    "status": "ok",
+    "business_size": 34946,
+    "risk_size": 95335,
+    "issue": null
+  },
+  {
+    "ticker": "ADBE",
+    "status": "ok",
+    "business_size": 94462,
+    "risk_size": 67383,
+    "issue": null
+  },
+  {
+    "ticker": "ADI",
+    "status": "ok",
+    "business_size": 46050,
+    "risk_size": 82371,
+    "issue": null
+  },
+  {
+    "ticker": "ADM",
+    "status": "ok",
+    "business_size": 47410,
+    "risk_size": 52674,
+    "issue": null
+  },
+  {
+    "ticker": "ADP",
+    "status": "ok",
+    "business_size": 54392,
+    "risk_size": 44426,
+    "issue": null
+  },
+  {
+    "ticker": "ADSK",
+    "status": "ok",
+    "business_size": 50324,
+    "risk_size": 108019,
+    "issue": null
+  },
+  {
+    "ticker": "AEE",
+    "status": "ok",
+    "business_size": 62137,
+    "risk_size": 65355,
+    "issue": null
+  },
+  {
+    "ticker": "AEP",
+    "status": "ok",
+    "business_size": 78688,
+    "risk_size": 77667,
+    "issue": null
+  },
+  {
+    "ticker": "AES",
+    "status": "ok",
+    "business_size": 194998,
+    "risk_size": 95075,
+    "issue": null
+  },
+  {
+    "ticker": "AFL",
+    "status": "ok",
+    "business_size": 43645,
+    "risk_size": 79982,
+    "issue": null
+  },
+  {
+    "ticker": "AIG",
+    "status": "ok",
+    "business_size": 49971,
+    "risk_size": 114330,
+    "issue": null
+  },
+  {
+    "ticker": "AIZ",
+    "status": "ok",
+    "business_size": 89247,
+    "risk_size": 123037,
+    "issue": null
+  },
+  {
+    "ticker": "AJG",
+    "status": "ok",
+    "business_size": 27846,
+    "risk_size": 114753,
+    "issue": null
+  },
+  {
+    "ticker": "AKAM",
+    "status": "ok",
+    "business_size": 34711,
+    "risk_size": 84105,
+    "issue": null
+  },
+  {
+    "ticker": "ALB",
+    "status": "ok",
+    "business_size": 36597,
+    "risk_size": 116971,
+    "issue": null
+  },
+  {
+    "ticker": "ALGN",
+    "status": "ok",
+    "business_size": 88132,
+    "risk_size": 97794,
+    "issue": null
+  },
+  {
+    "ticker": "ALL",
+    "status": "ok",
+    "business_size": 70913,
+    "risk_size": 57080,
+    "issue": null
+  },
+  {
+    "ticker": "ALLE",
+    "status": "ok",
+    "business_size": 36453,
+    "risk_size": 68462,
+    "issue": null
+  },
+  {
+    "ticker": "AMAT",
+    "status": "ok",
+    "business_size": 29800,
+    "risk_size": 69836,
+    "issue": null
+  },
+  {
+    "ticker": "AMCR",
+    "status": "ok",
+    "business_size": 28792,
+    "risk_size": 74500,
+    "issue": null
+  },
+  {
+    "ticker": "AMD",
+    "status": "ok",
+    "business_size": 58642,
+    "risk_size": 127180,
+    "issue": null
+  },
+  {
+    "ticker": "AME",
+    "status": "ok",
+    "business_size": 33753,
+    "risk_size": 28679,
+    "issue": null
+  },
+  {
+    "ticker": "AMGN",
+    "status": "ok",
+    "business_size": 109485,
+    "risk_size": 162760,
+    "issue": null
+  },
+  {
+    "ticker": "AMP",
+    "status": "ok",
+    "business_size": 78880,
+    "risk_size": 80171,
+    "issue": null
+  },
+  {
+    "ticker": "AMT",
+    "status": "ok",
+    "business_size": 54031,
+    "risk_size": 63801,
+    "issue": null
+  },
+  {
+    "ticker": "AMZN",
+    "status": "ok",
+    "business_size": 13772,
+    "risk_size": 60667,
+    "issue": null
+  },
+  {
+    "ticker": "ANET",
+    "status": "ok",
+    "business_size": 59306,
+    "risk_size": 203907,
+    "issue": null
+  },
+  {
+    "ticker": "AON",
+    "status": "ok",
+    "business_size": 25577,
+    "risk_size": 97129,
+    "issue": null
+  },
+  {
+    "ticker": "AOS",
+    "status": "ok",
+    "business_size": 20761,
+    "risk_size": 32207,
+    "issue": null
+  },
+  {
+    "ticker": "APA",
+    "status": "ok",
+    "business_size": 74213,
+    "risk_size": 54454,
+    "issue": null
+  },
+  {
+    "ticker": "APD",
+    "status": "ok",
+    "business_size": 30690,
+    "risk_size": 43088,
+    "issue": null
+  },
+  {
+    "ticker": "APH",
+    "status": "ok",
+    "business_size": 49861,
+    "risk_size": 53347,
+    "issue": null
+  },
+  {
+    "ticker": "APO",
+    "status": "ok",
+    "business_size": 93773,
+    "risk_size": 168609,
+    "issue": null
+  },
+  {
+    "ticker": "APTV",
+    "status": "ok",
+    "business_size": 53746,
+    "risk_size": 79689,
+    "issue": null
+  },
+  {
+    "ticker": "ARE",
+    "status": "ok",
+    "business_size": 26919,
+    "risk_size": 252152,
+    "issue": null
+  },
+  {
+    "ticker": "ATO",
+    "status": "ok",
+    "business_size": 35864,
+    "risk_size": 25542,
+    "issue": null
+  },
+  {
+    "ticker": "AVB",
+    "status": "ok",
+    "business_size": 34163,
+    "risk_size": 70832,
+    "issue": null
+  },
+  {
+    "ticker": "AVGO",
+    "status": "ok",
+    "business_size": 46501,
+    "risk_size": 92141,
+    "issue": null
+  },
+  {
+    "ticker": "AVY",
+    "status": "ok",
+    "business_size": 24401,
+    "risk_size": 67665,
+    "issue": null
+  },
+  {
+    "ticker": "AWK",
+    "status": "ok",
+    "business_size": 89188,
+    "risk_size": 95260,
+    "issue": null
+  },
+  {
+    "ticker": "AXON",
+    "status": "ok",
+    "business_size": 50041,
+    "risk_size": 126994,
+    "issue": null
+  },
+  {
+    "ticker": "AXP",
+    "status": "ok",
+    "business_size": 92191,
+    "risk_size": 105864,
+    "issue": null
+  },
+  {
+    "ticker": "AZO",
+    "status": "ok",
+    "business_size": 36950,
+    "risk_size": 49574,
+    "issue": null
+  },
+  {
+    "ticker": "BA",
+    "status": "ok",
+    "business_size": 18459,
+    "risk_size": 58918,
+    "issue": null
+  },
+  {
+    "ticker": "BAC",
+    "status": "ok",
+    "business_size": 38797,
+    "risk_size": 118702,
+    "issue": null
+  },
+  {
+    "ticker": "BALL",
+    "status": "ok",
+    "business_size": 33539,
+    "risk_size": 33234,
+    "issue": null
+  },
+  {
+    "ticker": "BAX",
+    "status": "ok",
+    "business_size": 37694,
+    "risk_size": 123785,
+    "issue": null
+  },
+  {
+    "ticker": "BBY",
+    "status": "ok",
+    "business_size": 23457,
+    "risk_size": 59755,
+    "issue": null
+  },
+  {
+    "ticker": "BDX",
+    "status": "ok",
+    "business_size": 49168,
+    "risk_size": 73699,
+    "issue": null
+  },
+  {
+    "ticker": "BEN",
+    "status": "ok",
+    "business_size": 64742,
+    "risk_size": 60899,
+    "issue": null
+  },
+  {
+    "ticker": "BG",
+    "status": "ok",
+    "business_size": 59394,
+    "risk_size": 97051,
+    "issue": null
+  },
+  {
+    "ticker": "BIIB",
+    "status": "ok",
+    "business_size": 136743,
+    "risk_size": 81913,
+    "issue": null
+  },
+  {
+    "ticker": "BK",
+    "status": "header_only",
+    "business_size": 12039,
+    "risk_size": 445,
+    "issue": "Header only: business=12039b (51 lines), risk=445b (10 lines)"
+  },
+  {
+    "ticker": "BKNG",
+    "status": "ok",
+    "business_size": 26721,
+    "risk_size": 96750,
+    "issue": null
+  },
+  {
+    "ticker": "BKR",
+    "status": "ok",
+    "business_size": 63701,
+    "risk_size": 67453,
+    "issue": null
+  },
+  {
+    "ticker": "BLDR",
+    "status": "ok",
+    "business_size": 43947,
+    "risk_size": 64549,
+    "issue": null
+  },
+  {
+    "ticker": "BLK",
+    "status": "ok",
+    "business_size": 135426,
+    "risk_size": 110442,
+    "issue": null
+  },
+  {
+    "ticker": "BMY",
+    "status": "ok",
+    "business_size": 103413,
+    "risk_size": 69095,
+    "issue": null
+  },
+  {
+    "ticker": "BR",
+    "status": "ok",
+    "business_size": 67891,
+    "risk_size": 49547,
+    "issue": null
+  },
+  {
+    "ticker": "BRO",
+    "status": "ok",
+    "business_size": 38786,
+    "risk_size": 75452,
+    "issue": null
+  },
+  {
+    "ticker": "BSX",
+    "status": "ok",
+    "business_size": 69657,
+    "risk_size": 80406,
+    "issue": null
+  },
+  {
+    "ticker": "BWA",
+    "status": "ok",
+    "business_size": 39114,
+    "risk_size": 52042,
+    "issue": null
+  },
+  {
+    "ticker": "BX",
+    "status": "ok",
+    "business_size": 72186,
+    "risk_size": 282815,
+    "issue": null
+  },
+  {
+    "ticker": "BXP",
+    "status": "ok",
+    "business_size": 82082,
+    "risk_size": 99216,
+    "issue": null
+  },
+  {
+    "ticker": "C",
+    "status": "missing",
+    "business_size": 0,
+    "risk_size": 0,
+    "issue": "Directory not found"
+  },
+  {
+    "ticker": "CAG",
+    "status": "ok",
+    "business_size": 28579,
+    "risk_size": 69473,
+    "issue": null
+  },
+  {
+    "ticker": "CAH",
+    "status": "small",
+    "business_size": 414,
+    "risk_size": 52641,
+    "issue": "Small files: business=414b, risk=52641b"
+  },
+  {
+    "ticker": "CARR",
+    "status": "ok",
+    "business_size": 26569,
+    "risk_size": 89532,
+    "issue": null
+  },
+  {
+    "ticker": "CAT",
+    "status": "ok",
+    "business_size": 41210,
+    "risk_size": 55028,
+    "issue": null
+  },
+  {
+    "ticker": "CB",
+    "status": "ok",
+    "business_size": 100619,
+    "risk_size": 72638,
+    "issue": null
+  },
+  {
+    "ticker": "CBOE",
+    "status": "ok",
+    "business_size": 109100,
+    "risk_size": 116619,
+    "issue": null
+  },
+  {
+    "ticker": "CBRE",
+    "status": "ok",
+    "business_size": 30464,
+    "risk_size": 74046,
+    "issue": null
+  },
+  {
+    "ticker": "CCI",
+    "status": "ok",
+    "business_size": 40346,
+    "risk_size": 93348,
+    "issue": null
+  },
+  {
+    "ticker": "CCL",
+    "status": "ok",
+    "business_size": 15709,
+    "risk_size": 30141,
+    "issue": null
+  },
+  {
+    "ticker": "CDNS",
+    "status": "ok",
+    "business_size": 54790,
+    "risk_size": 111111,
+    "issue": null
+  },
+  {
+    "ticker": "CDW",
+    "status": "ok",
+    "business_size": 27801,
+    "risk_size": 62578,
+    "issue": null
+  },
+  {
+    "ticker": "CE",
+    "status": "ok",
+    "business_size": 54087,
+    "risk_size": 74686,
+    "issue": null
+  },
+  {
+    "ticker": "CEG",
+    "status": "ok",
+    "business_size": 82453,
+    "risk_size": 73072,
+    "issue": null
+  },
+  {
+    "ticker": "CF",
+    "status": "ok",
+    "business_size": 51479,
+    "risk_size": 95081,
+    "issue": null
+  },
+  {
+    "ticker": "CFG",
+    "status": "ok",
+    "business_size": 75310,
+    "risk_size": 63173,
+    "issue": null
+  },
+  {
+    "ticker": "CHD",
+    "status": "ok",
+    "business_size": 55481,
+    "risk_size": 96135,
+    "issue": null
+  },
+  {
+    "ticker": "CHRW",
+    "status": "ok",
+    "business_size": 60168,
+    "risk_size": 35748,
+    "issue": null
+  },
+  {
+    "ticker": "CHTR",
+    "status": "ok",
+    "business_size": 87606,
+    "risk_size": 57779,
+    "issue": null
+  },
+  {
+    "ticker": "CI",
+    "status": "ok",
+    "business_size": 97151,
+    "risk_size": 89785,
+    "issue": null
+  },
+  {
+    "ticker": "CINF",
+    "status": "ok",
+    "business_size": 92999,
+    "risk_size": 57042,
+    "issue": null
+  },
+  {
+    "ticker": "CL",
+    "status": "ok",
+    "business_size": 22729,
+    "risk_size": 58980,
+    "issue": null
+  },
+  {
+    "ticker": "CLX",
+    "status": "ok",
+    "business_size": 25816,
+    "risk_size": 83889,
+    "issue": null
+  },
+  {
+    "ticker": "CMCSA",
+    "status": "ok",
+    "business_size": 81321,
+    "risk_size": 46172,
+    "issue": null
+  },
+  {
+    "ticker": "CME",
+    "status": "ok",
+    "business_size": 63902,
+    "risk_size": 59811,
+    "issue": null
+  },
+  {
+    "ticker": "CMG",
+    "status": "ok",
+    "business_size": 23903,
+    "risk_size": 59763,
+    "issue": null
+  },
+  {
+    "ticker": "CMI",
+    "status": "ok",
+    "business_size": 59457,
+    "risk_size": 49510,
+    "issue": null
+  },
+  {
+    "ticker": "CMS",
+    "status": "ok",
+    "business_size": 52007,
+    "risk_size": 44474,
+    "issue": null
+  },
+  {
+    "ticker": "CNC",
+    "status": "ok",
+    "business_size": 77513,
+    "risk_size": 100793,
+    "issue": null
+  },
+  {
+    "ticker": "CNP",
+    "status": "ok",
+    "business_size": 86602,
+    "risk_size": 153659,
+    "issue": null
+  },
+  {
+    "ticker": "COF",
+    "status": "ok",
+    "business_size": 87107,
+    "risk_size": 135586,
+    "issue": null
+  },
+  {
+    "ticker": "COO",
+    "status": "ok",
+    "business_size": 60653,
+    "risk_size": 117158,
+    "issue": null
+  },
+  {
+    "ticker": "COP",
+    "status": "ok",
+    "business_size": 48794,
+    "risk_size": 47917,
+    "issue": null
+  },
+  {
+    "ticker": "COR",
+    "status": "ok",
+    "business_size": 38780,
+    "risk_size": 94439,
+    "issue": null
+  },
+  {
+    "ticker": "COST",
+    "status": "ok",
+    "business_size": 21332,
+    "risk_size": 42935,
+    "issue": null
+  },
+  {
+    "ticker": "CPAY",
+    "status": "ok",
+    "business_size": 69106,
+    "risk_size": 4687,
+    "issue": null
+  },
+  {
+    "ticker": "CPB",
+    "status": "ok",
+    "business_size": 17672,
+    "risk_size": 49895,
+    "issue": null
+  },
+  {
+    "ticker": "CPRT",
+    "status": "ok",
+    "business_size": 59762,
+    "risk_size": 70729,
+    "issue": null
+  },
+  {
+    "ticker": "CPT",
+    "status": "ok",
+    "business_size": 11734,
+    "risk_size": 25772,
+    "issue": null
+  },
+  {
+    "ticker": "CRL",
+    "status": "ok",
+    "business_size": 103258,
+    "risk_size": 107569,
+    "issue": null
+  },
+  {
+    "ticker": "CRM",
+    "status": "ok",
+    "business_size": 41086,
+    "risk_size": 121558,
+    "issue": null
+  },
+  {
+    "ticker": "CRWD",
+    "status": "ok",
+    "business_size": 78016,
+    "risk_size": 179376,
+    "issue": null
+  },
+  {
+    "ticker": "CSCO",
+    "status": "ok",
+    "business_size": 49090,
+    "risk_size": 90749,
+    "issue": null
+  },
+  {
+    "ticker": "CSGP",
+    "status": "ok",
+    "business_size": 31174,
+    "risk_size": 96967,
+    "issue": null
+  },
+  {
+    "ticker": "CSX",
+    "status": "ok",
+    "business_size": 15716,
+    "risk_size": 25116,
+    "issue": null
+  },
+  {
+    "ticker": "CTAS",
+    "status": "ok",
+    "business_size": 18154,
+    "risk_size": 34488,
+    "issue": null
+  },
+  {
+    "ticker": "CTRA",
+    "status": "ok",
+    "business_size": 65910,
+    "risk_size": 63867,
+    "issue": null
+  },
+  {
+    "ticker": "CTSH",
+    "status": "ok",
+    "business_size": 38462,
+    "risk_size": 64304,
+    "issue": null
+  },
+  {
+    "ticker": "CTVA",
+    "status": "ok",
+    "business_size": 37702,
+    "risk_size": 66825,
+    "issue": null
+  },
+  {
+    "ticker": "CVS",
+    "status": "ok",
+    "business_size": 188794,
+    "risk_size": 156586,
+    "issue": null
+  },
+  {
+    "ticker": "CVX",
+    "status": "ok",
+    "business_size": 80088,
+    "risk_size": 38896,
+    "issue": null
+  },
+  {
+    "ticker": "CZR",
+    "status": "ok",
+    "business_size": 54110,
+    "risk_size": 75106,
+    "issue": null
+  },
+  {
+    "ticker": "D",
+    "status": "ok",
+    "business_size": 119576,
+    "risk_size": 68171,
+    "issue": null
+  },
+  {
+    "ticker": "DAL",
+    "status": "ok",
+    "business_size": 66469,
+    "risk_size": 50539,
+    "issue": null
+  },
+  {
+    "ticker": "DAY",
+    "status": "ok",
+    "business_size": 23482,
+    "risk_size": 103394,
+    "issue": null
+  },
+  {
+    "ticker": "DD",
+    "status": "ok",
+    "business_size": 39364,
+    "risk_size": 67771,
+    "issue": null
+  },
+  {
+    "ticker": "DE",
+    "status": "ok",
+    "business_size": 57354,
+    "risk_size": 62650,
+    "issue": null
+  },
+  {
+    "ticker": "DECK",
+    "status": "ok",
+    "business_size": 38220,
+    "risk_size": 78585,
+    "issue": null
+  },
+  {
+    "ticker": "DELL",
+    "status": "ok",
+    "business_size": 53675,
+    "risk_size": 71988,
+    "issue": null
+  },
+  {
+    "ticker": "DG",
+    "status": "ok",
+    "business_size": 25305,
+    "risk_size": 59991,
+    "issue": null
+  },
+  {
+    "ticker": "DGX",
+    "status": "ok",
+    "business_size": 128096,
+    "risk_size": 63431,
+    "issue": null
+  },
+  {
+    "ticker": "DHI",
+    "status": "ok",
+    "business_size": 43349,
+    "risk_size": 65742,
+    "issue": null
+  },
+  {
+    "ticker": "DHR",
+    "status": "ok",
+    "business_size": 58387,
+    "risk_size": 100350,
+    "issue": null
+  },
+  {
+    "ticker": "DIS",
+    "status": "ok",
+    "business_size": 69548,
+    "risk_size": 63537,
+    "issue": null
+  },
+  {
+    "ticker": "DLR",
+    "status": "ok",
+    "business_size": 52131,
+    "risk_size": 158939,
+    "issue": null
+  },
+  {
+    "ticker": "DLTR",
+    "status": "ok",
+    "business_size": 21365,
+    "risk_size": 77312,
+    "issue": null
+  },
+  {
+    "ticker": "DOC",
+    "status": "ok",
+    "business_size": 51605,
+    "risk_size": 128895,
+    "issue": null
+  },
+  {
+    "ticker": "DOV",
+    "status": "ok",
+    "business_size": 57506,
+    "risk_size": 30499,
+    "issue": null
+  },
+  {
+    "ticker": "DOW",
+    "status": "ok",
+    "business_size": 61753,
+    "risk_size": 32338,
+    "issue": null
+  },
+  {
+    "ticker": "DPZ",
+    "status": "ok",
+    "business_size": 49990,
+    "risk_size": 80617,
+    "issue": null
+  },
+  {
+    "ticker": "DRI",
+    "status": "ok",
+    "business_size": 66791,
+    "risk_size": 67120,
+    "issue": null
+  },
+  {
+    "ticker": "DTE",
+    "status": "ok",
+    "business_size": 49704,
+    "risk_size": 33414,
+    "issue": null
+  },
+  {
+    "ticker": "DUK",
+    "status": "ok",
+    "business_size": 75534,
+    "risk_size": 68512,
+    "issue": null
+  },
+  {
+    "ticker": "DVA",
+    "status": "ok",
+    "business_size": 108516,
+    "risk_size": 174546,
+    "issue": null
+  },
+  {
+    "ticker": "DVN",
+    "status": "ok",
+    "business_size": 43776,
+    "risk_size": 53378,
+    "issue": null
+  },
+  {
+    "ticker": "DXCM",
+    "status": "ok",
+    "business_size": 104163,
+    "risk_size": 222009,
+    "issue": null
+  },
+  {
+    "ticker": "EA",
+    "status": "ok",
+    "business_size": 18836,
+    "risk_size": 50363,
+    "issue": null
+  },
+  {
+    "ticker": "EBAY",
+    "status": "ok",
+    "business_size": 28426,
+    "risk_size": 124997,
+    "issue": null
+  },
+  {
+    "ticker": "ECL",
+    "status": "ok",
+    "business_size": 74430,
+    "risk_size": 43005,
+    "issue": null
+  },
+  {
+    "ticker": "ED",
+    "status": "ok",
+    "business_size": 138050,
+    "risk_size": 23742,
+    "issue": null
+  },
+  {
+    "ticker": "EFX",
+    "status": "ok",
+    "business_size": 61927,
+    "risk_size": 62811,
+    "issue": null
+  },
+  {
+    "ticker": "EG",
+    "status": "ok",
+    "business_size": 87751,
+    "risk_size": 65164,
+    "issue": null
+  },
+  {
+    "ticker": "EIX",
+    "status": "header_only",
+    "business_size": 263,
+    "risk_size": 37079,
+    "issue": "Header only: business=263b (10 lines), risk=37079b (87 lines)"
+  },
+  {
+    "ticker": "EL",
+    "status": "ok",
+    "business_size": 50134,
+    "risk_size": 38088,
+    "issue": null
+  },
+  {
+    "ticker": "ELV",
+    "status": "ok",
+    "business_size": 99733,
+    "risk_size": 90739,
+    "issue": null
+  },
+  {
+    "ticker": "EMN",
+    "status": "ok",
+    "business_size": 67787,
+    "risk_size": 31060,
+    "issue": null
+  },
+  {
+    "ticker": "EMR",
+    "status": "ok",
+    "business_size": 20289,
+    "risk_size": 28476,
+    "issue": null
+  },
+  {
+    "ticker": "ENPH",
+    "status": "ok",
+    "business_size": 45648,
+    "risk_size": 140415,
+    "issue": null
+  },
+  {
+    "ticker": "EOG",
+    "status": "ok",
+    "business_size": 59395,
+    "risk_size": 71632,
+    "issue": null
+  },
+  {
+    "ticker": "EPAM",
+    "status": "ok",
+    "business_size": 38635,
+    "risk_size": 76298,
+    "issue": null
+  },
+  {
+    "ticker": "EQIX",
+    "status": "ok",
+    "business_size": 40862,
+    "risk_size": 131618,
+    "issue": null
+  },
+  {
+    "ticker": "EQR",
+    "status": "ok",
+    "business_size": 27985,
+    "risk_size": 62256,
+    "issue": null
+  },
+  {
+    "ticker": "EQT",
+    "status": "ok",
+    "business_size": 118003,
+    "risk_size": 132812,
+    "issue": null
+  },
+  {
+    "ticker": "ERIE",
+    "status": "ok",
+    "business_size": 19313,
+    "risk_size": 38362,
+    "issue": null
+  },
+  {
+    "ticker": "ES",
+    "status": "ok",
+    "business_size": 85473,
+    "risk_size": 42192,
+    "issue": null
+  },
+  {
+    "ticker": "ESS",
+    "status": "ok",
+    "business_size": 27323,
+    "risk_size": 90688,
+    "issue": null
+  },
+  {
+    "ticker": "ETN",
+    "status": "ok",
+    "business_size": 12074,
+    "risk_size": 14579,
+    "issue": null
+  },
+  {
+    "ticker": "ETR",
+    "status": "ok",
+    "business_size": 199916,
+    "risk_size": 474324,
+    "issue": null
+  },
+  {
+    "ticker": "EVRG",
+    "status": "ok",
+    "business_size": 32436,
+    "risk_size": 69289,
+    "issue": null
+  },
+  {
+    "ticker": "EW",
+    "status": "ok",
+    "business_size": 49335,
+    "risk_size": 47796,
+    "issue": null
+  },
+  {
+    "ticker": "EXC",
+    "status": "ok",
+    "business_size": 52302,
+    "risk_size": 47781,
+    "issue": null
+  },
+  {
+    "ticker": "EXPD",
+    "status": "ok",
+    "business_size": 61038,
+    "risk_size": 29996,
+    "issue": null
+  },
+  {
+    "ticker": "EXPE",
+    "status": "ok",
+    "business_size": 42310,
+    "risk_size": 85011,
+    "issue": null
+  },
+  {
+    "ticker": "EXR",
+    "status": "ok",
+    "business_size": 21217,
+    "risk_size": 47749,
+    "issue": null
+  },
+  {
+    "ticker": "F",
+    "status": "ok",
+    "business_size": 75808,
+    "risk_size": 88421,
+    "issue": null
+  },
+  {
+    "ticker": "FANG",
+    "status": "ok",
+    "business_size": 104211,
+    "risk_size": 114358,
+    "issue": null
+  },
+  {
+    "ticker": "FAST",
+    "status": "ok",
+    "business_size": 81323,
+    "risk_size": 49344,
+    "issue": null
+  },
+  {
+    "ticker": "FCX",
+    "status": "ok",
+    "business_size": 174969,
+    "risk_size": 128923,
+    "issue": null
+  },
+  {
+    "ticker": "FDS",
+    "status": "ok",
+    "business_size": 38432,
+    "risk_size": 53761,
+    "issue": null
+  },
+  {
+    "ticker": "FDX",
+    "status": "ok",
+    "business_size": 111692,
+    "risk_size": 90494,
+    "issue": null
+  },
+  {
+    "ticker": "FE",
+    "status": "ok",
+    "business_size": 34716,
+    "risk_size": 95941,
+    "issue": null
+  },
+  {
+    "ticker": "FFIV",
+    "status": "ok",
+    "business_size": 43710,
+    "risk_size": 81059,
+    "issue": null
+  },
+  {
+    "ticker": "FICO",
+    "status": "ok",
+    "business_size": 68173,
+    "risk_size": 72747,
+    "issue": null
+  },
+  {
+    "ticker": "FIS",
+    "status": "ok",
+    "business_size": 54848,
+    "risk_size": 81834,
+    "issue": null
+  },
+  {
+    "ticker": "FITB",
+    "status": "ok",
+    "business_size": 53696,
+    "risk_size": 95764,
+    "issue": null
+  },
+  {
+    "ticker": "FMC",
+    "status": "ok",
+    "business_size": 38627,
+    "risk_size": 39535,
+    "issue": null
+  },
+  {
+    "ticker": "FOXA",
+    "status": "ok",
+    "business_size": 75749,
+    "risk_size": 64622,
+    "issue": null
+  },
+  {
+    "ticker": "FRT",
+    "status": "ok",
+    "business_size": 20971,
+    "risk_size": 59789,
+    "issue": null
+  },
+  {
+    "ticker": "FSLR",
+    "status": "ok",
+    "business_size": 63142,
+    "risk_size": 116133,
+    "issue": null
+  },
+  {
+    "ticker": "FTNT",
+    "status": "ok",
+    "business_size": 42513,
+    "risk_size": 198989,
+    "issue": null
+  },
+  {
+    "ticker": "FTV",
+    "status": "ok",
+    "business_size": 39452,
+    "risk_size": 73535,
+    "issue": null
+  },
+  {
+    "ticker": "GD",
+    "status": "ok",
+    "business_size": 54984,
+    "risk_size": 23643,
+    "issue": null
+  },
+  {
+    "ticker": "GDDY",
+    "status": "ok",
+    "business_size": 84116,
+    "risk_size": 175498,
+    "issue": null
+  },
+  {
+    "ticker": "GE",
+    "status": "header_only",
+    "business_size": 250,
+    "risk_size": 237,
+    "issue": "Header only: business=250b (9 lines), risk=237b (9 lines)"
+  },
+  {
+    "ticker": "GEHC",
+    "status": "ok",
+    "business_size": 57914,
+    "risk_size": 136995,
+    "issue": null
+  },
+  {
+    "ticker": "GEN",
+    "status": "ok",
+    "business_size": 31251,
+    "risk_size": 135040,
+    "issue": null
+  },
+  {
+    "ticker": "GEV",
+    "status": "ok",
+    "business_size": 46578,
+    "risk_size": 181446,
+    "issue": null
+  },
+  {
+    "ticker": "GILD",
+    "status": "ok",
+    "business_size": 64702,
+    "risk_size": 82568,
+    "issue": null
+  },
+  {
+    "ticker": "GIS",
+    "status": "ok",
+    "business_size": 41578,
+    "risk_size": 54006,
+    "issue": null
+  },
+  {
+    "ticker": "GL",
+    "status": "ok",
+    "business_size": 20604,
+    "risk_size": 35874,
+    "issue": null
+  },
+  {
+    "ticker": "GLW",
+    "status": "ok",
+    "business_size": 46786,
+    "risk_size": 33970,
+    "issue": null
+  },
+  {
+    "ticker": "GM",
+    "status": "ok",
+    "business_size": 51560,
+    "risk_size": 67278,
+    "issue": null
+  },
+  {
+    "ticker": "GNRC",
+    "status": "ok",
+    "business_size": 85897,
+    "risk_size": 66907,
+    "issue": null
+  },
+  {
+    "ticker": "GOOGL",
+    "status": "ok",
+    "business_size": 31708,
+    "risk_size": 84972,
+    "issue": null
+  },
+  {
+    "ticker": "GPC",
+    "status": "ok",
+    "business_size": 33583,
+    "risk_size": 43082,
+    "issue": null
+  },
+  {
+    "ticker": "GPN",
+    "status": "ok",
+    "business_size": 51478,
+    "risk_size": 84917,
+    "issue": null
+  },
+  {
+    "ticker": "GRMN",
+    "status": "ok",
+    "business_size": 41926,
+    "risk_size": 60831,
+    "issue": null
+  },
+  {
+    "ticker": "GS",
+    "status": "ok",
+    "business_size": 157704,
+    "risk_size": 147680,
+    "issue": null
+  },
+  {
+    "ticker": "GWW",
+    "status": "ok",
+    "business_size": 23976,
+    "risk_size": 56077,
+    "issue": null
+  },
+  {
+    "ticker": "HAL",
+    "status": "missing",
+    "business_size": 82670,
+    "risk_size": 0,
+    "issue": "Risk file missing"
+  },
+  {
+    "ticker": "HAS",
+    "status": "ok",
+    "business_size": 47962,
+    "risk_size": 65642,
+    "issue": null
+  },
+  {
+    "ticker": "HBAN",
+    "status": "ok",
+    "business_size": 87858,
+    "risk_size": 72154,
+    "issue": null
+  },
+  {
+    "ticker": "HCA",
+    "status": "ok",
+    "business_size": 161708,
+    "risk_size": 107580,
+    "issue": null
+  },
+  {
+    "ticker": "HD",
+    "status": "ok",
+    "business_size": 41469,
+    "risk_size": 73895,
+    "issue": null
+  },
+  {
+    "ticker": "HIG",
+    "status": "ok",
+    "business_size": 66159,
+    "risk_size": 82545,
+    "issue": null
+  },
+  {
+    "ticker": "HII",
+    "status": "ok",
+    "business_size": 46941,
+    "risk_size": 89642,
+    "issue": null
+  },
+  {
+    "ticker": "HLT",
+    "status": "ok",
+    "business_size": 54416,
+    "risk_size": 92039,
+    "issue": null
+  },
+  {
+    "ticker": "HOLX",
+    "status": "ok",
+    "business_size": 71248,
+    "risk_size": 85661,
+    "issue": null
+  },
+  {
+    "ticker": "HON",
+    "status": "header_only",
+    "business_size": 9336,
+    "risk_size": 258,
+    "issue": "Header only: business=9336b (92 lines), risk=258b (10 lines)"
+  },
+  {
+    "ticker": "HPE",
+    "status": "ok",
+    "business_size": 76173,
+    "risk_size": 141057,
+    "issue": null
+  },
+  {
+    "ticker": "HPQ",
+    "status": "ok",
+    "business_size": 27933,
+    "risk_size": 99524,
+    "issue": null
+  },
+  {
+    "ticker": "HRL",
+    "status": "ok",
+    "business_size": 18186,
+    "risk_size": 45574,
+    "issue": null
+  },
+  {
+    "ticker": "HSIC",
+    "status": "ok",
+    "business_size": 124780,
+    "risk_size": 81123,
+    "issue": null
+  },
+  {
+    "ticker": "HST",
+    "status": "ok",
+    "business_size": 64934,
+    "risk_size": 77775,
+    "issue": null
+  },
+  {
+    "ticker": "HSY",
+    "status": "ok",
+    "business_size": 27863,
+    "risk_size": 33952,
+    "issue": null
+  },
+  {
+    "ticker": "HUBB",
+    "status": "ok",
+    "business_size": 21455,
+    "risk_size": 38149,
+    "issue": null
+  },
+  {
+    "ticker": "HUM",
+    "status": "ok",
+    "business_size": 59238,
+    "risk_size": 72651,
+    "issue": null
+  },
+  {
+    "ticker": "HWM",
+    "status": "ok",
+    "business_size": 33814,
+    "risk_size": 41679,
+    "issue": null
+  },
+  {
+    "ticker": "IBM",
+    "status": "ok",
+    "business_size": 10878,
+    "risk_size": 37481,
+    "issue": null
+  },
+  {
+    "ticker": "ICE",
+    "status": "ok",
+    "business_size": 194686,
+    "risk_size": 120411,
+    "issue": null
+  },
+  {
+    "ticker": "IDXX",
+    "status": "ok",
+    "business_size": 60477,
+    "risk_size": 87590,
+    "issue": null
+  },
+  {
+    "ticker": "IEX",
+    "status": "ok",
+    "business_size": 45689,
+    "risk_size": 37281,
+    "issue": null
+  },
+  {
+    "ticker": "IFF",
+    "status": "ok",
+    "business_size": 45275,
+    "risk_size": 104294,
+    "issue": null
+  },
+  {
+    "ticker": "INCY",
+    "status": "ok",
+    "business_size": 131020,
+    "risk_size": 134715,
+    "issue": null
+  },
+  {
+    "ticker": "INTC",
+    "status": "header_only",
+    "business_size": 397,
+    "risk_size": 260,
+    "issue": "Header only: business=397b (11 lines), risk=260b (9 lines)"
+  },
+  {
+    "ticker": "INTU",
+    "status": "ok",
+    "business_size": 56712,
+    "risk_size": 87833,
+    "issue": null
+  },
+  {
+    "ticker": "INVH",
+    "status": "ok",
+    "business_size": 56899,
+    "risk_size": 154713,
+    "issue": null
+  },
+  {
+    "ticker": "IP",
+    "status": "ok",
+    "business_size": 56929,
+    "risk_size": 91667,
+    "issue": null
+  },
+  {
+    "ticker": "IQV",
+    "status": "ok",
+    "business_size": 69336,
+    "risk_size": 124604,
+    "issue": null
+  },
+  {
+    "ticker": "IR",
+    "status": "ok",
+    "business_size": 37458,
+    "risk_size": 51049,
+    "issue": null
+  },
+  {
+    "ticker": "IRM",
+    "status": "ok",
+    "business_size": 30045,
+    "risk_size": 67635,
+    "issue": null
+  },
+  {
+    "ticker": "ISRG",
+    "status": "ok",
+    "business_size": 116412,
+    "risk_size": 190523,
+    "issue": null
+  },
+  {
+    "ticker": "IT",
+    "status": "ok",
+    "business_size": 22548,
+    "risk_size": 52595,
+    "issue": null
+  },
+  {
+    "ticker": "ITW",
+    "status": "ok",
+    "business_size": 30678,
+    "risk_size": 26203,
+    "issue": null
+  },
+  {
+    "ticker": "IVZ",
+    "status": "ok",
+    "business_size": 19947,
+    "risk_size": 88283,
+    "issue": null
+  },
+  {
+    "ticker": "J",
+    "status": "ok",
+    "business_size": 40838,
+    "risk_size": 154088,
+    "issue": null
+  },
+  {
+    "ticker": "JBHT",
+    "status": "ok",
+    "business_size": 23910,
+    "risk_size": 20608,
+    "issue": null
+  },
+  {
+    "ticker": "JBL",
+    "status": "ok",
+    "business_size": 40326,
+    "risk_size": 73406,
+    "issue": null
+  },
+  {
+    "ticker": "JCI",
+    "status": "ok",
+    "business_size": 38776,
+    "risk_size": 81341,
+    "issue": null
+  },
+  {
+    "ticker": "JKHY",
+    "status": "ok",
+    "business_size": 48217,
+    "risk_size": 37213,
+    "issue": null
+  },
+  {
+    "ticker": "JNJ",
+    "status": "ok",
+    "business_size": 33295,
+    "risk_size": 42586,
+    "issue": null
+  },
+  {
+    "ticker": "JPM",
+    "status": "ok",
+    "business_size": 42842,
+    "risk_size": 144192,
+    "issue": null
+  },
+  {
+    "ticker": "KDP",
+    "status": "ok",
+    "business_size": 32967,
+    "risk_size": 66479,
+    "issue": null
+  },
+  {
+    "ticker": "KEY",
+    "status": "ok",
+    "business_size": 86235,
+    "risk_size": 95645,
+    "issue": null
+  },
+  {
+    "ticker": "KEYS",
+    "status": "ok",
+    "business_size": 56593,
+    "risk_size": 80972,
+    "issue": null
+  },
+  {
+    "ticker": "KHC",
+    "status": "ok",
+    "business_size": 29747,
+    "risk_size": 87032,
+    "issue": null
+  },
+  {
+    "ticker": "KIM",
+    "status": "ok",
+    "business_size": 31413,
+    "risk_size": 70707,
+    "issue": null
+  },
+  {
+    "ticker": "KKR",
+    "status": "ok",
+    "business_size": 155246,
+    "risk_size": 485818,
+    "issue": null
+  },
+  {
+    "ticker": "KLAC",
+    "status": "ok",
+    "business_size": 51046,
+    "risk_size": 126753,
+    "issue": null
+  },
+  {
+    "ticker": "KMB",
+    "status": "ok",
+    "business_size": 18011,
+    "risk_size": 37837,
+    "issue": null
+  },
+  {
+    "ticker": "KMI",
+    "status": "ok",
+    "business_size": 66999,
+    "risk_size": 75742,
+    "issue": null
+  },
+  {
+    "ticker": "KMX",
+    "status": "ok",
+    "business_size": 38249,
+    "risk_size": 42116,
+    "issue": null
+  },
+  {
+    "ticker": "KO",
+    "status": "ok",
+    "business_size": 56774,
+    "risk_size": 91907,
+    "issue": null
+  },
+  {
+    "ticker": "KR",
+    "status": "ok",
+    "business_size": 28901,
+    "risk_size": 39830,
+    "issue": null
+  },
+  {
+    "ticker": "KVUE",
+    "status": "ok",
+    "business_size": 59577,
+    "risk_size": 178176,
+    "issue": null
+  },
+  {
+    "ticker": "L",
+    "status": "ok",
+    "business_size": 56310,
+    "risk_size": 143879,
+    "issue": null
+  },
+  {
+    "ticker": "LDOS",
+    "status": "ok",
+    "business_size": 58214,
+    "risk_size": 127236,
+    "issue": null
+  },
+  {
+    "ticker": "LEN",
+    "status": "ok",
+    "business_size": 57770,
+    "risk_size": 63965,
+    "issue": null
+  },
+  {
+    "ticker": "LH",
+    "status": "ok",
+    "business_size": 123390,
+    "risk_size": 78842,
+    "issue": null
+  },
+  {
+    "ticker": "LHX",
+    "status": "ok",
+    "business_size": 25371,
+    "risk_size": 60890,
+    "issue": null
+  },
+  {
+    "ticker": "LII",
+    "status": "ok",
+    "business_size": 37238,
+    "risk_size": 33829,
+    "issue": null
+  },
+  {
+    "ticker": "LIN",
+    "status": "ok",
+    "business_size": 22642,
+    "risk_size": 27136,
+    "issue": null
+  },
+  {
+    "ticker": "LKQ",
+    "status": "ok",
+    "business_size": 41771,
+    "risk_size": 78769,
+    "issue": null
+  },
+  {
+    "ticker": "LLY",
+    "status": "ok",
+    "business_size": 81416,
+    "risk_size": 69553,
+    "issue": null
+  },
+  {
+    "ticker": "LMT",
+    "status": "ok",
+    "business_size": 39733,
+    "risk_size": 76446,
+    "issue": null
+  },
+  {
+    "ticker": "LNT",
+    "status": "ok",
+    "business_size": 59679,
+    "risk_size": 46231,
+    "issue": null
+  },
+  {
+    "ticker": "LOW",
+    "status": "ok",
+    "business_size": 35810,
+    "risk_size": 54582,
+    "issue": null
+  },
+  {
+    "ticker": "LRCX",
+    "status": "ok",
+    "business_size": 52019,
+    "risk_size": 83023,
+    "issue": null
+  },
+  {
+    "ticker": "LULU",
+    "status": "ok",
+    "business_size": 27267,
+    "risk_size": 70010,
+    "issue": null
+  },
+  {
+    "ticker": "LUV",
+    "status": "ok",
+    "business_size": 133900,
+    "risk_size": 100477,
+    "issue": null
+  },
+  {
+    "ticker": "LVS",
+    "status": "ok",
+    "business_size": 84919,
+    "risk_size": 82034,
+    "issue": null
+  },
+  {
+    "ticker": "LW",
+    "status": "ok",
+    "business_size": 34137,
+    "risk_size": 74286,
+    "issue": null
+  },
+  {
+    "ticker": "LYB",
+    "status": "ok",
+    "business_size": 58566,
+    "risk_size": 58565,
+    "issue": null
+  },
+  {
+    "ticker": "LYV",
+    "status": "ok",
+    "business_size": 53761,
+    "risk_size": 76026,
+    "issue": null
+  },
+  {
+    "ticker": "MA",
+    "status": "ok",
+    "business_size": 83552,
+    "risk_size": 83164,
+    "issue": null
+  },
+  {
+    "ticker": "MAA",
+    "status": "ok",
+    "business_size": 34578,
+    "risk_size": 79960,
+    "issue": null
+  },
+  {
+    "ticker": "MAR",
+    "status": "ok",
+    "business_size": 29315,
+    "risk_size": 53527,
+    "issue": null
+  },
+  {
+    "ticker": "MAS",
+    "status": "ok",
+    "business_size": 18603,
+    "risk_size": 33712,
+    "issue": null
+  },
+  {
+    "ticker": "MCD",
+    "status": "header_only",
+    "business_size": 267,
+    "risk_size": 266,
+    "issue": "Header only: business=267b (9 lines), risk=266b (9 lines)"
+  },
+  {
+    "ticker": "MCHP",
+    "status": "ok",
+    "business_size": 37695,
+    "risk_size": 149986,
+    "issue": null
+  },
+  {
+    "ticker": "MCK",
+    "status": "ok",
+    "business_size": 49919,
+    "risk_size": 60846,
+    "issue": null
+  },
+  {
+    "ticker": "MCO",
+    "status": "ok",
+    "business_size": 39841,
+    "risk_size": 75075,
+    "issue": null
+  },
+  {
+    "ticker": "MDLZ",
+    "status": "ok",
+    "business_size": 38685,
+    "risk_size": 85582,
+    "issue": null
+  },
+  {
+    "ticker": "MDT",
+    "status": "ok",
+    "business_size": 52300,
+    "risk_size": 74018,
+    "issue": null
+  },
+  {
+    "ticker": "MET",
+    "status": "ok",
+    "business_size": 101382,
+    "risk_size": 73581,
+    "issue": null
+  },
+  {
+    "ticker": "META",
+    "status": "ok",
+    "business_size": 40893,
+    "risk_size": 191610,
+    "issue": null
+  },
+  {
+    "ticker": "MGM",
+    "status": "ok",
+    "business_size": 61280,
+    "risk_size": 100226,
+    "issue": null
+  },
+  {
+    "ticker": "MHK",
+    "status": "ok",
+    "business_size": 46938,
+    "risk_size": 56316,
+    "issue": null
+  },
+  {
+    "ticker": "MKC",
+    "status": "ok",
+    "business_size": 24564,
+    "risk_size": 67263,
+    "issue": null
+  },
+  {
+    "ticker": "MKTX",
+    "status": "ok",
+    "business_size": 90738,
+    "risk_size": 102117,
+    "issue": null
+  },
+  {
+    "ticker": "MLM",
+    "status": "ok",
+    "business_size": 64608,
+    "risk_size": 64435,
+    "issue": null
+  },
+  {
+    "ticker": "MMC",
+    "status": "ok",
+    "business_size": 55408,
+    "risk_size": 107377,
+    "issue": null
+  },
+  {
+    "ticker": "MMM",
+    "status": "ok",
+    "business_size": 26071,
+    "risk_size": 45394,
+    "issue": null
+  },
+  {
+    "ticker": "MNST",
+    "status": "ok",
+    "business_size": 74611,
+    "risk_size": 93358,
+    "issue": null
+  },
+  {
+    "ticker": "MO",
+    "status": "ok",
+    "business_size": 25745,
+    "risk_size": 66317,
+    "issue": null
+  },
+  {
+    "ticker": "MOH",
+    "status": "ok",
+    "business_size": 74219,
+    "risk_size": 81521,
+    "issue": null
+  },
+  {
+    "ticker": "MOS",
+    "status": "ok",
+    "business_size": 75573,
+    "risk_size": 65305,
+    "issue": null
+  },
+  {
+    "ticker": "MPC",
+    "status": "ok",
+    "business_size": 74755,
+    "risk_size": 81759,
+    "issue": null
+  },
+  {
+    "ticker": "MPWR",
+    "status": "ok",
+    "business_size": 31497,
+    "risk_size": 116042,
+    "issue": null
+  },
+  {
+    "ticker": "MRK",
+    "status": "ok",
+    "business_size": 123738,
+    "risk_size": 76911,
+    "issue": null
+  },
+  {
+    "ticker": "MRNA",
+    "status": "ok",
+    "business_size": 191981,
+    "risk_size": 189689,
+    "issue": null
+  },
+  {
+    "ticker": "MS",
+    "status": "ok",
+    "business_size": 48718,
+    "risk_size": 75336,
+    "issue": null
+  },
+  {
+    "ticker": "MSCI",
+    "status": "ok",
+    "business_size": 56221,
+    "risk_size": 94992,
+    "issue": null
+  },
+  {
+    "ticker": "MSFT",
+    "status": "ok",
+    "business_size": 50382,
+    "risk_size": 70160,
+    "issue": null
+  },
+  {
+    "ticker": "MSI",
+    "status": "ok",
+    "business_size": 43673,
+    "risk_size": 80835,
+    "issue": null
+  },
+  {
+    "ticker": "MTB",
+    "status": "ok",
+    "business_size": 85903,
+    "risk_size": 92871,
+    "issue": null
+  },
+  {
+    "ticker": "MTCH",
+    "status": "ok",
+    "business_size": 41650,
+    "risk_size": 72147,
+    "issue": null
+  },
+  {
+    "ticker": "MTD",
+    "status": "ok",
+    "business_size": 36601,
+    "risk_size": 57844,
+    "issue": null
+  },
+  {
+    "ticker": "MU",
+    "status": "ok",
+    "business_size": 60581,
+    "risk_size": 104660,
+    "issue": null
+  },
+  {
+    "ticker": "NCLH",
+    "status": "ok",
+    "business_size": 100241,
+    "risk_size": 74611,
+    "issue": null
+  },
+  {
+    "ticker": "NDAQ",
+    "status": "ok",
+    "business_size": 85012,
+    "risk_size": 87125,
+    "issue": null
+  },
+  {
+    "ticker": "NDSN",
+    "status": "ok",
+    "business_size": 31598,
+    "risk_size": 48018,
+    "issue": null
+  },
+  {
+    "ticker": "NEE",
+    "status": "ok",
+    "business_size": 62698,
+    "risk_size": 80203,
+    "issue": null
+  },
+  {
+    "ticker": "NEM",
+    "status": "ok",
+    "business_size": 56440,
+    "risk_size": 219425,
+    "issue": null
+  },
+  {
+    "ticker": "NFLX",
+    "status": "ok",
+    "business_size": 11008,
+    "risk_size": 71276,
+    "issue": null
+  },
+  {
+    "ticker": "NI",
+    "status": "ok",
+    "business_size": 44816,
+    "risk_size": 81050,
+    "issue": null
+  },
+  {
+    "ticker": "NKE",
+    "status": "ok",
+    "business_size": 39085,
+    "risk_size": 97563,
+    "issue": null
+  },
+  {
+    "ticker": "NOC",
+    "status": "ok",
+    "business_size": 33884,
+    "risk_size": 72118,
+    "issue": null
+  },
+  {
+    "ticker": "NOW",
+    "status": "ok",
+    "business_size": 48779,
+    "risk_size": 80526,
+    "issue": null
+  },
+  {
+    "ticker": "NRG",
+    "status": "ok",
+    "business_size": 75899,
+    "risk_size": 92821,
+    "issue": null
+  },
+  {
+    "ticker": "NSC",
+    "status": "ok",
+    "business_size": 24322,
+    "risk_size": 38159,
+    "issue": null
+  },
+  {
+    "ticker": "NTAP",
+    "status": "ok",
+    "business_size": 45624,
+    "risk_size": 89644,
+    "issue": null
+  },
+  {
+    "ticker": "NTRS",
+    "status": "ok",
+    "business_size": 72262,
+    "risk_size": 112948,
+    "issue": null
+  },
+  {
+    "ticker": "NUE",
+    "status": "ok",
+    "business_size": 73384,
+    "risk_size": 24639,
+    "issue": null
+  },
+  {
+    "ticker": "NVDA",
+    "status": "ok",
+    "business_size": 55731,
+    "risk_size": 112574,
+    "issue": null
+  },
+  {
+    "ticker": "NVR",
+    "status": "ok",
+    "business_size": 19505,
+    "risk_size": 27796,
+    "issue": null
+  },
+  {
+    "ticker": "NWSA",
+    "status": "ok",
+    "business_size": 74080,
+    "risk_size": 76928,
+    "issue": null
+  },
+  {
+    "ticker": "NXPI",
+    "status": "ok",
+    "business_size": 51106,
+    "risk_size": 75066,
+    "issue": null
+  },
+  {
+    "ticker": "O",
+    "status": "ok",
+    "business_size": 36456,
+    "risk_size": 82652,
+    "issue": null
+  },
+  {
+    "ticker": "ODFL",
+    "status": "ok",
+    "business_size": 26145,
+    "risk_size": 61254,
+    "issue": null
+  },
+  {
+    "ticker": "OKE",
+    "status": "ok",
+    "business_size": 95109,
+    "risk_size": 79741,
+    "issue": null
+  },
+  {
+    "ticker": "OMC",
+    "status": "ok",
+    "business_size": 17293,
+    "risk_size": 43998,
+    "issue": null
+  },
+  {
+    "ticker": "ON",
+    "status": "ok",
+    "business_size": 46154,
+    "risk_size": 85140,
+    "issue": null
+  },
+  {
+    "ticker": "ORCL",
+    "status": "ok",
+    "business_size": 60176,
+    "risk_size": 79675,
+    "issue": null
+  },
+  {
+    "ticker": "ORLY",
+    "status": "ok",
+    "business_size": 73803,
+    "risk_size": 32218,
+    "issue": null
+  },
+  {
+    "ticker": "OTIS",
+    "status": "ok",
+    "business_size": 40579,
+    "risk_size": 64834,
+    "issue": null
+  },
+  {
+    "ticker": "OXY",
+    "status": "ok",
+    "business_size": 20704,
+    "risk_size": 83524,
+    "issue": null
+  },
+  {
+    "ticker": "PANW",
+    "status": "ok",
+    "business_size": 56399,
+    "risk_size": 134464,
+    "issue": null
+  },
+  {
+    "ticker": "PAYC",
+    "status": "ok",
+    "business_size": 69029,
+    "risk_size": 92018,
+    "issue": null
+  },
+  {
+    "ticker": "PAYX",
+    "status": "ok",
+    "business_size": 32099,
+    "risk_size": 39671,
+    "issue": null
+  },
+  {
+    "ticker": "PCAR",
+    "status": "ok",
+    "business_size": 36781,
+    "risk_size": 15143,
+    "issue": null
+  },
+  {
+    "ticker": "PCG",
+    "status": "ok",
+    "business_size": 114271,
+    "risk_size": 84143,
+    "issue": null
+  },
+  {
+    "ticker": "PEG",
+    "status": "ok",
+    "business_size": 78283,
+    "risk_size": 73475,
+    "issue": null
+  },
+  {
+    "ticker": "PEP",
+    "status": "ok",
+    "business_size": 40746,
+    "risk_size": 64712,
+    "issue": null
+  },
+  {
+    "ticker": "PFE",
+    "status": "ok",
+    "business_size": 90977,
+    "risk_size": 80366,
+    "issue": null
+  },
+  {
+    "ticker": "PFG",
+    "status": "ok",
+    "business_size": 70202,
+    "risk_size": 92907,
+    "issue": null
+  },
+  {
+    "ticker": "PG",
+    "status": "ok",
+    "business_size": 14659,
+    "risk_size": 38720,
+    "issue": null
+  },
+  {
+    "ticker": "PGR",
+    "status": "ok",
+    "business_size": 63681,
+    "risk_size": 73586,
+    "issue": null
+  },
+  {
+    "ticker": "PH",
+    "status": "ok",
+    "business_size": 30702,
+    "risk_size": 33508,
+    "issue": null
+  },
+  {
+    "ticker": "PHM",
+    "status": "ok",
+    "business_size": 31651,
+    "risk_size": 46264,
+    "issue": null
+  },
+  {
+    "ticker": "PKG",
+    "status": "ok",
+    "business_size": 30337,
+    "risk_size": 27322,
+    "issue": null
+  },
+  {
+    "ticker": "PLD",
+    "status": "ok",
+    "business_size": 43193,
+    "risk_size": 54492,
+    "issue": null
+  },
+  {
+    "ticker": "PLTR",
+    "status": "ok",
+    "business_size": 34569,
+    "risk_size": 300546,
+    "issue": null
+  },
+  {
+    "ticker": "PM",
+    "status": "ok",
+    "business_size": 31881,
+    "risk_size": 66758,
+    "issue": null
+  },
+  {
+    "ticker": "PNC",
+    "status": "ok",
+    "business_size": 87001,
+    "risk_size": 102145,
+    "issue": null
+  },
+  {
+    "ticker": "PNR",
+    "status": "ok",
+    "business_size": 22686,
+    "risk_size": 73932,
+    "issue": null
+  },
+  {
+    "ticker": "PNW",
+    "status": "ok",
+    "business_size": 101404,
+    "risk_size": 62757,
+    "issue": null
+  },
+  {
+    "ticker": "PODD",
+    "status": "ok",
+    "business_size": 63519,
+    "risk_size": 70123,
+    "issue": null
+  },
+  {
+    "ticker": "POOL",
+    "status": "ok",
+    "business_size": 49491,
+    "risk_size": 41715,
+    "issue": null
+  },
+  {
+    "ticker": "PPG",
+    "status": "ok",
+    "business_size": 28671,
+    "risk_size": 25270,
+    "issue": null
+  },
+  {
+    "ticker": "PPL",
+    "status": "ok",
+    "business_size": 60911,
+    "risk_size": 40915,
+    "issue": null
+  },
+  {
+    "ticker": "PRU",
+    "status": "ok",
+    "business_size": 142383,
+    "risk_size": 73165,
+    "issue": null
+  },
+  {
+    "ticker": "PSA",
+    "status": "ok",
+    "business_size": 32723,
+    "risk_size": 53249,
+    "issue": null
+  },
+  {
+    "ticker": "PSX",
+    "status": "ok",
+    "business_size": 52106,
+    "risk_size": 79498,
+    "issue": null
+  },
+  {
+    "ticker": "PTC",
+    "status": "ok",
+    "business_size": 13763,
+    "risk_size": 40387,
+    "issue": null
+  },
+  {
+    "ticker": "PWR",
+    "status": "ok",
+    "business_size": 65359,
+    "risk_size": 135229,
+    "issue": null
+  },
+  {
+    "ticker": "PYPL",
+    "status": "ok",
+    "business_size": 45588,
+    "risk_size": 89579,
+    "issue": null
+  },
+  {
+    "ticker": "QCOM",
+    "status": "ok",
+    "business_size": 64204,
+    "risk_size": 134646,
+    "issue": null
+  },
+  {
+    "ticker": "RCL",
+    "status": "ok",
+    "business_size": 88032,
+    "risk_size": 59680,
+    "issue": null
+  },
+  {
+    "ticker": "REG",
+    "status": "ok",
+    "business_size": 34925,
+    "risk_size": 79182,
+    "issue": null
+  },
+  {
+    "ticker": "REGN",
+    "status": "ok",
+    "business_size": 139564,
+    "risk_size": 199804,
+    "issue": null
+  },
+  {
+    "ticker": "RF",
+    "status": "ok",
+    "business_size": 78179,
+    "risk_size": 125581,
+    "issue": null
+  },
+  {
+    "ticker": "RJF",
+    "status": "ok",
+    "business_size": 70670,
+    "risk_size": 86849,
+    "issue": null
+  },
+  {
+    "ticker": "RL",
+    "status": "ok",
+    "business_size": 87546,
+    "risk_size": 94333,
+    "issue": null
+  },
+  {
+    "ticker": "RMD",
+    "status": "ok",
+    "business_size": 117227,
+    "risk_size": 131550,
+    "issue": null
+  },
+  {
+    "ticker": "ROK",
+    "status": "ok",
+    "business_size": 8940,
+    "risk_size": 35512,
+    "issue": null
+  },
+  {
+    "ticker": "ROL",
+    "status": "ok",
+    "business_size": 34035,
+    "risk_size": 33825,
+    "issue": null
+  },
+  {
+    "ticker": "ROP",
+    "status": "ok",
+    "business_size": 22748,
+    "risk_size": 35649,
+    "issue": null
+  },
+  {
+    "ticker": "ROST",
+    "status": "ok",
+    "business_size": 28200,
+    "risk_size": 36857,
+    "issue": null
+  },
+  {
+    "ticker": "RSG",
+    "status": "ok",
+    "business_size": 102194,
+    "risk_size": 60912,
+    "issue": null
+  },
+  {
+    "ticker": "RTX",
+    "status": "ok",
+    "business_size": 54661,
+    "risk_size": 110091,
+    "issue": null
+  },
+  {
+    "ticker": "RVTY",
+    "status": "ok",
+    "business_size": 53549,
+    "risk_size": 38876,
+    "issue": null
+  },
+  {
+    "ticker": "SBAC",
+    "status": "ok",
+    "business_size": 39080,
+    "risk_size": 76868,
+    "issue": null
+  },
+  {
+    "ticker": "SBUX",
+    "status": "ok",
+    "business_size": 39398,
+    "risk_size": 59476,
+    "issue": null
+  },
+  {
+    "ticker": "SCHW",
+    "status": "ok",
+    "business_size": 60400,
+    "risk_size": 47570,
+    "issue": null
+  },
+  {
+    "ticker": "SHW",
+    "status": "ok",
+    "business_size": 26560,
+    "risk_size": 64619,
+    "issue": null
+  },
+  {
+    "ticker": "SJM",
+    "status": "ok",
+    "business_size": 40216,
+    "risk_size": 80707,
+    "issue": null
+  },
+  {
+    "ticker": "SLB",
+    "status": "ok",
+    "business_size": 30714,
+    "risk_size": 31119,
+    "issue": null
+  },
+  {
+    "ticker": "SMCI",
+    "status": "ok",
+    "business_size": 44674,
+    "risk_size": 122770,
+    "issue": null
+  },
+  {
+    "ticker": "SNA",
+    "status": "ok",
+    "business_size": 43580,
+    "risk_size": 44093,
+    "issue": null
+  },
+  {
+    "ticker": "SNPS",
+    "status": "ok",
+    "business_size": 51766,
+    "risk_size": 69661,
+    "issue": null
+  },
+  {
+    "ticker": "SO",
+    "status": "ok",
+    "business_size": 73221,
+    "risk_size": 77432,
+    "issue": null
+  },
+  {
+    "ticker": "SOLV",
+    "status": "ok",
+    "business_size": 68869,
+    "risk_size": 126604,
+    "issue": null
+  },
+  {
+    "ticker": "SPG",
+    "status": "ok",
+    "business_size": 31752,
+    "risk_size": 86487,
+    "issue": null
+  },
+  {
+    "ticker": "SPGI",
+    "status": "ok",
+    "business_size": 17622,
+    "risk_size": 89114,
+    "issue": null
+  },
+  {
+    "ticker": "SRE",
+    "status": "ok",
+    "business_size": 240793,
+    "risk_size": 4642,
+    "issue": null
+  },
+  {
+    "ticker": "STE",
+    "status": "ok",
+    "business_size": 52902,
+    "risk_size": 69195,
+    "issue": null
+  },
+  {
+    "ticker": "STLD",
+    "status": "ok",
+    "business_size": 66395,
+    "risk_size": 40885,
+    "issue": null
+  },
+  {
+    "ticker": "STT",
+    "status": "ok",
+    "business_size": 80667,
+    "risk_size": 164674,
+    "issue": null
+  },
+  {
+    "ticker": "STX",
+    "status": "ok",
+    "business_size": 57339,
+    "risk_size": 107930,
+    "issue": null
+  },
+  {
+    "ticker": "STZ",
+    "status": "ok",
+    "business_size": 47221,
+    "risk_size": 76860,
+    "issue": null
+  },
+  {
+    "ticker": "SW",
+    "status": "ok",
+    "business_size": 69515,
+    "risk_size": 111523,
+    "issue": null
+  },
+  {
+    "ticker": "SWK",
+    "status": "ok",
+    "business_size": 34859,
+    "risk_size": 75084,
+    "issue": null
+  },
+  {
+    "ticker": "SWKS",
+    "status": "ok",
+    "business_size": 29546,
+    "risk_size": 122029,
+    "issue": null
+  },
+  {
+    "ticker": "SYF",
+    "status": "header_only",
+    "business_size": 295,
+    "risk_size": 285,
+    "issue": "Header only: business=295b (11 lines), risk=285b (11 lines)"
+  },
+  {
+    "ticker": "SYK",
+    "status": "ok",
+    "business_size": 23925,
+    "risk_size": 59085,
+    "issue": null
+  },
+  {
+    "ticker": "SYY",
+    "status": "ok",
+    "business_size": 37969,
+    "risk_size": 70232,
+    "issue": null
+  },
+  {
+    "ticker": "T",
+    "status": "ok",
+    "business_size": 34657,
+    "risk_size": 45219,
+    "issue": null
+  },
+  {
+    "ticker": "TAP",
+    "status": "ok",
+    "business_size": 43830,
+    "risk_size": 107155,
+    "issue": null
+  },
+  {
+    "ticker": "TDG",
+    "status": "ok",
+    "business_size": 22190,
+    "risk_size": 50631,
+    "issue": null
+  },
+  {
+    "ticker": "TDY",
+    "status": "ok",
+    "business_size": 28514,
+    "risk_size": 75042,
+    "issue": null
+  },
+  {
+    "ticker": "TECH",
+    "status": "ok",
+    "business_size": 47799,
+    "risk_size": 66763,
+    "issue": null
+  },
+  {
+    "ticker": "TEL",
+    "status": "ok",
+    "business_size": 31536,
+    "risk_size": 67416,
+    "issue": null
+  },
+  {
+    "ticker": "TER",
+    "status": "ok",
+    "business_size": 36039,
+    "risk_size": 58932,
+    "issue": null
+  },
+  {
+    "ticker": "TFC",
+    "status": "ok",
+    "business_size": 79534,
+    "risk_size": 117150,
+    "issue": null
+  },
+  {
+    "ticker": "TFX",
+    "status": "ok",
+    "business_size": 50191,
+    "risk_size": 81668,
+    "issue": null
+  },
+  {
+    "ticker": "TGT",
+    "status": "ok",
+    "business_size": 20847,
+    "risk_size": 49567,
+    "issue": null
+  },
+  {
+    "ticker": "TJX",
+    "status": "ok",
+    "business_size": 26043,
+    "risk_size": 69711,
+    "issue": null
+  },
+  {
+    "ticker": "TMO",
+    "status": "ok",
+    "business_size": 29858,
+    "risk_size": 50091,
+    "issue": null
+  },
+  {
+    "ticker": "TMUS",
+    "status": "ok",
+    "business_size": 30916,
+    "risk_size": 66127,
+    "issue": null
+  },
+  {
+    "ticker": "TPL",
+    "status": "ok",
+    "business_size": 28683,
+    "risk_size": 31077,
+    "issue": null
+  },
+  {
+    "ticker": "TPR",
+    "status": "ok",
+    "business_size": 41457,
+    "risk_size": 78399,
+    "issue": null
+  },
+  {
+    "ticker": "TRGP",
+    "status": "ok",
+    "business_size": 118913,
+    "risk_size": 136084,
+    "issue": null
+  },
+  {
+    "ticker": "TRMB",
+    "status": "ok",
+    "business_size": 55824,
+    "risk_size": 79278,
+    "issue": null
+  },
+  {
+    "ticker": "TROW",
+    "status": "ok",
+    "business_size": 34733,
+    "risk_size": 71409,
+    "issue": null
+  },
+  {
+    "ticker": "TRV",
+    "status": "ok",
+    "business_size": 182092,
+    "risk_size": 82775,
+    "issue": null
+  },
+  {
+    "ticker": "TSCO",
+    "status": "ok",
+    "business_size": 50196,
+    "risk_size": 67506,
+    "issue": null
+  },
+  {
+    "ticker": "TSLA",
+    "status": "ok",
+    "business_size": 50742,
+    "risk_size": 80401,
+    "issue": null
+  },
+  {
+    "ticker": "TSN",
+    "status": "ok",
+    "business_size": 34286,
+    "risk_size": 50803,
+    "issue": null
+  },
+  {
+    "ticker": "TT",
+    "status": "ok",
+    "business_size": 33100,
+    "risk_size": 67948,
+    "issue": null
+  },
+  {
+    "ticker": "TTWO",
+    "status": "ok",
+    "business_size": 34494,
+    "risk_size": 163643,
+    "issue": null
+  },
+  {
+    "ticker": "TXN",
+    "status": "ok",
+    "business_size": 23128,
+    "risk_size": 27245,
+    "issue": null
+  },
+  {
+    "ticker": "TXT",
+    "status": "ok",
+    "business_size": 33621,
+    "risk_size": 47933,
+    "issue": null
+  },
+  {
+    "ticker": "TYL",
+    "status": "ok",
+    "business_size": 36841,
+    "risk_size": 56562,
+    "issue": null
+  },
+  {
+    "ticker": "UAL",
+    "status": "ok",
+    "business_size": 68868,
+    "risk_size": 92318,
+    "issue": null
+  },
+  {
+    "ticker": "UBER",
+    "status": "ok",
+    "business_size": 31293,
+    "risk_size": 232740,
+    "issue": null
+  },
+  {
+    "ticker": "UDR",
+    "status": "ok",
+    "business_size": 45420,
+    "risk_size": 98465,
+    "issue": null
+  },
+  {
+    "ticker": "UHS",
+    "status": "ok",
+    "business_size": 78080,
+    "risk_size": 79816,
+    "issue": null
+  },
+  {
+    "ticker": "ULTA",
+    "status": "ok",
+    "business_size": 49792,
+    "risk_size": 52310,
+    "issue": null
+  },
+  {
+    "ticker": "UNH",
+    "status": "ok",
+    "business_size": 48096,
+    "risk_size": 66281,
+    "issue": null
+  },
+  {
+    "ticker": "UNP",
+    "status": "ok",
+    "business_size": 28393,
+    "risk_size": 33361,
+    "issue": null
+  },
+  {
+    "ticker": "UPS",
+    "status": "ok",
+    "business_size": 31899,
+    "risk_size": 42470,
+    "issue": null
+  },
+  {
+    "ticker": "URI",
+    "status": "ok",
+    "business_size": 36528,
+    "risk_size": 72726,
+    "issue": null
+  },
+  {
+    "ticker": "USB",
+    "status": "header_only",
+    "business_size": 85187,
+    "risk_size": 464,
+    "issue": "Header only: business=85187b (168 lines), risk=464b (10 lines)"
+  },
+  {
+    "ticker": "V",
+    "status": "ok",
+    "business_size": 74971,
+    "risk_size": 83427,
+    "issue": null
+  },
+  {
+    "ticker": "VICI",
+    "status": "ok",
+    "business_size": 70447,
+    "risk_size": 101804,
+    "issue": null
+  },
+  {
+    "ticker": "VLO",
+    "status": "ok",
+    "business_size": 2978,
+    "risk_size": 68394,
+    "issue": null
+  },
+  {
+    "ticker": "VLTO",
+    "status": "ok",
+    "business_size": 36487,
+    "risk_size": 82014,
+    "issue": null
+  },
+  {
+    "ticker": "VMC",
+    "status": "ok",
+    "business_size": 59473,
+    "risk_size": 20773,
+    "issue": null
+  },
+  {
+    "ticker": "VRSK",
+    "status": "ok",
+    "business_size": 69506,
+    "risk_size": 52749,
+    "issue": null
+  },
+  {
+    "ticker": "VRSN",
+    "status": "ok",
+    "business_size": 35241,
+    "risk_size": 57797,
+    "issue": null
+  },
+  {
+    "ticker": "VRTX",
+    "status": "ok",
+    "business_size": 153864,
+    "risk_size": 164083,
+    "issue": null
+  },
+  {
+    "ticker": "VST",
+    "status": "ok",
+    "business_size": 84248,
+    "risk_size": 141572,
+    "issue": null
+  },
+  {
+    "ticker": "VTR",
+    "status": "ok",
+    "business_size": 66383,
+    "risk_size": 120956,
+    "issue": null
+  },
+  {
+    "ticker": "VTRS",
+    "status": "ok",
+    "business_size": 69038,
+    "risk_size": 171086,
+    "issue": null
+  },
+  {
+    "ticker": "VZ",
+    "status": "ok",
+    "business_size": 49860,
+    "risk_size": 36306,
+    "issue": null
+  },
+  {
+    "ticker": "WAB",
+    "status": "ok",
+    "business_size": 53232,
+    "risk_size": 48331,
+    "issue": null
+  },
+  {
+    "ticker": "WAT",
+    "status": "ok",
+    "business_size": 59574,
+    "risk_size": 64106,
+    "issue": null
+  },
+  {
+    "ticker": "WBD",
+    "status": "ok",
+    "business_size": 41150,
+    "risk_size": 83214,
+    "issue": null
+  },
+  {
+    "ticker": "WDAY",
+    "status": "ok",
+    "business_size": 33032,
+    "risk_size": 118257,
+    "issue": null
+  },
+  {
+    "ticker": "WDC",
+    "status": "ok",
+    "business_size": 27478,
+    "risk_size": 82530,
+    "issue": null
+  },
+  {
+    "ticker": "WEC",
+    "status": "ok",
+    "business_size": 84340,
+    "risk_size": 87983,
+    "issue": null
+  },
+  {
+    "ticker": "WELL",
+    "status": "ok",
+    "business_size": 166037,
+    "risk_size": 107086,
+    "issue": null
+  },
+  {
+    "ticker": "WFC",
+    "status": "header_only",
+    "business_size": 47906,
+    "risk_size": 527,
+    "issue": "Header only: business=47906b (106 lines), risk=527b (11 lines)"
+  },
+  {
+    "ticker": "WM",
+    "status": "ok",
+    "business_size": 97377,
+    "risk_size": 96987,
+    "issue": null
+  },
+  {
+    "ticker": "WMB",
+    "status": "ok",
+    "business_size": 84740,
+    "risk_size": 98071,
+    "issue": null
+  },
+  {
+    "ticker": "WMT",
+    "status": "ok",
+    "business_size": 40965,
+    "risk_size": 98230,
+    "issue": null
+  },
+  {
+    "ticker": "WRB",
+    "status": "ok",
+    "business_size": 97010,
+    "risk_size": 59408,
+    "issue": null
+  },
+  {
+    "ticker": "WST",
+    "status": "ok",
+    "business_size": 25098,
+    "risk_size": 50802,
+    "issue": null
+  },
+  {
+    "ticker": "WTW",
+    "status": "ok",
+    "business_size": 63505,
+    "risk_size": 151384,
+    "issue": null
+  },
+  {
+    "ticker": "WY",
+    "status": "ok",
+    "business_size": 133398,
+    "risk_size": 66874,
+    "issue": null
+  },
+  {
+    "ticker": "WYNN",
+    "status": "ok",
+    "business_size": 68021,
+    "risk_size": 74802,
+    "issue": null
+  },
+  {
+    "ticker": "XEL",
+    "status": "ok",
+    "business_size": 54922,
+    "risk_size": 49403,
+    "issue": null
+  },
+  {
+    "ticker": "XOM",
+    "status": "ok",
+    "business_size": 7605,
+    "risk_size": 33036,
+    "issue": null
+  },
+  {
+    "ticker": "XYL",
+    "status": "ok",
+    "business_size": 51103,
+    "risk_size": 76139,
+    "issue": null
+  },
+  {
+    "ticker": "YUM",
+    "status": "ok",
+    "business_size": 26447,
+    "risk_size": 89573,
+    "issue": null
+  },
+  {
+    "ticker": "ZBH",
+    "status": "ok",
+    "business_size": 45815,
+    "risk_size": 64284,
+    "issue": null
+  },
+  {
+    "ticker": "ZBRA",
+    "status": "ok",
+    "business_size": 39513,
+    "risk_size": 70846,
+    "issue": null
+  },
+  {
+    "ticker": "ZTS",
+    "status": "ok",
+    "business_size": 82806,
+    "risk_size": 85124,
+    "issue": null
+  }
+]

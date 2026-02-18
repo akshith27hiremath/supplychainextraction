@@ -1,0 +1,459 @@
+=== SEC 10-K FILING ===
+Company: CenterPoint Energy Inc.
+Ticker: CNP
+Industry: Utilities - Electric
+Section: Business Description (Item 1)
+Fiscal Year End: 20241231
+Filing Date: 2025-02-20
+========================
+
+ Item 1. Business 
+
+This combined Form 10-K is filed separately by three registrants: CenterPoint Energy, Inc., CenterPoint Energy Houston Electric, LLC and CenterPoint Energy Resources Corp. Information contained herein relating to any individual registrant is filed by such registrant solely on its own behalf. Each registrant makes no representation as to information relating exclusively to the other registrants or the subsidiaries of CenterPoint Energy, Inc. other than itself or its subsidiaries. Except as discussed in Note 12 to the consolidated financial statements, no registrant has an obligation in respect of any other registrant&#8217;s debt securities, and holders of such debt securities should not consider the financial resources or results of operations of any registrant other than the obligor in making a decision with respect to such securities. 
+
+The discussion of CenterPoint Energy&#8217;s consolidated financial information includes the financial results of Houston Electric and CERC. Where appropriate, information relating to a specific registrant has been segregated and labeled as such. Unless the context indicates otherwise, specific references to Houston Electric and CERC also pertain to CenterPoint Energy. In this combined Form 10-K, the terms &#8220;our,&#8221; &#8220;we&#8221; and &#8220;us&#8221; are used as abbreviated references to CenterPoint Energy, Inc. together with its consolidated subsidiaries, including Houston Electric and CERC, unless stated otherwise. 
+
+OUR BUSINESS 
+
+Overview 
+
+CenterPoint Energy is a public utility holding company. CenterPoint Energy&#8217;s operating subsidiaries own and operate electric transmission, distribution and generation facilities and natural gas distribution systems. 
+
+As of December 31, 2024, CenterPoint Energy&#8217;s indirect, wholly-owned subsidiaries included: 
+
+&#8226; Houston Electric, which provides electric transmission service to transmission service customers in the ERCOT region and distribution service to REPs serving the Texas Gulf Coast area that includes the city of Houston. Bond Company IV is a wholly-owned, bankruptcy-remote entity formed solely for the purpose of purchasing and owning transition property through the issuance of Securitization Bonds; 
+
+&#8226; CERC Corp., which (i) directly owns and operates natural gas distribution systems in Louisiana, Minnesota, Mississippi and Texas, (ii) indirectly, through Indiana Gas and CEOH, owns and operates natural gas distribution systems in Indiana and Ohio, respectively, and (iii) owns and operates permanent pipeline connections through interconnects with various interstate and intrastate pipeline companies through CEIP; and 
+
+&#8226; SIGECO, which provides energy delivery services to electric and natural gas customers located in and near Evansville in southwestern Indiana and owns and operates electric generation assets to serve its electric customers and optimizes those assets in the wholesale power market. 
+
+As of December 31, 2024, CenterPoint Energy&#8217;s reportable segments were Electric, Natural Gas and Corporate and Other. Houston Electric and CERC each consist of one reportable segment. For a description of CenterPoint Energy&#8217;s reportable segments, see Note 16. For a discussion of net income by segment, see &#8220;Management&#8217;s Discussion and Analysis of Financial Condition and Results of Operations &#8212; Results of Operations by Reportable Segment&#8221; in Item 7 of Part II of this report. 
+
+On June 30, 2023, CenterPoint Energy completed the sale of its indirect subsidiary, Energy Systems Group, to an unaffiliated third party. On February 19, 2024, CenterPoint Energy, through its subsidiary CERC Corp., entered into the LAMS Asset Purchase Agreement to sell its Louisiana and Mississippi natural gas LDC businesses. The transaction is expected to close in the first quarter of 2025. For further information, see Note 4 to the consolidated financial statements. 
+
+The Registrants&#8217; principal executive offices are located at 1111 Louisiana, Houston, Texas 77002 (telephone number: 713-207-1111). 
+
+We make available free of charge on CenterPoint Energy&#8217;s Internet website, http://www.centerpointenergy.com, our annual report on Form 10-K, quarterly reports on Form 10-Q, current reports on Form 8-K and amendments to those reports filed or furnished pursuant to Section 13(a) or 15(d) of the Securities Exchange Act of 1934, as amended, as soon as reasonably practicable after we electronically file such reports with, or furnish them to, the SEC. The SEC maintains an Internet website 
+
+that contains reports, proxy and information statements, and other information regarding issuers that file electronically with the SEC at http://www.sec.gov. Additionally, we make available free of charge on CenterPoint Energy&#8217;s Internet website: 
+
+&#8226; our Code of Ethics for our Chief Executive Officer and Senior Financial Officers; 
+
+&#8226; our Ethics and Compliance Code; 
+
+&#8226; our Supplier Code of Conduct; 
+
+&#8226; our Corporate Governance Guidelines; and 
+
+&#8226; the charters of the Audit, Human Capital and Compensation, Governance, Environmental and Sustainability, and Safety and Operations committees of our Board of Directors. 
+
+Any shareholder who so requests may obtain a printed copy of any of these documents from us. Changes in or waivers of our Code of Ethics for our Chief Executive Officer and Senior Financial Officers and waivers of our Ethics and Compliance Code for directors or executive officers will be posted on our Internet website within five business days of such change or waiver and maintained for at least 12 months or timely reported on Item 5.05 of Form 8-K. 
+
+Investors should also note that we announce material financial information in SEC filings, press releases and public conference calls. Based on guidance from the SEC, we may use the investor relations section of our Internet website to communicate with our investors. It is possible that the financial and other information posted there could be deemed to be material information. Except to the extent explicitly stated herein, documents and information on our Internet website are not incorporated by reference herein. 
+
+Electric (CenterPoint Energy) 
+
+The Electric reportable segment is comprised of Houston Electric and Indiana Electric. 
+
+For information regarding the properties of the Electric reportable segment, see &#8220;Properties &#8212; Electric (CenterPoint Energy and Houston Electric)&#8221; in Item 2 of this report, which information is incorporated herein by reference. 
+
+Houston Electric (CenterPoint Energy and Houston Electric) 
+
+&#160; 
+
+Houston Electric is a transmission and distribution electric utility that operates wholly within the state of Texas. Houston Electric does not make direct retail or wholesale sales of electric energy or own or operate any power generating facilities other than leased TEEEF. 
+
+Electric Transmission 
+
+&#160; 
+
+On behalf of REPs, Houston Electric delivers electricity from power plants to substations, from one substation to another and to retail electric customers taking power at or above 69 kV in locations throughout Houston Electric&#8217;s certificated service territory. Houston Electric constructs and maintains transmission facilities and provides transmission services under tariffs approved by the PUCT. 
+
+Electric Distribution 
+
+&#160; 
+
+Houston Electric&#8217;s distribution network receives electricity from the transmission grid through power distribution substations and delivers electricity for REPs in its certificated service area by carrying lower-voltage power from the substation to the retail electric customer through distribution feeders. Houston Electric&#8217;s operations include construction and maintenance of distribution facilities, metering services, outage response services and call center operations. Houston Electric provides distribution services under tariffs approved by the PUCT. PUCT rules and market protocols govern the commercial operations of distribution companies and other market participants. Rates for these services are established pursuant to rate proceedings conducted before municipalities that have original jurisdiction and the PUCT. 
+
+Temporary Generation. 
+
+As allowed by a law enacted by the Texas legislature after the February 2021 Winter Storm Event and amended in 2023, Houston Electric is leasing TEEEF that can aid in restoring power to customers during certain significant power outages that are 
+
+impacting its distribution system. On December 19, 2024, Houston Electric announced a proposal to release certain of Houston Electric&#8217;s TEEEF to the San Antonio area prior to the summer of 2025 for a period of up to two years, during which Houston Electric would not receive revenue or profit from ERCOT and would not charge Houston-area customers for these TEEEF units. As of December 31, 2024, Houston Electric leased 505 MW of TEEEF. For more information, see &#8220;Management&#8217;s Discussion and Analysis of Financial Condition and Results of Operations &#8212; Executive Summary &#8212; Significant Events &#8212; May 2024 Storm Events and Hurricane Beryl&#8221; in Item 7 of Part II of this report, as well as Note 7 and Note 19 to the consolidated financial statements. 
+
+Bond Companies 
+
+Houston Electric has special purpose subsidiaries consisting of the Bond Companies, which it consolidates. These consolidated special purpose subsidiaries are wholly-owned, bankruptcy-remote entities that were formed solely for the purpose of purchasing and owning transition or system restoration property through the issuance of Securitization Bonds, and conducting activities incidental thereto. The Securitization Bonds issued by Bond Company IV were repaid through charges imposed on customers in Houston Electric&#8217;s service territory. Restoration Bond Company repaid in full its last outstanding system restoration bonds at maturity on August 15, 2022, and was subsequently dissolved in 2024. On October 15, 2024, Bond Company IV repaid in full its last outstanding transition bonds at maturity. For further discussion of the Securitization Bonds issued by Bond Company IV and the outstanding balances as of December 31, 2024 and 2023, see Note 12 to the consolidated financial statements. 
+
+Customers 
+
+&#160; 
+
+Houston Electric serves nearly all of the Houston/Galveston metropolitan area near the Texas Gulf Coast. Houston Electric&#8217;s customers consist of REPs, which sell electricity to metered customers in Houston Electric&#8217;s certificated service area, and municipalities, electric cooperatives and other distribution companies located outside Houston Electric&#8217;s certificated service area. Each REP is licensed by, and must meet minimum creditworthiness criteria established by, the PUCT. Houston Electric does not have long-term contracts with any of its customers, but rather operates using a continuous billing cycle, with meter readings being conducted and invoices being distributed to REPs each business day. For information regarding Houston Electric&#8217;s major customers, see Note 16 to the consolidated financial statements. 
+
+The table below reflects the number of REPs and metered customers in Houston Electric&#8217;s service area as of December 31, 2024: 
+
+##TABLE_START &#160; REPs Residential Commercial/ Industrial Total Customers 
+
+Texas Gulf Coast 
+
+67 2,506,284 312,059 2,818,343 ##TABLE_END
+
+Competition 
+
+&#160; 
+
+There are no other electric transmission and distribution utilities in Houston Electric&#8217;s service area. For another provider of transmission and distribution services to provide such services in Houston Electric&#8217;s territory, it would be required to obtain a CCN from the PUCT and, depending on the location of the facilities, may also be required to obtain franchises from one or more municipalities. Houston Electric is not aware of any other party intending to enter this business in its service area at this time. Distributed generation (i.e., power generation located at or near the point of consumption) could result in a reduction of demand for Houston Electric&#8217;s distribution services but has not been a significant factor to date. 
+
+Seasonality 
+
+&#160; 
+
+Houston Electric&#8217;s revenues are primarily derived from rates that it collects from each REP based on the amount of electricity it delivers on behalf of that REP. Houston Electric&#8217;s revenues and results of operations are subject to seasonality, weather conditions and other changes in electricity usage, with revenues generally being higher during the warmer months when more electricity is used for cooling purposes. 
+
+Franchises 
+
+&#160; 
+
+Houston Electric holds non-exclusive franchises from certain incorporated municipalities in its service territory. In exchange for the payment of fees, these franchises give Houston Electric the right to use the streets and public rights-of-way of these municipalities to construct, operate and maintain its transmission and distribution system and to use that system to 
+
+conduct its electric delivery business and for other purposes that the franchises permit. The terms of the franchises, with various expiration dates, typically range from 30 to 40 years. 
+
+Indiana Electric (CenterPoint Energy) 
+
+Indiana Electric consists of SIGECO&#8217;s electric transmission and distribution services, including its electric generation assets and wholesale power operations. The table below reflects the number of metered customers to whom Indiana Electric supplied electric service as of December 31, 2024: 
+
+##TABLE_START &#160; Residential Commercial/Industrial Total Customers Southwestern Indiana 133,866 19,541 153,407 ##TABLE_END
+
+System Load 
+
+Total load and the related reserve margin at the time of the system summer peak on August 29, 2024, is presented below in MW, except for reserve margin at peak: 
+
+##TABLE_START 2024 Total load at peak 1,062 Generating capability 720 Purchase supply (effective capacity) (1) 698 Interruptible contracts &#38; direct load control 15 Total power supply capacity 1,433 Reserve margin at peak 35 % ##TABLE_END
+
+(1) Indiana Electric procured bi-lateral capacity contracts starting in the 2023-2024 MISO planning year. These contracts were procured before MISO moved to a seasonal construct, which allowed several generating units to receive accreditation in the summer season that would not have received any accreditation under MISO's previous annual construct. This resulted in a reserve margin that is higher than normal in the summer, but was limited to the summer season. 
+
+The winter peak load for the 2023-2024 season of approximately 835 MW occurred on January 16, 2024. 
+
+Solar and Wind 
+
+Indiana Electric has entered into various PPAs to purchase solar power and wind power to meet its future generation needs as reported in the table below: 
+
+##TABLE_START Power Type Counterparty Location Expected Date in Service Capacity (MW) Term (in Years) Solar Clenera, LLC Warrick County, Indiana 2026 100 25 Solar Oriden Vermillion County, Indiana 2026 185 15 Solar Origis Knox County, Indiana 2026 150 20 Wind NextEra Energy, Inc. Knox County, Illinois 2026 147 25 582 ##TABLE_END
+
+For further information about Indiana Electric&#8217;s solar power and wind power activities, see &#8220;Item 2. Properties&#8221; and &#8220;Management&#8217;s Discussion and Analysis of Financial Condition and Results of Operations &#8212; Liquidity and Capital Resources &#8212; Regulatory Matters&#8221; in Item 7 of Part II of this report, which discussion is incorporated herein by reference. 
+
+Coal Purchases 
+
+Coal for coal-fired generating stations has been supplied from operators of nearby coal mines as there are substantial coal reserves in the southern Indiana area. Major suppliers are those that account for greater than 10% of Indiana Electric&#8217;s coal purchases. For the year ended December 31, 2024, Sunrise LLC accounted for 88% of Indiana Electric&#8217;s coal purchases, with the remaining 12% being purchased from other suppliers. 
+
+The table below presents information related to coal purchases during the year ended December 31, 2024 and coal inventory as of December 31, 2024: 
+
+##TABLE_START (In tons, except average cost per ton) Coal purchased for generating electricity 883,308 
+
+Coal inventory as of December 31, 2024 
+
+263,321 Average cost of coal per ton $54.41 ##TABLE_END
+
+Firm Purchase Supply 
+
+Indiana Electric enters into long-term purchase supply agreements to meet its generation needs as disclosed below: 
+
+##TABLE_START Fuel Type Provider Location Contract Expiration Capacity (MW) Purchased in 2024 &#160;(in GWh) Coal OVEC (1) Indiana and Ohio 2040 32 178 Wind Benton County Wind Farm, LLC Benton County, Indiana 2028 30 83 Wind Fowler Ridge II Wind Farm, LLC Benton/Tippecanoe Counties, Indiana 2029 50 134 112 395 ##TABLE_END
+
+(1) As part of its power portfolio, Indiana Electric is a 1.5% shareholder in the OVEC. Based on its participation in the ICPA between OVEC and its shareholder companies, Indiana Electric has the right to 1.5% of OVEC&#8217;s generating capacity output and shares in 1.5% of the operating expenses and debt obligations of OVEC. 
+
+MISO-Related Activity 
+
+Indiana Electric is a member of the MISO, a FERC-approved regional transmission organization. The MISO serves the electric transmission needs of much of the Midcontinent region and maintains operational control over Indiana Electric&#8217;s electric transmission facilities and generation facilities as well as other utilities in the region. Indiana Electric is an active participant in the MISO energy markets, bidding its owned generation into the Day Ahead and Real Time markets and procuring power for its retail customers at Locational Marginal Pricing as determined by the MISO market. MISO-related purchase and sale transactions are recorded using settlement information provided by the MISO. These purchase and sale transactions are accounted for on at least a net hourly position. 
+
+MISO-related activity for the year ended December 31, 2024 was as follows: 
+
+##TABLE_START In GWh Net purchases (1) 2,406 Net sales (2) &#8212; ##TABLE_END
+
+(1) Represents intervals when purchases from the MISO were in excess of generation sold to the MISO. 
+
+(2) Represents intervals when sales to the MISO were in excess of purchases from the MISO. Net sales were insignificant during 2024 primarily due to the retirement of SIGECO&#8217;s A.B. Brown coal generating facilities in 2023 and SIGECO&#8217;s exit from joint operations in the Warrick 4 coal generating facility on January 1, 2024. 
+
+Interconnections 
+
+As of December 31, 2024, Indiana Electric had interconnections with Louisville Gas and Electric Company, Duke Energy Shared Services, Inc., Indianapolis Power &#38; Light Company, Hoosier Energy Rural Electric Cooperative, Inc. and Big Rivers Electric Corporation providing the ability to simultaneously interchange approximately 645 MW during peak load periods. Indiana Electric, as required as a member of the MISO, has turned over operational control of the interchange facilities 
+
+and its own transmission assets to the MISO. Indiana Electric, in conjunction with the MISO, must operate the bulk electric transmission system in accordance with NERC Reliability Standards. As a result, interchange capability varies based on regional transmission system configuration, generation dispatch, seasonal facility ratings and other factors. Indiana Electric is in compliance with reliability standards promulgated by NERC. 
+
+SIGECO Securitization Subsidiary 
+
+SIGECO has a special purpose subsidiary, SIGECO Securitization Subsidiary, which it consolidates. This consolidated special purpose subsidiary is a wholly-owned, bankruptcy-remote entity that was formed solely for the purpose of facilitating the securitization financing of qualified costs. The obligations of the SIGECO Securitization Bonds are repaid through charges imposed on customers in Indiana Electric&#8217;s service territory. For further discussion of the SIGECO Securitization Bonds and the outstanding balance as of December 31, 2024, see Note 12 to the consolidated financial statements. 
+
+Competition 
+
+There are no other electric transmission and distribution utilities in Indiana Electric&#8217;s service area. Indiana Electric is a vertically integrated utility that owns the generation, transmission, and distribution components of a utility. 
+
+For another provider of transmission and distribution services to provide such services in Indiana Electric&#8217;s territory, it would be required to obtain IURC approval of such service territory. Indiana service territory certificates are exclusive. Distributed generation (i.e., power generation located at or near the point of consumption) could result in reduced demand for Indiana Electric&#8217;s distribution services but has not been a significant factor to date. 
+
+Seasonality 
+
+Indiana Electric&#8217;s revenues are primarily derived from rates that it collects from customers in its service territory based on the amount of electricity it delivers. Indiana Electric&#8217;s revenues and results of operations are subject to seasonality, weather conditions and other changes in electricity usage, with revenues generally being higher during the warmer months when more electricity is used for cooling purposes, and during the cooler months when more electricity is used for heating purposes. 
+
+Natural Gas (CenterPoint Energy and CERC) 
+
+CenterPoint Energy&#8217;s and CERC&#8217;s Natural Gas engage in regulated intrastate natural gas sales to, and natural gas transportation and storage for, residential, commercial, industrial and transportation customers. CenterPoint Energy&#8217;s and CERC&#8217;s Natural Gas provide permanent pipeline connections through interconnects with various interstate and intrastate pipeline companies through CEIP. CenterPoint Energy&#8217;s and CERC&#8217;s Natural Gas also provided services in Minnesota consisting of residential appliance repair and maintenance services along with HVAC equipment sales and home repair protection plans to natural gas customers in Indiana, Mississippi, Ohio and Texas through a third party as of December 31, 2024. 
+
+For information regarding the properties of the Natural Gas reportable segment, read &#8220;Properties &#8212; Natural Gas (CenterPoint Energy and CERC)&#8221; in Item 2 of this report, which information is incorporated herein by reference. 
+
+On February 19, 2024, CenterPoint Energy, through its subsidiary CERC Corp., entered into the LAMS Asset Purchase Agreement to sell its Louisiana and Mississippi natural gas LDC businesses. The transaction was approved by final orders issued by the MPSC on December 3, 2024 and by the LPSC on December 17, 2024. The transaction is expected to close in the first quarter of 2025. For further information, see Note 4 to the consolidated financial statements. 
+
+Customers 
+
+The table below reflects the number of CenterPoint Energy&#8217;s and CERC&#8217;s Natural Gas customers by state as of December 31, 2024: 
+
+##TABLE_START &#160; Residential Commercial/ Industrial/Transportation Total Customers Indiana (Indiana Gas) 606,536 55,745 662,281 Louisiana 231,962 16,214 248,176 Minnesota 859,065 72,890 931,955 Mississippi 123,175 13,152 136,327 Ohio 310,541 24,589 335,130 Texas 1,827,305 111,369 1,938,674 Total CERC Natural Gas 3,958,584 293,959 4,252,543 Indiana (SIGECO) 105,344 10,647 115,991 Total CenterPoint Energy Natural Gas 4,063,928 304,606 4,368,534 ##TABLE_END
+
+The largest metropolitan areas served in each state were Houston, Texas; Minneapolis, Minnesota; Shreveport, Louisiana; Biloxi, Mississippi; Evansville, Indiana; and Dayton, Ohio. 
+
+The table below reflects the percentage of total throughput by customer type for the year ended December 31, 2024: 
+
+##TABLE_START &#160; CenterPoint Energy CERC Residential 31 % 32 % Commercial/Industrial and Transportation 69 % 68 % Total Throughput 100 % 100 % ##TABLE_END
+
+Seasonality 
+
+The demand for natural gas sales to residential customers and natural gas sales and transportation for commercial and industrial customers is seasonal and affected by variations in weather conditions. In 2024, approximately 64% and 65% of CenterPoint Energy&#8217;s and CERC&#8217;s Natural Gas total throughput occurred in the first and fourth quarters, respectively. These patterns reflect the higher demand for natural gas for heating purposes during the colder months. 
+
+Supply and Transportation 
+
+In 2024, CenterPoint Energy&#8217;s Natural Gas purchased virtually all of its natural gas supply pursuant to contracts with remaining terms varying from a few months to three years. Major suppliers are those that account for greater than 10% of CenterPoint Energy&#8217;s or CERC&#8217;s annual natural gas supply purchases. 
+
+Major suppliers of natural gas for the year ended December 31, 2024 were as follows: 
+
+##TABLE_START &#160; CenterPoint Energy CERC Tenaska Marketing Ventures, LLC 33 % 31 % 
+
+BP Energy Company 
+
+11 % 12 % 
+
+Macquarie Energy, LLC 
+
+11 % 11 % Total of major suppliers 55 % 54 % ##TABLE_END
+
+Numerous other suppliers provided the remainder of CenterPoint Energy&#8217;s and CERC&#8217;s natural gas supply requirements. 
+
+CenterPoint Energy&#8217;s and CERC&#8217;s Natural Gas transports their natural gas supplies through various intrastate and interstate pipelines under contracts with remaining terms, including extensions, varying from one to fifteen years. CenterPoint Energy&#8217;s and CERC&#8217;s Natural Gas anticipates that these gas supply and transportation contracts will be renewed or replaced prior to their expiration. 
+
+CenterPoint Energy&#8217;s and CERC&#8217;s Natural Gas actively engage in commodity price stabilization pursuant to annual gas supply plans presented to and/or filed with each of its state regulatory authorities. These price stabilization activities include use of storage gas and contractually establishing structured prices (e.g., fixed price, costless collars and caps) with CenterPoint Energy&#8217;s and CERC&#8217;s Natural Gas&#8217; physical gas suppliers. Their gas supply plans generally call for 50&#8211;75% of normal winter supplies to be stabilized in some fashion. 
+
+The regulations of the states in which CenterPoint Energy&#8217;s and CERC&#8217;s Natural Gas operate allow them to pass through changes in the cost of natural gas, including savings and costs of financial derivatives associated with the index-priced physical supply, to their customers under purchased gas adjustment provisions in their tariffs. Depending upon the jurisdiction, the purchased gas adjustment factors are updated periodically, ranging from monthly to semi-annually. The changes in the cost of gas billed to customers are subject to review by the applicable regulatory bodies. 
+
+CenterPoint Energy&#8217;s and CERC&#8217;s Natural Gas use various third-party storage services or owned natural gas storage facilities to meet peak-day requirements and to manage the daily changes in demand due to changes in weather. CenterPoint Energy&#8217;s and CERC&#8217;s Natural Gas may also supplement contracted supplies and storage from time to time with stored LNG and propane-air plant production. 
+
+On an ongoing basis, CenterPoint Energy&#8217;s and CERC&#8217;s Natural Gas enter into contracts to provide sufficient supplies and pipeline capacity to meet their customer requirements. However, it is possible for limited service disruptions to occur from time to time due to weather conditions, transportation constraints and other events. As a result of these factors, supplies of natural gas may become unavailable from time to time, or prices may increase rapidly in response to temporary supply constraints or other factors. 
+
+CenterPoint Energy&#8217;s and CERC&#8217;s Natural Gas businesses continue to utilize AMAs associated with their utility distribution service in Indiana, Louisiana, Minnesota, Mississippi and Texas. Generally, AMAs are contracts between CenterPoint Energy&#8217;s and CERC&#8217;s Natural Gas and an asset manager that are intended to transfer the working capital obligation and maximize the utilization of the assets. In these agreements, CenterPoint Energy&#8217;s and CERC&#8217;s Natural Gas agrees to release transportation and storage capacity to other parties to manage natural gas storage, supply and delivery arrangements for CenterPoint Energy&#8217;s and CERC&#8217;s Natural Gas and to use the released capacity for other purposes when it is not needed for CenterPoint Energy&#8217;s and CERC&#8217;s Natural Gas. CenterPoint Energy&#8217;s and CERC&#8217;s Natural Gas may receive compensation from the asset manager through payments made over the life of the AMAs. CenterPoint Energy&#8217;s and CERC&#8217;s Natural Gas has an obligation to purchase their winter storage requirements that have been released to the asset manager under these AMAs. The AMAs have varying terms, the longest of which expires in 2029. Pursuant to the provisions of the agreements, CenterPoint Energy&#8217;s and CERC&#8217;s Natural Gas either sells natural gas to the asset manager and agrees to repurchase an equivalent amount of natural gas throughout the year at the same cost, or simply purchases its full natural gas requirements at each delivery point from the asset manager. For amounts outstanding under these AMAs, see Note 12 to the consolidated financial statements. 
+
+Competition 
+
+&#160; 
+
+CenterPoint Energy&#8217;s and CERC&#8217;s Natural Gas compete primarily with alternate energy sources such as electricity and other fuel sources. In some areas, intrastate pipelines, other gas distributors and marketers also compete directly for gas sales to end users. In addition, as a result of federal regulations affecting interstate pipelines, natural gas marketers operating on these pipelines may be able to bypass CenterPoint Energy&#8217;s and CERC&#8217;s Natural Gas&#8217; facilities and market, sell and/or transport natural gas directly to commercial and industrial customers. 
+
+Corporate and Other (CenterPoint Energy) 
+
+CenterPoint Energy&#8217;s Corporate and Other consists of corporate support operations that support CenterPoint Energy&#8217;s business operations and also includes office buildings and other real estate used for business operations. CenterPoint Energy&#8217;s Corporate and Other also consisted of energy performance contracting and sustainable infrastructure services by Energy Systems Group through June 30, 2023, the date of the sale of Energy Systems Group. For additional information on the sale of Energy Systems Group, see Note 4 to the consolidated financial statements. 
+
+REGULATION 
+
+The Registrants are subject to regulation by various federal, state and local governmental agencies, including the regulations described below. The following discussion is based on regulation in the Registrants&#8217; businesses as of December 31, 2024. 
+
+Federal Energy Regulatory Commission 
+
+FERC has jurisdiction under the NGA and the NGPA, as amended, to regulate the transportation of natural gas in interstate commerce and natural gas sales for resale in interstate commerce that are not first sales. FERC regulates, among other things, the construction of pipeline and related facilities used in the transportation and storage of natural gas in interstate commerce, including the extension, expansion or abandonment of these facilities. FERC also regulates the transmission and wholesale sales of electricity in interstate commerce, mergers, acquisitions and corporate transactions by electricity companies, energy markets, reliability standards and the issuance of short-term debt by public utilities regulated by FERC. FERC has authority to prohibit market manipulation in connection with FERC-regulated transactions, to conduct audits and investigations, and to impose significant civil penalties (up to approximately $1.6 million per day per violation, subject to periodic adjustment to account for inflation) for statutory violations and violations of the FERC&#8217;s rules or orders. 
+
+Indiana Electric is a &#8220;public utility&#8221; under the FPA and is subject to regulation by FERC. Houston Electric is not a &#8220;public utility&#8221; under the FPA and, therefore, is not generally regulated by FERC, although certain of its transactions are subject to limited FERC jurisdiction. FERC has certain responsibilities with respect to ensuring the reliability of electric transmission service, including transmission facilities owned by Houston Electric and other utilities within ERCOT. FERC has designated NERC as the ERO to promulgate standards, under FERC oversight, for all owners, operators and users of the bulk power system. The ERO and FERC have authority to (a) impose fines and other sanctions on applicable entities that fail to comply with approved standards and (b) audit compliance with approved standards. FERC has approved the delegation by NERC of authority for reliability in ERCOT to the Texas RE and in MISO to ReliabilityFirst Corporation. Neither Houston Electric nor Indiana Electric anticipate that the reliability standards proposed by NERC and approved by FERC will have a material adverse impact on their operations. To the extent that Houston Electric and Indiana Electric are required to make additional expenditures to comply with these standards, it is anticipated that Houston Electric and Indiana Electric will seek to recover those costs through the transmission charges that are imposed on all distribution service providers within ERCOT and the MISO, respectively, for electric transmission provided. 
+
+As a public utility holding company, under the Public Utility Holding Company Act of 2005, CenterPoint Energy and its consolidated subsidiaries are subject to reporting and accounting requirements and are required to maintain certain books and records and make them available for review by FERC and state regulatory authorities in certain circumstances. 
+
+For a discussion of the Registrants&#8217; ongoing regulatory proceedings, see &#8220;Management&#8217;s Discussion and Analysis of Financial Condition and Results of Operations &#8212; Liquidity and Capital Resources &#8212; Regulatory Matters&#8221; in Item 7 of Part II of this report, which discussion is incorporated herein by reference. 
+
+State and Local Regulation &#8211; Electric Transmission &#38; Distribution (CenterPoint Energy and Houston Electric) 
+
+Houston Electric is a member of ERCOT, which serves as the independent system operator and regional reliability coordinator for member electric power systems in most of Texas. The ERCOT market represents approximately 90% of the demand for power in Texas and is one of the nation&#8217;s largest power markets. The ERCOT market operates under the reliability standards developed by NERC, approved by FERC and monitored and enforced by the Texas RE. The PUCT has primary jurisdiction over the ERCOT market to ensure the adequacy and reliability of electricity supply across the state&#8217;s main interconnected power transmission grid. 
+
+The ERCOT ISO is responsible for operating the bulk electric power supply system in the ERCOT market. Houston Electric&#8217;s transmission business, along with those of other owners of transmission facilities in Texas, supports the operation of the ERCOT ISO. Houston Electric participates with the ERCOT ISO and other ERCOT utilities to plan, design, obtain regulatory approval for and construct new transmission lines necessary to increase bulk power transfer capability and to remove existing constraints on the ERCOT transmission grid. 
+
+Houston Electric conducts its operations pursuant to a CCN issued by the PUCT that covers its present service area and facilities. The PUCT and certain municipalities have the authority to set the rates and terms of service provided by Houston Electric under cost-of-service rate regulation. Houston Electric holds non-exclusive franchises from certain incorporated municipalities in its service territory. In exchange for payment of fees, these franchises give Houston Electric the right to use the streets and public rights-of-way of these municipalities to construct, operate and maintain its transmission and distribution system and to use that system to conduct its electric delivery business and for other purposes that the franchises permit. The terms of the franchises, with various expiration dates, typically range from 30 to 40 years. 
+
+In ERCOT, end users purchase their electricity directly from certificated REPs. Houston Electric&#8217;s distribution rates charged to REPs for residential and small commercial customers are primarily based on amounts of energy delivered, whereas 
+
+distribution rates for a majority of large commercial and industrial customers are primarily based on peak demand. All REPs in Houston Electric&#8217;s service area pay the same rates and other charges for transmission and distribution services. This regulated delivery charge may include the transmission and distribution rate (which includes municipal franchise fees), a DCRF mechanism for recovery of incremental distribution-invested capital above that which is already reflected in the base distribution rate, a TEEEF mechanism for recovery of costs associated with leasing and operating TEEEF, a TCRF mechanism for recovery of approved wholesale transmission cost changes billed by a transmission service provider, a nuclear decommissioning charge associated with decommissioning the South Texas nuclear generating facility, an EECRF charge, and charges associated with securitization of regulatory assets, stranded costs and restoration costs. Transmission rates charged to distribution companies are based on amounts of energy transmitted under &#8220;postage stamp&#8221; rates that do not vary with the distance the energy is being transmitted. All distribution companies in ERCOT pay Houston Electric the same rates and other charges for transmission services. 
+
+With the IURC&#8217;s approval, Indiana Electric is a member of the MISO, a FERC-approved regional transmission organization. The MISO serves the electrical transmission needs of much of the Midcontinent region and maintains operational control over Indiana Electric&#8217;s electric transmission and generation facilities as well as those of other utilities in the region. Indiana Electric is an active participant in the MISO energy markets, bidding its owned generation into the Day Ahead and Real Time markets and procuring power for its retail customers at Locational Marginal Pricing as determined by the MISO market. Indiana Electric also receives transmission revenue that results from other members&#8217; use of Indiana Electric&#8217;s transmission system. Generally, these transmission revenues, along with costs charged by the MISO, are considered components of base rates and any variance from that included in base rates is recovered from or refunded to retail customers through tracking mechanisms. 
+
+For a discussion of certain of Houston Electric&#8217;s and Indiana Electric&#8217;s ongoing regulatory proceedings, see &#8220;Management&#8217;s Discussion and Analysis of Financial Condition and Results of Operations &#8212; Liquidity and Capital Resources &#8212; Regulatory Matters&#8221; in Item 7 of Part II of this report, which discussion is incorporated herein by reference. 
+
+State and Local Regulation &#8211; Electric Generation (CenterPoint Energy) 
+
+The energy and capacity secured from Indiana Electric&#8217;s available generation resources are utilized primarily to serve the needs of retail electric customers residing within Indiana Electric&#8217;s franchised service territory. Costs of operating Indiana Electric&#8217;s generation facilities are recovered through IURC-approved base rates as well as periodic rate recovery mechanisms including the CECA, ECA, FAC, MCRA, and RCRA mechanism. Costs that are deemed unreasonable or imprudent by the IURC may not be recoverable through retail electric rates. Indiana Electric also receives revenues from the MISO to compensate it for benefits the generation facilities provide to the transmission system. Proceeds from the sales of energy from Indiana Electric&#8217;s generation facilities that exceed the requirements of retail customers are shared by Indiana Electric and retail electric customers. 
+
+The generation facilities owned and operated by Indiana Electric are subject to various environmental regulations enforced by the EPA and the IDEM. Operations of Indiana Electric&#8217;s generation facilities are subject to regulation by the EPA and the IDEM as it pertains to the discharge of constituents from the generation facilities. For further discussion, see &#8220;Our Business &#8212; Environmental Matters&#8221; below. 
+
+For a discussion of Indiana Electric&#8217;s ongoing regulatory proceedings, see &#8220;Management&#8217;s Discussion and Analysis of Financial Condition and Results of Operations &#8212; Liquidity and Capital Resources &#8212; Regulatory Matters&#8221; in Item 7 of Part II of this report, which discussion is incorporated herein by reference. 
+
+State and Local Regulation &#8211; Natural Gas (CenterPoint Energy and CERC) 
+
+In almost all communities in which CenterPoint Energy&#8217;s and CERC&#8217;s Natural Gas provides natural gas distribution services, they operate under franchises, certificates or licenses obtained from state and local authorities. The original terms of the franchises, with various expiration dates, typically range from 20 to 30 years. CenterPoint Energy&#8217;s and CERC&#8217;s Natural Gas expects to be able to renew expiring franchises. In most cases, franchises to provide natural gas utility services are not exclusive. 
+
+Substantially all of CenterPoint Energy&#8217;s and CERC&#8217;s Natural Gas is subject to cost-of-service rate regulation by the relevant state public utility commissions and, in Texas, by those municipalities that have retained original jurisdiction. In certain of the jurisdictions in which they operate, CenterPoint Energy&#8217;s and CERC&#8217;s Natural Gas have annual rate adjustment mechanisms that provide for changes in rates dependent upon certain changes in invested capital, earned returns on equity or actual margins realized. 
+
+For a discussion of certain of CenterPoint Energy&#8217;s and CERC&#8217;s Natural Gas&#8217; ongoing regulatory proceedings, see &#8220;Management&#8217;s Discussion and Analysis of Financial Condition and Results of Operations &#8212; Liquidity and Capital Resources &#8212; Regulatory Matters&#8221; in Item 7 of Part II of this report, which discussion is incorporated herein by reference. 
+
+Department of Transportation (CenterPoint Energy and CERC) 
+
+CenterPoint Energy and CERC are subject to regulation by PHMSA under the NGPSA and the HLPSA. The NGPSA delegated to PHMSA through DOT the authority to regulate gas pipelines. The HLPSA delegated to PHMSA through DOT the authority to develop, prescribe and enforce federal safety standards for the transportation of hazardous liquids by pipeline. Every four years PHMSA is up for reauthorization by Congress and with that reauthorization comes changes to the legislative requirements that Congress sets forth for the oversight of natural gas and hazardous liquid pipelines. In 2020, the PIPES Act was enacted. The PIPES Act reauthorized PHMSA through 2023 and imposed a few new mandates on the agency. The law establishes a PHMSA technology pilot, authorizes a new idled pipe operating status and contains process protections for operators during PHMSA enforcement proceedings. Section 114 of the PIPES Act is a self-mandating rule for natural gas pipeline operations like CERC&#8217;s that focuses on processes and procedures to eliminate or reduce emissions during normal operations. Further, Section 113 of the PIPES Act directed PHMSA to develop regulations to require natural gas pipeline operators to implement leak detection and repair programs, as well as requirements for mitigating emissions in operations. The PIPES Act of 2023 was approved by the House Transportation and Infrastructure Committee on December 6, 2023 to reauthorize PHMSA&#8217;s safety programs for the next four years. Final versions of the Section 113 Leak Detection and Repair, and Safety of Natural Gas Distribution Pipelines, 2020 PIPES Act rules remain frozen until a Department of Transportation appointee can review and proceed further. 
+
+In January 2021, PHMSA published a final rule amending the federal Pipeline Safety Regulations to ease regulatory burdens on the construction, operation, and maintenance of gas transmission, distribution, and gathering systems. 
+
+CenterPoint Energy and CERC anticipate that compliance with PHMSA&#8217;s regulations, performance of the remediation activities by CenterPoint Energy&#8217;s and CERC&#8217;s Natural Gas and intrastate pipelines, and verification of records on maximum allowable operating pressure will continue to require increases in both capital expenditures and operating costs. The level of expenditures will depend upon several factors, including age, location and operating pressures of the facilities. In particular, the cost of compliance with the DOT&#8217;s integrity management rules will depend on integrity testing and the repairs found to be necessary by such testing. Changes to the amount of pipe subject to integrity management, whether by expansion of the definition of the type of areas subject to integrity management procedures or of the applicability of such procedures outside of those defined areas, may also affect the costs incurred. Implementation by PHMSA of the PIPES Act, in particular the final rule implementing Section 113, acts reauthorizing PHMSA or other future acts may result in other regulations or the reinterpretation of existing regulations that could impact compliance costs. In addition, CenterPoint Energy and CERC may be subject to the DOT&#8217;s enforcement actions and penalties if they fail to comply with pipeline regulations. 
+
+ENVIRONMENTAL MATTERS 
+
+The following discussion is based on environmental matters in the Registrants&#8217; businesses as of December 31, 2024. The Registrants&#8217; operations are subject to stringent and complex laws and regulations pertaining to the environment. As an owner or operator of natural gas pipelines, distribution systems and storage, electric transmission and distribution systems, steam electric and renewable generation systems and the facilities that support these systems, the Registrants must comply with these laws and regulations at the federal, state and local levels. These laws and regulations can restrict or impact the Registrants&#8217; business activities in many ways, including, but not limited to: 
+
+&#8226; restricting the way the Registrants can handle or dispose of wastes, including wastewater discharges and air emissions; 
+
+&#8226; limiting or prohibiting construction activities in sensitive areas such as wetlands, coastal regions or areas inhabited by endangered species; 
+
+&#8226; requiring remedial action and monitoring to mitigate environmental conditions caused by the Registrants&#8217; operations or attributable to former operations; 
+
+&#8226; enjoining the operations of facilities with permits issued pursuant to such environmental laws and regulations; and 
+
+&#8226; impacting the demand for the Registrants&#8217; services by directly or indirectly affecting the use or price of fossil fuels, including, but not limited to, natural gas. 
+
+To comply with these requirements, the Registrants may need to spend substantial amounts and devote other resources from time to time to, among other activities: 
+
+&#8226; construct or acquire new facilities and equipment; 
+
+&#8226; acquire permits for facility operations or purchase emissions allowances; 
+
+&#8226; modify, upgrade or replace existing and proposed equipment; and 
+
+&#8226; decommission or remediate waste management areas, fuel storage facilities and other locations. 
+
+Failure to comply with these laws and regulations may trigger a variety of administrative, civil and criminal enforcement measures, including the assessment of monetary penalties, revocation of permits, the imposition of remedial actions and monitoring and the issuance of orders enjoining future operations. Certain environmental statutes impose strict, joint and several liability for costs required to assess, clean up and restore sites where hazardous substances have been stored, disposed or released. Moreover, it is not uncommon for neighboring landowners and other third parties to file claims for personal injury and/or property damage allegedly caused by the release of hazardous substances or other waste products into the environment. 
+
+Increasingly, environmental regulation has resulted in more restrictions and limitations on activities that may impact the environment. There can be no assurance as to the amount or timing of future expenditures for environmental compliance or remediation and monitoring, and actual future expenditures may be different from the amounts currently anticipated. The Registrants try to anticipate future regulatory requirements that might be imposed and plan accordingly to maintain compliance with changing environmental laws and regulations. 
+
+Based on current regulatory requirements and interpretations, the Registrants do not believe that compliance with federal, state or local environmental laws and regulations will have a material adverse effect on their business, financial position, results of operations or cash flows. In addition, the Registrants believe that their current environmental remediation activities will not materially interrupt or diminish their operational ability. The Registrants cannot provide assurances that future events, such as changes in existing laws, the promulgation of new laws, or the development or discovery of new facts or conditions will not cause them to incur significant costs. The following is a discussion of material current environmental and safety issues, laws and regulations that relate to the Registrants&#8217; operations. The Registrants believe that they are in substantial compliance with these environmental laws and regulations. 
+
+Greenhouse Gas and Climate Change-Related Regulation and Compliance (CenterPoint Energy) 
+
+There is increasing attention being paid in the United States and worldwide to the issue of climate change. As a result, from time to time, regulatory agencies have considered the modification of existing laws or regulations or the adoption of new laws or regulations addressing the emissions of GHG on the state, federal, or international level. The EPA released its initial GHG regulation for fossil fuel-fired electric generating units in 2015. Since then, various iterations of GHG regulations have been promulgated, withdrawn and litigated, and the current rule applicable to fossil fuel-fired electric generating units was finalized in April 2024. In April 2024, the EPA finalized the current New Source Performance Standards for Greenhouse Gas Emissions From New, Modified, Reconstructed Fossil Fuel-Fired Units; and Repeal of the Affordable Clean Energy Rule, which applies new GHG performance standards for those existing coal-fired power plants expected to continue operation beyond December 31, 2029. The rule is currently being challenged by a variety of stakeholders in litigation before the Circuit Court of Appeals for the D.C. Circuit. In October 2024, the U.S. Supreme Court declined to stay the implementation of the rule while the rule is on judicial review. On February 19, 2021, the United States formally rejoined the Paris Agreement, which drove a renewed regulatory push to require further GHG emission reductions from the energy sector, and led negotiations at the global climate conference in Glasgow, Scotland. On April 22, 2021, the United States announced goals of 50% reduction of economy-wide GHG emissions, and 100% carbon-free electricity by 2035 from a 2021 baseline, which formed the basis of the U.S. commitments announced in Glasgow. Nevertheless, on January 20, 2025, President Trump signed an executive order to withdraw the United States from the Paris Agreement, marking a significant shift in U.S. climate policy. Pursuant to the terms of the Paris Agreement, the withdrawal will take effect on January 27, 2026. Additionally, in January 2025, President Trump signed a series of executive orders that, among other things, (i) call upon the EPA to submit a report on the continuing applicability of its endangerment finding for GHGs under the Clean Air Act and issue guidance on the &#8220;social cost of carbon&#8221; to consider whether such metric should be eliminated, (ii) direct federal executive departments and agencies to initiate a regulatory freeze for certain rules that have not taken effect, pending review by the newly appointed agency head, (iii) temporarily halt certain federal government agencies from issuing approvals, permits and loans for onshore wind projects pending the completion of certain assessments and reviews and (iv) pause the disbursement of funds appropriated through the IRA and the Infrastructure Investments and Jobs Act. 
+
+In September 2021, CenterPoint Energy announced its net zero emissions goals for both Scope 1 emissions and certain Scope 2 emissions by 2035 as well as a goal to reduce certain Scope 3 emissions by 20% to 30% by 2035 from a 2021 baseline. Because Texas is an unregulated market, CenterPoint Energy&#8217;s Scope 2 emissions estimates do not take into account Texas electric transmission and distribution assets in the line loss calculation and, in addition, exclude emissions related to purchased power in Indiana between 2024 and 2026 as estimated. CenterPoint Energy&#8217;s Scope 3 emissions estimates are based on the total 
+
+natural gas supply delivered to residential and commercial customers as reported in the U.S. Energy Information Administration (EIA) Form EIA-176 reports and do not take into account the emissions of transport customers and emissions related to upstream extraction. These emission goals are expected to be used to position CenterPoint Energy to comply with anticipated future regulatory requirements from any future administrations to further reduce GHG emissions. For more information regarding CenterPoint Energy&#8217;s net zero and GHG emissions reduction goals and their related risks, see &#8220;Risk Factors &#8212; Risk Factors Affecting Regulatory, Environmental and Legal Risks &#8212; CenterPoint Energy is subject to operational and financial risks ...&#8221; CenterPoint Energy&#8217;s and CERC&#8217;s revenues, operating costs and capital requirements could be adversely affected as a result of any regulatory action that would require installation of new control technologies or a modification of their operations or would have the effect of reducing the consumption of natural gas. The IRA established the Methane Emissions Reduction Program, which imposes a charge on methane emissions from certain natural gas transmission facilities, the rules for which were finalized on November 18, 2024, and the EPA published final, new regulations targeting reductions in methane emissions on March 8, 2024, which may increase costs related to production, transmission and storage of natural gas. 
+
+CenterPoint Energy&#8217;s net zero emissions goals are aligned with Indiana Electric&#8217;s generation transition plan and are expected to position Indiana Electric to comply with anticipated future regulatory requirements related to GHG emissions reductions. Houston Electric, in contrast to some electric utilities including Indiana Electric, does not generate electricity, other than through TEEEF, and thus is not directly exposed to the risk of high capital costs and regulatory uncertainties that face electric utilities that burn fossil fuels to generate electricity. Nevertheless, Houston Electric&#8217;s and Indiana Electric&#8217;s revenues could be adversely affected to the extent any resulting regulatory action has the effect of reducing consumption of electricity by ultimate consumers within their respective service territories. Likewise, incentives to conserve energy or to use energy sources other than natural gas could result in a decrease in demand for the Registrants&#8217; services. For example, Minnesota has enacted the Natural Gas Innovation Act that seeks to provide customers with access to renewable energy resources and innovative technologies, with the goal of reducing GHG emissions. Further, certain local government bodies have introduced or are considering requirements and/or incentives to reduce energy consumption by certain specified dates. For example, Minneapolis has adopted carbon emission reduction goals in an effort to decrease reliance on natural gas. Additionally, cities in Minnesota within CenterPoint Energy&#8217;s Natural Gas operational footprint are considering initiatives to eliminate natural gas use in buildings and focus on electrification. Also, Minnesota cities may consider seeking legislative authority for the ability to enact voluntary enhanced energy standards for all development projects. These initiatives could have a significant impact on CenterPoint Energy and its operations, and this impact could increase if other cities and jurisdictions in its service area enact similar initiatives. Further, our third-party suppliers, vendors and partners may also be impacted by climate change laws and regulations, which could impact CenterPoint Energy&#8217;s business by, among other things, causing permitting and construction delays, project cancellations or increased project costs passed on to CenterPoint Energy. Conversely, regulatory actions that effectively promote the consumption of natural gas because of its lower emissions characteristics relative to other fossil fuels would be expected to benefit CenterPoint Energy and CERC and their natural gas-related businesses. At this time, however, we cannot quantify the magnitude of the impacts from possible new regulatory actions related to GHG emissions, either positive or negative, on the Registrants&#8217; businesses. 
+
+On March 6, 2024, the SEC adopted final rules that require the Registrants to disclose certain climate-related information in registration statements and annual reports. Litigation challenging the new rule was filed by multiple parties in multiple jurisdictions, which have been consolidated and assigned to the U.S. Court of Appeals for the Eighth Circuit. On April 4, 2024, the SEC announced that it is voluntarily delaying the implementation of the climate disclosure regulations while the U.S. Court of Appeals considers the litigation. While a majority of the reporting requirements would have been applicable to the Registrants in the fiscal year beginning in 2025, with the addition of assurance reporting for GHG inventories starting in 2029 for large accelerated filers, as of April 12, 2024, the effective date of the final rules has been delayed indefinitely and the SEC has indicated that it will publish a document in the Federal Register at the conclusion of the stay addressing a new effective date for the final rules. On February 11, 2025, the SEC notified the U.S. Court of Appeals of a statement issued by the SEC&#8217;s Acting Chairman regarding, among other things, the fact that the majority of current SEC Commissioners had previously voted against adopting the rules, and requested that the U.S. Court of Appeals not schedule the case for argument to provide time for the SEC to deliberate and determine the appropriate next steps in the cases. The Registrants continue to evaluate the impact of the final rules on their respective consolidated financial statements and related disclosures. 
+
+Compliance costs and other effects associated with climate change, reductions in GHG emissions and obtaining renewable energy sources remain uncertain. Although the amount of compliance costs remains uncertain, any new regulation or legislation relating to climate change will likely result in an increase in compliance costs. While the requirements of a federal or state rule remain uncertain, CenterPoint Energy will continue to monitor regulatory activity regarding GHG emission standards that may affect its business. Currently, CenterPoint Energy does not purchase carbon credits. In connection with its net zero and GHG emissions goals, CenterPoint Energy expects to purchase carbon credits in the future; however, CenterPoint Energy does not currently expect the number of credits, or cost for those credits, to be material. 
+
+For further information on climate change trends and uncertainties, see &#8220;Management&#8217;s Discussion and Analysis of Financial Condition and Results of Operations &#8212; Liquidity and Capital Resources &#8212; Regulatory Matters &#8212; Climate Change Trends and Uncertainties&#8221; in Item 7 of Part II of this report. 
+
+Air Emissions 
+
+The Registrants&#8217; operations are subject to the federal Clean Air Act and comparable state laws and regulations. These laws and regulations regulate emissions of air pollutants from various industrial sources, including electric generating facilities and natural gas processing plants and compressor stations, and also impose various monitoring and reporting requirements. Such laws and regulations may require pre-approval for the construction or modification of certain projects or facilities expected to produce air emissions or result in the increase of existing air emissions. The Registrants may be required to obtain and strictly comply with air permits containing various emissions and operational limitations, or utilize specific emission control technologies to limit emissions. Failure to comply with these requirements could result in monetary penalties, injunctions, conditions or restrictions on operations, and potentially criminal enforcement actions. The Registrants may be required to incur certain capital expenditures in the future for air pollution control equipment in connection with obtaining and maintaining operating permits and approvals for air emissions. 
+
+Water Discharges 
+
+The Registrants&#8217; operations are subject to the Federal Water Pollution Control Act of 1972, as amended, also known as the Clean Water Act, and analogous state laws and regulations. These laws and regulations impose detailed requirements and strict controls regarding the discharge of pollutants into waters of the United States. The unpermitted discharge of pollutants, including discharges resulting from a spill or leak incident, is prohibited. The Clean Water Act and regulations implemented thereunder also prohibit discharges of dredged and fill material into wetlands and other waters of the United States unless authorized by an appropriately issued permit. Any unpermitted release of petroleum or other pollutants from the Registrants&#8217; pipelines or facilities could result in fines or penalties as well as significant remedial obligations. 
+
+Waters of the United States 
+
+In April 2020 the EPA proposed a new set of rules that sought to clarify the Clean Water Act&#8217;s jurisdiction over &#8220;waters of the United States,&#8221; but that set of rules was later vacated by decisions in the U.S. federal district courts in New Mexico and Arizona. On December 30, 2022, the EPA and the U.S. Army Corps of Engineers announced the final &#8220;Revised Definition of &#8216;waters of the United States&#8221;&#8217; rule, which was published on January 18, 2023 and became effective on March 20, 2023. However, on May 25, 2023, the U.S. Supreme Court issued a decision limiting the scope of federal jurisdiction over wetlands in the case of Sackett v. Environmental Protection Agency , and on August 29, 2023, the EPA issued a final rule that seeks to conform with the U.S. Supreme Court decision. As a result of ongoing rulemaking litigation, the Registrants&#8217; operations in all states with the exception of Minnesota fall under the pre-2015 regulatory regime consistent with the Supreme Court decision in Sackett , while operations in Minnesota fall under the 2023 rule, as amended. CenterPoint Energy is unable to predict the outcome of current or future litigation or regulatory proceedings, but does not expect a material impact on its operations relating to these rules. CenterPoint Energy will continue to monitor regulatory and legal developments relating to the Clean Water Act that may affect its business. 
+
+ELG 
+
+In 2015, the EPA finalized revisions to the existing steam electric wastewater discharge standards, which set more stringent wastewater discharge limits and effectively prohibited further wet disposal of coal ash in ash ponds. In February 2019, the IURC approved Indiana Electric&#8217;s ELG Compliance Plan for its F.B. Culley Generating Station, which was completed in compliance with the requirements of ELG . On April 25, 2024, the EPA released its final Supplemental ELG and Standards for the Steam Electric Generating Point Source Category. The Registrants currently anticipate that they will be in compliance with the Supplemental ELG Guidelines at the Culley facility due to previous wastewater treatment upgrades. 
+
+Cooling Water Intake Structures 
+
+Section 316 of the federal Clean Water Act requires steam electric generating facilities use &#8220;best technology available&#8221; to minimize adverse environmental impacts on a body of water. In May 2014, the EPA finalized a regulation requiring installation of &#8220;best technology available&#8221; to mitigate impingement and entrainment of aquatic species in cooling water intake structures. Indiana Electric is currently completing the required ecological studies and anticipates timely compliance at its F.B. Culley facility in 2025. 
+
+Hazardous Waste 
+
+The Registrants&#8217; operations generate wastes, including some hazardous wastes, that are subject to the federal RCRA, and comparable state laws, which impose detailed requirements for the handling, storage, treatment, transport and disposal of hazardous and solid waste. RCRA currently exempts many natural gas gathering and field processing wastes from classification as hazardous waste. Specifically, RCRA excludes from the definition of hazardous wastewaters produced and other wastes associated with the exploration, development or production of crude oil and natural gas. However, these oil and gas exploration and production wastes are still regulated under state law and the less stringent non-hazardous waste requirements of RCRA. Moreover, ordinary industrial wastes such as paint wastes, waste solvents, laboratory wastes and waste compressor oils may be regulated as hazardous waste. The transportation of natural gas in pipelines may also generate some hazardous wastes that would be subject to RCRA or comparable state law requirements. 
+
+Coal Ash 
+
+Indiana Electric has three ash ponds, two at the F.B. Culley facility (Culley East and Culley West) and one at the A.B. Brown facility. In 2015, the EPA finalized its CCR Rule, which regulates coal ash as non-hazardous material under the RCRA. The final rule allows beneficial reuse of ash, and the majority of the ash generated by Indiana Electric&#8217;s remaining generating units will continue to be beneficially reused. Indiana Electric is required to perform integrity assessments, including ground water monitoring, at its F.B. Culley and A.B. Brown generating stations. The ground water studies were necessary to determine the remaining service life of the ponds and whether a pond must be retrofitted with liners or closed in place. Groundwater monitoring indicates potential groundwater impacts adjacent to Indiana Electric&#8217;s ash impoundments, and further analysis is ongoing. The CCR Rule required companies to complete location restriction determinations by October 18, 2018. Indiana Electric completed its evaluation and determined that one F.B. Culley pond (Culley East) and the A.B. Brown pond failed the aquifer placement location restriction. As a result of this failure, Indiana Electric was required to cease disposal of new ash in the ponds and commence closure of the ponds by April 11, 2021. Indiana Electric filed timely requests for extensions available under the CCR Rule that would allow Indiana Electric to continue to use the ponds through October 15, 2023. On January 22, 2021, Indiana Electric received letters from the EPA for both the F.B. Culley and A.B. Brown facilities that determined Indiana Electric&#8217;s extension submittals complete and extended the compliance deadline of April 11, 2021 until the EPA issues a final decision on the extension requests. On October 5, 2022, SIGECO received a proposed conditional approval of its extension request for the A.B. Brown facility. Both the Culley East and A.B. Brown facility have been taken out of service in a timely manner per the commitments made to the EPA in the extension requests filed for both ponds. The Culley West pond was closed under CCR provisions applicable to inactive ponds, and closure activities were completed in December 2020. For further discussion about Indiana Electric&#8217;s ash ponds, see Note 14(d) to the consolidated financial statements. 
+
+On April 25, 2024, the EPA released its final Hazardous and Solid Waste Management System; Disposal of Coal Combustion Residuals from Electric Utilities; Legacy CCR Surface Impoundments rule (CCR Legacy Rule), which was published in the federal register in May 2024. The CCR Legacy Rule requires companies to investigate previously closed impoundments that were used historically for ash disposal or locations which have had ash placed on them in amounts set forth in the CCR Legacy Rule. The Registrants have completed their preliminary review of potential sites that will require further investigation under the CCR Legacy Rule and identified certain sites in Indiana for further evaluation. For further discussion about Indiana Electric&#8217;s sites identified pursuant to the CCR Legacy Rule, see Note 14(d) to the consolidated financial statements. 
+
+Liability for Remediation 
+
+CERCLA, also known as &#8220;Superfund,&#8221; and comparable state laws impose liability, without regard to fault or the legality of the original conduct, on certain classes of persons responsible for the release of &#8220;hazardous substances&#8221; into the environment. Classes of PRPs include the current and past owners or operators of sites where a hazardous substance was released and companies that disposed or arranged for the disposal of hazardous substances at offsite locations such as landfills. Although petroleum, as well as natural gas, is expressly excluded from CERCLA&#8217;s definition of a &#8220;hazardous substance,&#8221; in the course of the Registrants&#8217; ordinary operations they do, from time to time, generate wastes that may fall within the definition of a &#8220;hazardous substance.&#8221; CERCLA authorizes the EPA and, in some cases, third parties, to take action in response to threats to the public health or the environment and to recover the costs they incur from the responsible classes of persons. Under CERCLA, the Registrants could potentially be subject to joint and several liability for the costs of cleaning up and restoring sites where hazardous substances have been released, for damages to natural resources, and for associated response and assessment costs, including for the costs of certain health studies. 
+
+Liability for Preexisting Conditions 
+
+For information about preexisting environmental matters, see Note 14(d) to the consolidated financial statements. 
+
+HUMAN CAPITAL 
+
+CenterPoint Energy believes its employees are critical to safely delivering electricity and natural gas across its service territories and seeks to create an open and safe work environment. CenterPoint Energy&#8217;s core values&#8212;safety, integrity, accountability, initiative and respect&#8212;guide how it makes decisions and provide the foundation for a strong culture of ethics where employees are responsible for upholding these values and following CenterPoint Energy&#8217;s Ethics and Compliance Code. 
+
+The following table sets forth the number of employees by Registrant and reportable segment as of December 31, 2024: 
+
+##TABLE_START Number of Employees Number of Employees Represented by Collective Bargaining Groups Reportable Segment CenterPoint Energy Houston Electric CERC CenterPoint Energy Houston Electric CERC Electric 3,184 2,839 &#8212; 1,699 1,511 &#8212; Natural Gas 3,656 &#8212; 3,390 1,651 &#8212; 1,587 
+
+Corporate and Other (1) 
+
+2,032 &#8212; &#8212; 135 &#8212; &#8212; Total 8,872 2,839 3,390 3,485 1,511 1,587 ##TABLE_END
+
+(1) Employees in the Corporate and Other segment provide services to the Electric and Natural Gas segments and the costs of these services have been charged directly to the Electric and Natural Gas segments using assignment methods that management believes are reasonable. For further information, see Note 18 to the consolidated financial statements. 
+
+CenterPoint Energy&#8217;s workforce includes 3,485 employees represented by collective bargaining agreements. For information about the status of collective bargaining agreements, see Note 8(j) to the consolidated financial statements. 
+
+Talent Attraction, Development and Retention. CenterPoint Energy&#8217;s human capital priorities include attracting, retaining and developing high performing talent through its talent management activities. CenterPoint Energy endeavors to attract quality candidates through its recruitment and selection processes. CenterPoint Energy recruits qualified employees regardless of race, gender, color, sexual orientation, age, religion, national origin, or physical or mental disability. The talent acquisition team actively promotes CenterPoint Energy on college campuses to create awareness of our offerings to engineering, finance and technical occupations, and maintains relationships with student organizations at many institutions throughout our footprint. 
+
+CenterPoint Energy takes a strategic approach to attracting, retaining, and developing its workforce. CenterPoint Energy&#8217;s strategy combines succession planning along with internal talent development as essential elements of overall workforce development. To support its commitment to delivering electricity and natural gas safely and reliably, CenterPoint Energy focuses on the continuous development of its greatest assets, its employees, to build a sustainable leadership pipeline. To meet the business's future needs, CenterPoint Energy&#8217;s goal is to create great leaders capable of developing their employees, while supporting the business goals and maintaining a high-performing workforce. CenterPoint Energy has a number of tools for leadership and employee development that expand opportunities available to employees. CenterPoint Energy conducts regular talent discussions, including succession planning with all levels of leadership to provide business continuity and identify its future leaders and opportunities. CenterPoint Energy invests in employee development throughout the year to align performance to business needs, drive development planning and contribute to career progression. CenterPoint Energy&#8217;s processes and progress are reviewed regularly for continuous improvement. 
+
+Engagement. CenterPoint Energy is dedicated to advancing an ethical and high performance work environment where business results are achieved through the experience, skills, abilities and talents of the whole workforce. CenterPoint Energy aims to create a workplace where every employee is engaged, aligned with our values, strategy, goals and priorities, and understands how each person contributes to the Company&#8217;s long-term performance. In 2024, CenterPoint Energy&#8217;s senior leadership team held quarterly town hall meetings with employees to share key Company updates, with employees across the Company participating in person or via video conference. 
+
+Compensation and Benefits. CenterPoint Energy is committed to providing its employees with competitive pay and benefits. Its compensation philosophy is to maintain employee total compensation that is competitive with the relevant markets, internally equitable, and based on company and individual performance. CenterPoint Energy expects that this will enable it to attract, motivate and retain employees with the skills and competencies necessary to achieve its business strategy. In addition to 
+
+competitive compensation, CenterPoint Energy provides its employees with a comprehensive benefits package designed to help employees stay healthy, care for their families, plan for the future and enjoy peace of mind. The benefits package includes medical, dental, vision, life, disability and accidental insurance coverage; retirement, company match savings plans; paid time off, parental leave, wellness and employee assistance programs. The employee wellness resources encompass support for mental, financial and physical health. 
+
+INFORMATION ABOUT OUR EXECUTIVE OFFICERS 
+
+(as of February 10, 2025) 
+
+##TABLE_START Name Age Title Jason P. Wells 47 
+
+President and Chief Executive Officer 
+
+Christopher A. Foster 46 Executive Vice President and Chief Financial Officer Monica Karuturi 46 Executive Vice President and General Counsel Jason M. Ryan 49 Executive Vice President, Regulatory Services and Government Affairs 
+
+Darin M. Carroll 
+
+Senior Vice President, Electric Business 
+
+Richard C. Leger 
+
+Senior Vice President, Natural Gas Business 
+
+##TABLE_END
+
+Jason P. Wells has served as President and Chief Executive Officer of CenterPoint Energy and a member of the Board of Directors of CenterPoint Energy since January 5, 2024. Previously he served as President and Chief Operating Officer of CenterPoint Energy from May 2023 to January 2024; as President, Chief Operating Officer and Chief Financial Officer of CenterPoint Energy from January 2023 to May 2023; and as Executive Vice President and Chief Financial Officer of CenterPoint Energy from September 2020 to December 2022. Prior to joining CenterPoint Energy, Mr. Wells served as Executive Vice President and Chief Financial Officer of PG&#38;E Corporation, a publicly traded electric utility holding company serving customers in Northern and Central California through its subsidiary Pacific Gas and Electric Company, from June 2019 to September 2020. He previously served as Senior Vice President and Chief Financial Officer of PG&#38;E Corporation from January 2016 to June 2019 and as Vice President, Business Finance of Pacific Gas and Electric Company from August 2013 to January 2016. PG&#38;E Corporation filed Chapter 11 bankruptcy on January 29, 2019 and successfully emerged from bankruptcy on July 1, 2020. He also served in various finance and accounting roles of increasing responsibility at Pacific Gas and Electric Company. Mr. Wells earned his bachelor&#8217;s degree and master&#8217;s degree in accounting, both from the University of Florida. He is a certified public accountant. Mr. Wells serves on the Executive Committee and Board for the Greater Houston Partnership, the Advisory Board of the Kinder Institute for Urban Research at Rice University, and the Boards of Central Houston, Inc. and M.D. Anderson Cancer Center. 
+
+Christopher A. Foster has served as Executive Vice President and Chief Financial Officer of CenterPoint Energy since May 2023. Previously, he served as Executive Vice President and Chief Financial Officer of PG&#38;E Corporation, a publicly traded electric utility holding company serving customers in Northern and Central California through its subsidiary Pacific Gas and Electric Company, from March 2021 to May 2023. He previously served in various positions of increasing responsibilities at PG&#38;E since 2011, including as Vice President and Interim Chief Financial Officer from September 2020 to March 2021, and Vice President, Treasury and Investor Relations from March 2020 to September 2020. PG&#38;E Corporation filed Chapter 11 bankruptcy on January 29, 2019 and successfully emerged from bankruptcy on July 1, 2020. He earned his bachelor&#8217;s degree from Michigan State University. Mr. Foster serves on the Board of Exploratorium, a San Francisco-based science and technology museum, as well as the Board of Directors of the Houston Parks Board. 
+
+Monica Karuturi has served as Executive Vice President and General Counsel of CenterPoint Energy since January 2022. She previously served as Senior Vice President and General Counsel from July 2020 to January 2022; as Vice President and Deputy General Counsel from April 2019 to July 2020&#894; as Vice President and Associate General Counsel - Corporate and Securities from October 2015 to April 2019&#894; and as Associate General Counsel - Corporate from September 2014 to October 2015. Prior to joining CenterPoint Energy, Ms. Karuturi served as counsel for LyondellBasell Industries for corporate and finance matters and strategic transactions. Ms. Karuturi earned her bachelor&#8217;s degree from Brown University, master&#8217;s degree in health policy and management from Columbia University, and juris doctorate from Georgetown University Law Center. Ms. Karuturi was appointed as a Commissioner of the Texas Access to Justice Commission by the Texas Supreme Court in June 2015 and served in this capacity until June 2021. She was also appointed as Chair of the Houston Bar Foundation in 2021 and served until December 2024. She currently serves as a member of the Board of Directors of the Houston Zoo. 
+
+Jason M. Ryan has served as Executive Vice President, Regulatory Services and Government Affairs of CenterPoint Energy since January 2022. He previously served as Senior Vice President, Regulatory Services and Government Affairs from July 2020 to January 2022; as Senior Vice President and General Counsel from April 2019 to July 2020&#894; as Senior Vice 
+
+President, Regulatory and Government Affairs from February 2019 to April 2019&#894; as Vice President of Regulatory and Government Affairs and Associate General Counsel from March 2017 to February 2019&#894; and as Vice President and Associate General Counsel from September 2014 to March 2017. He was appointed to the Texas Diabetes Council by Texas Governor Perry in 2013 for a term ending in 2019&#894; he was reappointed by Texas Governor Abbott in 2019 for a term ending in 2025. Mr. Ryan earned his bachelor&#8217;s degree from the Texas McCombs School of Business and juris doctorate from the University of Texas School of Law. Mr. Ryan currently serves on the boards of the Lone Star Flight Museum and the Association of Electric Companies of Texas and on the advisory board of the Strategic AI Program at Houston Christian University. He also serves on the executive committee of the legal committee of the American Gas Association. 
+
+Darin M. Carroll has served as Senior Vice President, Electric Business of CenterPoint Energy since July 2024. He previously served as Senior Vice President, Natural Gas Business from January 2023 to July 2024; as Senior Vice President, Operations Support from January 2022 to January 2023; and as Vice President, Operations Support from February 2019 to January 2022. Prior to Vectren&#8217;s acquisition by CenterPoint Energy, Mr. Carroll served as Director, Operations from February 2014 to February 2019 of Vectren. He earned his bachelor&#8217;s degree from the University of Southern Indiana. Mr. Carroll currently serves on the Executive Committee and Board of Directors of the Junior Achievement of Southeast Texas and as a member of the Research Advisory Committee of the Electric Power Research Institute. He has also previously been on the Board of Directors of the American Gas Association, the Southern Gas Association, and the Guardianship Services of Southwestern Indiana, as well as a trustee of the American Gas Foundation. Mr. Carroll has also served as a member of the Indiana Energy Association Gas Operations Committee, Midwest Energy Association Electric Operations Steering Committee, and American Gas Association Field Operations Committee. He earned a bachelor&#8217;s degree from the University of Southern Indiana in Evansville, Indiana. 
+
+Richard C. Leger has served as Senior Vice President, Natural Gas Business of CenterPoint Energy since January 2025. Mr. Leger previously served in various positions of increasing responsibilities at CenterPoint Energy since 2001, including as Interim Senior Vice President, Natural Gas Business from July 2024 to December 2024; as Senior Vice President, Indiana Electric from January 2022 to July 2024; as Vice President of Gas Operations, Indiana and Ohio from February 2019 to January 2022; as Director, District Operations for Little Rock, Arkansas from November 2015 to February 2019; as Director, Regulatory Affairs from August 2011 to November 2015; and as Manager, Sales and Conservation Improvement Program from August 2010 to August 2011. Mr. Leger currently serves as a board member for the American Gas Association, Southern Gas Association, United Way of Southwestern Indiana and Golf Gives Back. He is also a trustee of the American Gas Foundation and a former chair of the Southeast Energy Efficiency Alliance. In addition, Mr. Leger served six years in the Louisiana Army National Guard. He earned two bachelor&#8217;s degrees in accounting and marketing from McNeese State University. 
+

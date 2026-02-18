@@ -1,0 +1,202 @@
+=== SEC 10-K FILING ===
+Company: Stryker Corporation
+Ticker: SYK
+Industry: Healthcare - Medical Devices
+Section: Business Description (Item 1)
+Fiscal Year End: 20241231
+Filing Date: 2025-02-12
+========================
+
+ ITEM 1. BUSINESS. ##TABLE_END
+
+Stryker Corporation (Stryker or the Company) is a global leader in medical technologies and, together with our customers, we are driven to make healthcare better. We offer innovative products and services in MedSurg, Neurotechnology and Orthopaedics that help improve patient and healthcare outcomes. Alongside our customers around the world, we impact more than 150 million patients annually. 
+
+Our core values guide our behaviors and actions and are fundamental to how we execute our mission. 
+
+Stryker was incorporated in Michigan in 1946 as the successor company to a business founded in 1941 by Dr. Homer H. Stryker, a prominent orthopaedic surgeon and inventor of several medical products. Our products are sold in approximately 75 countries through company-owned subsidiaries and branches as well as third-party dealers and distributors, and include surgical equipment and surgical navigation systems; endoscopic and communications systems; patient handling, emergency medical equipment and intensive care disposable products; clinical communication and artificial intelligence-assisted virtual care platform technology; neurosurgical and neurovascular devices; implants used in joint replacement and trauma surgeries; Mako Robotic-Arm Assisted technology; spinal devices; as well as other products used in a variety of medical specialties. Most of our products are marketed directly to doctors, hospitals and other healthcare facilities. 
+
+As used herein, and except where the context otherwise requires, "Stryker," "we," "us," and "our" refer to Stryker Corporation and its consolidated subsidiaries. 
+
+Business Segments and Geographic Information 
+
+We segregate our operations into two reportable business segments: (i) MedSurg and Neurotechnology and (ii) Orthopaedics. Financial information regarding our reportable business segments and certain geographic information is included under "Consolidated Results of Operations" in Item 7 of this report and Note 14 to our Consolidated Financial Statements. 
+
+In the fourth quarter 2024 we reorganized our Spine business to align with certain updates to our internal reporting structure. The spine enabling technologies portfolio (Enabling Technologies) was reclassified to Other Orthopaedics and Spine, the Interventional Spine (IVS) portfolio was reclassified to Neuro Cranial and the remaining Spine business was renamed to Spinal Implants. In addition, we changed the name of our &#8220;Orthopaedics and Spine&#8221; operating segment to &#8220;Orthopaedics.&#8221; 
+
+##TABLE_START Quarterly Net Sales - Enabling Technologies 2024 2023 2022 Mar 31 $ 30 $ 31 $ 30 Jun 30 $ 31 $ 32 $ 25 Sep 30 $ 59 $ 54 $ 44 Dec 31 $ 32 $ 32 $ 32 Total $ 152 &#160; $ 149 &#160; $ 131 &#160; ##TABLE_END
+
+##TABLE_START Quarterly Net Sales - IVS 2024 2023 2022 Mar 31 $ 98 $ 77 $ 65 Jun 30 $ 98 $ 83 $ 73 Sep 30 $ 117 $ 84 $ 72 Dec 31 $ 100 $ 83 $ 72 Total $ 413 &#160; $ 327 &#160; $ 282 &#160; ##TABLE_END
+
+##TABLE_START Quarterly Net Sales - Spinal Implants 2024 2023 2022 Mar 31 $ 171 $ 176 $ 183 Jun 30 $ 178 $ 181 $ 193 Sep 30 $ 186 $ 180 $ 182 Dec 31 $ 172 $ 176 $ 175 Total $ 707 &#160; $ 713 &#160; $ 733 &#160; ##TABLE_END
+
+##TABLE_START Net Sales by Reportable Segment 2024 2023 2022 MedSurg and Neurotechnology $ 13,518 60 % $ 12,163 59 % $ 10,893 59 % Orthopaedics 9,077 40 8,335 41 7,556 41 Total $ 22,595 &#160; 100 &#160; % $ 20,498 &#160; 100 &#160; % $ 18,449 &#160; 100 &#160; % ##TABLE_END
+
+MedSurg and Neurotechnology 
+
+MedSurg products include surgical equipment, patient and caregiver safety technologies, and navigation systems (Instruments), endoscopic and communications systems (Endoscopy), and patient handling, emergency medical equipment, intensive care disposable products and clinical communication and artificial intelligence-assisted virtual care platform technology (Medical). Neurotechnology includes neurosurgical, neurovascular and craniomaxillofacial implant products. Our neurotechnology offering includes products used for minimally invasive endovascular procedures; a comprehensive line of products for traditional brain and open skull based surgical procedures; orthobiologic and biosurgery products, including synthetic bone grafts and vertebral augmentation products (Neuro Cranial); and minimally invasive products for the treatment of acute ischemic and hemorrhagic stroke (Neurovascular). The craniomaxillofacial implant offering includes cranial, maxillofacial and chest wall devices as well as dural substitutes and sealants. 
+
+We are one of five leading global competitors in Instruments; the other four being Zimmer Biomet Holdings, Inc. (Zimmer), Medtronic plc (Medtronic), Johnson &#38; Johnson MedTech (a subsidiary of Johnson &#38; Johnson) and ConMed Linvatec, Inc. (a subsidiary of CONMED Corporation). We are one of seven leading global competitors in Endoscopy; the other six being Karl Storz GmbH &#38; Co., Olympus Optical Co. Ltd., Smith &#38; Nephew plc (Smith &#38; Nephew), ConMed Linvatec, Arthrex, Inc. and STERIS plc. We are one of five leading global competitors in Medical; the other four being Baxter International Inc., Zoll Medical Corporation, Medline Industries and Ferno-Washington, Inc. We are one of five leading global competitors in Neurotechnology; the other four being Medtronic, Johnson &#38; Johnson Medtech, Terumo Corporation and Penumbra, Inc. 
+
+##TABLE_START Dollar amounts in millions except per share amounts or as otherwise specified. 1 
+
+##TABLE_END
+
+##TABLE_START STRYKER CORPORATION 2024 FORM 10-K 
+
+##TABLE_END
+
+##TABLE_START Composition of MedSurg and Neurotechnology Net Sales 2024 2023 2022 Instruments $ 2,834 21 % $ 2,534 21 % $ 2,245 21 % Endoscopy 3,389 25 3,068 25 2,759 25 Medical 3,852 28 3,459 28 3,031 28 Neurovascular 1,307 10 1,226 11 1,200 11 Neuro Cranial 2,136 16 1,876 15 1,658 15 Total $ 13,518 &#160; 100 &#160; % $ 12,163 &#160; 100 &#160; % $ 10,893 &#160; 100 &#160; % ##TABLE_END
+
+In 2024 Instruments launched SurgiCount+ powered by Triton, which combines our existing sponge counting technology with artificial intelligence and quantifying blood loss software. We also launched CoPilot, which combines with our Spine Q guidance system to help surgeons plan and perform certain spinal procedures, including supporting bone resection, pedicle preparation and screw delivery. 
+
+In addition we completed the acquisition of Vertos Medical, Inc., a leader in interventional pain management solutions for chronic lower back pain caused by lumbar spinal stenosis. The acquisition of Vertos is complementary to our Interventional Spine business as we continue to focus on advanced pain procedures. 
+
+Endoscopy continued to deliver its 4K 1788 Camera platform to the market. Our 1788 Camera platform features several enhancements for a broader range of clinical applications and specialties, including urology, neurology and ear, nose and throat and can be used to visualize indocyanine green and Cytalux. 
+
+Medical launched the LIFEPAK 35 monitor/defibrillator, our next generation platform designed to optimize care with new clinical features such as the new Glasgow 30.4 algorithm, cprINSIGHT, 15-lead monitoring capabilities, and STJ insight and mapping. LIFEPAK 35 combines a modern intuitive touch screen display and increased processing power with Bluetooth and WiFi data connectivity. 
+
+Medical also completed the acquisition of care.ai, a virtual care and ambient intelligence solutions platform. care.ai adds complementary technology that is expected to integrate seamlessly with the Vocera platform (Vocera) and Stryker&#8217;s devices, providing customers with an enterprise-wide ecosystem that is intended to deliver dynamic clinical workflows and further the development of smart care facilities. 
+
+Neurovascular initiated a targeted launch of the Surpass Elite Flow Diverting Stent (FDS) in the U.S. and South Korea. Surpass Elite FDS is designed to reduce thrombin generation when compared to unmodified stents. Additionally, Neurovascular launched Surpass Evolve FDS in Japan. The Stryker FDS platform is designed to effectively treat aneurysms by redirecting blood flow away from the aneurysm to promote healing. 
+
+Orthopaedics 
+
+Orthopaedics products primarily include implants used in total joint replacements, such as hip, knee and shoulder, and trauma and extremities surgeries. We bring patients and physicians advanced implant designs and specialized instrumentation that make orthopaedic surgery and recovery simpler, faster and more effective. We support surgeons with the technologies, products and services they need to support each patient&#8217;s clinical challenge. 
+
+We are one of four leading global competitors for joint replacement and trauma and extremities products and robotics; the other three being Zimmer, Johnson &#38; Johnson MedTech and Smith &#38; Nephew. 
+
+##TABLE_START Composition of Orthopaedics Net Sales 2024 2023 2022 Knees $ 2,447 27 % $ 2,273 27 % $ 1,997 26 % Hips 1,704 19 1,544 18 1,413 19 Trauma and Extremities 3,507 39 3,147 38 2,807 37 Spinal Implants 707 8 713 9 733 10 Other 712 8 658 8 606 8 Total $ 9,077 &#160; 100 &#160; % $ 8,335 &#160; 100 &#160; % $ 7,556 &#160; 100 &#160; % ##TABLE_END
+
+In 2024 we continued the full commercial launch of our Triathlon Hinge revision knee system. Triathlon Hinge received approval in August of 2023 and is now released in the U.S., Ca nada and New Zealand. We also continued delivering growth in total hip arthroplasty, particularly in the primary segment where Direct Anterior Reconstructive Technology and Mako Total Hip can help to reduce, if not eliminate, a surgeon's use of intraoperative fluoroscopy during direct anterior hip procedures. With the acquisition of SERF SAS, we strengthened distribution in key European markets and continue to scale differentiated solutions such as the Novae monolithic dual mobility cup engineered to deliver greater hip stability and reduce dislocation risk. 
+
+We continued to expand our global footprint of Mako SmartRobotics&#8482; in 2024 which is now sold in more than 45 countries. To date more than one million robotic Mako Total Knees and 1.5 million robotic procedures across Total Hips, Total Knees and Partial Knees have been performed globally. Stryker&#8217;s Joint Replacement division also launched the &#8220;Scan. Plan. Mako Can.&#8221; direct to patient campaign, accelerating awareness of Mako technology in the U.S. 
+
+Our spine enabling technologies portfolio includes best in class imaging solutions, image-guided surgical technology, patient specific implants and digital health solutions supporting surgeons and their patients throughout the continuum of care. 
+
+In December 2024 we performed our first Mako Shoulder procedure using robotic-arm assistance to remove bone, prepare the glenoid surface and enable positioning and placement of the Perform Reversed Glenoid implant. 
+
+In 2024 Trauma launched Pangea, a comprehensive variable angle plating portfolio designed to optimize plate fit to bone utilizing simple, intuitive instrumentation that enhances ease of use and reproducibility. These combined solutions empower Stryker to deliver a complete portfolio across all trauma segments. 
+
+Raw Materials and Inventory 
+
+Raw materials essential to our business are generally readily available from multiple sources; however, certain of our raw materials are currently sourced from single suppliers. Substantially all products we manufacture are stocked in inventory, while certain MedSurg products are assembled to order. 
+
+Patents and Trademarks 
+
+Patents and trademarks are significant to our business to the extent that a product or an attribute of a product represents a unique design or process. Patent protection of such products restricts competitors from duplicating these unique designs and features. We seek to obtain patent protection on our products whenever appropriate for protecting our competitive advantage. On December 31, 2024 we owned approximately 5,600 United States patents and approximately 8,600 patents in other countries. 
+
+Seasonality 
+
+Our business is generally not seasonal in nature; however, the number of orthopaedic implant surgeries is typically lower in the 
+
+##TABLE_START Dollar amounts in millions except per share amounts or as otherwise specified. 2 
+
+##TABLE_END
+
+##TABLE_START STRYKER CORPORATION 2024 FORM 10-K 
+
+##TABLE_END
+
+summer months, and sales of capital equipment are generally higher in the fourth quarter. 
+
+Competition 
+
+In each of our product lines we compete with local and global companies. The development of innovative products is important to our success in all areas of our business. Competition in research involving the development and improvement of new and existing products and processes is particularly significant. The competitive environment requires substantial investments in continuing research and maintaining sales forces. 
+
+We believe our commitment to innovation, quality and service and our reputation differentiates us in the highly competitive product categories in which we operate and enables us to compete effectively. We believe that our competitive position in the future will depend to a large degree on our ability to develop new products and make improvements to existing products. 
+
+Regulation 
+
+Our businesses are subject to varying degrees of governmental regulation in the countries in which we operate, and the general trend is toward increasingly stringent regulation. We are required to comply with the unique regulatory requirements of each country in which we market and sell our products. 
+
+In the United States the Medical Device Amendments of 1976 to the Federal Food, Drug and Cosmetic Act and its subsequent amendments and the regulations issued and proposed thereunder provide for federal regulation by the United States Food and Drug Administration (FDA) of the design, manufacture and marketing of medical devices, including most of our products. In addition, state licensing requirements often apply to certain of our business operations and products. On the federal level, many of our new products fall into FDA classifications that require notification submitted as a 510(k) and review by the FDA before we begin marketing them. Certain of our products require extensive clinical testing, consisting of safety and efficacy studies, followed by pre-market approval applications for specific surgical indications. Certain of our products also fall under other FDA classifications, such as drugs and Human Cells, Tissues, and Cellular and Tissue-Based Products. 
+
+The FDA's Quality System regulations set forth standards for our product design and manufacturing processes, require the maintenance of certain records and provide for inspections of our facilities by the FDA. There are also certain requirements of state, local and foreign governments that must be complied with in the manufacture and marketing of our products. 
+
+The European Union enacted the European Union Medical Device Regulation in May 2017 with an original effective date of May 2022, which imposes stricter requirements for the marketing and sale of medical devices, including in the areas of clinical evaluation requirements, quality systems, labeling and post-market surveillance. Extended transition timelines were published in 2023 which range from May 2026 through December 2028 depending on the type of device and our implementation is on track to meet these timelines. 
+
+Initiatives to limit the growth of general healthcare expenses and hospital costs are ongoing in the markets we do business. These initiatives are sponsored by government agencies, legislative bodies and the private sector and include price regulation and competitive pricing. It is not possible to predict at this time the long-term impact of such cost containment measures on our future business. In addition, business practices in the healthcare industry are scrutinized, particularly in the United States, by federal and state government agencies. Any resulting 
+
+investigations and prosecutions potentially carry the risk of significant civil and criminal penalties. 
+
+Environment 
+
+We are subject to various rules and regulation in the United States and internationally related to the protection of human health and the environment. Our operations involve the use of substances regulated under environmental laws, primarily in manufacturing and sterilization processes. We believe our policies, practices and procedures are properly designed to comply, in all material respects, with applicable environmental laws and regulations. We do not expect compliance with these requirements to have a material effect on purchases of property, plant and equipment, cash flows, net earnings or competitive position. 
+
+Employees 
+
+On December 31, 2024 we had approximately 53,000 employees globally, with approximately 27,000 employees in the United States. Our talented employees are an integral reason for our standing as a global leader in medical technologies where, together with our customers, we are driven to make healthcare better. Our company values of integrity, accountability, people and performance are a key component of that mission. Our people, as one of our core values, continue to be a key focus. 
+
+Our success depends on our ability to attract the best talent. To do so, we continue to focus on creating and maintaining a great workplace. We believe in attracting the right people, maintaining and building employee engagement and developing our employees. We believe when people are able to do what they do best, they will look forward to coming to work and, in turn, will deliver great business results. 
+
+Our leadership team and Board of Directors receive regular updates on our people and culture strategy and provide feedback on our strategy and goals, including alignment to our mission and values, peer benchmarking and stakeholder feedback. 
+
+Employee Development 
+
+Our employee development is extensive and exists at all levels of the organization, including company-wide training on our Code of Conduct, job-related technical training and management and leadership training. Our development programs include on-the-job learning, coaching and mentoring, management and leadership development courses, team building and collaboration training and immersive experiences with expert partners. 
+
+We encourage all employees to establish development objectives, in partnership with their manager, to help employees gain the needed development experience to grow their careers. 
+
+Employee Engagement 
+
+An engaged workplace culture that drives performance and business outcomes is central to our mission. Listening to and learning from our employees forms the foundation of an engaging culture. More than 90% of our employees participate in our annual engagement survey, which provides a valued platform for listening and allows us to take action based on the feedback collected. 
+
+We supplement our annual engagement survey with targeted pulse surveys to gather feedback on topics relevant to the current climate. 
+
+We also provide tools and resources that enable managers and teams to act on the insights we gain from our surveys and to drive employee engagement and strong business outcomes. 
+
+##TABLE_START Dollar amounts in millions except per share amounts or as otherwise specified. 3 
+
+##TABLE_END
+
+##TABLE_START STRYKER CORPORATION 2024 FORM 10-K 
+
+##TABLE_END
+
+Diversity, Equity and Inclusion (DE&#38;I) 
+
+An essential part of our culture is respecting each individual&#8217;s strengths and values. Building on this foundation, we are focused on maintaining an inclusive, engaging work environment in keeping with our values of integrity and people. Our DE&#38;I strategy is centered around these three commitments: 
+
+&#8226; Strengthen the diversity of our workforce 
+
+&#8226; Advance a culture of inclusion, engagement and belonging 
+
+&#8226; Maximize the power of inclusion to drive innovation and growth 
+
+We are advancing our commitments through the following actions, among others: 
+
+&#8226; Increasing access to talent through strategic partnerships and campaigns 
+
+&#8226; Growing and engaging talent with a range of opportunities to learn and develop 
+
+&#8226; Aligning our employee resource groups, which are open to all employees, to focus on creating community and belonging 
+
+Attracting and Hiring 
+
+We understand that every employee drives our success. We focus on attracting, identifying and selecting strong candidates who will be successful at Stryker and ensuring that each person we hire brings the talent, expertise and passion we need to continue to be successful. 
+
+Health and Safety 
+
+Ensuring our employees' safety is a top priority. It is a responsibility that we share throughout the company and one that has evolved to meet the needs of our workforce. Employees' safety risks vary depending on the roles they perform, so we tailor our safety efforts accordingly. 
+
+Competitive Pay and Benefits 
+
+Our compensation and benefits programs are designed to attract and retain top talent and to incentivize performance and alignment to our mission and values. 
+
+We offer market-competitive base pay and benefits to our employees in countries around the world. We regularly evaluate our compensation and benefit offerings and levels, using recognized outside consulting firms to ensure internal fairness and competitiveness in our offerings. 
+
+Most of our employees also have variable components to their compensation packages that reward employees based on individual, business unit and/or company-wide performance. 
+
+Our proxy statement provides more detail on the competitive compensation programs we offer to our executive officers. 
+
+Information about our Executive Officers 
+
+##TABLE_START As of January 31, 2025 Name Age Title First Became an Executive Officer Kevin A. Lobo 59 Chair, Chief Executive Officer and President 2011 Yin C. Becker 61 Vice President, Chief Corporate Affairs Officer 2016 William E. Berry Jr. 59 Vice President, Chief Accounting Officer 2014 Glenn S. Boehnlein 63 Vice President, Chief Financial Officer 2016 M. Kathryn Fink 55 Vice President, Chief Human Resources Officer 2016 Robert S. Fletcher 54 Vice President, Chief Legal Officer 2019 Viju S. Menon 57 Group President, Global Quality and Operations 2018 J. Andrew Pierce 51 Group President, MedSurg and Neurotechnology 2021 Spencer S. Stiles 48 Group President, Orthopaedics 2021 ##TABLE_END
+
+Each of our executive officers was elected by our Board of Directors to serve in the office indicated until the first meeting of the Board of Directors following the annual meeting of shareholders in 2025 or until a successor is chosen and qualified or until his or her resignation or removal. Each of our executive officers held the position above or served Stryker in various executive or administrative capacities for at least five years. 
+
+Available Information 
+
+Our main corporate website address is www.stryker.com. The information on our website is not incorporated by reference into this report. Copies of our filings with the United States Securities and Exchange Commission (SEC) are available free of charge on our website within the "Investors Relations" section as soon as reasonably practicable after having been electronically filed or furnished to the SEC. All SEC filings are also available at the SEC's website at www.sec.gov . 
+
+##TABLE_START 

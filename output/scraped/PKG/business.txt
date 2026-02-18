@@ -1,0 +1,661 @@
+=== SEC 10-K FILING ===
+Company: Packaging Corporation of America
+Ticker: PKG
+Industry: Materials - Packaging
+Section: Business Description (Item 1)
+Fiscal Year End: 20241231
+Filing Date: 2025-02-27
+========================
+
+ Item 1. B USINESS 
+
+Packaging Corporation of America (&#8220;we,&#8221; &#8220;us,&#8221; &#8220;our,&#8221; &#8220;PCA,&#8221; or the &#8220;Company&#8221;) is the third largest producer of containerboard products and a leading producer of uncoated freesheet (UFS) paper in North America. We operate eight mills and 86 corrugated products plants and related facilities. We are headquartered in Lake Forest, Illinois and operate primarily in the United States. 
+
+We report in three reportable segments: Packaging, Paper and Corporate and Other. For segment financial information see Note 18, Segment Information, of the Notes to Consolidated Financial Statements in &#8220;Part II, Item 8, Financial Statements and Supplementary Data&#8221; of this Form 10-K. 
+
+Production and Shipments 
+
+The following table summarizes the Packaging segment&#8217;s containerboard production and corrugated products shipments and the Paper segment&#8217;s UFS production. 
+
+##TABLE_START &#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+First Quarter 
+
+&#160; 
+
+&#160; 
+
+Second Quarter 
+
+&#160; 
+
+&#160; 
+
+Third Quarter 
+
+&#160; 
+
+&#160; 
+
+Fourth Quarter 
+
+&#160; 
+
+&#160; 
+
+Full Year 
+
+&#160; 
+
+Containerboard Production (billion square feet) 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+67.3 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+73.7 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+76.0 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+76.8 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+293.8 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+64.1 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+65.3 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+65.8 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+70.2 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+265.4 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+70.9 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+71.8 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+64.9 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+55.8 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+263.4 
+
+&#160; 
+
+Corrugated Products Shipments (billion square feet) 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+16.1 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+16.5 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+17.2 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+17.1 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+66.9 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+14.7 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+14.9 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+15.2 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+15.7 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+60.5 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+16.8 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+16.5 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+15.4 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+14.7 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+63.4 
+
+&#160; 
+
+UFS Production (thousand tons) 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+&#160; 
+
+##TABLE_END &#160; 
+
+&#160; 
+
+Below is a map of our locations: 
+
+&#160; 
+
+&#160; 
+
+Packa ging 
+
+Packaging Products 
+
+Our containerboard mills produce linerboard and corrugating medium, which are papers primarily used in the production of corrugated products. Our corrugated products manufacturing plants produce a wide variety of corrugated packaging products, including conventional shipping containers used to protect and transport manufactured goods, multi-color boxes and displays with strong visual appeal that help to merchandise the packaged product in retail locations, and honeycomb protective packaging. In addition, we are a large producer of packaging for meat, fresh fruit and vegetables, processed food, beverages, and other industrial and consumer products. Our products are sustainable and are produced from renewable raw materials, predominately using energy derived from biogenic fuels in our production processes and are recyclable at end-of-life. 
+
+During the year ended December 31, 2024, our Packaging segment produced 294 billion square feet (BSF) of containerboard at our mills. Our corrugated products manufacturing plants sold 67 BSF of corrugated products. 
+
+&#160; 
+
+Facilities 
+
+We manufacture containerboard, which includes a variety of performance and specialty grades, at our containerboard mills. Total annual containerboard capacity was approximately 301 BSF as of December 31, 2024. The following provides more details of our containerboard mills: 
+
+Counce. Our Counce, Tennessee mill produces kraft linerboard on two machines. The mill can produce basis weights from 26 lb. to 90 lb. 
+
+DeRidder. Our DeRidder, Louisiana mill produces kraft linerboard on its No. 1 machine and kraft linerboard and corrugating medium on its No. 3 machine. The mill can produce linerboard in basis weights of 26 lb. to 69 lb. and medium in basis weights of 23 lb. to 33 lb. 
+
+Filer City. Our Filer City, Michigan mill produces corrugating medium on three machines. The mill can produce basis weights from 20 lb. to 47 lb. 
+
+Jackson. Our Jackson, Alabama mill produces kraft linerboard on its No. 3 machine and kraft linerboard and corrugating medium on its No. 1 machine. The mill can produce linerboard in basis weights from 22 lb. to 34 lb. and medium in basis weights from 23 lb. to 33 lb. We converted the mill from production of UFS to production of containerboard in 2021 and completed work to optimize the mill for containerboard production in 2024. 
+
+Tomahawk. Our Tomahawk, Wisconsin mill produces corrugating medium on two machines. The mill can produce basis weights from 23 lb. to 47 lb. 
+
+Valdosta. Our Valdosta, Georgia mill produces kraft linerboard on one machine. The mill can produce basis weights from 35 lb. to 96 lb. 
+
+Wallula. Our Wallula, Washington mill produces corrugating medium on its No. 2 machine and kraft linerboard and corrugating medium on its No. 3 machine. The mill can produce medium in basis weights from 23 lb. to 33 lb. and linerboard in basis weights from 31 lb. to 52 lb. 
+
+As of December 31, 2024, we produced corrugated and protective packaging products at 86 facilities, and operated a technical and development center, seven regional design centers, a rotogravure printing operation, and a complement of packaging supplies and distribution centers. Of the 86 manufacturing facilities, 58 are combining operations, commonly called corrugated plants, which manufacture corrugated sheets and finished corrugated packaging products, 27 are sheet plants, which procure combined sheets and manufacture finished corrugated packaging products, and one is a corrugated sheet-only manufacturer. 
+
+Corrugated products plants tend to be located in close proximity to customers to minimize freight costs. Each of our plants serves a market radius of approximately 150 miles. Our sheet plants are generally located in close proximity to our larger corrugated plants, which enables us to offer additional services and converting capabilities such as small volume and quick turnaround items. 
+
+Major Raw Materials Used 
+
+Fiber supply. Fiber is the largest raw material cost to manufacture containerboard. We consume both virgin wood fiber and recycled fiber in our containerboard mills, and all of our fiber comes from renewable resources. Our mill system has the capability to shift a portion of its fiber consumption between softwood, hardwood, and recycled sources. All of our mills can utilize virgin wood fiber and all of our mills, other than the Valdosta mill, can utilize some recycled fiber in their containerboard production. Our corrugated manufacturing operations generate recycled fiber as a by-product from the manufacturing process, which is consumed by our mills. In 2024, our usage of recycled fiber, net of internal generation, represents 21% of our containerboard production. 
+
+We procure wood fiber through leases of cutting rights, long-term supply agreements, and market purchases and believe we have adequate sources of fiber supply for the foreseeable future. 
+
+As part of our renewable virgin fiber sourcing efforts, we participate in the Sustainable Forestry Initiative&#174; (SFI), the Programme for the Endorsement of Forest Certification (PEFC), as well as the Forest Stewardship Council&#174; (FSC&#174;) voluntary certification programs, and are certified under their chain of custody and fiber sourcing standards. These standards are aimed at ensuring the long-term health and conservation of forests. Our operations are committed to environmentally conscious, socially responsible, and economically sustainable fiber sourcing practices that prioritize stewardship of forest resources. 
+
+&#160; 
+
+Energy supply. Energy at our packaging mills is obtained through self-generated or purchased fuels and electricity. Fuel sources include by-products of the containerboard manufacturing and pulping process (including black liquor and wood waste), natural gas, purchased wood waste, and other purchased fuels. Each of our mills self-generates process steam requirements from by-products (black liquor and wood waste), as well as from the various purchased fuels. The process steam is used throughout the production process and also to generate electricity. 
+
+In 2024, our packaging mills consumed about 89 million MMBTUs of fuel to produce both steam and electricity. Of the 89 million MMBTUs consumed, about 63% was from mill-generated biogenic fuels that are by-products of our containerboard manufacturing and pulping process and 37% was from purchased fuels. Of the purchased fuels, 76% was from natural gas, 22% was from purchased wood waste and 2% was from other purchased fuels. 
+
+Chemical supply. We consume various chemicals in the production of containerboard, including caustic soda, starch, sulfuric acid, soda ash, and lime. Most of our chemicals are purchased under contracts, which are bid or negotiated periodically. 
+
+Sales, Marketing, and Distribution 
+
+Our corrugated products are primarily sold directly through our sales and marketing organization. We have local sales teams led by a sales manager at most of our corrugated manufacturing facilities to support our local customers. We also have national account managers who serve customers with a national presence. In addition to our direct sales and marketing personnel, we utilize design and structural engineers to support our sales efforts. These individuals are located at both our corrugated plants and regional design centers. Marketing support is provided at our corporate headquarters. 
+
+Our containerboard sales group is responsible for linerboard and corrugating medium order processing and supply to our corrugated plants, to outside domestic customers, and to export customers. These personnel also coordinate and execute all containerboard trade agreements with other containerboard manufacturers. 
+
+Containerboard produced in our mills is primarily shipped by rail or truck. Our corrugated products are delivered by truck due to proximity of our corrugated manufacturing operations to customers and load size. Our corrugated manufacturing operations typically serve customers within a 150-mile radius. 
+
+Customers 
+
+We sell containerboard and corrugated products to approximately 13,000 customers in approximately 29,000 locations. About 70% of our corrugated products sales are to regional and local accounts, which are broadly diversified across industries and geographic locations. The remaining 30% of our corrugated products customer base consists primarily of national accounts that have multiple locations and are served by a number of PCA plants. No single customer exceeds 10% of segment sales. 
+
+The primary end-use markets in the United States for corrugated products are shown below as reported in the 2023 Fibre Box Association annual report: 
+
+##TABLE_START Food, beverages, and agricultural products 
+
+&#160; 
+
+&#160; 
+
+% 
+
+Retail and wholesale trade 
+
+&#160; 
+
+&#160; 
+
+% 
+
+Chemical, plastic, and rubber products 
+
+&#160; 
+
+&#160; 
+
+% 
+
+Paper and other products 
+
+&#160; 
+
+&#160; 
+
+% 
+
+Miscellaneous manufacturing 
+
+&#160; 
+
+&#160; 
+
+% 
+
+##TABLE_END Competition 
+
+As of December 31, 2024, we were the third largest producer of containerboard products in North America, according to industry sources and our own estimates. According to industry sources, corrugated products are produced by about 380 U.S. companies operating approximately 1,100 plants. The primary basis for competition for most of our packaging products includes quality, service, price, product design, and innovation. Most corrugated products are manufactured to the customer&#8217;s specifications. Corrugated producers generally sell within a 150-mile radius of their plants and compete with other corrugated producers in their local region. Competition in our corrugated products operations tends to be regional, although we also face competition from competitors with significant national account presence. 
+
+On a national level, our primary competitors are International Paper, Smurfit WestRock, and Georgia-Pacific LLC. However, with our strategic focus on regional and local accounts, we also compete with many smaller, independent producers. 
+
+&#160; 
+
+Pap er 
+
+We are a leading producer of UFS in North America, according to industry sources and our own estimates. We manufacture and sell papers, including both commodity and specialty papers, which may have custom or specialized features such as colors, coatings, high brightness, and recycled content. Our papers consist of communication papers, including cut-size office papers, and printing and converting papers. Our products are sustainable and are produced from renewable raw materials, predominately using energy derived from biogenic fuels in our production processes and are recyclable at end-of-life. 
+
+Facilities 
+
+We currently have one paper mill located in International Falls, Minnesota that produces both commodity and specialty papers on two paper machines. The mill has the capacity to produce approximately 500,000 tons annually. 
+
+Major Raw Materials Used 
+
+Fiber supply. Fiber is the largest raw material cost in this segment. We consume wood fiber, recycled fiber, and purchased pulp. We purchase wood fiber through contracts and open-market purchase, and we purchase recycled fiber and pulp from third parties pursuant to contractual agreements. 
+
+As part of our renewable virgin fiber sourcing efforts, we participate in the Sustainable Forestry Initiative&#174; (SFI), the Programme for the Endorsement of Forest Certification (PEFC), as well as the Forest Stewardship Council&#174; (FSC&#174;) voluntary certification programs, and are certified under their chain of custody and fiber sourcing standards. These standards are aimed at ensuring the long-term health and conservation of forests. Our operations are committed to environmentally conscious, socially responsible, and economically sustainable fiber sourcing practices that prioritize stewardship of forest resources. 
+
+Energy supply. We obtain energy through self-generated or purchased fuels and electricity. Fuel sources include by-products of the manufacturing and pulping process (including black liquor and wood waste), natural gas, electricity, and purchased wood waste. The paper mill self-generates process steam requirements from by-products (black liquor and wood waste), as well as from the various purchased fuels. The process steam is used throughout the production process and to generate electricity. 
+
+In 2024, our paper mill consumed about 12 million MMBTUs of fuel to produce both steam and electricity. Of the 12 million MMBTUs consumed, about 74% was from mill-generated biogenic fuels that are by-products of the manufacturing and pulping process and 26% was from purchased natural gas. 
+
+Chemical supply. We consume various chemicals in the production of white papers, including starch, precipitated calcium carbonate, caustic soda, and sodium chlorate. Most of our chemicals are purchased under contracts, which are bid or negotiated periodically. 
+
+Sales, Marketing, and Distribution 
+
+Our papers are sold primarily through our sales and marketing organization. We ship to customers both directly from our mills and through distribution centers and a network of outside warehouses by rail or truck. This allows us to respond quickly to customer requirements. 
+
+Customers 
+
+We have about 50 customers in approximately 200 locations. These customers include office products distributors and retailers, paper merchants, and envelope and other converters. We have established long-term relationships with many of our customers. ODP Corporation (&#8220;ODP&#8221;), formerly Office Depot, Inc., along with its subsidiaries and affiliates, is our largest customer in the Paper segment. Effective January 1, 2024, we have amended the agreement with ODP in which we will continue to supply commodity and non-commodity office papers through December 31, 2025. If the agreement is not renewed by the parties, ODP's obligation to purchase paper would phase down over a two-year period beginning January 1, 2026. In 2024, our sales revenue to ODP represented 58% of our Paper segment sales revenue and 4% of our consolidated sales revenue. 
+
+&#160; 
+
+Competition 
+
+The markets in which our Paper segment competes are large and highly competitive. Commodity grades of UFS paper are globally traded, with numerous worldwide manufacturers, and as a result, these products compete primarily on the basis of price. Our paper manufacturing facility is located in the United States, and although we compete primarily in the domestic market, we do face competition from foreign producers. In 2016, as a result of a case brought by us and other domestic producers before United States international trade authorities, antidumping and countervailing duties at various levels were imposed on producers of uncoated freesheet papers produced in Australia, Brazil, China, Indonesia, and Portugal. These duties remain in effect after sunset review of duty orders by the U.S. International Trade Commission in January 2022. Other factors influencing competition from overseas producers include domestic and foreign demand and foreign currency exchange rates. 
+
+Our largest competitors include Domtar Corporation, a division of Paper Excellence, and Sylvamo Corporation. We also face competition from foreign producers and smaller North American producers. Although price is the primary basis for competition in most of our paper grades, quality and service are also important competitive determinants. Our papers compete with electronic data transmission, e-readers, electronic document storage alternatives, and paper grades we do not produce. Increasing shifts to these alternatives have had, and are likely to continue to have, an adverse effect on traditional print media and paper usage and lower demand for communication papers. 
+
+Corporate and Other 
+
+Our Corporate and Other segment includes corporate support staff services and related assets and liabilities. This segment also includes transportation assets such as rail cars and trucks, which we use to transport some of our products to and from our manufacturing sites, and assets related to a 50% owned variable interest entity, Louisiana Timber Procurement Company, L.L.C. (LTP). 
+
+Hum an Capital 
+
+PCA&#8217;s success depends on a highly engaged, results-oriented workforce operating in an entrepreneurial culture. Our primary objective is to place the right people in the right roles and empower them to succeed. 
+
+Safety is a core value at PCA and we believe that all accidents are preventable and an injury-free environment is achievable. We have implemented a robust occupational health and safety management system to assure accountability throughout the organization for safe work practices. Key components to our system include commitment from management, extensive training of employees, hazard identification and communication and regular safety audits. 
+
+PCA has, at times, experienced labor shortages and/or higher than historical employee turnover in certain of our facilities. However, PCA has not experienced significant disruptions in its operations and has managed to maintain adequate availability of its workforce and supply of raw materials and services to continue to serve its customers. 
+
+We have extensive recruiting, training and development programs designed to attract and retain a highly talented workforce aligned with our objectives to relentlessly serve our customers and achieve operational excellence throughout our organization. As demand for qualified personnel is increasing, we are expanding our efforts in these critical areas along with efforts to continue to develop, promote and maintain a workforce with a culture and an environment of engaged management and mutual respect. We publicly disclose in our annual responsibility report our employee demographics in the form of our annual EEO-1 report. Our responsibility report is available on our website and is not intended to be incorporated by reference herein. 
+
+PCA regularly conducts employee engagement surveys to measure overall satisfaction and gain a deeper understanding of how to improve our employees&#8217; work experience. Our most recent survey, conducted in 2024, saw a high level of participation assuring us that the results reflect the feelings and opinions of our employees. Our survey results reaffirmed our strong safety culture and our dedication to being socially and environmentally responsible. Our overall engagement index continues to rise and remains consistent with other U.S. manufacturing companies. We remain committed to seeking feedback from our employees as we work together to make meaningful improvements across our operations and make PCA a great place to work. Our next employee engagement survey will be conducted as scheduled in the first half of 2026. 
+
+As of December 31, 2024, we had approximately 15,400 employees, including 4,300 salaried and 11,100 hourly employees. Approximately 60% of our hourly employees worked pursuant to collective bargaining agreements. The majority of our unionized employees are represented by the United Steel Workers (USW), the Printing Packaging Production Workers Union (PPPWU), the Association of Western Pulp and Paper Workers (AWPPW), the International Association of Machinists (IAM), and the International Brotherhood of Teamsters (IBT). We are currently in negotiations to renew or extend union contracts that have expired or are expiring in the near future. During 2024, we experienced no work stoppages, and we believe we have satisfactory labor relations with our employees. 
+
+&#160; 
+
+Regulatory and Environmenta l Matters 
+
+A discussion of the financial impact of our compliance with environmental laws is presented under the caption &#8220;Regulatory and Environmental Matters&#8221; in &#8220;Part II, Item 7. Management&#8217;s Discussion and Analysis of Financial Condition and Results of Operations&#8221; of this Form 10-K. 
+
+Executive Officers of the Registrant 
+
+Brief statements setting forth the age at February 27, 2025, the principal occupation, employment during the past five years, the year in which such person first became an officer of PCA, and other information concerning each of our executive officers appears below. 
+
+Mark W. Kowlzan, 69, Chairman and Chief Executive Officer - Mr. Kowlzan has served as PCA&#8217;s Chairman since January 2016 and as Chief Executive Officer and a director since July 2010. From 1998 through June 2010, Mr. Kowlzan led the company&#8217;s containerboard mill system, first as Vice President and General Manager and then as Senior Vice President - Containerboard. From 1996 through 1998, Mr. Kowlzan served in various senior mill-related operating positions with PCA and Tenneco Packaging, including as manager of the Counce linerboard mill. Prior to joining Tenneco Packaging, Mr. Kowlzan spent 15 years at International Paper, a global paper and packaging company, where he held a series of operational and managerial positions within its mill organization. Mr. Kowlzan is a member of the board of American Forest and Paper Association. 
+
+Thomas A. Hassfurther, 69, President - Mr. Hassfurther was promoted to President of PCA in February 2025. Mr. Hassfurther previously served as Executive Vice President - Corrugated Products of PCA from September 2009 to February 2025 and as Senior Vice President - Sales and Marketing, Corrugated Products from February 2005 to September 2009. Prior to this, he held various senior-level management and sales positions at PCA and Tenneco Packaging. Mr. Hassfurther joined the company in 1977. 
+
+Charles J. Carter, 65, Executive Vice President - Mill Operations - Mr. Carter has led our mill operations since January 2011. From March 2010 to January 2011, Mr. Carter served as PCA&#8217;s Director of Papermaking Technology. Prior to joining PCA in 2010, Mr. Carter spent 28 years with various pulp and paper companies in managerial and technical positions of increasing responsibility, most recently as Vice President and General Manager of the Calhoun, Tennessee mill of Abitibi Bowater from 2007 to 2010 and as manager of SP Newsprint&#8217;s Dublin, Georgia mill from 1999 to 2007. 
+
+Robert P. Mundy, 63, Executive Vice President and Chief Financial Officer - Mr. Mundy has served as our Chief Financial Officer since 2015. He previously served as Senior Vice President and Chief Financial Officer of Verso Corporation, a leading North American supplier of coated papers to catalog and magazine publishers, from 2006 to June 2015. Verso Corporation filed for Chapter 11 bankruptcy in January 2016. Prior to that, he worked at International Paper from 1983 to 2006, where he was Director of Finance of the Coated and Supercalendered Papers division from 2002 to 2006, Director of Finance Projects from 2001 to 2002, Controller of Masonite Corporation from 1999 to 2001, and Controller of the Petroleum and Minerals business from 1996 to 1999. He served in various business positions at International Paper from 1983 to 1996. 
+
+D. Ray Shirley, 53, Executive Vice President &#8211; Corrugated Products - Mr. Shirley was promoted to Executive Vice President &#8211; Corrugated Products in February 2025. From May 2019 to February 2025, Mr. Shirley served as PCA&#8217;s Senior Vice President &#8211; Corporate Engineering and Process Technology. Mr. Shirley previously served as PCA&#8217;s Vice President &#8211; Containerboard Mills Engineering and Process Technology from 2012 to 2019 and as Mill Manager at PCA&#8217;s Counce, Tennessee containerboard mill from 2010 to 2012. He has served in various management roles within the company, including the Operations Manager at the Filer City, Michigan containerboard mill. Before joining PCA in 1996, Mr. Shirley worked for Georgia-Pacific Corporation. 
+
+Darla J. Olivier, 55, Senior Vice President &#8211; Tax, ESG and Government Affairs - Ms. Olivier has led our tax department since 1994 and served as Vice President&#8212;Tax from October 2010 to January 2022. In January 2022, she was promoted to Senior Vice President&#8212;Tax, ESG and Government Affairs, and leads our sustainability reporting and government affairs functions. Before joining PCA, Ms. Olivier worked for Coopers &#38; Lybrand LLP, Alberto-Culver Company and SPX Corporation. 
+
+Heidi L. Patton, 56 , Senior Vice President &#8211; Containerboard Sales and Supply Chain - Ms. Patton has served as Senior Vice President &#8211; Containerboard Sales and Supply Chain since January 2025. She previously served as Vice President &#8211; Containerboard Sales since 2014 and as General Manager, Containerboard Sales and Trade Manager since she joined PCA in 1996. 
+
+Kent A. Pflederer, 54, Senior Vice President, General Counsel and Secretary - Mr. Pflederer has served as Senior Vice President, General Counsel and Corporate Secretary since January 2013 and has led our legal department since June 2007. Prior to joining PCA, Mr. Pflederer served as Senior Counsel, Corporate and Securities, at Hospira, Inc. from 2004 to 2007 and served in the corporate and securities practice at Mayer Brown, LLP from 1996 to 2004. 
+
+&#160; 
+
+Joseph W. Vaughn, 62 , Senior Vice President &#8211; Engineering and Operations Support - Mr. Vaughn has served as our Senior Vice President &#8211; Engineering and Operations Support since 2024. Mr. Vaughn previously served as Vice President &#8211; Engineering and Project Management. Prior to joining PCA in 2017, he spent 30 years with various pulp and paper companies in managerial and engineering positions of increasing responsibility. 
+
+Available Information 
+
+PCA&#8217;s internet website address is www.packagingcorp.com . Our annual reports on Form 10-K, quarterly reports on Form 10-Q, current reports on Form 8-K, and amendments to those reports filed or furnished pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 are available free of charge through our website as soon as reasonably practicable after they are electronically filed with, or furnished to, the Securities and Exchange Commission. In addition, our Code of Ethics may be accessed in the Investor Relations section of PCA&#8217;s website. PCA&#8217;s website and the information contained or incorporated therein are not intended to be incorporated into this report. 
+

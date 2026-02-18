@@ -1,0 +1,79 @@
+=== SEC 10-K FILING ===
+Company: Sempra
+Ticker: SRE
+Industry: Utilities - Multi-Utility
+Section: Risk Factors (Item 1A)
+Fiscal Year End: 20241231
+Filing Date: 2025-02-25
+========================
+
+ 
+
+##TABLE_START ##TABLE_END
+
+SUMMARY OF RISK FACTORS 
+
+There are a number of risks you should understand before making an investment decision in our securities or the securities of our subsidiaries. This summary is not intended to be complete and should only be read together with the information set forth in &#8220;Part I &#8211; Item 1A. Risk Factors&#8221; in this report. If any of these risks occurs, Sempra&#8217;s and its subsidiaries&#8217; results of operations, financial condition, cash flows and/or prospects could be materially adversely affected, and the trading price of Sempra&#8217;s securities and those of its subsidiaries could decline. These risks include the following: 
+
+Risks Related to Sempra 
+
+&#9642; Sempra&#8217;s ability to pay dividends and meet its obligations largely depends on the performance of its subsidiaries and entities accounted for as equity method investments 
+
+&#9642; Successfully completing our five-year capital expenditures plan is subject to certain risks 
+
+&#9642; The economic interest, voting rights and market value of our outstanding common and preferred stock may be adversely affected by any additional equity securities we may issue 
+
+Risks Related to All Sempra Businesses 
+
+&#9642; Our businesses are subject to risks arising from their infrastructure and systems that support this infrastructure 
+
+&#9642; We face risks related to severe weather, natural disasters, physical attacks and other similar events 
+
+&#9642; We face evolving cybersecurity and technology resiliency risks associated with the energy grid, pipelines, storage and other infrastructure as well as the collection of personal, sensitive and confidential information 
+
+&#9642; Our debt service obligations expose us to risks and could require additional equity securities issuances by Sempra or sales of equity interests in subsidiaries or projects under development 
+
+&#9642; The availability and cost of debt or equity financing could be negatively affected by market and economic conditions and other factors 
+
+&#9642; Credit rating agencies may downgrade our credit ratings or place them on negative outlook 
+
+&#9642; We face risks related to failures and delays in obtaining and maintaining permits, licenses, franchises and other approvals required by our businesses 
+
+&#9642; We face risks related to environmental and climate change regulation and the costs of the energy transition 
+
+&#9642; We are subject to complex tax and accounting requirements that expose us to risks 
+
+Risks Related to Sempra California 
+
+&#9642; Wildfires in California pose risks to Sempra, SDG&#38;E and SoCalGas 
+
+&#9642; The electricity industry is undergoing significant change, including increased deployment of renewable energy sources and energy storage, technological advancements, evolving procurement service standards, and political and regulatory developments 
+
+&#9642; Natural gas continues to be the subject of political and public debate, including a desire by some to reduce or eliminate reliance on natural gas as an energy source 
+
+&#9642; SDG&#38;E and SoCalGas are subject to extensive regulation 
+
+Risks Related to Sempra Texas Utilities 
+
+&#9642; Certain ring-fencing measures, governance mechanisms and commitments limit our ability to influence the management, operations and policies of Oncor 
+
+&#9642; Changes in the regulation of Oncor or the regulation or operation of the electric utility industry and/or the ERCOT market could negatively affect Oncor 
+
+Risks Related to Sempra Infrastructure 
+
+&#9642; Project development activities may not be successful, projects under construction may not be completed on schedule or within budget, and completed projects may not operate at expected levels or generate expected earnings or cash flows 
+
+&#9642; We face risks from increased competition 
+
+&#9642; We may not be able to secure, maintain, extend or replace long-term supply, sales or capacity agreements 
+
+&#9642; Sempra Infrastructure&#8217;s business is capital-intensive and relies on various types of financing arrangements, which may not be adequate or available in the future 
+
+&#9642; Our international businesses and operations expose us to increased legal, regulatory, tax, economic, geopolitical, credit and management oversight risks and challenges 
+
+2024 Form 10-K | 11 
+
+##TABLE_START ##TABLE_END
+
+PART I. 
+

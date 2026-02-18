@@ -1,0 +1,15 @@
+=== SEC 10-K FILING ===
+Company: Intel Corporation
+Ticker: INTC
+Industry: Technology - Semiconductors
+Section: Business Description (Item 1)
+Fiscal Year End: 20241228
+Filing Date: 2025-01-31
+========================
+
+ Item 1. Business: General development of business Pages 3 - 4 , 13 
+
+Description of business Pages 3 - 20 , 45 - 47 , 51 , 68 - 72 
+
+Available information Page 2 
+

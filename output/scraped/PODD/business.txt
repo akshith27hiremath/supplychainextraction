@@ -1,0 +1,367 @@
+=== SEC 10-K FILING ===
+Company: Insulet Corporation
+Ticker: PODD
+Industry: Healthcare - Medical Devices
+Section: Business Description (Item 1)
+Fiscal Year End: 20241231
+Filing Date: 2025-02-21
+========================
+
+ Item 1. Business 
+
+Overview 
+
+Insulet Corporation (&#8220;we&#8221; or the &#8220;Company&#8221;) is primarily engaged in the development, manufacture, and sale of its proprietary continuous insulin delivery systems for people with insulin-dependent diabetes. The Omnipod platform includes: the Omnipod &#174; 5 Automated Insulin Delivery System (&#8220;Omnipod 5&#8221;), the Omnipod DASH &#174; Insulin Management System (&#8220;Omnipod DASH&#8221;), and the Omnipod Insulin Management System (&#8220;Classic Omnipod&#8221;). 
+
+We also produce pods for Amgen for use in the Neulasta &#174; Onpro &#174; kit, a delivery system for Amgen&#8217;s Neulasta to help reduce the risk of infection after intense chemotherapy. 
+
+Market Opportunity: Management of Diabetes 
+
+Diabetes is a chronic, life-threatening disease for which there is no known cure. It is caused by the body&#8217;s inability to produce or effectively utilize the hormone insulin, which prevents the body from adequately regulating blood glucose levels. Glucose, the primary source of energy for cells, must be maintained at certain concentrations in the blood in order to permit optimal cell function and health. In people with diabetes, blood glucose levels fluctuate between very high levels, a condition known as hyperglycemia, and very low levels, a condition called hypoglycemia. Hyperglycemia can lead to serious short-term complications, such as confusion, vomiting, dehydration, and loss of consciousness and long-term complications, such as blindness, kidney disease, nervous system disease, occlusive vascular diseases, stroke, cardiovascular disease, or death. Hypoglycemia can lead to confusion, loss of consciousness, or death. 
+
+Diabetes is typically classified as either type 1 or type 2: 
+
+&#8226; Type 1 diabetes is characterized by the body&#8217;s nearly complete inability to produce insulin. It is diagnosed throughout the age spectrum, with over half of newly diagnosed cases occurring in adulthood. Individuals with type 1 diabetes require daily insulin therapy to survive. We estimate that approximately 5 million people have type 1 diabetes in the countries we currently serve. 
+
+&#8226; Type 2 diabetes, the more common form, is characterized by the body&#8217;s inability to either properly utilize insulin or produce enough insulin. Historically, type 2 diabetes has occurred in later adulthood, but its incidence is increasing among the younger population, due primarily to increasing obesity. Initially, many people with type 2 diabetes attempt to manage their diabetes with improvements in diet, exercise, and/or medications, both oral and injectable, including SGLT2 inhibitors and GLP-1 drugs. As their diabetes advances, some individuals progress to multiple drug therapies, which often include insulin therapy. People with type 2 diabetes who take insulin either require intensive insulin therapy (typically multiple injections of insulin per day) or basal (long-acting) insulin (typically a single injection daily or weekly). We estimate that approximately 6 million people have insulin-intensive type 2 diabetes in the countries we currently serve and another 3 million people with type 2 diabetes in the United States require only long-acting insulin. 
+
+We estimate that approximately 40% of the type 1 diabetes population in the United States and 20% of the international type 1 diabetes population use insulin pump therapy. An even smaller portion of the U.S. and international insulin-intensive type 2 diabetes population and the U.S. basal only insulin type 2 population use insulin pump therapy. We believe these factors present a significant available market for our Omnipod platform globally. 
+
+Throughout this Annual Report on Form 10-K, we refer to both type 1 diabetes and insulin-intensive type 2 diabetes as insulin-dependent diabetes. 
+
+Diabetes Management Challenges 
+
+Diabetes is often frustrating and difficult for people to manage. Blood glucose levels can be affected by the carbohydrate and fat content of meals, exercise, stress, illness, impending illness, hormonal releases, variability in insulin absorption, and changes in the effects of insulin on the body. For people with insulin-dependent diabetes, many corrections, consisting of the administration of additional insulin or ingestion of additional carbohydrates, are needed throughout the day in order to maintain blood glucose levels within normal ranges. Achieving this result can be very difficult with multiple daily injections of insulin. Individuals with diabetes attempting to control their blood glucose levels tightly to prevent the long-term complications associated with fluctuations in blood glucose levels are at greater risk for overcorrection and hypoglycemia. Additionally, the time spent managing fluctuations in blood glucose levels and the fear associated with hypoglycemia can be incredibly stressful for individuals with diabetes and their families. 
+
+Current Insulin Therapy 
+
+People with insulin-dependent diabetes need a continuous supply of insulin, known as basal insulin, for background metabolic needs. In addition to basal insulin, people with insulin-dependent diabetes require supplemental insulin, known as bolus insulin, to compensate for carbohydrates ingested during meals or snacks or for a high blood glucose level caused by other physiological reasons. There are two primary types of insulin therapy practiced today: multiple daily injection (&#8220;MDI&#8221;) therapy using syringes or insulin pens and pump therapy using insulin pumps. 
+
+MDI therapy involves injecting fast-acting insulin before meals (bolus) to lower blood glucose levels to a healthy range. MDI therapy may also require a separate injection of a long-acting (basal) insulin, to control glucose levels between meals; typically, once or twice per day. By comparison, insulin pump therapy uses only fast-acting insulin to fulfill both mealtime (bolus) and background (basal) requirements. Insulin pump therapy allows individuals to customize their bolus and basal insulin doses to meet their insulin needs throughout the day and is intended to more closely resemble the physiologic function of a healthy pancreas. 
+
+Insulin pumps perform continuous subcutaneous insulin infusion and typically use a programmable device and an infusion set to administer insulin into the body. Insulin pump therapy has been shown to provide numerous advantages relative to MDI therapy. For example, insulin pump therapy eliminates individual insulin injections, delivers insulin more accurately and precisely than injections, often improves HbA1c (a common measure of blood glucose levels) over time, provides greater flexibility with meals, exercise, and daily schedules, and can reduce severe low blood glucose levels. We believe that these advantages, along with technological advancements, including the use of continuous glucose monitoring technology and automated insulin device (&#8220;AID&#8221;) algorithms, and increased awareness of insulin pump therapy, will continue to generate demand for insulin pump devices. 
+
+Our Solution: The Omnipod Platform 
+
+The Omnipod platform offers continuous insulin delivery that provides all the benefits of insulin pump therapy in a unique way without the need for external tubing required with conventional pumps. The small, lightweight, self-adhesive disposable tubeless Omnipod device (&#8220;Pod&#8221;), can be worn in multiple locations, including the abdomen, hip, back of upper arm, upper thigh, or lower back, and delivers insulin into the body through a small flexible tube (called a cannula). We refer to this as &#8220;Pod therapy.&#8221; We believe the Omnipod platform&#8217;s innovative proprietary design and differentiated features allow people with insulin-dependent diabetes to live their lives and manage their diabetes, with unprecedented freedom, comfort, convenience, and ease. 
+
+##TABLE_START 
+
+Omnipod 5 Omnipod DASH ##TABLE_END
+
+Omnipod 5 
+
+In 2022, we received U.S. Food and Drug Administration (&#8220;FDA&#8221;) clearance and CE Mark approval under the European Union Medical Device Regulation (&#8220;MDR&#8221;) for Omnipod 5, which builds on our Omnipod DASH platform. Omnipod 5 is now available in 10 countries. Additionally, in August 2024, we received FDA clearance for an expanded indication of Omnipod 5 for people with type 2 diabetes (ages 18 years and older) in the United States. 
+
+Omnipod 5 includes a proprietary AID algorithm embedded in the Pod. The Pod integrates with a third-party continuous glucose monitor (&#8220;CGM&#8221;) to obtain glucose values through wireless Bluetooth communication. The embedded algorithm utilizes these glucose values to predict glucose levels into the future and automatically adjusts insulin dosing intended to improve time-in-range and reduce the occurrence of blood glucose highs and lows. The user can also deliver insulin doses for snacks or meals or to correct high blood glucose through the system. The Pod can be controlled by an Insulet-provided 
+
+handheld device or a user-downloaded Android app or, in the US, the iOS app, with full smartphone compatibility. The Omnipod 5 Controller and the Android and iOS apps use cloud-based technology to upload data wirelessly via a built-in SIM card or secure Wi-Fi. The Pod currently integrates with Dexcom, Inc.&#8217;s G6 and G7 CGMs and with Abbott Diabetes Care, Inc.&#8217;s (&#8220;Abbott&#8221;) FreeStyle Libre 2 Plus sensor (&#8220;Libre 2 Plus&#8221;) in various markets as depicted under Markets and Distribution Methods . 
+
+Omnipod DASH 
+
+Omnipod DASH features a secure Bluetooth enabled Pod that is controlled by a smartphone-like Personal Diabetes Manager (&#8220;PDM&#8221;) with a color touch screen user interface. In the U.S., the PDM has Wi-Fi capabilities to enable automatic data uploads providing users and their clinicians with cloud access to data and enhancements for pushing software updates wirelessly to users. Omnipod DASH provides continuous insulin delivery at preset rates, eliminating the need for individual insulin injections. In addition, insulin delivery can be changed with the press of a button to adapt to snacks or unexpected changes in daily routine. Omnipod DASH delivers insulin in two ways: 
+
+&#8226; A small, constant background supply of insulin is delivered automatically at a programmed rate, all day and night. 
+
+&#8226; An extra dose of insulin can be delivered when needed to match the carbohydrates in a snack or meal to correct high blood glucose. 
+
+We have designed Omnipod DASH to fit within the normal daily routines of users. Omnipod DASH communicates wirelessly, provides for virtually pain-free automated cannula insertion, and eliminates the need for MDI therapy or the use of pump and tubing. The Pod can be worn for up to three days at a time and, because it is waterproof (with an IP28 rating for up to 25 feet for 60 minutes), there is no need to remove it when showering, swimming, or performing other activities. 
+
+Omnipod Classic 
+
+Following the launch of Omnipod 5, the vast majority of our customer base is no longer using our Classic Omnipod product. Accordingly, we are phasing out our Classic Omnipod product. 
+
+Data Management 
+
+We have partnered with Glooko Inc. (&#8220;Glooko&#8221;) to connect user data with Glooko&#8217;s comprehensive diabetes data management system (including Glooko and Diasend in selected regions). Glooko provides a cloud-based application for clinicians and users accessible through a kiosk, home computer, or a mobile application on the user&#8217;s smartphone that provides users and their healthcare providers access to insulin delivery trends, blood glucose levels, and other integrated data. 
+
+Security 
+
+Paramount to our ability to deliver full compatible smartphone control is our commitment to cybersecurity and information security. With certifications from the Diabetes Technology Society&#8217;s &#8220;Standard for Wireless Diabetes Device Security&#8221; cybersecurity and assurance standard and program as well as from the International Organization for Standardization (&#8220;ISO&#8221;), Insulet is globally recognized for incorporating the highest standards for cybersecurity, information security, and safety, including secure data transfer between the Pod and PDM, as well as secure cloud storage. See Item 1C. &#8220;Cybersecurity&#8221; for additional information. 
+
+Third-Party Reimbursement 
+
+In the United States, we sell our products primarily through wholesalers and, to a lesser extent to healthcare organizations, pharmacies, and consumers. In some cases, we seek reimbursement from government administrative payors and/or health insurance companies. In the United States, consumers generally have commercial insurance, Medicare or Medicaid coverage that pays for the product. Our Omnipod platform&#8217;s unique patented design allows us to provide Pod therapy at a relatively low or no up-front investment, which reduces the risk to third-party payors in the United States. 
+
+In our international locations, we sell either directly to consumers or through a distributor/intermediary. In all countries where we operate, either Insulet or our partners establish appropriate reimbursement contracts with healthcare systems in those countries and provinces. Reimbursement structures vary by country and our unique offering allows us to provide Pod therapy in attractive pricing structures that reduce the risk to payors while expanding access. 
+
+Markets and Distribution Methods 
+
+Omnipod products are currently available in the following 25 countries: 
+
+##TABLE_START Australia Cyprus Greece 
+
+Netherlands* 
+
+Switzerland Austria 
+
+Denmark* 
+
+Iceland 
+
+Norway* 
+
+Turkey Belgium 
+
+Finland* 
+
+Israel Qatar United Arab Emirates Canada 
+
+France* 
+
+Italy* 
+
+Saudi Arabia 
+
+United Kingdom* 
+
+Croatia 
+
+Germany* 
+
+Kuwait 
+
+Sweden* 
+
+United States* 
+
+##TABLE_END
+
+* Represents country in which Omnipod 5 is available 
+
+We sell Omnipod products to wholesalers that supply the pharmacy channel in the United States. In addition, we sell Omnipod products through distribution partners and directly to consumers. For the year ended December 31, 2024, 88% of Omnipod product sales globally were through intermediaries. 
+
+The percentages of total revenue for customers that represent 10% or more of total revenue was as follows: 
+
+##TABLE_START Years Ended December 31, 
+
+2024 2023 2022 Distributor A 28% 28% 19% Distributor B 26% 24% 16% Distributor C 21% 19% 17% ##TABLE_END
+
+Our sales and marketing efforts are focused on customer acquisition and retention to meet the user, clinician, and payor demands for our Omnipod products. We have a comprehensive sales and marketing approach, which communicates the benefits of the Omnipod platform to users, physicians, and providers. This includes three areas of focus: 
+
+&#8226; Building consumer awareness about the features and benefits that Omnipod products provide to simplify diabetes management. 
+
+&#8226; Strengthening physician support by demonstrating clinical evidence of how Omnipod products improve outcomes and quality of life and providing data and insights to physicians offering diabetes care. 
+
+&#8226; Providing payors with the clinical and economic justifications for why Omnipod products offer unique value to the people they insure. 
+
+Training 
+
+We believe that training consumers on how to use Omnipod products is an important factor to promote successful outcomes and customer retention. We have streamlined and standardized our training by developing online resources and increased our field clinician team to directly train new users. We created an online training program for Omnipod customers transitioning to Omnipod 5 or Omnipod DASH. In addition, our virtual training allows us to onboard new Omnipod customers transitioning from MDI in a cost-effective manner. Our distributors have also implemented virtual training programs. 
+
+Customer Support 
+
+We seek to provide our customers with high quality customer support, from product ordering to insurance investigation, order fulfillment, and ongoing support. Our customer support systems are integrated with our sales, reimbursement, and billing processes, allowing us to provide customers with reliable support by telephone and through our website. 
+
+Competition 
+
+The diabetes medical device market is highly competitive, subject to rapid change, and significantly affected by new product introductions. Our Omnipod platform competes for consumers in the insulin delivery market. Because most new Omnipod users come from MDI therapy, which currently is the most prevalent method of insulin delivery, we believe that we primarily compete with companies that provide products and supplies for MDI therapy. We also compete with companies in the insulin pump market, which today consists of tubed pump companies, primarily Medtronic MiniMed, a division of Medtronic public limited company (&#8220;Medtronic&#8221;) and Tandem Diabetes Care Inc. (&#8220;Tandem&#8221;). The competitive landscape in our industry continues to undergo significant change. In addition to the established insulin pump competitors, several companies are 
+
+working to develop and market new insulin pumps and smart pens. These companies are at various stages of development and the number of such companies often changes as they enter or exit the market. 
+
+Research and Development 
+
+Our innovation programs are designed to drive: 
+
+&#8226; simplicity of user interaction with our systems to minimize the burden of diabetes; 
+
+&#8226; improved outcomes, primarily through algorithm advancements; 
+
+&#8226; insights and value from our growing datasets and analytics; and 
+
+&#8226; user choice of sensor and smartphone integrations. 
+
+Many of our research and development efforts are focused on making improvements to Omnipod 5, including adding features and functionality that will deliver increased economic value and convenience to users. Advances in innovation in 2024 include the following: 
+
+&#8226; received FDA clearance for an expanded indication of Omnipod 5 for type 2 diabetes for people aged 18 years and older in the United States; 
+
+&#8226; launched iOS app with Dexcom&#8217;s G6 CGM in the United States; 
+
+&#8226; launched Omnipod 5 integration with Dexcom&#8217;s G7 CGM in the United States; 
+
+&#8226; launched Omnipod 5 integration with Dexcom&#8217;s G6 CGM in France; 
+
+&#8226; received CE mark approval under the MDR for the added compatibility of both Dexcom&#8217;s G7 CGM and Libre 2 Plus with Omnipod 5 for individuals aged two years and older with type 1 diabetes; and 
+
+&#8226; launched Omnipod 5 integration with Libre 2 Plus in the United States, United Kingdom. and Netherlands. 
+
+We also continue to advance work to improve the Omnipod 5 algorithm and develop next-generation AID products. In 2024, we completed the first round of our EVOLUTION feasibility trial in New Zealand to test potential enhancements to the Omnipod 5 algorithm in order to further drive simplicity of use. The study included testing the system with both type 1 and type 2 users. We are in the process of analyzing the data and making modifications for the next round of study. 
+
+Manufacturing and Quality Assurance 
+
+In order to manufacture sufficient volumes of our Pods at high quality while still achieving a cost-effective per unit production price, we have designed our Pods to be manufactured through automation. We produce our products at our highly automated manufacturing facility in Acton, Massachusetts and, beginning in June 2024, also at our new highly automated manufacturing plant in Malaysia, which we constructed to support our international expansion strategy and further ensure product supply. 
+
+We also produce our devices on manufacturing lines at a facility in China operated by a contract manufacturer. This contract manufacturing agreement expires in October 2025 and is subject to automatic renewal, unless canceled by either party under the terms of the contract. 
+
+We also continue to invest in supply chain efficiencies, including automation improvements at our suppliers and contract manufacturer. 
+
+Raw Materials 
+
+We use a broad range of raw materials in the assembly and manufacturing of our products. We purchase our raw materials and select components used in the manufacturing of our products from external suppliers. We purchase some supplies from a single or limited number of sources for reasons of proprietary know-how, quality assurance, cost-effectiveness, or constraints resulting from regulatory requirements. We rely on a limited number of suppliers for a certain number of the components and sub-assemblies used in the manufacture of our products, including application-specific integrated circuit chips, Bluetooth low-energy chips, and other specialized parts. The design of certain components and sub-assemblies (including, in some instances, the raw materials used to manufacture them) is proprietary and the intellectual property rights may be owned exclusively by one party. In such cases, we are sole-sourced, with the supplier controlling the intellectual property rights. These sole-sourced components are critical to the design and functionality of our products. In the case of sole-sourced parts, we manage risk through holding inventory in-house and at the supplier to ensure continuity of supply and lower risk of disruption. We purchase many of our components and sub-assemblies from manufacturers with whom we are at least dual-sourced. We work closely with all suppliers to ensure continuity of supply while maintaining high quality and reliability. 
+
+Quality Assurance 
+
+We utilize outside vendors for the supply of components, sub-assemblies, and various services used in the manufacture of our products. Our outside vendors produce the components to our specifications, and they are audited periodically by our Quality team to confirm conformity with the specifications, policies, and procedures for our products. Our Quality team also inspects and tests our products at various steps in the manufacturing cycle to facilitate compliance with our specifications. We have received our ISO, European Union MDR, and Medical Device Single Audit Program certifications for our Quality Management System from BSI Group, an accredited Notified Body for CE Marking. Processes utilized in the manufacture, test, and release of our products have been verified and validated as required by the FDA and other regulatory bodies. As a medical device manufacturer and distributor, our manufacturing facilities and the facilities of our suppliers are subject to periodic inspection by the FDA, certain corresponding state agencies, and other regulatory bodies. 
+
+Intellectual Property 
+
+To maintain a competitive advantage, we believe we must develop and preserve the proprietary aspect of our technologies. We rely on a combination of copyright, patent, trademark, trade secret, and other intellectual property laws, non-disclosure agreements, and other measures to protect our proprietary rights. We require our employees, consultants, and advisers to execute non-disclosure agreements in connection with their employment, consulting, or advisory relationships with us, where appropriate. We also require employees, consultants, and advisers who work on our products to agree to disclose and assign to us all inventions conceived during their work with us that are developed using our property or relate to our business. Despite measures taken to protect our intellectual property, unauthorized parties may attempt to copy aspects of our products or obtain and use information that we regard as proprietary. 
+
+Patents 
+
+As of December 31, 2024, we had over 750 patents in the United States and certain other countries, with expiration dates ranging from 2025 through 2047 and had over 550 patent applications pending. The issued patents and pending patent applications cover, among other things: 
+
+&#8226; the basic architecture of our Omnipod products, including the pump and the Controller/PDM; 
+
+&#8226; the Omnipod drive system; 
+
+&#8226; the Omnipod cannula insertion system; 
+
+&#8226; software, such as algorithms and apps, for controlling our current and next generation Omnipod products; and 
+
+&#8226; various novel aspects of our current and potential future generations of Omnipod products, and other mechanisms for the delivery of pharmaceuticals. 
+
+Trademarks &#160; 
+
+We have registered various trademarks associated with our business with the United States Patent and Trademark Office on the Principal Register and in other appropriate jurisdictions. Our trademarks include INSULET &#174; , OMNIPOD &#174; , SIMPLIFY LIFE &#174; , Omnipod DASH &#174; , Omnipod DISPLAY &#174; , OmnipodPromise &#174; , Omnipod VIEW &#174; , SmartAdjust TM , PodPals &#174; , Podder &#174; , and PodderCentral &#174; . 
+
+Government Regulation 
+
+United States FDA Regulation 
+
+Our products are medical devices that are subject to extensive and ongoing regulation by the FDA and other federal, state, and local regulatory bodies. FDA regulations govern, among other things, product design and development, preclinical and clinical testing, pre-market clearance or approval, manufacturing, labeling, product storage, advertising and promotion, sales and distribution, post-market adverse event reporting, post-market surveillance, complaint handling, repair or recall of products, and record keeping. 
+
+Unless an exemption applies, each medical device we seek to commercially distribute in the United States will require either prior 510(k) clearance or pre-market approval (&#8220;PMA&#8221;) from the FDA. A 510(k) pre-market notification filing must contain information establishing that the device to be sold is substantially equivalent to a device commercially distributed prior to May 28, 1976 or to a device that has been determined by the FDA to be substantially equivalent. Both the 510(k) clearance and PMA processes can be expensive and lengthy and entail significant user fees. We have obtained 510(k) clearance for Classic Omnipod, Omnipod DASH, and Omnipod 5 and expect that regulatory clearances or approvals will be needed for some of our future products. In addition, we may be required to obtain a new 510(k) clearance or pre-market approval for significant post-market modifications to our products. 
+
+Clinical Trials. Clinical trials are almost always required to support a PMA application and may also be required to support 510(k) submissions. If the device presents a &#8220;significant risk&#8221; to human health as defined by the FDA, the FDA requires the device sponsor to submit an investigational device exemption (&#8220;IDE&#8221;) and obtain IDE approval prior to commencing human clinical trials. The IDE must be supported by appropriate data, such as animal and laboratory testing results, showing that it is safe to test the device in humans and that the testing protocol is scientifically sound. Clinical trials for a significant risk device may begin once an IDE is approved by the FDA and the appropriate Institutional Review Board (&#8220;IRB&#8221;) at each clinical trial site. If the product is deemed a &#8220;non-significant risk&#8221; device, IDE approval from the FDA would not be required, but the clinical trial would need to meet other requirements including IRB approval. 
+
+Our clinical trials must be conducted in accordance with FDA regulations and federal and state regulations concerning human subject protection, including informed consent and privacy. A clinical trial may be suspended by the FDA or at a specific site by the relevant IRB at any time for various reasons, including a belief that the risks to the trial participants outweigh the benefits of participation in the clinical trial. Even if a clinical trial is completed, the results of our clinical testing may not demonstrate the safety and efficacy of the device or may be equivocal or otherwise insufficient for us to obtain approval of our product. 
+
+Ongoing Regulation. After a device is placed on the market, numerous regulatory requirements apply, including: 
+
+&#8226; establishment registration and device listing; 
+
+&#8226; the FDA&#8217;s Quality System Regulation (&#8220;QSR&#8221;), which requires manufacturers, including third-party manufacturers, to follow stringent design, testing, control, documentation, and other quality assurance procedures during the development and manufacturing process; 
+
+&#8226; labeling regulations and prohibitions against the promotion of products for uncleared, unapproved or &#8220;off-label&#8221; uses, and other requirements related to promotional activities; 
+
+&#8226; medical device reporting regulations, which require that manufacturers report to the FDA if their device may have caused or contributed to a death or serious injury, or malfunctioned in a way that would likely cause or contribute to a death or serious injury if the malfunction were to recur; 
+
+&#8226; corrections and product recall reporting regulations, which require that manufacturers report to the FDA field corrections and product recalls or removals if undertaken to reduce the risk to health posed by the device or to remedy a violation of the federal Food, Drug, and Cosmetic Act that may present a risk to health. In addition, the FDA may order a mandatory recall if there is a reasonable probability that the device would cause serious adverse health consequences or death; and 
+
+&#8226; post-market surveillance regulations, which apply when necessary to protect the public health or to provide additional safety and efficacy data for the device. 
+
+Failure to comply with applicable regulatory requirements can result in enforcement actions by the FDA and other regulatory agencies, which may include any of the following sanctions: untitled letters or warning letters, fines, injunctions, consent decrees, civil or criminal penalties, recall or seizure of our current or future products, operating restrictions, partial suspension or total shutdown of production, refusal of or delay in granting 510(k) clearance or PMA of new products or modified products, rescinding previously granted 510(k) clearances or withdrawing previously granted PMAs, or refusal to grant import or export approval of our products. 
+
+We are subject to announced and unannounced inspections by the FDA, and these inspections may include the manufacturing facilities of our subcontractors. If, as a result of these inspections, the FDA determines that our equipment, facilities, laboratories, or processes do not comply with applicable FDA regulations and conditions of product approval, the FDA may seek civil, criminal, or administrative sanctions and/or remedies against us, including the suspension of our manufacturing operations. Since clearance of the first generation of our Omnipod product, we have been subject to FDA inspections of our facilities on multiple occasions. 
+
+Other Regulations 
+
+Licensure. In order to sell our product through the pharmacy channel in the United States, we are required to work with intermediaries who have the appropriate pharmacy license for the applicable market. We are also subject to certain state laws regarding professional licensure. We believe that our certified diabetes educators are in compliance with all such state laws. However, if our educators or we were to be found non-compliant, we may need to modify our approach to providing education, clinical support, and customer service. 
+
+Federal Anti-Kickback and Self-Referral Laws. The federal healthcare Anti-Kickback Statute prohibits the knowing and willful offer, payment, solicitation, or receipt of any form of remuneration (anything of value) in return for, or to induce: 
+
+&#8226; the referral of an individual; 
+
+&#8226; furnishing or arranging for the furnishing of items or services reimbursable under Medicare, Medicaid, or other federal healthcare programs; or 
+
+&#8226; the purchase, lease, or order of, or the arrangement or recommendation of the purchasing, leasing, or ordering of, any item or service reimbursable under Medicare, Medicaid, or other federal healthcare programs. 
+
+The federal Anti-Kickback Statute has been interpreted to apply to arrangements between drug and medical device manufacturers and suppliers on one hand and prescribers, patients, purchasers, and formulary managers on the other. Liability under the statute may be established without a person or entity having actual knowledge of the statute or specific intent to violate it. In addition, claims resulting from a violation of the federal Anti-Kickback Statute constitute false or fraudulent claims for purposes of the federal civil False Claims Act discussed below. Although there are a number of statutory exemptions and regulatory safe harbors protecting certain common business practices from prosecution and administrative sanctions, the exemptions and safe harbors are drawn narrowly, and practices that involve remuneration that may be perceived as inducing the prescription, purchase, or recommendation of Omnipod products may be subject to scrutiny under the law. For example, we may provide the initial training to users necessary for appropriate use of our product either through our own diabetes educators or by contracting with outside diabetes educators that have completed a Certified Pod Trainer course. We compensate outside diabetes educators for their services at contracted rates deemed to be consistent with the market. We have structured our arrangements with diabetes educators and other business practices to comply with statutory exemptions and regulatory safe harbors whenever possible, but our practices may be subject to scrutiny if they fail to strictly comply with the criteria in the exemption or regulatory safe harbor. Moreover, there are no safe harbors for many common practices such as providing reimbursement assistance, coding and billing information, or other customer assistance and product support programs. If any of our practices, arrangements, or programs are found to violate the federal Anti-Kickback Statute, we could be subject to significant criminal, civil, and administrative penalties, including imprisonment, fines, damages, and exclusion from Medicare, Medicaid, or other governmental programs. 
+
+Federal law also includes a provision commonly known as the &#8220;Stark Law,&#8221; which prohibits a physician from referring Medicare or Medicaid patients to an entity for the furnishing of certain &#8220;designated health services,&#8221; in which the physician has an ownership or investment interest or with which the physician has entered into a compensation arrangement. Violation of the Stark Law could result in denial of payment, disgorgement of reimbursements received for items and services referred by a physician with a noncompliant arrangement, civil damages and penalties, and exclusion from Medicare, Medicaid, or other governmental programs. Although there are statutory and regulatory exceptions protecting certain common business practices, and we have structured our arrangements with physicians and other providers to comply with these exceptions, these arrangements may not expressly meet the requirements for applicable exceptions from the Stark Law. 
+
+Federal Civil False Claims Act. The federal civil False Claims Act imposes penalties against any person or entity who, among other things, knowingly presents, or causes to be presented, a false or fraudulent claim for payment of government funds, or knowingly making, using, or causing to be made or used a false record or statement material to a false or fraudulent claim. Actions under the False Claims Act may be brought by the Attorney General or as a qui tam action by a private individual in the name of the government. Violations of the False Claims Act are subject to the imposition of significant per claim penalties, three times the amount of damages that the federal government sustained and possible exclusion from participation in federal healthcare programs like Medicare and Medicaid. We believe that we are in compliance with the federal government&#8217;s laws and regulations concerning the filing of claims for reimbursement. However, many drug and medical device manufacturers have been investigated or subject to lawsuits by whistleblowers and have reached substantial financial settlements with the federal government under the False Claims Act for a variety of alleged improper marketing activities, including providing free product to customers with the expectation that the customers would bill federal programs for the product; or causing submission of false claims by providing inaccurate coding or billing information to actual or prospective purchasers. Our business practices could be subject to scrutiny and enforcement under the federal False Claims Act. We also may be subject to other federal false claim laws, including federal criminal statutes that prohibit making a false statement to the federal government. 
+
+Civil Monetary Penalties Law. We are subject to the federal Civil Monetary Penalties Law, which prohibits, among other things, the offering or transferring of remuneration to a Medicare or Medicaid beneficiary that the person knows or should know is likely to influence the beneficiary&#8217;s selection of a particular supplier of Medicare or Medicaid payable items or services. Noncompliance can result in significant civil monetary penalties for each wrongful act, assessment of three times the amount claimed for each item or service, and exclusion from the federal healthcare programs. 
+
+Federal Healthcare Fraud Statutes. We are also subject to federal healthcare fraud statutes that, among other things, impose criminal and civil liability for executing a scheme to defraud any healthcare benefit program including non-governmental programs, and prohibit knowingly and willfully falsifying, concealing, or covering up a material fact or making any materially false or fraudulent statement or representation, or making or using any false writing or document with knowledge that it contains a materially false or fraudulent statement in connection with the delivery of or payment for healthcare benefits, items, or services. Violations of these statutes can result in significant civil, criminal, and administrative penalties, fines, damages, and exclusion from federal healthcare programs. 
+
+State Fraud and Abuse Laws and Marketing Restrictions. Many states have adopted anti-kickback, anti-referral laws, and false claims laws and regulations analogous to the federal civil Anti-Kickback Statute and federal False Claims Act. In some cases, these state laws apply regardless of the payor, including private payors. We believe that we are in compliance with such laws. Moreover, several states have imposed requirements to disclose payments to healthcare providers, restrictions on marketing and other expenditures, and requirements to adopt a code of conduct or compliance program with specific elements. Liability under such laws could result in fines and penalties and restrictions on our ability to operate in these jurisdictions. 
+
+Administrative Simplification of the Health Insurance Portability and Accountability Act of 1996. The Health Insurance Portability and Accountability Act of 1996 (&#8220;HIPAA&#8221;) mandated the adoption of standards for the exchange of electronic health information to encourage overall administrative simplification and enhance the effectiveness and efficiency of the healthcare industry. Ensuring privacy and security of patient information is one of the key factors driving the legislation. HIPAA regulations have been amended under the Health Information Technology for Economic and Clinical Health Act of 2009. If we are found to be in violation of HIPAA, we could be subject to civil or criminal penalties. 
+
+Privacy Laws. At least 15 states have enacted various privacy laws of general applicability over the past several years. For example, the California Consumer Privacy Act (&#8220;CCPA&#8221;) and California Privacy Rights Act (&#8220;CPRA&#8221;) are consumer privacy laws that provide certain privacy rights and consumer protection for residents of the state of California. These consumer rights include the right to know what personal information is collected, the right to know whether the data is sold or disclosed and to whom, the right to request a company to the delete personal information collected, the right to opt-out of the sale of personal information and the right to non-discrimination in terms of price or service when a consumer exercises a privacy right. If we fail to comply with these regulations, we could be subject to civil sanctions, including fines and penalties for noncompliance. The California laws have served as a model for similar laws in other states like the Consumer Data Protection Act in Virginia and the Colorado Privacy Act. In addition, general privacy legislation has been filed in Congress in recent sessions, but the final form of the legislation and when it might be enacted is difficult to predict. 
+
+Patient Protection and Affordable Care Act . The Patient Protection and Affordable Care Act as amended by the Health Care and Education Reconciliation Act of 2010 (&#8220;ACA&#8221;) enacted significant changes to the provision of and payment for healthcare in the United States. Under the ACA and related laws and regulations, federal and state government initiatives are focused on limiting the growth of healthcare costs and implementing changes to healthcare delivery structures. These reforms are intended in part to put increased emphasis on the delivery to patients of more cost-effective therapies and could adversely affect our business. Additional legislative changes, regulatory changes, and judicial challenges related to the ACA remain possible. We expect that the ACA will continue to have a significant impact on the delivery of healthcare in the United States and on our business in the near term. 
+
+Physician Payments Sunshine Act . The Physician Payments Sunshine Act, implemented as the Open Payments program, requires manufacturers of drugs and devices for which payment is available under Medicare, Medicaid, or the Children&#8217;s Health Insurance Program (with certain exceptions) to report annually to the Centers for Medicare &#38; Medicaid Services (&#8220;CMS&#8221;) information related to direct or indirect payments and other transfers of value provided to physicians and teaching hospitals, as well as ownership and investment interests held by physician and their immediate family members. Applicable manufacturers are also required to report information regarding payments and transfers of value provided to physician assistants, nurse practitioners, clinical nurse specialists, certified nurse anesthetists and certified nurse-midwives. Failure to disclose reportable payments could subject us to penalties and materially adversely impact our business and financial results. Certain states&#8217; laws require additional reporting of payments and transfers of value to healthcare providers. 
+
+Since these laws and regulations continue to evolve, we lack definitive guidance as to the application of certain key aspects of these laws and regulations as they relate to certain of our arrangements and programs, including those with providers with respect to user training. We cannot predict the final form of these regulations or the effect their application will have on us. As a result, our provider and training arrangements may ultimately be found not to be in compliance with applicable laws. 
+
+Ensuring that our business arrangements and interactions with healthcare professionals, third&#8209;party payors, customers, and others comply with applicable healthcare laws and regulations requires substantial resources. Because of the breadth of these 
+
+laws and the narrowness of the exceptions or safe harbors, it is possible that some of our business activities could be subject to challenge under one or more of these laws. 
+
+U.S. Foreign Corrupt Practices Act ( &#8220; FCPA &#8221; ). We are subject to FCPA in the United States. and to similar anti-bribery laws in other jurisdictions, which generally prohibit companies and their intermediaries from making improper payments to foreign officials for the purpose of obtaining or retaining business. Because of the predominance of government-sponsored healthcare systems around the world, our customer relationships outside of the United States may be with governmental entities and therefore subject to such anti-bribery laws. Our policies mandate compliance with these anti-bribery laws. We operate in parts of the world that have experienced governmental corruption to some degree, and in certain circumstances strict compliance with anti-bribery laws may conflict with local customs and practices. Despite our training and compliance programs, our internal control policies and procedures may not protect us from reckless or criminal acts committed by our employees or agents. 
+
+Artificial Intelligence ( &#8220; AI &#8221; ). Governments around the world have begun to regulate AI, including Generative AI. The EU AI Act was enacted in August 2024, with provisions taking effect over time, through August 2026. U.S. states are also starting to legislate in this area, as are other countries. Federal regulation in the United States is in flux at this time, given the recent change in administrations. To the extent we develop or deploy AI systems in our business operations or in our products, we will be subject to AI regulations governing AI systems. We are engaged in regular reviews of development and licensing of software used in the business for compliance with relevant AI regulations. Guidance from EU regulators is starting to be published and we will continue to track developments in this area and adjust operations accordingly. 
+
+In addition, we are subject to numerous federal, state, foreign, and local laws relating to safe working conditions, manufacturing practices, and environmental protection. We may be required to incur significant costs to comply with these laws and regulations in the future and complying with these laws may result in a material adverse effect on our business, financial condition, and results of operations. 
+
+Increasingly, regulators, customers, investors, employees, and other stakeholders are focusing on environmental, social and governance matters and related disclosures. These changing rules, regulations, and stakeholder expectations have resulted in, and are likely to continue to result in, increased general and administrative expenses and increased management time and attention spent meeting such regulations and expectations and complying with disclosure requirements. For example, collecting, measuring, and reporting environmental data is subject to evolving reporting standards, including California&#8217;s climate disclosure requirements, and similar regulations established by other international regulatory bodies, such as the Corporate Sustainability Reporting Directive in the European Union. In addition, a number of our customers who are payors or distributors have adopted, or may adopt, procurement policies that include environmental provisions that their suppliers or manufacturers must comply with. If we do not adapt to or comply with new regulations, or fail to meet evolving investor, industry, or stakeholder expectations and concerns regarding environmental issues, investors may reconsider their investment in us, and customers and suppliers may choose to limit their business with us, which could have a material adverse effect on our business, operations, or reputation. 
+
+International Regulations 
+
+International sales of medical devices are subject to foreign government regulations, which may vary substantially from country to country. The time required to obtain approval by a foreign country may be longer or shorter than that required for FDA clearance or approval, and the requirements may differ. There is a trend towards harmonization of quality system standards among the European Union, United States, Canada, and various other industrialized countries. 
+
+The primary regulatory body in Europe is that of the European Union, which includes most of the major countries in Europe. Other countries, such as Switzerland, have voluntarily adopted laws and regulations that mirror those of the European Union with respect to medical devices. The European Union has adopted numerous directives and standards regulating the design, clinical trials, manufacture, labeling, and adverse event reporting for medical devices, including the Medical Device Directive (&#8220;MDD&#8221;) and the MDR, which replaced MDD in 2021. Certain devices that comply with the requirements of the MDD can be commercially distributed until December 2027 if certain requirements are met. The method of assessing conformity with the applicable directive varies depending on the class of the product, but normally involves a combination of self-assessment by the manufacturer and a third-party assessment by a &#8220;Notified Body&#8221;. The latter is required in order for a manufacturer to commercially distribute the product throughout the European Union. This third-party assessment may consist of an audit of the manufacturer&#8217;s quality system and specific testing of the manufacturer&#8217;s product. Outside of the European Union, regulatory approval needs to be sought on a country-by-country basis for us to market our products. 
+
+We have obtained the right to affix the CE Mark to Omnipod 5 and Omnipod DASH under MDR, which allows us to distribute it throughout the European Union and in the United Kingdom. We have obtained the right to affix the CE Mark to Classic Omnipod under the MDD and can continue to sell Classic Omnipod through 2027 in the European Union and in other countries that recognize the CE Mark. 
+
+A range of anti-bribery and anti-corruption laws, as well as industry specific laws and codes of conduct, apply to the medical device industry and interactions with government officials and entities and healthcare professionals. These laws include the U.K. Bribery Act and similar antibribery laws in other jurisdictions in which we operate. Such laws generally prohibit U.S.-based companies and their intermediaries from making improper payments for the purpose of obtaining or retaining business to foreign officials, or in the case of the U.K. Bribery Act, to any person. In addition, the European Union Whistleblower Directive and other applicable law around the world impose specific requirements on companies regarding speak up policies and non-retaliation policies. 
+
+General Data Protection Regulation. The General Data Protection Regulation (&#8220;GDPR&#8221;) is a comprehensive update to the data protection regime in the European Economic Area that imposes requirements relating to, among other things, consent to process personal data of individuals, the information provided to individuals regarding the processing of their personal data, the security and confidentiality of personal data, notifications in the event of data breaches, and use of third-party processors. If we fail to comply with these standards, we could be subject to criminal penalties and civil sanctions, including fines and penalties for noncompliance. 
+
+The European Union has laid out a multi-year plan for additional privacy and data regulation, building upon the GDPR, and has begun to execute on that plan. For example, the Cybersecurity Directive and the Artificial Intelligence Act have been finalized and will impose additional obligations on businesses generally, including those in the medical device industry. 
+
+Human Capital Resources 
+
+Employees 
+
+Our people are our most valuable asset and are the source of our innovation and our success. We strive to attract and retain the best talent with competitive compensation and benefits, opportunities for growth and development, and a culture that emphasizes fair and equitable treatment. As of December 31, 2024, we had approximately 3,900 full-time employees, representing a 29% increase over the prior year. Approximately 70% of our employees are located in the United States and the remainder are located in 15 other countries. 
+
+In 2024, we defined and shared our Ways of Working, the key behaviors that we believe are most important to our success and to creating an exceptional employee experience. Additionally, in 2024, we launched our Insulet for Good program, which enables employees globally to engage in volunteerism and corporate philanthropy in ways aligned with our corporate strategic priorities. 
+
+To assess employee retention and engagement and identify potential opportunities for improvement, we conduct periodic &#8216;Your Voice&#8217; employee pulse surveys and take timely action to address key areas of employee concern. Our executive leadership team also conducts regular Town Hall meetings to ensure our global employees are highly engaged and receive timely business updates. To help our remote employees feel socially connected to their colleagues, we created our &#8220;Stay Connected&#8221; initiative, which includes virtual meetings with our executive team members. These virtual meetings are designed as casual conversations with our executives so employees can talk about what is on their minds, get to know the executive leaders, and connect with colleagues from across the organization. We also publish a monthly global employee newsletter, which includes a timely collection of high-level developments and local highlights from across our organization and utilize a social networking tool to ensure our global employees are engaged, motivated, and collaborating with one another. 
+
+Our success thrives on the diversity of perspective, thought, experience, and background within our workforce. We are committed to creating a global culture that reflects the diversity of the customers we serve and creates an environment where all employees feel welcomed, respected, and valued. Accordingly, we are committed to providing equal opportunity in all aspects of our Company culture and workplace. 
+
+Our voluntary employee-led Employee Resource Groups (&#8220;ERGs&#8221;) are a thriving part of Insulet&#8217;s community, driving inclusion across the following categories: African Descent, Asian and Pacific Islander, Hispanic/Latin, LGBTQ+, Sustainability, Veterans and First Responders, Women, Young Professionals, Jewish Heritage, and our newly created People with Diabetes. These ERGs support the attraction, engagement, development, and retention of our people. 
+
+Training and Development 
+
+Our people are core to our success and the achievement of our business strategy. We are therefore committed to fostering an environment in which our employees continuously learn and develop the skills and capabilities needed for their success by offering both leadership and professional skills development programs. All employees who join Insulet undergo a robust onboarding program called RITE Start that introduces our core values and educates new employees about diabetes, Omnipod products, our business strategy, Insulet's culture and Ways of Working, and our mission, which is to improve the lives of people with diabetes and enable them to enjoy simplicity, freedom, and healthier lives through innovative technology. All employees participate in our flagship &#8216;Ignite Your Growth&#8217; career development program and as a result, establish an Individual 
+
+Development Plan, which is reviewed and updated regularly with their manager. We also offer LinkedIn Learning to all employees, providing access to virtual and online learning programs on demand to enable them to continuously build their skills and capabilities to support our current and future business needs. Additionally, we offer professional certification course reimbursement of up to $3,000 annually and tuition reimbursement of up to $5,250 annually for courses taken in pursuit of an undergraduate degree and up to $10,000 annually for courses taken in pursuit of a graduate degree. Further, managers participate in our &#8216;Ignite Your Leadership&#8217; development program to support the growth and development of our future leaders and build their capabilities. We also offer new manager assimilation and team effectiveness programs and quick tip resources for our experienced leaders. In addition, we offer intensive Customer Care and Sales New Hire Training.&#8239; 
+
+Competitive Pay and Benefits 
+
+Our compensation program is designed to align employee compensation with our performance and to provide the proper incentives to attract, retain, and motivate employees to achieve superior results. The structure of our compensation program balances incentive earnings for both short-term and long-term performance. Specifically, 
+
+&#8226; We provide employee wages that are competitive and consistent with employee positions, skill levels, experience, knowledge, and geographic location. 
+
+&#8226; We engage internationally recognized outside compensation and benefits consulting firms to independently evaluate the effectiveness of our executive compensation and benefit programs and to provide benchmarking. 
+
+&#8226; We align our executives&#8217; long-term equity compensation with our shareholders&#8217; interests. 
+
+&#8226; Annual increases and incentive compensation are based on our performance as well as each individual&#8217;s contribution to the results achieved and are documented through our talent management process as part of our annual review process. 
+
+We are committed to providing comprehensive benefit options that allow our employees and their families to live healthier and more secure lives. Our wide-ranging benefits include health insurance, telehealth, prescription drug benefits, dental insurance, vision insurance, paid time off, sick time, bereavement leave, life insurance, disability insurance, accident insurance, critical illness insurance, hospital indemnity insurance, health savings accounts, flexible savings accounts, retirement plans, employee stock purchase plan, legal services, identity theft protection, paid parental and postpartum recovery leave, tuition and professional certification course reimbursement, business travel accident insurance, pet insurance and employee assistance program. In addition, we offer Pod perks, which provides a free Omnipod 5 or Omnipod DASH product, including Controller/PDM and Pods to benefit eligible employees or dependents. We also offer summer hours and flexible work arrangements, including the opportunity to work remotely, which allows us to access a broader, more diverse, and more exceptional talent pool. 
+
+Health and Safety 
+
+We maintain an occupational health and safety management system that covers all our employees, contractors, and temporary employees because we are committed to the safety and well-being of our workforce. By minimizing risks at our factories and implementing training to enhance awareness of hazards, we are able to promote safe practices and preserve the health of our employees. 
+
+Modern manufacturing enables efficiency and automation, which reduces exposure to health and safety risks throughout the production process. At our facilities, the majority of our equipment is fully automated to minimize human involvement in the operations of machines and therefore reduce the risk of injury. We maintain high standards for workplace safety, and our orientation for technicians includes training about safe procedures, such as lockout/tagout. 
+
+We have a Health and Safety Compliance Manual to provide employees with the tools needed to identify and report hazards and reduce work-related injuries. Our programs and policies are in compliance with applicable local, regional, and federal laws, including U.S. Occupational Safety and Health Administration requirements. We continuously monitor and adapt to regional regulations as we expand our facilities into new geographies. In addition to hazard recognition, our workplace health and safety programs cover ergonomics, hearing conservation, fall protection, and accident and injury prevention. 
+
+We also have formal plans in place to protect our employees' safety in the event of an emergency. In addition, our facilities maintain Emergency Action/Preparedness Plans that describe procedures that employees should follow when faced with a variety of unexpected health and safety events. As part of this initiative, we have trained certain employees to use automated external defibrillators, provide first aid, and perform cardiopulmonary resuscitation (CPR) in the event someone is injured or becomes ill while at work. We also have internal emergency response teams, comprised of people who are trained to respond to emergencies such as a fire, natural disaster, chemical spill, and/or workplace accident. Further, we maintain an emergency evacuation map for each location in our plants and conduct mock drills to familiarize staff with our emergency routes, emergency exits, and assembly points. Additionally, we have a text emergency system for our employee base located in our 
+
+Acton headquarters and Acton manufacturing facility, which advises employees on building closures and emergencies with clear instructions. We also conduct periodic health and safety audits of our facilities to monitor the effectiveness of our programs and drive continuous improvement in our overall safety performance as Insulet expands in size and impact. 
+
+Company Information 
+
+Insulet Corporation is a Delaware corporation formed in 2000. Our principal office is located at 100 Nagog Park, Acton, Massachusetts, 01720 and our website address is http://www.insulet.com . We make available free of charge on our website our annual reports on Form 10-K, quarterly reports on Form 10-Q, current reports on Form 8-K, proxy statements and amendments to those reports as soon as reasonably practicable after we electronically file or furnish such materials to the U.S. Securities and Exchange Commission (&#8220;SEC&#8221;). We have also posted the charters for our Audit Committee, Talent and Compensation Committee and Nominating, Governance and Risk Committee, as well as our Code of Business Conduct and Ethics, under the heading &#8220;Corporate Governance&#8221; in the Investors section of our website. The information on our website is not incorporated in this report by reference. In addition, the SEC maintains a website ( http//www.sec.gov ) that contains reports, proxy and information statements, and other information regarding issuers that file electronically with the SEC. 
+

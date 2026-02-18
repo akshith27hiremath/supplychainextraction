@@ -1,0 +1,10 @@
+=== SEC 10-K FILING ===
+Company: GE Aerospace
+Ticker: GE
+Industry: Industrials - Aerospace
+Section: Business Description (Item 1)
+Fiscal Year End: 20241231
+Filing Date: 2025-02-03
+========================
+
+ Item 1. Business 4-7, 9-11, 74-75 

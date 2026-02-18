@@ -1,0 +1,13 @@
+=== SEC 10-K FILING ===
+Company: U.S. Bancorp
+Ticker: USB
+Industry: Financial Services - Regional Banking
+Section: Risk Factors (Item 1A)
+Fiscal Year End: 20241231
+Filing Date: 2025-02-21
+========================
+
+ Item 1A . Risk Factors 
+
+Information in response to this Item 1A can be found in the 2024 Annual Report on pages 136 to 151 under the heading &#8220;Risk Factors.&#8221; That information is incorporated into this report by reference. 
+

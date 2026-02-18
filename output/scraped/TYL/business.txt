@@ -1,0 +1,289 @@
+=== SEC 10-K FILING ===
+Company: Tyler Technologies Inc.
+Ticker: TYL
+Industry: Professional Services - Government Software
+Section: Business Description (Item 1)
+Fiscal Year End: 20241231
+Filing Date: 2025-02-19
+========================
+
+ ITEM 1. BUSINESS. 
+
+DESCRIPTION OF BUSINESS 
+
+Tyler Technologies, Inc. (&#8220;Tyler&#8221; or &#8220;Company&#8221;) is a leading provider of integrated software and technology management solutions for the public sector. Our solutions empower local, state, and federal government entities to create smarter, safer, and stronger communities. We offer the broadest range of software solutions and services designed for every level of public sector government agency. Our solutions deliver mission-critical technology to support the essential functions of government, including public safety, justice, public health, taxation and budgeting, infrastructure and land use, outdoor recreation, utility and civic services, regulation, K-12 education, and social services. We provide both the back-office systems-of-record that serve the operational needs of specific government agencies, as well as platform technology solutions that are designed to integrate with our back-office solutions and be deployed and connected across many agencies. Examples of transformative platform technologies include our market-leading payments platform, data platform, low-code application development platform, and digital resident experience solutions. 
+
+We maintain deep, long-term relationships with state and local government agencies, including dedicated state-level offices in the 29 states in which we have enterprise contracts. Our professional information technology (&#8220;IT&#8221;) services include cloud-based software deployment, data conversion, and training. We also provide continuing client support services to ensure product performance and reliability, providing us with long-term client relationships and a significant base of recurring revenue. 
+
+MARKET OVERVIEW 
+
+The federal, state, and local public sector market is one of the largest and most decentralized IT markets in the country, consisting of hundreds of federal agencies, all 50 states, approximately 3,000 counties, 36,000 cities and towns, and 12,600 school districts. This market is also comprised of approximately 40,000 special districts and other agencies, each with specialized delegated responsibilities and unique information management requirements. 
+
+Today, government agencies play an essential role in all aspects of society, including providing protection and security, delivering public services, ensuring public health, effectively administrating public resources, developing and enforcing regulations, and maintaining engagement with the public. In an increasingly digital world, constituents expect more transparency, frictionless service, and better online experiences from public entities. As a result, government entities recognize the increasing value of information management systems and services to, among other things, improve transactional revenue collection, provide transparency and increased access to information, and streamline the delivery of services to their constituents. Government bodies recognize &#8220;digital government&#8221; is not just a modern convenience, but a requirement for good governance. From integrated public safety and justice information systems to systems that integrate tax, finance, infrastructure, and land use processes, many jurisdictions have benefited significantly from the implementation of jurisdiction-wide systems that allow different agencies or government offices to share data and provide a more comprehensive approach to information management. 
+
+Agencies at all levels of government face challenges in attracting and retaining the staff necessary to support their IT operations. As a result, they seek to establish long-term relationships with reliable providers of high-quality IT products and services such as Tyler. 
+
+Although governments often face budgetary constraints in their operations, their primary revenue sources are usually property, business, and sales tax revenue, as well as transactional fees and service charges, which historically tend to be relatively stable. Government agencies increasingly rely on digital payment solutions to streamline the collection and distribution of government funds. In addition, the acquisition of modern technology typically enables governments to operate more efficiently and securely and often provides a measurable return on investment that justifies the purchase of software and related services. 
+
+Tyler management believes we compete based on several key factors, including: 
+
+&#8226; The breadth, depth, and quality of our product and service offerings 
+
+&#8226; Deep industry expertise with proven implementation success 
+
+&#8226; Technological innovation 
+
+&#8226; Name recognition, reputation, and references 
+
+&#8226; Value and return-on-investment 
+
+&#8226; Financial strength and stability 
+
+PRODUCTS AND SERVICES 
+
+We provide a comprehensive and flexible suite of products and services that addresses the information technology needs of cities, counties, states, schools, federal agencies, and other government entities. 
+
+We design, develop, market, and support a broad range of software solutions to serve mission-critical &#8220;back-office&#8221; functions of the public sector. Many of our back-office software applications integrate with our transformative platform solutions, such as our unified payments platform, data and insights platform, and digital public engagement solutions that allow for real-time public access to a variety of information or that allow the public to transact business with governments online. 
+
+Each of our core software solutions consists of several fully integrated applications. In some of the product areas, such as financial management and education and property appraisal and tax, we offer multiple solutions designed to meet the needs of different sized governments. 
+
+A description of our primary suites of products and services follows: 
+
+Platform &#38; Transformative Technology Solutions 
+
+Our platform and transformative technology solutions create the foundation for government innovation and enhance our clients&#8217; ability to connect with constituents, conduct business, collect and disburse funds, safeguard systems, and leverage data to its fullest. Many of these solutions are integrated into our products, while others can be leveraged as add-on solutions. Our platform &#38; transformative technology solutions include: 
+
+&#8226; Cybersecurity: Augments government agencies&#8217; resources with access to advanced expertise for program design, 24/7 threat detection and response, customized employee training, vulnerability testing, and more. 
+
+&#8226; Data &#38; Insights: Allows agencies to transform data into insights about financial, operational, and strategic outcomes by making it easier to surface meaningful data for informing government decisions and citizens. 
+
+&#8226; Digital Solutions: Provides a seamless cross-department experience so that agencies can deliver a unified citizen experience and achieve better outcomes while helping workers and policymakers share, communicate, and leverage data more effectively. 
+
+&#8226; Payments: The leading platform for public sector payments that processes nearly half a billion transactions annually and covers the entire payments life cycle, including billing, presentment, merchant onboarding, collections, reconciliation, and disbursements. 
+
+&#8226; Platform Technologies: A low-code application development platform purpose-built for the public sector. Enables government workers to quickly build solutions and applications that suit their needs. 
+
+&#8226; Outdoor Recreation: Designed specifically for local, state, and federal outdoor agencies, our solutions encompass campsite reservations, activity registrations, licensing sales and renewals, and real-time data for conservation and park management. 
+
+Public Administration Solutions 
+
+Our public administration solutions connect the dots between departments, agencies, municipalities, and states to deliver the core business functions of the public sector. By making it easier to manage the business side of the public sector, agencies can focus on delivering the resources and services required to make their community a place where people want to live. Our public administration solutions include: 
+
+&#8226; Civic Services: Business management and community development solutions manage permitting, enforcement, health and safety inspections, compliance, maintenance and work orders, 311 requests, and more. 
+
+&#8226; ERP: Integrates core financial applications with human resources, revenue management, tax billing, utilities, asset management, and payment processing. 
+
+&#8226; Property &#38; Recording: Manages all aspects of the property tax life cycle, including appraisal services, valuation, tax billing and collections, assessment administration, and land and official records. 
+
+&#8226; Regulatory: Permitting, licensing and regulatory management help local, state, and federal government agencies and departments of any size simplify every aspect of regulatory compliance. 
+
+Courts &#38; Public Safety Solutions 
+
+Our integrated courts and public safety solutions are used at the municipal, county, state, and federal levels to help courts, prosecutors, defenders, jails, sheriff&#8217;s offices, police departments, and probation officers keep their communities safe. Our courts and public safety solutions include: 
+
+&#8226; Corrections: Connects courts, public safety, and supervision agencies to ensure safer and more efficient operations for correctional facilities. 
+
+&#8226; Courts &#38; Justice: Provides case management and shares data with all justice partners by connecting courts, prosecutors, public defenders, and the filing community. 
+
+&#8226; Public Safety: Provides real-time information and instant data sharing across jurisdictions and promotes intelligence-led responses so that help arrives faster and more prepared while complying with state and federal reporting mandates. 
+
+K-12 Education Solutions 
+
+Our integrated school solutions enable districts to operate as a single system across campuses and functions. By bringing data together and making it accessible as needed to administrators, teachers, students, bus drivers, and parents, we are able to improve everyone&#8217;s ability to support the educational journey. Our K&#8211;12 Education solutions include: 
+
+&#8226; School ERP: Manages K-12 schools&#8217; most essential business functions by integrating financial, budgeting, and procurement data. Our suite of human resource management tools helps schools efficiently manage payroll and employee information and hire and retain qualified teachers, staff, and substitutes. 
+
+&#8226; Student Transportation: Manages every aspect of the student transportation operation with integrated software and telematic hardware solutions to help ensure operational efficiency and cost-effectiveness. 
+
+Health &#38; Human Services Solutions 
+
+Our integrated solutions enable health and human service agencies to leverage data and optimize operations to better maintain the well-being of communities. Our health &#38; human services solutions include: 
+
+&#8226; Environmental Health: Streamlines the process of issuing permits, performing health inspections, running reports, and investigating complaints. 
+
+&#8226; Disability &#38; Benefits: Helps programs and agencies administer benefits and makes it easier to manage the complexity of services like medical cannabis regulation, veterans&#8217; benefits, vocational rehabilitation, workers&#8217; compensation, and more. 
+
+Revenues 
+
+We derive our revenues from three primary sources: 
+
+&#8226; Subscription-based services 
+
+&#8226; Maintenance and support 
+
+&#8226; Professional services 
+
+Subscription-Based Services 
+
+Subscriptions revenue consists of revenues derived from our SaaS arrangements and transaction-based fees. We are able to provide the majority of our software products through our SaaS model. The clients who choose this model typically do not wish to maintain, update and operate these systems directly, or make up-front capital expenditures to implement these advanced technologies. The contract terms for these arrangements range from one to 10 years but are typically contracted for periods of generally one to three years. The majority of our SaaS or hosting arrangements include additional professional services as well as maintenance and support services. 
+
+Transaction-based fees primarily relate to digital government services, online payment solutions (which are sometimes offered with the assistance of third-party vendors), and online dispute resolution solutions. Digital government services consist of websites and applications that allow consumers, such as businesses and citizens, to access government information, complete transactions and make electronic payments. Our online payments solution covers the entire payments life cycle, including billing, presentment, merchant onboarding, collections, reconciliation, and disbursements. We also provide electronic document filing solutions (&#8220;e-filing&#8221;) that simplify the filing and management of court related documents for courts and law offices. 
+
+Maintenance and Support 
+
+Support is provided to clients over the phone or via the Internet through help desks staffed by our client support representatives. For more complicated issues, our staff, with the clients&#8217; permission, can log on to clients&#8217; systems remotely. We maintain our clients&#8217; software largely through releases that contain improvements and incremental additions of features and functionality, along with updates necessary because of legislative or regulatory changes. 
+
+Nearly all of our on-premises software clients contract with us for maintenance and support, which provides us with a significant source of recurring revenue. We generally provide maintenance and support for our on-premises clients under annual, or in some cases multi-year, contracts, with a typical fee based on a percentage of the software product&#8217;s license fee. These fees can generally be increased on renewal and may also increase as new license fees increase. Maintenance and support fees are generally paid annually in advance. Most maintenance contracts automatically renew unless the client or Tyler gives notice of termination prior to expiration. Similar maintenance and support services are provided to our SaaS clients and are included in their subscription fees, which are classified as subscription-based revenue. 
+
+Professional Services 
+
+We provide a variety of professional services to clients who utilize our software products. Our clients contract with us for installation, training, and data conversion services in connection with their implementation of Tyler&#8217;s software solutions, whether through a SaaS arrangement or on-premise software license. The complete implementation process for a typical system includes planning, design, data conversion, set-up and testing. At the culmination of the implementation process, an implementation team is generally onsite at the client&#8217;s facility or available via remote video conferencing to help ensure the smooth go-live with the new system. Implementation fees are charged separately to clients on either a fixed-fee or hourly charge basis, depending on the contract. 
+
+Both in connection with the installation of new systems and on an ongoing basis, we provide extensive training services and programs related to our products and services. Training can be provided in our training centers, onsite at clients&#8217; locations, at meetings and conferences, or remotely, and can be customized to meet clients&#8217; requirements. The vast majority of our clients contract with us for training services, both to improve their employees&#8217; proficiency and productivity and to fully utilize the functionality of our systems. Training services are generally billed on an hourly or daily basis, along with travel and other expenses. 
+
+Our other sources of revenue include software licenses and royalties and computer hardware equipment, which represent 3% and 4% of total revenues for the twelve months ended December 31, 2024 and 2023, respectively. 
+
+STRATEGY 
+
+Our objective is to grow our revenues and earnings organically, supplemented by focused strategic acquisitions. The key components of our business strategy are to: 
+
+&#8226; Provide high quality, value&#8211;added products and services to our clients . We compete on the basis of, among other things, delivering to clients our deep domain expertise in government operations through the high value products and services in the market. We believe we have achieved a reputation as a premium product and service provider to the public sector market. 
+
+&#8226; Continue to expand our product and service offerings . While we already have what we believe to be the broadest line of software products for the public sector, we continually strive to upgrade our core software applications and expand our complementary product and service offerings to respond to technological advancements and the changing needs of our clients. We regularly add new products and services to our portfolio through internal product development as well as acquisitions. We believe that the addition of new features and applications enhances the market appeal of our core products. We have also broadened our offerings of consulting and business process reengineering services. 
+
+&#8226; Accelerate our move to the cloud . We have offered most of our core products in both an on-premises license model and a cloud-based subscription model for several years and have seen a steady increase in the percentage of new software clients choosing our cloud model in recent years. Beginning in late 2019, we moved our approach to sales from &#8220;cloud-neutral&#8221; to &#8220;cloud-first,&#8221; with an increasing preference to provide our solutions in the cloud. We are making significant investments in optimizing our products to be deployed efficiently in the public cloud. Over a multi-year period we have been transitioning from hosting clients in Tyler&#8217;s proprietary data centers to utilizing Amazon Web Services (&#8220;AWS&#8221;) for cloud hosting. 
+
+&#8226; Expand our client base . We seek to establish long-term relationships with new clients primarily through our sales and marketing efforts. While we currently have clients in all 50 states, Canada, the Caribbean, the United Kingdom, Australia, and other international locations, some of our solutions have not fully achieved nationwide geographic penetration. We intend to continue to expand into new geographic markets by adding sales staff and targeting marketing efforts by solutions in those areas. We also intend to continue to expand our client base to include larger jurisdictions. While our traditional market focus has primarily been on small and mid-sized governments, our increased size and market presence, together with the technological advances and improved scalability of certain of our solutions, are allowing us to achieve increasing success in selling to larger clients. We also expect to expand our presence in international markets by leveraging our leadership position in the United States through the disciplined pursuit of selected opportunities in other countries. 
+
+&#8226; Expand our existing client relationships . Our existing client base offers significant opportunities for additional sales of solutions and services that we currently offer, but that existing clients do not fully utilize. Add-on sales to existing clients typically involve lower sales and marketing expense than sales to new clients. In particular, since the acquisition of NIC Inc. (&#8220;NIC&#8221;) in April 2021, we have been successfully selling Tyler software products into NIC&#8217;s client base and in turn providing NIC&#8217;s payment services to Tyler&#8217;s client base. We expect those opportunities to continue to expand. 
+
+&#8226; Grow recurring revenues . We have a large recurring revenue base from subscription-based services and maintenance and support, which generated revenues of $1.8 billion, or 84% of total revenues, in 2024. We have historically experienced very low client turnover (approximately 2% annually), and recurring revenues continue to grow as the installed client base increases. Subscription-based revenues have been our fastest growing revenue category over the past five years, increasing from $350.6 million in 2020 to $1.3 billion in 2024. We monitor Annualized Recurring Revenue (&#8220;ARR&#8221;), which is calculated based on quarter-to-date end total recurring revenues multiplied by four. ARR was $1.86 billion and $1.61 billion as of December 31, 2024, and 2023, respectively. ARR increased approximately 15% compared to the prior period primarily due to an increase in subscriptions revenue resulting from an ongoing shift toward SaaS arrangements. 
+
+&#8226; Maximize economies of scale and take advantage of financial leverage in our business . We seek to build and maintain a larger client base to create economies of scale, enabling us to provide value-added products and services to our clients while expanding our operating margins. In addition, we believe that we have a marketing and administrative infrastructure in place that can be leveraged to accommodate significant long-term growth without proportionately increasing sales and marketing and general and administrative expenses. 
+
+&#8226; Attract and retain highly qualified employees . We believe that the depth and quality of our management and staff is one of our significant strengths, and that the ability to retain such employees is crucial to our continued growth and success. We believe that our stable management team, financial strength and growth opportunities, as well as our leadership position in the public sector market, enhance our attractiveness as an employer for highly skilled employees. 
+
+&#8226; Pursue strategic acquisitions . We selectively pursue strategic acquisitions that provide us with one or more of the following: 
+
+&#9702; New products and services to complement our existing offerings 
+
+&#9702; Entry into new markets related to the public sector 
+
+&#9702; New clients and/or geographic expansion 
+
+&#8226; Establish strategic alliances . We have a strategic collaboration agreement with AWS for cloud hosting services, which brings together Tyler, the nation&#8217;s largest software company exclusively focused on the public sector, and AWS, the broadest and deepest cloud platform. Specifically, the agreement with AWS provides the framework for development, training and collaboration in order to support next-generation applications that have the scalability, resiliency, and security AWS offers. AWS is assisting us in accelerating innovation and the development of strategic initiatives. These initiatives bring the most advanced cloud-native services to Tyler clients to help improve the flow of information and provide a better experience for state, local, and federal governments. 
+
+SALES, MARKETING AND CLIENTS 
+
+We market our products and services primarily through direct sales and marketing personnel located throughout the United States. Other in-house sales staff focus on add-on sales, professional services and support. For certain products, we also utilize a partner network for both sales and professional services, primarily in the state and federal markets. 
+
+Sales of new systems are typically generated from referrals from other government offices or departments within a county or municipality, referrals from other local governments, relationships established between sales representatives and county or local officials, contacts at trade shows, direct mailings, and direct contact from prospects already familiar with us. We are active in numerous national, state, county, and local government associations and participate in annual meetings, trade shows, and educational events. 
+
+Clients consist primarily of federal, state, county and municipal agencies, school districts and other local government offices. In counties, clients include the auditor, treasurer, tax assessor/collector, county clerk, district clerk, county and district court judges, probation officers, sheriff, and county appraiser. At municipal government sites, clients include directors from various departments, including administration, finance, utilities, public works, code enforcement, personnel, purchasing, taxation, municipal court and police. At the state and federal levels, clients include Chief Information Officers and agency heads. 
+
+COMPETITION 
+
+We compete with numerous local, regional, and national firms that provide or offer some or many of the same solutions and services that we provide. Many of these competitors are smaller companies that may offer less expensive solutions than ours. Many of these firms operate within a specific geographic area and/or in a narrow product or service niche. We also compete with national firms, some of which have greater financial and technical resources than we do, including Oracle Corporation, Infor, SAP AG, Workday, Inc., CentralSquare Technologies, Thomson Reuters Corporation, Motorola Solutions, Inc., Axon Enterprise, Inc., and Constellation Software, Inc. In addition, we sometimes compete with consulting and systems integration firms, which develop custom systems, primarily for larger governments. We also occasionally compete with central internal information service departments of governments, which requires us to persuade the end-user department to discontinue service by its own personnel and outsource the service to us. 
+
+We compete on a variety of factors, including price, service, name recognition, reputation, technological capabilities, and the ability to configure products and services to address the individual requirements of the client. Our ability to offer an integrated system of applications for several offices or departments is often a competitive advantage. Governmental units often are required to seek competitive proposals through a request for proposal process, and some prospective clients use consultants to assist them with the proposal and vendor selection process. 
+
+SUPPLIERS 
+
+Substantially all of the computers, peripherals, printers, scanners, operating system software, office automation software, and other equipment necessary for the implementation and provision of our software systems and services are presently available from several third-party sources. Hardware is purchased on original equipment manufacturer or distributor terms at discounts from retail. We have not experienced any significant supply problems. 
+
+SEASONALITY 
+
+Transaction-based fees are generally the result of multi-year contracts with our clients that result in fees generated by payment transactions and digital government services and are collected on a recurring basis during the contract term. Transaction-based fees are historically highest in the second quarter, which coincides with peak outdoor recreation seasons and statutory filing deadlines in many jurisdictions, and lowest in the fourth quarter due to fewer business days and lower transaction volumes around holidays. 
+
+INTELLECTUAL PROPERTY, PROPRIETARY RIGHTS, AND LICENSES 
+
+We regard certain features of our internal operations, software, and documentation as confidential and proprietary and rely on a combination of contractual restrictions, trade secret laws and other measures to protect our proprietary intellectual property. We generally do not rely on patents. We typically license our software products under non-exclusive license agreements, which are generally non-transferable and have a perpetual term. 
+
+HUMAN CAPITAL RESOURCES 
+
+Human Capital 
+
+Our experienced, collaborative team is one of the most significant contributors to our success in empowering the public sector to create smarter, safer, and stronger communities. Our effectiveness in attracting and developing talented team members, many of whom spend the majority of their careers at Tyler serving our public sector clients, demonstrates our commitment to providing a welcoming and safe workplace, with a strong culture, compensation and benefits, and continual growth opportunities for our team members. 
+
+As of December 31, 2024, we had approximately 7,400 team members. Approximately 94% of our team members work in one of our 54 U.S. offices or remotely in the U.S. Approximately 450 of our team members are in Canada, the Philippines, or India. Race and gender reporting are based on information provided by team members. We define leadership as positions which are one or two levels removed from our CEO with management responsibility. The tables below represent our workforce demographics as of December 31, 2024: 
+
+##TABLE_START 
+
+Race: 
+
+White 
+
+Asian 
+
+Black or African American 
+
+Hispanic or Latino 
+
+Two or more races 
+
+Native Americans and Other Pacific Islanders 
+
+Not specified 
+
+Overall 69.6% 7.7% 4.7% 4.9% 2.1% 0.5% 10.5% Leadership 84.0% 6.3% 2.9% 3.1% 1.4% 0.4% 1.9% ##TABLE_END
+
+##TABLE_START 
+
+Gender: 
+
+Male 
+
+Female 
+
+Non-Binary 
+
+Not specified 
+
+Overall 
+
+60.6% 37.1% 2.0% 0.3% 
+
+Leadership 
+
+62.1% 37.9% &#8212;% &#8212;% ##TABLE_END
+
+We believe our efforts in managing and supporting our workforce are effective, as evidenced by current levels of applicants, team member tenure, high levels of engagement reported through survey feedback from Tyler team members, and low team member turnover. 
+
+Our team continues to work collaboratively with and for our clients and partners across multiple work arrangements: fully office-based, fully remote and a blended approach of office-based and remote work. Prior to COVID, approximately 40% of team members worked remotely, primarily in sales and professional services roles. As of December 31, 2024, approximately 55% of team members work remotely and 45% of team members are either partially or fully office-based. Collaboration is an important part of our culture. We are dedicated to creating opportunities for our team members to connect in person, enhancing both our partially and fully office-based presence, while maintaining the flexibility that supports their productivity and well-being. 
+
+Voluntary workforce turnover (rolling 12-month attrition) was 8% as of December 31, 2024 and 2023, which was similar to pre COVID levels of turnover at Tyler that consistently outperform industry levels. The average tenure of our team members continues to be approximately eight years, and approximately 30% of our employees have been employed by Tyler for more than ten years. The most frequent factor cited by team members leaving Tyler in 2024 was career opportunities. While 27% of positions filled in 2024 were filled by existing Tyler team members, we continue to invest in talent development and making career opportunities clear to team members, as discussed in further detail below. 
+
+Investments in Talent 
+
+We are committed to providing Tyler team members with career growth opportunities and the training and resources necessary to continually strengthen their skills. Our talent assessment and development programs are designed to provide managers and individual contributors with the resources needed to achieve career goals, strengthen management skills and effectively lead their teams. 
+
+For example, in 2024: 
+
+&#8226; Division presidents and corporate function executives conducted annual leadership assessment and talent reviews with their HR leaders and leadership teams to identify development priorities within their teams. 
+
+&#8226; The executive team, in partnership with HR, updated the leadership competencies required to execute our Tyler 2030 vision and beyond. The competencies were integrated into key people processes, including performance evaluations and 360 feedback assessments. They also served as the foundation for a new leadership framework to build a pipeline of talent from new leaders through executive level leadership. 
+
+&#8226; Nearly 250 Tyler managers participated in our nine-month Tyler Manager Development program which includes more than 50 hours of interactive, experiential learning focused on developing skills managers need to lead a high performing team. The program also includes multiple leadership assessments, including 360-degree feedback, and a dedicated mentor to support their development. To date, 50% of Tyler managers have participated in the program. 
+
+&#8226; Tyler enhanced our investment in our enterprise-wide mentoring platform to support mentoring relationships for targeted skill building and formal mentoring engagements. 
+
+&#8226; Tyler team members completed over 25,000 hours of Tyler-sponsored leadership training, professional development, and compliance training to support continuous learning and career development. 
+
+&#8226; As we continue our multi-year investment in developing cloud skills across the Tyler workforce, 657 Tyler team members participated in approximately 13,000 hours of AWS cloud training, resulting in 99 AWS certifications and 227 accreditations completed. 
+
+Oversight and Management 
+
+Our human resources team is tasked with leading and supporting our organization in managing employment-related matters, including recruiting and hiring, onboarding and training, compensation planning, and talent management and development. Our executive team is responsible for periodically reviewing team member programs and initiatives, including healthcare and other benefits, as well as our management development and succession planning practices. Management periodically reports to the Board of Directors and its committees regarding human capital measures and results that guide how we attract, retain and develop a workforce to enable our business strategies. 
+
+Health &#38; Safety 
+
+We continually invest in the well-being of Tyler team members and their families, providing a range of resources in support of mental and emotional, financial, and physical health and wellness. 
+
+Inclusion 
+
+One of Tyler&#8217;s stated core values is inclusion, which we define as respecting and valuing each other. To organize our efforts on this particular value, we operate Tyler Together, with strategic pillars focused on our culture, career development, and community impact. In 2024, achievements included: 
+
+&#8226; Improved metrics in our talent attraction and retention efforts; 
+
+&#8226; Extending equity grants to a broader segment of our workforce, with over 20% of 2024 grantees representing first-time grantees; and 
+
+&#8226; The re-launch or first-time launch of Employee Resource Groups (&#8220;ERGs&#8221;) including Tyler Women, Tyler Military Veterans, and the Tyler LGBTQ+ Network, each with defined business objectives. 
+
+INTERNET WEBSITE AND AVAILABILITY OF PUBLIC FILINGS 
+
+We file annual, quarterly, current and other reports, proxy statements and other information with the Securities and Exchange Commission, or SEC, pursuant to the Securities Exchange Act. You may read and copy any materials we file with the SEC at the SEC&#8217;s Public Reference Room by calling the SEC at 1-800-732-0330. The SEC maintains an Internet site that contains reports, proxy and other information statements, and other information regarding issuers, including us, that file electronically with the SEC. The address of this site is http://www.sec.gov. 
+
+We also maintain a website at www.tylertech.com. We make available free of charge through this site our Annual Report on Form 10-K, Quarterly Reports on Form 10-Q, Forms 4 and 5, Current Reports on Form 8-K, and amendments to those reports filed or furnished pursuant to Section 13(a) or 15(d) of the Exchange Act as soon as reasonably practicable after we electronically file such material with, or furnish it to the SEC. In addition, copies of our annual report will be made available, free of charge, upon written request. 
+
+Our &#8220;Code of Business Conduct and Ethics&#8221; is also available on our website. We intend to satisfy the disclosure requirements regarding amendments to, or waivers from, a provision of our Code of Business Conduct and Ethics by posting such information on our website. 
+

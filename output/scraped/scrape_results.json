@@ -1,0 +1,3914 @@
+[
+  {
+    "ticker": "MMM",
+    "company_name": "3M Company",
+    "success": true,
+    "business_chars": 25495,
+    "risk_chars": 45071,
+    "error": null
+  },
+  {
+    "ticker": "AOS",
+    "company_name": "A. O. Smith Corporation",
+    "success": true,
+    "business_chars": 20442,
+    "risk_chars": 31879,
+    "error": null
+  },
+  {
+    "ticker": "ABT",
+    "company_name": "Abbott Laboratories",
+    "success": true,
+    "business_chars": 34530,
+    "risk_chars": 34885,
+    "error": null
+  },
+  {
+    "ticker": "ABBV",
+    "company_name": "AbbVie Inc.",
+    "success": true,
+    "business_chars": 71747,
+    "risk_chars": 59718,
+    "error": null
+  },
+  {
+    "ticker": "ACN",
+    "company_name": "Accenture plc",
+    "success": true,
+    "business_chars": 34418,
+    "risk_chars": 94732,
+    "error": null
+  },
+  {
+    "ticker": "ADBE",
+    "company_name": "Adobe Inc.",
+    "success": true,
+    "business_chars": 93699,
+    "risk_chars": 66935,
+    "error": null
+  },
+  {
+    "ticker": "AMD",
+    "company_name": "Advanced Micro Devices Inc.",
+    "success": true,
+    "business_chars": 58103,
+    "risk_chars": 126564,
+    "error": null
+  },
+  {
+    "ticker": "AES",
+    "company_name": "AES CORP",
+    "success": true,
+    "business_chars": 193202,
+    "risk_chars": 94334,
+    "error": null
+  },
+  {
+    "ticker": "AFL",
+    "company_name": "Aflac Incorporated",
+    "success": true,
+    "business_chars": 43126,
+    "risk_chars": 79504,
+    "error": null
+  },
+  {
+    "ticker": "A",
+    "company_name": "Agilent Technologies Inc.",
+    "success": true,
+    "business_chars": 75959,
+    "risk_chars": 66312,
+    "error": null
+  },
+  {
+    "ticker": "APD",
+    "company_name": "Air Products and Chemicals Inc.",
+    "success": true,
+    "business_chars": 30294,
+    "risk_chars": 42725,
+    "error": null
+  },
+  {
+    "ticker": "ABNB",
+    "company_name": "Airbnb Inc.",
+    "success": true,
+    "business_chars": 21103,
+    "risk_chars": 173079,
+    "error": null
+  },
+  {
+    "ticker": "AKAM",
+    "company_name": "Akamai Technologies Inc.",
+    "success": true,
+    "business_chars": 34333,
+    "risk_chars": 83620,
+    "error": null
+  },
+  {
+    "ticker": "ALB",
+    "company_name": "Albemarle Corporation",
+    "success": true,
+    "business_chars": 36198,
+    "risk_chars": 116173,
+    "error": null
+  },
+  {
+    "ticker": "ARE",
+    "company_name": "Alexandria Real Estate Equities Inc.",
+    "success": true,
+    "business_chars": 26202,
+    "risk_chars": 247530,
+    "error": null
+  },
+  {
+    "ticker": "ALGN",
+    "company_name": "Align Technology Inc.",
+    "success": true,
+    "business_chars": 87515,
+    "risk_chars": 97174,
+    "error": null
+  },
+  {
+    "ticker": "ALLE",
+    "company_name": "Allegion plc",
+    "success": true,
+    "business_chars": 35934,
+    "risk_chars": 67966,
+    "error": null
+  },
+  {
+    "ticker": "LNT",
+    "company_name": "Alliant Energy Corporation",
+    "success": true,
+    "business_chars": 59102,
+    "risk_chars": 45893,
+    "error": null
+  },
+  {
+    "ticker": "ALL",
+    "company_name": "The Allstate Corporation",
+    "success": true,
+    "business_chars": 69933,
+    "risk_chars": 56317,
+    "error": null
+  },
+  {
+    "ticker": "GOOGL",
+    "company_name": "Alphabet Inc.",
+    "success": true,
+    "business_chars": 31244,
+    "risk_chars": 84349,
+    "error": null
+  },
+  {
+    "ticker": "MO",
+    "company_name": "Altria Group Inc.",
+    "success": true,
+    "business_chars": 25392,
+    "risk_chars": 65879,
+    "error": null
+  },
+  {
+    "ticker": "AMZN",
+    "company_name": "Amazon.com Inc.",
+    "success": true,
+    "business_chars": 13464,
+    "risk_chars": 60146,
+    "error": null
+  },
+  {
+    "ticker": "AMCR",
+    "company_name": "Amcor plc",
+    "success": true,
+    "business_chars": 28414,
+    "risk_chars": 74017,
+    "error": null
+  },
+  {
+    "ticker": "AEE",
+    "company_name": "Ameren Corporation",
+    "success": true,
+    "business_chars": 61532,
+    "risk_chars": 64897,
+    "error": null
+  },
+  {
+    "ticker": "AEP",
+    "company_name": "American Electric Power Company Inc.",
+    "success": true,
+    "business_chars": 77941,
+    "risk_chars": 77151,
+    "error": null
+  },
+  {
+    "ticker": "AXP",
+    "company_name": "American Express Company",
+    "success": true,
+    "business_chars": 91513,
+    "risk_chars": 105347,
+    "error": null
+  },
+  {
+    "ticker": "AIG",
+    "company_name": "American International Group Inc.",
+    "success": true,
+    "business_chars": 49332,
+    "risk_chars": 113482,
+    "error": null
+  },
+  {
+    "ticker": "AMT",
+    "company_name": "American Tower Corporation",
+    "success": true,
+    "business_chars": 53594,
+    "risk_chars": 63319,
+    "error": null
+  },
+  {
+    "ticker": "AWK",
+    "company_name": "American Water Works Company Inc.",
+    "success": true,
+    "business_chars": 88603,
+    "risk_chars": 94716,
+    "error": null
+  },
+  {
+    "ticker": "AMP",
+    "company_name": "Ameriprise Financial Inc.",
+    "success": true,
+    "business_chars": 78212,
+    "risk_chars": 79670,
+    "error": null
+  },
+  {
+    "ticker": "AME",
+    "company_name": "AMETEK Inc.",
+    "success": true,
+    "business_chars": 33321,
+    "risk_chars": 28322,
+    "error": null
+  },
+  {
+    "ticker": "AMGN",
+    "company_name": "Amgen Inc.",
+    "success": true,
+    "business_chars": 108135,
+    "risk_chars": 162097,
+    "error": null
+  },
+  {
+    "ticker": "APH",
+    "company_name": "Amphenol Corporation",
+    "success": true,
+    "business_chars": 48826,
+    "risk_chars": 52841,
+    "error": null
+  },
+  {
+    "ticker": "ADI",
+    "company_name": "Analog Devices Inc.",
+    "success": true,
+    "business_chars": 45637,
+    "risk_chars": 81805,
+    "error": null
+  },
+  {
+    "ticker": "AON",
+    "company_name": "Aon plc",
+    "success": true,
+    "business_chars": 25252,
+    "risk_chars": 96553,
+    "error": null
+  },
+  {
+    "ticker": "APA",
+    "company_name": "APA Corporation",
+    "success": true,
+    "business_chars": 73555,
+    "risk_chars": 54011,
+    "error": null
+  },
+  {
+    "ticker": "APO",
+    "company_name": "Apollo Global Management Inc.",
+    "success": true,
+    "business_chars": 93076,
+    "risk_chars": 167873,
+    "error": null
+  },
+  {
+    "ticker": "AAPL",
+    "company_name": "Apple Inc.",
+    "success": true,
+    "business_chars": 16644,
+    "risk_chars": 69877,
+    "error": null
+  },
+  {
+    "ticker": "AMAT",
+    "company_name": "Applied Materials Inc.",
+    "success": true,
+    "business_chars": 29441,
+    "risk_chars": 69284,
+    "error": null
+  },
+  {
+    "ticker": "APTV",
+    "company_name": "Aptiv PLC",
+    "success": true,
+    "business_chars": 53334,
+    "risk_chars": 79184,
+    "error": null
+  },
+  {
+    "ticker": "ACGL",
+    "company_name": "Arch Capital Group Ltd.",
+    "success": true,
+    "business_chars": 232286,
+    "risk_chars": 106740,
+    "error": null
+  },
+  {
+    "ticker": "ADM",
+    "company_name": "Archer-Daniels-Midland Company",
+    "success": true,
+    "business_chars": 46843,
+    "risk_chars": 52182,
+    "error": null
+  },
+  {
+    "ticker": "ANET",
+    "company_name": "Arista Networks Inc.",
+    "success": true,
+    "business_chars": 58767,
+    "risk_chars": 202949,
+    "error": null
+  },
+  {
+    "ticker": "AJG",
+    "company_name": "Arthur J. Gallagher & Co.",
+    "success": true,
+    "business_chars": 27313,
+    "risk_chars": 113889,
+    "error": null
+  },
+  {
+    "ticker": "AIZ",
+    "company_name": "Assurant Inc.",
+    "success": true,
+    "business_chars": 88620,
+    "risk_chars": 122345,
+    "error": null
+  },
+  {
+    "ticker": "T",
+    "company_name": "AT&T Inc.",
+    "success": true,
+    "business_chars": 34221,
+    "risk_chars": 44822,
+    "error": null
+  },
+  {
+    "ticker": "ATO",
+    "company_name": "Atmos Energy Corporation",
+    "success": true,
+    "business_chars": 35362,
+    "risk_chars": 25193,
+    "error": null
+  },
+  {
+    "ticker": "ADSK",
+    "company_name": "Autodesk Inc.",
+    "success": true,
+    "business_chars": 49789,
+    "risk_chars": 107277,
+    "error": null
+  },
+  {
+    "ticker": "ADP",
+    "company_name": "Automatic Data Processing Inc.",
+    "success": true,
+    "business_chars": 53892,
+    "risk_chars": 44059,
+    "error": null
+  },
+  {
+    "ticker": "AZO",
+    "company_name": "AutoZone Inc.",
+    "success": true,
+    "business_chars": 36046,
+    "risk_chars": 49041,
+    "error": null
+  },
+  {
+    "ticker": "AVB",
+    "company_name": "AvalonBay Communities Inc.",
+    "success": true,
+    "business_chars": 33741,
+    "risk_chars": 70393,
+    "error": null
+  },
+  {
+    "ticker": "AVY",
+    "company_name": "Avery Dennison Corporation",
+    "success": true,
+    "business_chars": 24046,
+    "risk_chars": 67201,
+    "error": null
+  },
+  {
+    "ticker": "AXON",
+    "company_name": "Axon Enterprise Inc.",
+    "success": true,
+    "business_chars": 49599,
+    "risk_chars": 126145,
+    "error": null
+  },
+  {
+    "ticker": "BKR",
+    "company_name": "Baker Hughes Company",
+    "success": true,
+    "business_chars": 63140,
+    "risk_chars": 66973,
+    "error": null
+  },
+  {
+    "ticker": "BALL",
+    "company_name": "Ball Corporation",
+    "success": true,
+    "business_chars": 33019,
+    "risk_chars": 32739,
+    "error": null
+  },
+  {
+    "ticker": "BAC",
+    "company_name": "Bank of America Corporation",
+    "success": true,
+    "business_chars": 38363,
+    "risk_chars": 118049,
+    "error": null
+  },
+  {
+    "ticker": "BAX",
+    "company_name": "Baxter International Inc.",
+    "success": true,
+    "business_chars": 37305,
+    "risk_chars": 123165,
+    "error": null
+  },
+  {
+    "ticker": "BDX",
+    "company_name": "Becton Dickinson and Company",
+    "success": true,
+    "business_chars": 48735,
+    "risk_chars": 73259,
+    "error": null
+  },
+  {
+    "ticker": "BBY",
+    "company_name": "Best Buy Co. Inc.",
+    "success": true,
+    "business_chars": 23037,
+    "risk_chars": 59166,
+    "error": null
+  },
+  {
+    "ticker": "TECH",
+    "company_name": "Bio-Techne Corporation",
+    "success": true,
+    "business_chars": 47228,
+    "risk_chars": 66297,
+    "error": null
+  },
+  {
+    "ticker": "BIIB",
+    "company_name": "Biogen Inc.",
+    "success": true,
+    "business_chars": 135508,
+    "risk_chars": 81275,
+    "error": null
+  },
+  {
+    "ticker": "BLK",
+    "company_name": "BlackRock Inc.",
+    "success": true,
+    "business_chars": 128900,
+    "risk_chars": 109835,
+    "error": null
+  },
+  {
+    "ticker": "BX",
+    "company_name": "Blackstone Inc.",
+    "success": true,
+    "business_chars": 71489,
+    "risk_chars": 280775,
+    "error": null
+  },
+  {
+    "ticker": "BK",
+    "company_name": "The Bank of New York Mellon Corporation",
+    "success": true,
+    "business_chars": 11706,
+    "risk_chars": 201,
+    "error": null
+  },
+  {
+    "ticker": "BA",
+    "company_name": "The Boeing Company",
+    "success": true,
+    "business_chars": 18140,
+    "risk_chars": 58496,
+    "error": null
+  },
+  {
+    "ticker": "BKNG",
+    "company_name": "Booking Holdings Inc.",
+    "success": true,
+    "business_chars": 26280,
+    "risk_chars": 96156,
+    "error": null
+  },
+  {
+    "ticker": "BWA",
+    "company_name": "BORGWARNER INC",
+    "success": true,
+    "business_chars": 38594,
+    "risk_chars": 51625,
+    "error": null
+  },
+  {
+    "ticker": "BSX",
+    "company_name": "Boston Scientific Corporation",
+    "success": true,
+    "business_chars": 68951,
+    "risk_chars": 79941,
+    "error": null
+  },
+  {
+    "ticker": "BMY",
+    "company_name": "Bristol-Myers Squibb Company",
+    "success": true,
+    "business_chars": 102054,
+    "risk_chars": 68675,
+    "error": null
+  },
+  {
+    "ticker": "AVGO",
+    "company_name": "Broadcom Inc.",
+    "success": true,
+    "business_chars": 46075,
+    "risk_chars": 91450,
+    "error": null
+  },
+  {
+    "ticker": "BR",
+    "company_name": "Broadridge Financial Solutions Inc.",
+    "success": true,
+    "business_chars": 67382,
+    "risk_chars": 49075,
+    "error": null
+  },
+  {
+    "ticker": "BRO",
+    "company_name": "Brown & Brown Inc.",
+    "success": true,
+    "business_chars": 37928,
+    "risk_chars": 74939,
+    "error": null
+  },
+  {
+    "ticker": "BLDR",
+    "company_name": "Builders FirstSource Inc.",
+    "success": true,
+    "business_chars": 43495,
+    "risk_chars": 64008,
+    "error": null
+  },
+  {
+    "ticker": "BG",
+    "company_name": "Bunge Global SA",
+    "success": true,
+    "business_chars": 58895,
+    "risk_chars": 96463,
+    "error": null
+  },
+  {
+    "ticker": "BXP",
+    "company_name": "Boston Properties Inc.",
+    "success": true,
+    "business_chars": 81445,
+    "risk_chars": 98442,
+    "error": null
+  },
+  {
+    "ticker": "CHRW",
+    "company_name": "C.H. Robinson Worldwide Inc.",
+    "success": true,
+    "business_chars": 59665,
+    "risk_chars": 35382,
+    "error": null
+  },
+  {
+    "ticker": "CDNS",
+    "company_name": "Cadence Design Systems Inc.",
+    "success": true,
+    "business_chars": 54302,
+    "risk_chars": 110400,
+    "error": null
+  },
+  {
+    "ticker": "CZR",
+    "company_name": "Caesars Entertainment Inc.",
+    "success": true,
+    "business_chars": 53543,
+    "risk_chars": 74636,
+    "error": null
+  },
+  {
+    "ticker": "CPT",
+    "company_name": "Camden Property Trust",
+    "success": true,
+    "business_chars": 11447,
+    "risk_chars": 25348,
+    "error": null
+  },
+  {
+    "ticker": "CPB",
+    "company_name": "Campbell Soup Company",
+    "success": true,
+    "business_chars": 17357,
+    "risk_chars": 49505,
+    "error": null
+  },
+  {
+    "ticker": "COF",
+    "company_name": "Capital One Financial Corporation",
+    "success": true,
+    "business_chars": 86348,
+    "risk_chars": 134798,
+    "error": null
+  },
+  {
+    "ticker": "CAH",
+    "company_name": "Cardinal Health Inc.",
+    "success": true,
+    "business_chars": 168,
+    "risk_chars": 52134,
+    "error": null
+  },
+  {
+    "ticker": "KMX",
+    "company_name": "CarMax Inc.",
+    "success": true,
+    "business_chars": 37873,
+    "risk_chars": 41719,
+    "error": null
+  },
+  {
+    "ticker": "CCL",
+    "company_name": "Carnival Corporation & plc",
+    "success": true,
+    "business_chars": 15339,
+    "risk_chars": 29790,
+    "error": null
+  },
+  {
+    "ticker": "CARR",
+    "company_name": "Carrier Global Corporation",
+    "success": true,
+    "business_chars": 26203,
+    "risk_chars": 88985,
+    "error": null
+  },
+  {
+    "ticker": "CAT",
+    "company_name": "Caterpillar Inc.",
+    "success": true,
+    "business_chars": 40623,
+    "risk_chars": 54492,
+    "error": null
+  },
+  {
+    "ticker": "CBOE",
+    "company_name": "Cboe Global Markets Inc.",
+    "success": true,
+    "business_chars": 108288,
+    "risk_chars": 115800,
+    "error": null
+  },
+  {
+    "ticker": "CBRE",
+    "company_name": "CBRE Group Inc.",
+    "success": true,
+    "business_chars": 30051,
+    "risk_chars": 73560,
+    "error": null
+  },
+  {
+    "ticker": "CDW",
+    "company_name": "CDW Corporation",
+    "success": true,
+    "business_chars": 27412,
+    "risk_chars": 62048,
+    "error": null
+  },
+  {
+    "ticker": "CE",
+    "company_name": "Celanese Corporation",
+    "success": true,
+    "business_chars": 53308,
+    "risk_chars": 74192,
+    "error": null
+  },
+  {
+    "ticker": "COR",
+    "company_name": "Cencora Inc.",
+    "success": true,
+    "business_chars": 38360,
+    "risk_chars": 93962,
+    "error": null
+  },
+  {
+    "ticker": "CNC",
+    "company_name": "Centene Corporation",
+    "success": true,
+    "business_chars": 76901,
+    "risk_chars": 100274,
+    "error": null
+  },
+  {
+    "ticker": "CNP",
+    "company_name": "CenterPoint Energy Inc.",
+    "success": true,
+    "business_chars": 85928,
+    "risk_chars": 153078,
+    "error": null
+  },
+  {
+    "ticker": "CF",
+    "company_name": "CF Industries Holdings Inc.",
+    "success": true,
+    "business_chars": 50905,
+    "risk_chars": 94476,
+    "error": null
+  },
+  {
+    "ticker": "CRL",
+    "company_name": "CHARLES RIVER LABORATORIES INTERNATIONAL, INC.",
+    "success": true,
+    "business_chars": 102660,
+    "risk_chars": 106828,
+    "error": null
+  },
+  {
+    "ticker": "SCHW",
+    "company_name": "The Charles Schwab Corporation",
+    "success": true,
+    "business_chars": 59852,
+    "risk_chars": 47127,
+    "error": null
+  },
+  {
+    "ticker": "CHTR",
+    "company_name": "Charter Communications Inc.",
+    "success": true,
+    "business_chars": 86965,
+    "risk_chars": 57283,
+    "error": null
+  },
+  {
+    "ticker": "CVX",
+    "company_name": "Chevron Corporation",
+    "success": true,
+    "business_chars": 79247,
+    "risk_chars": 38564,
+    "error": null
+  },
+  {
+    "ticker": "CMG",
+    "company_name": "Chipotle Mexican Grill Inc.",
+    "success": true,
+    "business_chars": 23507,
+    "risk_chars": 59326,
+    "error": null
+  },
+  {
+    "ticker": "CB",
+    "company_name": "Chubb Limited",
+    "success": true,
+    "business_chars": 99905,
+    "risk_chars": 72165,
+    "error": null
+  },
+  {
+    "ticker": "CHD",
+    "company_name": "Church & Dwight Co. Inc.",
+    "success": true,
+    "business_chars": 54939,
+    "risk_chars": 95566,
+    "error": null
+  },
+  {
+    "ticker": "CI",
+    "company_name": "The Cigna Group",
+    "success": true,
+    "business_chars": 96454,
+    "risk_chars": 89221,
+    "error": null
+  },
+  {
+    "ticker": "CINF",
+    "company_name": "Cincinnati Financial Corporation",
+    "success": true,
+    "business_chars": 92140,
+    "risk_chars": 56534,
+    "error": null
+  },
+  {
+    "ticker": "CTAS",
+    "company_name": "CINTAS CORP",
+    "success": true,
+    "business_chars": 17882,
+    "risk_chars": 34189,
+    "error": null
+  },
+  {
+    "ticker": "CSCO",
+    "company_name": "Cisco Systems Inc.",
+    "success": true,
+    "business_chars": 48635,
+    "risk_chars": 90219,
+    "error": null
+  },
+  {
+    "ticker": "C",
+    "company_name": "Citigroup Inc.",
+    "success": true,
+    "business_chars": 0,
+    "risk_chars": 0,
+    "error": null
+  },
+  {
+    "ticker": "CFG",
+    "company_name": "Citizens Financial Group Inc.",
+    "success": true,
+    "business_chars": 74685,
+    "risk_chars": 62647,
+    "error": null
+  },
+  {
+    "ticker": "CLX",
+    "company_name": "The Clorox Company",
+    "success": true,
+    "business_chars": 25432,
+    "risk_chars": 83376,
+    "error": null
+  },
+  {
+    "ticker": "CME",
+    "company_name": "CME Group Inc.",
+    "success": true,
+    "business_chars": 63351,
+    "risk_chars": 59287,
+    "error": null
+  },
+  {
+    "ticker": "CMS",
+    "company_name": "CMS Energy Corporation",
+    "success": true,
+    "business_chars": 51380,
+    "risk_chars": 43994,
+    "error": null
+  },
+  {
+    "ticker": "KO",
+    "company_name": "The Coca-Cola Company",
+    "success": true,
+    "business_chars": 56303,
+    "risk_chars": 91453,
+    "error": null
+  },
+  {
+    "ticker": "CTSH",
+    "company_name": "Cognizant Technology Solutions Corporation",
+    "success": true,
+    "business_chars": 37901,
+    "risk_chars": 63828,
+    "error": null
+  },
+  {
+    "ticker": "CL",
+    "company_name": "Colgate-Palmolive Company",
+    "success": true,
+    "business_chars": 22394,
+    "risk_chars": 58468,
+    "error": null
+  },
+  {
+    "ticker": "CMCSA",
+    "company_name": "Comcast Corporation",
+    "success": true,
+    "business_chars": 80475,
+    "risk_chars": 45767,
+    "error": null
+  },
+  {
+    "ticker": "CAG",
+    "company_name": "Conagra Brands Inc.",
+    "success": true,
+    "business_chars": 28103,
+    "risk_chars": 68960,
+    "error": null
+  },
+  {
+    "ticker": "COP",
+    "company_name": "ConocoPhillips",
+    "success": true,
+    "business_chars": 47995,
+    "risk_chars": 47441,
+    "error": null
+  },
+  {
+    "ticker": "ED",
+    "company_name": "Consolidated Edison Inc.",
+    "success": true,
+    "business_chars": 136792,
+    "risk_chars": 23455,
+    "error": null
+  },
+  {
+    "ticker": "STZ",
+    "company_name": "Constellation Brands Inc.",
+    "success": true,
+    "business_chars": 46437,
+    "risk_chars": 76145,
+    "error": null
+  },
+  {
+    "ticker": "CEG",
+    "company_name": "Constellation Energy Corporation",
+    "success": true,
+    "business_chars": 81747,
+    "risk_chars": 72469,
+    "error": null
+  },
+  {
+    "ticker": "COO",
+    "company_name": "The Cooper Companies Inc.",
+    "success": true,
+    "business_chars": 60075,
+    "risk_chars": 116429,
+    "error": null
+  },
+  {
+    "ticker": "CPRT",
+    "company_name": "Copart Inc.",
+    "success": true,
+    "business_chars": 59118,
+    "risk_chars": 70146,
+    "error": null
+  },
+  {
+    "ticker": "GLW",
+    "company_name": "Corning Incorporated",
+    "success": true,
+    "business_chars": 46320,
+    "risk_chars": 33595,
+    "error": null
+  },
+  {
+    "ticker": "CPAY",
+    "company_name": "Corpay Inc.",
+    "success": true,
+    "business_chars": 67617,
+    "risk_chars": 4375,
+    "error": null
+  },
+  {
+    "ticker": "CTVA",
+    "company_name": "Corteva Inc.",
+    "success": true,
+    "business_chars": 37254,
+    "risk_chars": 66354,
+    "error": null
+  },
+  {
+    "ticker": "CSGP",
+    "company_name": "CoStar Group Inc.",
+    "success": true,
+    "business_chars": 30731,
+    "risk_chars": 96457,
+    "error": null
+  },
+  {
+    "ticker": "COST",
+    "company_name": "Costco Wholesale Corporation",
+    "success": true,
+    "business_chars": 20979,
+    "risk_chars": 42535,
+    "error": null
+  },
+  {
+    "ticker": "CTRA",
+    "company_name": "Coterra Energy Inc.",
+    "success": true,
+    "business_chars": 65377,
+    "risk_chars": 63421,
+    "error": null
+  },
+  {
+    "ticker": "CRWD",
+    "company_name": "CrowdStrike Holdings Inc.",
+    "success": true,
+    "business_chars": 77399,
+    "risk_chars": 178324,
+    "error": null
+  },
+  {
+    "ticker": "CCI",
+    "company_name": "Crown Castle Inc.",
+    "success": true,
+    "business_chars": 39946,
+    "risk_chars": 92611,
+    "error": null
+  },
+  {
+    "ticker": "CSX",
+    "company_name": "CSX Corporation",
+    "success": true,
+    "business_chars": 15397,
+    "risk_chars": 24760,
+    "error": null
+  },
+  {
+    "ticker": "CMI",
+    "company_name": "Cummins Inc.",
+    "success": true,
+    "business_chars": 58877,
+    "risk_chars": 49087,
+    "error": null
+  },
+  {
+    "ticker": "CVS",
+    "company_name": "CVS Health Corporation",
+    "success": true,
+    "business_chars": 187884,
+    "risk_chars": 155687,
+    "error": null
+  },
+  {
+    "ticker": "DHR",
+    "company_name": "Danaher Corporation",
+    "success": true,
+    "business_chars": 57917,
+    "risk_chars": 99785,
+    "error": null
+  },
+  {
+    "ticker": "DRI",
+    "company_name": "Darden Restaurants Inc.",
+    "success": true,
+    "business_chars": 66161,
+    "risk_chars": 66673,
+    "error": null
+  },
+  {
+    "ticker": "DVA",
+    "company_name": "DaVita Inc.",
+    "success": true,
+    "business_chars": 107801,
+    "risk_chars": 173842,
+    "error": null
+  },
+  {
+    "ticker": "DAY",
+    "company_name": "Dayforce Inc.",
+    "success": true,
+    "business_chars": 23053,
+    "risk_chars": 102658,
+    "error": null
+  },
+  {
+    "ticker": "DECK",
+    "company_name": "Deckers Outdoor Corporation",
+    "success": true,
+    "business_chars": 37752,
+    "risk_chars": 78000,
+    "error": null
+  },
+  {
+    "ticker": "DE",
+    "company_name": "Deere & Company",
+    "success": true,
+    "business_chars": 56264,
+    "risk_chars": 62191,
+    "error": null
+  },
+  {
+    "ticker": "DELL",
+    "company_name": "Dell Technologies Inc.",
+    "success": true,
+    "business_chars": 53194,
+    "risk_chars": 71492,
+    "error": null
+  },
+  {
+    "ticker": "DAL",
+    "company_name": "Delta Air Lines Inc.",
+    "success": true,
+    "business_chars": 65778,
+    "risk_chars": 50083,
+    "error": null
+  },
+  {
+    "ticker": "DVN",
+    "company_name": "Devon Energy Corporation",
+    "success": true,
+    "business_chars": 41685,
+    "risk_chars": 52884,
+    "error": null
+  },
+  {
+    "ticker": "DXCM",
+    "company_name": "DexCom Inc.",
+    "success": true,
+    "business_chars": 103420,
+    "risk_chars": 220797,
+    "error": null
+  },
+  {
+    "ticker": "FANG",
+    "company_name": "Diamondback Energy Inc.",
+    "success": true,
+    "business_chars": 103550,
+    "risk_chars": 113730,
+    "error": null
+  },
+  {
+    "ticker": "DLR",
+    "company_name": "Digital Realty Trust Inc.",
+    "success": true,
+    "business_chars": 51220,
+    "risk_chars": 157925,
+    "error": null
+  },
+  {
+    "ticker": "DG",
+    "company_name": "Dollar General Corporation",
+    "success": true,
+    "business_chars": 24602,
+    "risk_chars": 59583,
+    "error": null
+  },
+  {
+    "ticker": "DLTR",
+    "company_name": "Dollar Tree Inc.",
+    "success": true,
+    "business_chars": 21017,
+    "risk_chars": 76819,
+    "error": null
+  },
+  {
+    "ticker": "D",
+    "company_name": "Dominion Energy Inc.",
+    "success": true,
+    "business_chars": 117263,
+    "risk_chars": 67637,
+    "error": null
+  },
+  {
+    "ticker": "DPZ",
+    "company_name": "Domino's Pizza Inc.",
+    "success": true,
+    "business_chars": 49182,
+    "risk_chars": 79810,
+    "error": null
+  },
+  {
+    "ticker": "DOV",
+    "company_name": "Dover Corporation",
+    "success": true,
+    "business_chars": 56989,
+    "risk_chars": 30171,
+    "error": null
+  },
+  {
+    "ticker": "DOW",
+    "company_name": "Dow Inc.",
+    "success": true,
+    "business_chars": 61135,
+    "risk_chars": 32009,
+    "error": null
+  },
+  {
+    "ticker": "DHI",
+    "company_name": "D.R. Horton Inc.",
+    "success": true,
+    "business_chars": 42789,
+    "risk_chars": 65259,
+    "error": null
+  },
+  {
+    "ticker": "DTE",
+    "company_name": "DTE Energy Company",
+    "success": true,
+    "business_chars": 49099,
+    "risk_chars": 33102,
+    "error": null
+  },
+  {
+    "ticker": "DUK",
+    "company_name": "Duke Energy Corporation",
+    "success": true,
+    "business_chars": 74678,
+    "risk_chars": 68039,
+    "error": null
+  },
+  {
+    "ticker": "DD",
+    "company_name": "DuPont de Nemours Inc.",
+    "success": true,
+    "business_chars": 38919,
+    "risk_chars": 67299,
+    "error": null
+  },
+  {
+    "ticker": "EMN",
+    "company_name": "Eastman Chemical Company",
+    "success": true,
+    "business_chars": 66707,
+    "risk_chars": 30735,
+    "error": null
+  },
+  {
+    "ticker": "ETN",
+    "company_name": "Eaton Corporation plc",
+    "success": true,
+    "business_chars": 11750,
+    "risk_chars": 14278,
+    "error": null
+  },
+  {
+    "ticker": "EBAY",
+    "company_name": "eBay Inc.",
+    "success": true,
+    "business_chars": 28088,
+    "risk_chars": 124288,
+    "error": null
+  },
+  {
+    "ticker": "ECL",
+    "company_name": "Ecolab Inc.",
+    "success": true,
+    "business_chars": 73004,
+    "risk_chars": 42508,
+    "error": null
+  },
+  {
+    "ticker": "EIX",
+    "company_name": "Edison International",
+    "success": true,
+    "business_chars": 36,
+    "risk_chars": 36705,
+    "error": null
+  },
+  {
+    "ticker": "EW",
+    "company_name": "Edwards Lifesciences Corporation",
+    "success": true,
+    "business_chars": 48863,
+    "risk_chars": 47331,
+    "error": null
+  },
+  {
+    "ticker": "EA",
+    "company_name": "Electronic Arts Inc.",
+    "success": true,
+    "business_chars": 18508,
+    "risk_chars": 49972,
+    "error": null
+  },
+  {
+    "ticker": "ELV",
+    "company_name": "Elevance Health Inc.",
+    "success": true,
+    "business_chars": 99108,
+    "risk_chars": 90249,
+    "error": null
+  },
+  {
+    "ticker": "EMR",
+    "company_name": "Emerson Electric Co.",
+    "success": true,
+    "business_chars": 19926,
+    "risk_chars": 28148,
+    "error": null
+  },
+  {
+    "ticker": "ENPH",
+    "company_name": "Enphase Energy Inc.",
+    "success": true,
+    "business_chars": 45123,
+    "risk_chars": 139419,
+    "error": null
+  },
+  {
+    "ticker": "ETR",
+    "company_name": "Entergy Corporation",
+    "success": true,
+    "business_chars": 198400,
+    "risk_chars": 470979,
+    "error": null
+  },
+  {
+    "ticker": "EOG",
+    "company_name": "EOG Resources Inc.",
+    "success": true,
+    "business_chars": 58942,
+    "risk_chars": 71090,
+    "error": null
+  },
+  {
+    "ticker": "EPAM",
+    "company_name": "EPAM Systems Inc.",
+    "success": true,
+    "business_chars": 38239,
+    "risk_chars": 75805,
+    "error": null
+  },
+  {
+    "ticker": "EQT",
+    "company_name": "EQT Corporation",
+    "success": true,
+    "business_chars": 117405,
+    "risk_chars": 132135,
+    "error": null
+  },
+  {
+    "ticker": "EFX",
+    "company_name": "EQUIFAX INC",
+    "success": true,
+    "business_chars": 61446,
+    "risk_chars": 62383,
+    "error": null
+  },
+  {
+    "ticker": "EQIX",
+    "company_name": "Equinix Inc.",
+    "success": true,
+    "business_chars": 40404,
+    "risk_chars": 130665,
+    "error": null
+  },
+  {
+    "ticker": "EQR",
+    "company_name": "Equity Residential",
+    "success": true,
+    "business_chars": 27613,
+    "risk_chars": 61739,
+    "error": null
+  },
+  {
+    "ticker": "ERIE",
+    "company_name": "Erie Indemnity Company",
+    "success": true,
+    "business_chars": 18980,
+    "risk_chars": 38006,
+    "error": null
+  },
+  {
+    "ticker": "ESS",
+    "company_name": "Essex Property Trust Inc.",
+    "success": true,
+    "business_chars": 26896,
+    "risk_chars": 90222,
+    "error": null
+  },
+  {
+    "ticker": "EL",
+    "company_name": "The Est\u00e9e Lauder Companies Inc.",
+    "success": true,
+    "business_chars": 49550,
+    "risk_chars": 37723,
+    "error": null
+  },
+  {
+    "ticker": "EG",
+    "company_name": "Everest Group Ltd.",
+    "success": true,
+    "business_chars": 87096,
+    "risk_chars": 64628,
+    "error": null
+  },
+  {
+    "ticker": "EVRG",
+    "company_name": "Evergy Inc.",
+    "success": true,
+    "business_chars": 31997,
+    "risk_chars": 68861,
+    "error": null
+  },
+  {
+    "ticker": "ES",
+    "company_name": "Eversource Energy",
+    "success": true,
+    "business_chars": 84870,
+    "risk_chars": 41844,
+    "error": null
+  },
+  {
+    "ticker": "EXC",
+    "company_name": "Exelon Corporation",
+    "success": true,
+    "business_chars": 51789,
+    "risk_chars": 47387,
+    "error": null
+  },
+  {
+    "ticker": "EXPE",
+    "company_name": "Expedia Group Inc.",
+    "success": true,
+    "business_chars": 41900,
+    "risk_chars": 84436,
+    "error": null
+  },
+  {
+    "ticker": "EXPD",
+    "company_name": "Expeditors International of Washington Inc.",
+    "success": true,
+    "business_chars": 60280,
+    "risk_chars": 29597,
+    "error": null
+  },
+  {
+    "ticker": "EXR",
+    "company_name": "Extra Space Storage Inc.",
+    "success": true,
+    "business_chars": 20874,
+    "risk_chars": 47325,
+    "error": null
+  },
+  {
+    "ticker": "XOM",
+    "company_name": "Exxon Mobil Corporation",
+    "success": true,
+    "business_chars": 7340,
+    "risk_chars": 32714,
+    "error": null
+  },
+  {
+    "ticker": "FFIV",
+    "company_name": "F5 Inc.",
+    "success": true,
+    "business_chars": 43270,
+    "risk_chars": 80422,
+    "error": null
+  },
+  {
+    "ticker": "FDS",
+    "company_name": "FactSet Research Systems Inc.",
+    "success": true,
+    "business_chars": 37976,
+    "risk_chars": 53340,
+    "error": null
+  },
+  {
+    "ticker": "FICO",
+    "company_name": "Fair Isaac Corporation",
+    "success": true,
+    "business_chars": 67614,
+    "risk_chars": 72117,
+    "error": null
+  },
+  {
+    "ticker": "FAST",
+    "company_name": "Fastenal Company",
+    "success": true,
+    "business_chars": 80735,
+    "risk_chars": 49007,
+    "error": null
+  },
+  {
+    "ticker": "FRT",
+    "company_name": "Federal Realty Investment Trust",
+    "success": true,
+    "business_chars": 20567,
+    "risk_chars": 59162,
+    "error": null
+  },
+  {
+    "ticker": "FDX",
+    "company_name": "FedEx Corporation",
+    "success": true,
+    "business_chars": 111005,
+    "risk_chars": 90038,
+    "error": null
+  },
+  {
+    "ticker": "FIS",
+    "company_name": "Fidelity National Information Services Inc.",
+    "success": true,
+    "business_chars": 54360,
+    "risk_chars": 81217,
+    "error": null
+  },
+  {
+    "ticker": "FITB",
+    "company_name": "Fifth Third Bancorp",
+    "success": true,
+    "business_chars": 53218,
+    "risk_chars": 95175,
+    "error": null
+  },
+  {
+    "ticker": "FSLR",
+    "company_name": "First Solar Inc.",
+    "success": true,
+    "business_chars": 62697,
+    "risk_chars": 115471,
+    "error": null
+  },
+  {
+    "ticker": "FE",
+    "company_name": "FirstEnergy Corp.",
+    "success": true,
+    "business_chars": 34273,
+    "risk_chars": 95409,
+    "error": null
+  },
+  {
+    "ticker": "FMC",
+    "company_name": "FMC Corporation",
+    "success": true,
+    "business_chars": 38191,
+    "risk_chars": 39208,
+    "error": null
+  },
+  {
+    "ticker": "F",
+    "company_name": "FORD MOTOR CO",
+    "success": true,
+    "business_chars": 75241,
+    "risk_chars": 88033,
+    "error": null
+  },
+  {
+    "ticker": "FTNT",
+    "company_name": "Fortinet Inc.",
+    "success": true,
+    "business_chars": 42104,
+    "risk_chars": 197821,
+    "error": null
+  },
+  {
+    "ticker": "FTV",
+    "company_name": "Fortive Corporation",
+    "success": true,
+    "business_chars": 39001,
+    "risk_chars": 72965,
+    "error": null
+  },
+  {
+    "ticker": "FOXA",
+    "company_name": "Fox Corporation",
+    "success": true,
+    "business_chars": 75175,
+    "risk_chars": 64195,
+    "error": null
+  },
+  {
+    "ticker": "BEN",
+    "company_name": "Franklin Resources Inc.",
+    "success": true,
+    "business_chars": 64259,
+    "risk_chars": 60463,
+    "error": null
+  },
+  {
+    "ticker": "FCX",
+    "company_name": "Freeport-McMoRan Inc.",
+    "success": true,
+    "business_chars": 173388,
+    "risk_chars": 128149,
+    "error": null
+  },
+  {
+    "ticker": "GRMN",
+    "company_name": "Garmin Ltd.",
+    "success": true,
+    "business_chars": 41277,
+    "risk_chars": 60275,
+    "error": null
+  },
+  {
+    "ticker": "IT",
+    "company_name": "Gartner Inc.",
+    "success": true,
+    "business_chars": 22206,
+    "risk_chars": 52248,
+    "error": null
+  },
+  {
+    "ticker": "GE",
+    "company_name": "GE Aerospace",
+    "success": true,
+    "business_chars": 35,
+    "risk_chars": 29,
+    "error": null
+  },
+  {
+    "ticker": "GEHC",
+    "company_name": "GE HealthCare Technologies Inc.",
+    "success": true,
+    "business_chars": 57409,
+    "risk_chars": 136319,
+    "error": null
+  },
+  {
+    "ticker": "GEV",
+    "company_name": "GE Vernova Inc.",
+    "success": true,
+    "business_chars": 45563,
+    "risk_chars": 178444,
+    "error": null
+  },
+  {
+    "ticker": "GEN",
+    "company_name": "Gen Digital Inc.",
+    "success": true,
+    "business_chars": 30864,
+    "risk_chars": 134268,
+    "error": null
+  },
+  {
+    "ticker": "GNRC",
+    "company_name": "Generac Holdings Inc.",
+    "success": true,
+    "business_chars": 85073,
+    "risk_chars": 66132,
+    "error": null
+  },
+  {
+    "ticker": "GD",
+    "company_name": "General Dynamics Corporation",
+    "success": true,
+    "business_chars": 54453,
+    "risk_chars": 23343,
+    "error": null
+  },
+  {
+    "ticker": "GIS",
+    "company_name": "General Mills Inc.",
+    "success": true,
+    "business_chars": 37279,
+    "risk_chars": 48572,
+    "error": null
+  },
+  {
+    "ticker": "GM",
+    "company_name": "General Motors Co",
+    "success": true,
+    "business_chars": 51140,
+    "risk_chars": 66901,
+    "error": null
+  },
+  {
+    "ticker": "GPC",
+    "company_name": "GENUINE PARTS CO",
+    "success": true,
+    "business_chars": 33233,
+    "risk_chars": 42677,
+    "error": null
+  },
+  {
+    "ticker": "GILD",
+    "company_name": "Gilead Sciences Inc.",
+    "success": true,
+    "business_chars": 63994,
+    "risk_chars": 82101,
+    "error": null
+  },
+  {
+    "ticker": "GPN",
+    "company_name": "Global Payments Inc.",
+    "success": true,
+    "business_chars": 50989,
+    "risk_chars": 84341,
+    "error": null
+  },
+  {
+    "ticker": "GL",
+    "company_name": "Globe Life Inc.",
+    "success": true,
+    "business_chars": 20193,
+    "risk_chars": 35478,
+    "error": null
+  },
+  {
+    "ticker": "GDDY",
+    "company_name": "GoDaddy Inc.",
+    "success": true,
+    "business_chars": 83587,
+    "risk_chars": 174566,
+    "error": null
+  },
+  {
+    "ticker": "GS",
+    "company_name": "The Goldman Sachs Group Inc.",
+    "success": true,
+    "business_chars": 156639,
+    "risk_chars": 146732,
+    "error": null
+  },
+  {
+    "ticker": "HAL",
+    "company_name": "Halliburton Company",
+    "success": true,
+    "business_chars": 81876,
+    "risk_chars": 0,
+    "error": null
+  },
+  {
+    "ticker": "HIG",
+    "company_name": "The Hartford Financial Services Group Inc.",
+    "success": true,
+    "business_chars": 65315,
+    "risk_chars": 81870,
+    "error": null
+  },
+  {
+    "ticker": "HAS",
+    "company_name": "Hasbro Inc.",
+    "success": true,
+    "business_chars": 47385,
+    "risk_chars": 65146,
+    "error": null
+  },
+  {
+    "ticker": "HCA",
+    "company_name": "HCA Healthcare Inc.",
+    "success": true,
+    "business_chars": 159994,
+    "risk_chars": 106951,
+    "error": null
+  },
+  {
+    "ticker": "DOC",
+    "company_name": "Healthpeak Properties Inc.",
+    "success": true,
+    "business_chars": 51102,
+    "risk_chars": 128115,
+    "error": null
+  },
+  {
+    "ticker": "HSIC",
+    "company_name": "Henry Schein Inc.",
+    "success": true,
+    "business_chars": 119774,
+    "risk_chars": 78108,
+    "error": null
+  },
+  {
+    "ticker": "HSY",
+    "company_name": "The Hershey Company",
+    "success": true,
+    "business_chars": 27421,
+    "risk_chars": 33481,
+    "error": null
+  },
+  {
+    "ticker": "HPE",
+    "company_name": "Hewlett Packard Enterprise Company",
+    "success": true,
+    "business_chars": 75605,
+    "risk_chars": 140400,
+    "error": null
+  },
+  {
+    "ticker": "HLT",
+    "company_name": "Hilton Worldwide Holdings Inc.",
+    "success": true,
+    "business_chars": 53854,
+    "risk_chars": 91344,
+    "error": null
+  },
+  {
+    "ticker": "HOLX",
+    "company_name": "Hologic Inc.",
+    "success": true,
+    "business_chars": 70714,
+    "risk_chars": 85076,
+    "error": null
+  },
+  {
+    "ticker": "HD",
+    "company_name": "The Home Depot Inc.",
+    "success": true,
+    "business_chars": 40953,
+    "risk_chars": 73392,
+    "error": null
+  },
+  {
+    "ticker": "HON",
+    "company_name": "Honeywell International Inc.",
+    "success": true,
+    "business_chars": 8932,
+    "risk_chars": 27,
+    "error": null
+  },
+  {
+    "ticker": "HRL",
+    "company_name": "Hormel Foods Corporation",
+    "success": true,
+    "business_chars": 17851,
+    "risk_chars": 45184,
+    "error": null
+  },
+  {
+    "ticker": "HST",
+    "company_name": "Host Hotels & Resorts Inc.",
+    "success": true,
+    "business_chars": 64427,
+    "risk_chars": 77261,
+    "error": null
+  },
+  {
+    "ticker": "HWM",
+    "company_name": "Howmet Aerospace Inc.",
+    "success": true,
+    "business_chars": 33273,
+    "risk_chars": 41351,
+    "error": null
+  },
+  {
+    "ticker": "HPQ",
+    "company_name": "HP Inc.",
+    "success": true,
+    "business_chars": 27532,
+    "risk_chars": 99056,
+    "error": null
+  },
+  {
+    "ticker": "HUBB",
+    "company_name": "Hubbell Incorporated",
+    "success": true,
+    "business_chars": 21076,
+    "risk_chars": 37705,
+    "error": null
+  },
+  {
+    "ticker": "HUM",
+    "company_name": "Humana Inc.",
+    "success": true,
+    "business_chars": 58698,
+    "risk_chars": 72216,
+    "error": null
+  },
+  {
+    "ticker": "HBAN",
+    "company_name": "Huntington Bancshares Incorporated",
+    "success": true,
+    "business_chars": 87111,
+    "risk_chars": 71628,
+    "error": null
+  },
+  {
+    "ticker": "HII",
+    "company_name": "Huntington Ingalls Industries Inc.",
+    "success": true,
+    "business_chars": 46448,
+    "risk_chars": 88982,
+    "error": null
+  },
+  {
+    "ticker": "IBM",
+    "company_name": "International Business Machines Corporation",
+    "success": true,
+    "business_chars": 10541,
+    "risk_chars": 37141,
+    "error": null
+  },
+  {
+    "ticker": "IEX",
+    "company_name": "IDEX Corporation",
+    "success": true,
+    "business_chars": 45204,
+    "risk_chars": 36927,
+    "error": null
+  },
+  {
+    "ticker": "IDXX",
+    "company_name": "IDEXX Laboratories Inc.",
+    "success": true,
+    "business_chars": 59986,
+    "risk_chars": 87120,
+    "error": null
+  },
+  {
+    "ticker": "ITW",
+    "company_name": "Illinois Tool Works Inc.",
+    "success": true,
+    "business_chars": 30232,
+    "risk_chars": 25830,
+    "error": null
+  },
+  {
+    "ticker": "INCY",
+    "company_name": "Incyte Corporation",
+    "success": true,
+    "business_chars": 130076,
+    "risk_chars": 133990,
+    "error": null
+  },
+  {
+    "ticker": "IR",
+    "company_name": "Ingersoll Rand Inc.",
+    "success": true,
+    "business_chars": 37041,
+    "risk_chars": 50623,
+    "error": null
+  },
+  {
+    "ticker": "PODD",
+    "company_name": "Insulet Corporation",
+    "success": true,
+    "business_chars": 62932,
+    "risk_chars": 69515,
+    "error": null
+  },
+  {
+    "ticker": "INTC",
+    "company_name": "Intel Corporation",
+    "success": true,
+    "business_chars": 165,
+    "risk_chars": 39,
+    "error": null
+  },
+  {
+    "ticker": "ICE",
+    "company_name": "Intercontinental Exchange Inc.",
+    "success": true,
+    "business_chars": 193573,
+    "risk_chars": 119671,
+    "error": null
+  },
+  {
+    "ticker": "IFF",
+    "company_name": "International Flavors & Fragrances Inc.",
+    "success": true,
+    "business_chars": 44696,
+    "risk_chars": 103632,
+    "error": null
+  },
+  {
+    "ticker": "IP",
+    "company_name": "International Paper Company",
+    "success": true,
+    "business_chars": 56419,
+    "risk_chars": 91026,
+    "error": null
+  },
+  {
+    "ticker": "INTU",
+    "company_name": "Intuit Inc.",
+    "success": true,
+    "business_chars": 56076,
+    "risk_chars": 87214,
+    "error": null
+  },
+  {
+    "ticker": "ISRG",
+    "company_name": "Intuitive Surgical Inc.",
+    "success": true,
+    "business_chars": 115689,
+    "risk_chars": 189573,
+    "error": null
+  },
+  {
+    "ticker": "IVZ",
+    "company_name": "Invesco Ltd.",
+    "success": true,
+    "business_chars": 19477,
+    "risk_chars": 87654,
+    "error": null
+  },
+  {
+    "ticker": "INVH",
+    "company_name": "Invitation Homes Inc.",
+    "success": true,
+    "business_chars": 56434,
+    "risk_chars": 153825,
+    "error": null
+  },
+  {
+    "ticker": "IQV",
+    "company_name": "IQVIA Holdings Inc.",
+    "success": true,
+    "business_chars": 68844,
+    "risk_chars": 123793,
+    "error": null
+  },
+  {
+    "ticker": "IRM",
+    "company_name": "Iron Mountain Incorporated",
+    "success": true,
+    "business_chars": 29513,
+    "risk_chars": 66968,
+    "error": null
+  },
+  {
+    "ticker": "JBHT",
+    "company_name": "J.B. Hunt Transport Services Inc.",
+    "success": true,
+    "business_chars": 23422,
+    "risk_chars": 20207,
+    "error": null
+  },
+  {
+    "ticker": "JBL",
+    "company_name": "Jabil Inc.",
+    "success": true,
+    "business_chars": 39824,
+    "risk_chars": 72867,
+    "error": null
+  },
+  {
+    "ticker": "JKHY",
+    "company_name": "Jack Henry & Associates Inc.",
+    "success": true,
+    "business_chars": 47655,
+    "risk_chars": 36888,
+    "error": null
+  },
+  {
+    "ticker": "J",
+    "company_name": "JACOBS SOLUTIONS INC.",
+    "success": true,
+    "business_chars": 40339,
+    "risk_chars": 153134,
+    "error": null
+  },
+  {
+    "ticker": "JNJ",
+    "company_name": "Johnson & Johnson",
+    "success": true,
+    "business_chars": 32881,
+    "risk_chars": 42183,
+    "error": null
+  },
+  {
+    "ticker": "JCI",
+    "company_name": "Johnson Controls International plc",
+    "success": true,
+    "business_chars": 38334,
+    "risk_chars": 80820,
+    "error": null
+  },
+  {
+    "ticker": "JPM",
+    "company_name": "JPMorgan Chase & Co.",
+    "success": true,
+    "business_chars": 42337,
+    "risk_chars": 142492,
+    "error": null
+  },
+  {
+    "ticker": "KVUE",
+    "company_name": "Kenvue Inc.",
+    "success": true,
+    "business_chars": 59086,
+    "risk_chars": 177320,
+    "error": null
+  },
+  {
+    "ticker": "KDP",
+    "company_name": "Keurig Dr Pepper Inc.",
+    "success": true,
+    "business_chars": 32521,
+    "risk_chars": 66054,
+    "error": null
+  },
+  {
+    "ticker": "KEY",
+    "company_name": "KeyCorp",
+    "success": true,
+    "business_chars": 85652,
+    "risk_chars": 95009,
+    "error": null
+  },
+  {
+    "ticker": "KEYS",
+    "company_name": "Keysight Technologies Inc.",
+    "success": true,
+    "business_chars": 56049,
+    "risk_chars": 80341,
+    "error": null
+  },
+  {
+    "ticker": "KMB",
+    "company_name": "Kimberly-Clark Corporation",
+    "success": true,
+    "business_chars": 17650,
+    "risk_chars": 37429,
+    "error": null
+  },
+  {
+    "ticker": "KIM",
+    "company_name": "Kimco Realty Corporation",
+    "success": true,
+    "business_chars": 30820,
+    "risk_chars": 70069,
+    "error": null
+  },
+  {
+    "ticker": "KMI",
+    "company_name": "Kinder Morgan Inc.",
+    "success": true,
+    "business_chars": 66278,
+    "risk_chars": 75288,
+    "error": null
+  },
+  {
+    "ticker": "KKR",
+    "company_name": "KKR & Co. Inc.",
+    "success": true,
+    "business_chars": 154116,
+    "risk_chars": 484309,
+    "error": null
+  },
+  {
+    "ticker": "KLAC",
+    "company_name": "KLA Corporation",
+    "success": true,
+    "business_chars": 50566,
+    "risk_chars": 126058,
+    "error": null
+  },
+  {
+    "ticker": "KHC",
+    "company_name": "The Kraft Heinz Company",
+    "success": true,
+    "business_chars": 29304,
+    "risk_chars": 86516,
+    "error": null
+  },
+  {
+    "ticker": "KR",
+    "company_name": "The Kroger Co.",
+    "success": true,
+    "business_chars": 28268,
+    "risk_chars": 39422,
+    "error": null
+  },
+  {
+    "ticker": "LHX",
+    "company_name": "L3Harris Technologies Inc.",
+    "success": true,
+    "business_chars": 24649,
+    "risk_chars": 59529,
+    "error": null
+  },
+  {
+    "ticker": "LH",
+    "company_name": "Labcorp Holdings Inc.",
+    "success": true,
+    "business_chars": 122553,
+    "risk_chars": 78276,
+    "error": null
+  },
+  {
+    "ticker": "LRCX",
+    "company_name": "Lam Research Corporation",
+    "success": true,
+    "business_chars": 51514,
+    "risk_chars": 82379,
+    "error": null
+  },
+  {
+    "ticker": "LW",
+    "company_name": "Lamb Weston Holdings Inc.",
+    "success": true,
+    "business_chars": 33769,
+    "risk_chars": 73807,
+    "error": null
+  },
+  {
+    "ticker": "LVS",
+    "company_name": "Las Vegas Sands Corp.",
+    "success": true,
+    "business_chars": 84277,
+    "risk_chars": 81441,
+    "error": null
+  },
+  {
+    "ticker": "LDOS",
+    "company_name": "Leidos Holdings Inc.",
+    "success": true,
+    "business_chars": 57648,
+    "risk_chars": 126469,
+    "error": null
+  },
+  {
+    "ticker": "LEN",
+    "company_name": "Lennar Corporation",
+    "success": true,
+    "business_chars": 57214,
+    "risk_chars": 63434,
+    "error": null
+  },
+  {
+    "ticker": "LII",
+    "company_name": "Lennox International Inc.",
+    "success": true,
+    "business_chars": 36832,
+    "risk_chars": 33480,
+    "error": null
+  },
+  {
+    "ticker": "LLY",
+    "company_name": "Eli Lilly and Company",
+    "success": true,
+    "business_chars": 80638,
+    "risk_chars": 69168,
+    "error": null
+  },
+  {
+    "ticker": "LIN",
+    "company_name": "Linde plc",
+    "success": true,
+    "business_chars": 22326,
+    "risk_chars": 26781,
+    "error": null
+  },
+  {
+    "ticker": "LYV",
+    "company_name": "Live Nation Entertainment Inc.",
+    "success": true,
+    "business_chars": 53219,
+    "risk_chars": 75435,
+    "error": null
+  },
+  {
+    "ticker": "LKQ",
+    "company_name": "LKQ CORP",
+    "success": true,
+    "business_chars": 41363,
+    "risk_chars": 78242,
+    "error": null
+  },
+  {
+    "ticker": "LMT",
+    "company_name": "Lockheed Martin Corporation",
+    "success": true,
+    "business_chars": 39304,
+    "risk_chars": 75994,
+    "error": null
+  },
+  {
+    "ticker": "L",
+    "company_name": "Loews Corporation",
+    "success": true,
+    "business_chars": 55763,
+    "risk_chars": 143041,
+    "error": null
+  },
+  {
+    "ticker": "LOW",
+    "company_name": "Lowe's Companies Inc.",
+    "success": true,
+    "business_chars": 35325,
+    "risk_chars": 54160,
+    "error": null
+  },
+  {
+    "ticker": "LULU",
+    "company_name": "Lululemon Athletica Inc.",
+    "success": true,
+    "business_chars": 26775,
+    "risk_chars": 69477,
+    "error": null
+  },
+  {
+    "ticker": "LYB",
+    "company_name": "LyondellBasell Industries N.V.",
+    "success": true,
+    "business_chars": 57958,
+    "risk_chars": 58048,
+    "error": null
+  },
+  {
+    "ticker": "MTB",
+    "company_name": "M&T Bank Corporation",
+    "success": true,
+    "business_chars": 85367,
+    "risk_chars": 92232,
+    "error": null
+  },
+  {
+    "ticker": "MPC",
+    "company_name": "Marathon Petroleum Corporation",
+    "success": true,
+    "business_chars": 74083,
+    "risk_chars": 81116,
+    "error": null
+  },
+  {
+    "ticker": "MKTX",
+    "company_name": "MarketAxess Holdings Inc.",
+    "success": true,
+    "business_chars": 89396,
+    "risk_chars": 101326,
+    "error": null
+  },
+  {
+    "ticker": "MAR",
+    "company_name": "Marriott International Inc.",
+    "success": true,
+    "business_chars": 28778,
+    "risk_chars": 53141,
+    "error": null
+  },
+  {
+    "ticker": "MMC",
+    "company_name": "Marsh & McLennan Companies Inc.",
+    "success": true,
+    "business_chars": 54915,
+    "risk_chars": 106687,
+    "error": null
+  },
+  {
+    "ticker": "MLM",
+    "company_name": "Martin Marietta Materials Inc.",
+    "success": true,
+    "business_chars": 64007,
+    "risk_chars": 63773,
+    "error": null
+  },
+  {
+    "ticker": "MAS",
+    "company_name": "Masco Corporation",
+    "success": true,
+    "business_chars": 18262,
+    "risk_chars": 33256,
+    "error": null
+  },
+  {
+    "ticker": "MA",
+    "company_name": "Mastercard Incorporated",
+    "success": true,
+    "business_chars": 82602,
+    "risk_chars": 82487,
+    "error": null
+  },
+  {
+    "ticker": "MTCH",
+    "company_name": "Match Group Inc.",
+    "success": true,
+    "business_chars": 41218,
+    "risk_chars": 71634,
+    "error": null
+  },
+  {
+    "ticker": "MKC",
+    "company_name": "McCormick & Company Incorporated",
+    "success": true,
+    "business_chars": 24228,
+    "risk_chars": 66812,
+    "error": null
+  },
+  {
+    "ticker": "MCD",
+    "company_name": "McDonald's Corporation",
+    "success": true,
+    "business_chars": 26,
+    "risk_chars": 32,
+    "error": null
+  },
+  {
+    "ticker": "MCK",
+    "company_name": "McKesson Corporation",
+    "success": true,
+    "business_chars": 49381,
+    "risk_chars": 60351,
+    "error": null
+  },
+  {
+    "ticker": "MDT",
+    "company_name": "Medtronic plc",
+    "success": true,
+    "business_chars": 51802,
+    "risk_chars": 73511,
+    "error": null
+  },
+  {
+    "ticker": "MRK",
+    "company_name": "Merck & Co. Inc.",
+    "success": true,
+    "business_chars": 122347,
+    "risk_chars": 76317,
+    "error": null
+  },
+  {
+    "ticker": "META",
+    "company_name": "Meta Platforms Inc.",
+    "success": true,
+    "business_chars": 40521,
+    "risk_chars": 190611,
+    "error": null
+  },
+  {
+    "ticker": "MET",
+    "company_name": "MetLife Inc.",
+    "success": true,
+    "business_chars": 100617,
+    "risk_chars": 73039,
+    "error": null
+  },
+  {
+    "ticker": "MTD",
+    "company_name": "Mettler-Toledo International Inc.",
+    "success": true,
+    "business_chars": 36127,
+    "risk_chars": 57273,
+    "error": null
+  },
+  {
+    "ticker": "MGM",
+    "company_name": "MGM Resorts International",
+    "success": true,
+    "business_chars": 60696,
+    "risk_chars": 99603,
+    "error": null
+  },
+  {
+    "ticker": "MCHP",
+    "company_name": "Microchip Technology Incorporated",
+    "success": true,
+    "business_chars": 37087,
+    "risk_chars": 149075,
+    "error": null
+  },
+  {
+    "ticker": "MU",
+    "company_name": "Micron Technology Inc.",
+    "success": true,
+    "business_chars": 60050,
+    "risk_chars": 103840,
+    "error": null
+  },
+  {
+    "ticker": "MSFT",
+    "company_name": "Microsoft Corporation",
+    "success": true,
+    "business_chars": 49686,
+    "risk_chars": 69661,
+    "error": null
+  },
+  {
+    "ticker": "MAA",
+    "company_name": "Mid-America Apartment Communities Inc.",
+    "success": true,
+    "business_chars": 33410,
+    "risk_chars": 79279,
+    "error": null
+  },
+  {
+    "ticker": "MRNA",
+    "company_name": "Moderna Inc.",
+    "success": true,
+    "business_chars": 190707,
+    "risk_chars": 188582,
+    "error": null
+  },
+  {
+    "ticker": "MHK",
+    "company_name": "MOHAWK INDUSTRIES INC",
+    "success": true,
+    "business_chars": 46501,
+    "risk_chars": 55814,
+    "error": null
+  },
+  {
+    "ticker": "MOH",
+    "company_name": "Molina Healthcare Inc.",
+    "success": true,
+    "business_chars": 73466,
+    "risk_chars": 80967,
+    "error": null
+  },
+  {
+    "ticker": "TAP",
+    "company_name": "Molson Coors Beverage Company",
+    "success": true,
+    "business_chars": 43364,
+    "risk_chars": 106624,
+    "error": null
+  },
+  {
+    "ticker": "MDLZ",
+    "company_name": "Mondelez International Inc.",
+    "success": true,
+    "business_chars": 38201,
+    "risk_chars": 85069,
+    "error": null
+  },
+  {
+    "ticker": "MPWR",
+    "company_name": "Monolithic Power Systems Inc.",
+    "success": true,
+    "business_chars": 30946,
+    "risk_chars": 114532,
+    "error": null
+  },
+  {
+    "ticker": "MNST",
+    "company_name": "Monster Beverage Corporation",
+    "success": true,
+    "business_chars": 73884,
+    "risk_chars": 92838,
+    "error": null
+  },
+  {
+    "ticker": "MCO",
+    "company_name": "Moody's Corporation",
+    "success": true,
+    "business_chars": 39084,
+    "risk_chars": 74591,
+    "error": null
+  },
+  {
+    "ticker": "MS",
+    "company_name": "Morgan Stanley",
+    "success": true,
+    "business_chars": 48165,
+    "risk_chars": 74706,
+    "error": null
+  },
+  {
+    "ticker": "MOS",
+    "company_name": "The Mosaic Company",
+    "success": true,
+    "business_chars": 74879,
+    "risk_chars": 64774,
+    "error": null
+  },
+  {
+    "ticker": "MSI",
+    "company_name": "Motorola Solutions, Inc.",
+    "success": true,
+    "business_chars": 43219,
+    "risk_chars": 80410,
+    "error": null
+  },
+  {
+    "ticker": "MSCI",
+    "company_name": "MSCI Inc.",
+    "success": true,
+    "business_chars": 55623,
+    "risk_chars": 94395,
+    "error": null
+  },
+  {
+    "ticker": "NDAQ",
+    "company_name": "Nasdaq Inc.",
+    "success": true,
+    "business_chars": 84315,
+    "risk_chars": 86447,
+    "error": null
+  },
+  {
+    "ticker": "NTAP",
+    "company_name": "NetApp Inc.",
+    "success": true,
+    "business_chars": 45138,
+    "risk_chars": 89071,
+    "error": null
+  },
+  {
+    "ticker": "NFLX",
+    "company_name": "Netflix Inc.",
+    "success": true,
+    "business_chars": 10742,
+    "risk_chars": 70771,
+    "error": null
+  },
+  {
+    "ticker": "NEM",
+    "company_name": "Newmont Corporation",
+    "success": true,
+    "business_chars": 55793,
+    "risk_chars": 218495,
+    "error": null
+  },
+  {
+    "ticker": "NWSA",
+    "company_name": "News Corporation",
+    "success": true,
+    "business_chars": 73455,
+    "risk_chars": 76506,
+    "error": null
+  },
+  {
+    "ticker": "NEE",
+    "company_name": "NextEra Energy Inc.",
+    "success": true,
+    "business_chars": 61896,
+    "risk_chars": 79646,
+    "error": null
+  },
+  {
+    "ticker": "NKE",
+    "company_name": "NIKE Inc.",
+    "success": true,
+    "business_chars": 38639,
+    "risk_chars": 97022,
+    "error": null
+  },
+  {
+    "ticker": "NI",
+    "company_name": "NiSource Inc.",
+    "success": true,
+    "business_chars": 44226,
+    "risk_chars": 80537,
+    "error": null
+  },
+  {
+    "ticker": "NDSN",
+    "company_name": "Nordson Corporation",
+    "success": true,
+    "business_chars": 31201,
+    "risk_chars": 47570,
+    "error": null
+  },
+  {
+    "ticker": "NSC",
+    "company_name": "Norfolk Southern Corporation",
+    "success": true,
+    "business_chars": 23878,
+    "risk_chars": 37800,
+    "error": null
+  },
+  {
+    "ticker": "NTRS",
+    "company_name": "Northern Trust Corporation",
+    "success": true,
+    "business_chars": 71686,
+    "risk_chars": 112191,
+    "error": null
+  },
+  {
+    "ticker": "NOC",
+    "company_name": "Northrop Grumman Corporation",
+    "success": true,
+    "business_chars": 33360,
+    "risk_chars": 71675,
+    "error": null
+  },
+  {
+    "ticker": "NCLH",
+    "company_name": "Norwegian Cruise Line Holdings Ltd.",
+    "success": true,
+    "business_chars": 99020,
+    "risk_chars": 73963,
+    "error": null
+  },
+  {
+    "ticker": "NRG",
+    "company_name": "NRG Energy Inc.",
+    "success": true,
+    "business_chars": 75242,
+    "risk_chars": 92169,
+    "error": null
+  },
+  {
+    "ticker": "NUE",
+    "company_name": "Nucor Corporation",
+    "success": true,
+    "business_chars": 72701,
+    "risk_chars": 24317,
+    "error": null
+  },
+  {
+    "ticker": "NVDA",
+    "company_name": "NVIDIA Corporation",
+    "success": true,
+    "business_chars": 55234,
+    "risk_chars": 111908,
+    "error": null
+  },
+  {
+    "ticker": "NVR",
+    "company_name": "NVR Inc.",
+    "success": true,
+    "business_chars": 19189,
+    "risk_chars": 27431,
+    "error": null
+  },
+  {
+    "ticker": "NXPI",
+    "company_name": "NXP Semiconductors N.V.",
+    "success": true,
+    "business_chars": 50610,
+    "risk_chars": 74569,
+    "error": null
+  },
+  {
+    "ticker": "ORLY",
+    "company_name": "O'Reilly Automotive Inc.",
+    "success": true,
+    "business_chars": 71199,
+    "risk_chars": 31791,
+    "error": null
+  },
+  {
+    "ticker": "OXY",
+    "company_name": "Occidental Petroleum Corporation",
+    "success": true,
+    "business_chars": 20223,
+    "risk_chars": 82800,
+    "error": null
+  },
+  {
+    "ticker": "ODFL",
+    "company_name": "Old Dominion Freight Line Inc.",
+    "success": true,
+    "business_chars": 25567,
+    "risk_chars": 60583,
+    "error": null
+  },
+  {
+    "ticker": "OMC",
+    "company_name": "Omnicom Group Inc.",
+    "success": true,
+    "business_chars": 17000,
+    "risk_chars": 43584,
+    "error": null
+  },
+  {
+    "ticker": "ON",
+    "company_name": "ON Semiconductor Corporation",
+    "success": true,
+    "business_chars": 45619,
+    "risk_chars": 84610,
+    "error": null
+  },
+  {
+    "ticker": "OKE",
+    "company_name": "ONEOK Inc.",
+    "success": true,
+    "business_chars": 94420,
+    "risk_chars": 79087,
+    "error": null
+  },
+  {
+    "ticker": "ORCL",
+    "company_name": "Oracle Corporation",
+    "success": true,
+    "business_chars": 59473,
+    "risk_chars": 79115,
+    "error": null
+  },
+  {
+    "ticker": "OTIS",
+    "company_name": "Otis Worldwide Corporation",
+    "success": true,
+    "business_chars": 40108,
+    "risk_chars": 64428,
+    "error": null
+  },
+  {
+    "ticker": "PCAR",
+    "company_name": "PACCAR Inc.",
+    "success": true,
+    "business_chars": 36176,
+    "risk_chars": 14861,
+    "error": null
+  },
+  {
+    "ticker": "PKG",
+    "company_name": "Packaging Corporation of America",
+    "success": true,
+    "business_chars": 29451,
+    "risk_chars": 26973,
+    "error": null
+  },
+  {
+    "ticker": "PLTR",
+    "company_name": "Palantir Technologies Inc.",
+    "success": true,
+    "business_chars": 34100,
+    "risk_chars": 299194,
+    "error": null
+  },
+  {
+    "ticker": "PANW",
+    "company_name": "Palo Alto Networks Inc.",
+    "success": true,
+    "business_chars": 55922,
+    "risk_chars": 133652,
+    "error": null
+  },
+  {
+    "ticker": "PH",
+    "company_name": "Parker-Hannifin Corporation",
+    "success": true,
+    "business_chars": 30169,
+    "risk_chars": 33094,
+    "error": null
+  },
+  {
+    "ticker": "PAYX",
+    "company_name": "Paychex Inc.",
+    "success": true,
+    "business_chars": 31608,
+    "risk_chars": 39203,
+    "error": null
+  },
+  {
+    "ticker": "PAYC",
+    "company_name": "Paycom Software Inc.",
+    "success": true,
+    "business_chars": 67777,
+    "risk_chars": 91305,
+    "error": null
+  },
+  {
+    "ticker": "PYPL",
+    "company_name": "PayPal Holdings Inc.",
+    "success": true,
+    "business_chars": 45131,
+    "risk_chars": 89045,
+    "error": null
+  },
+  {
+    "ticker": "PNR",
+    "company_name": "PENTAIR plc",
+    "success": true,
+    "business_chars": 22321,
+    "risk_chars": 73446,
+    "error": null
+  },
+  {
+    "ticker": "PEP",
+    "company_name": "PepsiCo Inc.",
+    "success": true,
+    "business_chars": 40327,
+    "risk_chars": 64314,
+    "error": null
+  },
+  {
+    "ticker": "PFE",
+    "company_name": "Pfizer Inc.",
+    "success": true,
+    "business_chars": 90171,
+    "risk_chars": 79903,
+    "error": null
+  },
+  {
+    "ticker": "PCG",
+    "company_name": "PG&E Corporation",
+    "success": true,
+    "business_chars": 113426,
+    "risk_chars": 83589,
+    "error": null
+  },
+  {
+    "ticker": "PM",
+    "company_name": "Philip Morris International Inc.",
+    "success": true,
+    "business_chars": 31419,
+    "risk_chars": 66283,
+    "error": null
+  },
+  {
+    "ticker": "PSX",
+    "company_name": "Phillips 66",
+    "success": true,
+    "business_chars": 51525,
+    "risk_chars": 78926,
+    "error": null
+  },
+  {
+    "ticker": "PNW",
+    "company_name": "Pinnacle West Capital Corporation",
+    "success": true,
+    "business_chars": 100676,
+    "risk_chars": 62274,
+    "error": null
+  },
+  {
+    "ticker": "PNC",
+    "company_name": "PNC Financial Services Group Inc.",
+    "success": true,
+    "business_chars": 86360,
+    "risk_chars": 101595,
+    "error": null
+  },
+  {
+    "ticker": "POOL",
+    "company_name": "Pool Corporation",
+    "success": true,
+    "business_chars": 48983,
+    "risk_chars": 41294,
+    "error": null
+  },
+  {
+    "ticker": "PPG",
+    "company_name": "PPG Industries Inc.",
+    "success": true,
+    "business_chars": 28318,
+    "risk_chars": 24922,
+    "error": null
+  },
+  {
+    "ticker": "PPL",
+    "company_name": "PPL Corporation",
+    "success": true,
+    "business_chars": 60239,
+    "risk_chars": 40420,
+    "error": null
+  },
+  {
+    "ticker": "PFG",
+    "company_name": "Principal Financial Group Inc.",
+    "success": true,
+    "business_chars": 69333,
+    "risk_chars": 92319,
+    "error": null
+  },
+  {
+    "ticker": "PG",
+    "company_name": "Procter & Gamble Company",
+    "success": true,
+    "business_chars": 14352,
+    "risk_chars": 38352,
+    "error": null
+  },
+  {
+    "ticker": "PGR",
+    "company_name": "The Progressive Corporation",
+    "success": true,
+    "business_chars": 63097,
+    "risk_chars": 72993,
+    "error": null
+  },
+  {
+    "ticker": "PLD",
+    "company_name": "Prologis Inc.",
+    "success": true,
+    "business_chars": 42099,
+    "risk_chars": 53751,
+    "error": null
+  },
+  {
+    "ticker": "PRU",
+    "company_name": "Prudential Financial Inc.",
+    "success": true,
+    "business_chars": 141001,
+    "risk_chars": 72652,
+    "error": null
+  },
+  {
+    "ticker": "PEG",
+    "company_name": "Public Service Enterprise Group Incorporated",
+    "success": true,
+    "business_chars": 76256,
+    "risk_chars": 72851,
+    "error": null
+  },
+  {
+    "ticker": "PTC",
+    "company_name": "PTC INC.",
+    "success": true,
+    "business_chars": 13435,
+    "risk_chars": 39940,
+    "error": null
+  },
+  {
+    "ticker": "PSA",
+    "company_name": "Public Storage",
+    "success": true,
+    "business_chars": 32352,
+    "risk_chars": 52815,
+    "error": null
+  },
+  {
+    "ticker": "PHM",
+    "company_name": "PulteGroup Inc.",
+    "success": true,
+    "business_chars": 31272,
+    "risk_chars": 45878,
+    "error": null
+  },
+  {
+    "ticker": "PWR",
+    "company_name": "Quanta Services Inc.",
+    "success": true,
+    "business_chars": 64834,
+    "risk_chars": 134463,
+    "error": null
+  },
+  {
+    "ticker": "QCOM",
+    "company_name": "Qualcomm Incorporated",
+    "success": true,
+    "business_chars": 63764,
+    "risk_chars": 133993,
+    "error": null
+  },
+  {
+    "ticker": "DGX",
+    "company_name": "Quest Diagnostics Incorporated",
+    "success": true,
+    "business_chars": 127275,
+    "risk_chars": 62841,
+    "error": null
+  },
+  {
+    "ticker": "RL",
+    "company_name": "Ralph Lauren Corporation",
+    "success": true,
+    "business_chars": 86738,
+    "risk_chars": 93794,
+    "error": null
+  },
+  {
+    "ticker": "RJF",
+    "company_name": "Raymond James Financial Inc.",
+    "success": true,
+    "business_chars": 69971,
+    "risk_chars": 86299,
+    "error": null
+  },
+  {
+    "ticker": "RTX",
+    "company_name": "RTX Corporation",
+    "success": true,
+    "business_chars": 54204,
+    "risk_chars": 109729,
+    "error": null
+  },
+  {
+    "ticker": "O",
+    "company_name": "Realty Income Corporation",
+    "success": true,
+    "business_chars": 35965,
+    "risk_chars": 82040,
+    "error": null
+  },
+  {
+    "ticker": "REG",
+    "company_name": "Regency Centers Corporation",
+    "success": true,
+    "business_chars": 34411,
+    "risk_chars": 78571,
+    "error": null
+  },
+  {
+    "ticker": "REGN",
+    "company_name": "Regeneron Pharmaceuticals Inc.",
+    "success": true,
+    "business_chars": 137728,
+    "risk_chars": 198863,
+    "error": null
+  },
+  {
+    "ticker": "RF",
+    "company_name": "Regions Financial Corporation",
+    "success": true,
+    "business_chars": 77659,
+    "risk_chars": 124848,
+    "error": null
+  },
+  {
+    "ticker": "RSG",
+    "company_name": "REPUBLIC SERVICES, INC.",
+    "success": true,
+    "business_chars": 101529,
+    "risk_chars": 60448,
+    "error": null
+  },
+  {
+    "ticker": "RMD",
+    "company_name": "ResMed Inc.",
+    "success": true,
+    "business_chars": 116437,
+    "risk_chars": 130835,
+    "error": null
+  },
+  {
+    "ticker": "RVTY",
+    "company_name": "Revvity Inc.",
+    "success": true,
+    "business_chars": 52917,
+    "risk_chars": 38381,
+    "error": null
+  },
+  {
+    "ticker": "ROK",
+    "company_name": "Rockwell Automation Inc.",
+    "success": true,
+    "business_chars": 8649,
+    "risk_chars": 35126,
+    "error": null
+  },
+  {
+    "ticker": "ROL",
+    "company_name": "Rollins Inc.",
+    "success": true,
+    "business_chars": 33606,
+    "risk_chars": 33477,
+    "error": null
+  },
+  {
+    "ticker": "ROP",
+    "company_name": "Roper Technologies Inc.",
+    "success": true,
+    "business_chars": 22338,
+    "risk_chars": 35256,
+    "error": null
+  },
+  {
+    "ticker": "ROST",
+    "company_name": "Ross Stores Inc.",
+    "success": true,
+    "business_chars": 27825,
+    "risk_chars": 36495,
+    "error": null
+  },
+  {
+    "ticker": "RCL",
+    "company_name": "Royal Caribbean Cruises Ltd.",
+    "success": true,
+    "business_chars": 87248,
+    "risk_chars": 59215,
+    "error": null
+  },
+  {
+    "ticker": "SPGI",
+    "company_name": "S&P Global Inc.",
+    "success": true,
+    "business_chars": 17250,
+    "risk_chars": 88501,
+    "error": null
+  },
+  {
+    "ticker": "CRM",
+    "company_name": "Salesforce Inc.",
+    "success": true,
+    "business_chars": 40663,
+    "risk_chars": 120758,
+    "error": null
+  },
+  {
+    "ticker": "SBAC",
+    "company_name": "SBA Communications Corporation",
+    "success": true,
+    "business_chars": 38629,
+    "risk_chars": 76174,
+    "error": null
+  },
+  {
+    "ticker": "SLB",
+    "company_name": "Schlumberger Limited",
+    "success": true,
+    "business_chars": 30143,
+    "risk_chars": 30699,
+    "error": null
+  },
+  {
+    "ticker": "STX",
+    "company_name": "Seagate Technology Holdings plc",
+    "success": true,
+    "business_chars": 56790,
+    "risk_chars": 107222,
+    "error": null
+  },
+  {
+    "ticker": "SRE",
+    "company_name": "Sempra",
+    "success": true,
+    "business_chars": 239313,
+    "risk_chars": 4367,
+    "error": null
+  },
+  {
+    "ticker": "NOW",
+    "company_name": "ServiceNow Inc.",
+    "success": true,
+    "business_chars": 48226,
+    "risk_chars": 79914,
+    "error": null
+  },
+  {
+    "ticker": "SHW",
+    "company_name": "The Sherwin-Williams Company",
+    "success": true,
+    "business_chars": 26158,
+    "risk_chars": 64198,
+    "error": null
+  },
+  {
+    "ticker": "SPG",
+    "company_name": "Simon Property Group Inc.",
+    "success": true,
+    "business_chars": 31321,
+    "risk_chars": 86023,
+    "error": null
+  },
+  {
+    "ticker": "SWKS",
+    "company_name": "Skyworks Solutions Inc.",
+    "success": true,
+    "business_chars": 29112,
+    "risk_chars": 121104,
+    "error": null
+  },
+  {
+    "ticker": "SJM",
+    "company_name": "The J.M. Smucker Company",
+    "success": true,
+    "business_chars": 39736,
+    "risk_chars": 80210,
+    "error": null
+  },
+  {
+    "ticker": "SW",
+    "company_name": "Smurfit Westrock plc",
+    "success": true,
+    "business_chars": 68034,
+    "risk_chars": 109431,
+    "error": null
+  },
+  {
+    "ticker": "SNA",
+    "company_name": "Snap-on Incorporated",
+    "success": true,
+    "business_chars": 43134,
+    "risk_chars": 43648,
+    "error": null
+  },
+  {
+    "ticker": "SOLV",
+    "company_name": "Solventum Corporation",
+    "success": true,
+    "business_chars": 68283,
+    "risk_chars": 125859,
+    "error": null
+  },
+  {
+    "ticker": "SO",
+    "company_name": "The Southern Company",
+    "success": true,
+    "business_chars": 72577,
+    "risk_chars": 76907,
+    "error": null
+  },
+  {
+    "ticker": "LUV",
+    "company_name": "Southwest Airlines Co.",
+    "success": true,
+    "business_chars": 133151,
+    "risk_chars": 99909,
+    "error": null
+  },
+  {
+    "ticker": "SWK",
+    "company_name": "Stanley Black & Decker Inc.",
+    "success": true,
+    "business_chars": 34472,
+    "risk_chars": 74550,
+    "error": null
+  },
+  {
+    "ticker": "SBUX",
+    "company_name": "Starbucks Corporation",
+    "success": true,
+    "business_chars": 38935,
+    "risk_chars": 58974,
+    "error": null
+  },
+  {
+    "ticker": "STT",
+    "company_name": "State Street Corporation",
+    "success": true,
+    "business_chars": 80030,
+    "risk_chars": 163906,
+    "error": null
+  },
+  {
+    "ticker": "STLD",
+    "company_name": "Steel Dynamics Inc.",
+    "success": true,
+    "business_chars": 65348,
+    "risk_chars": 40483,
+    "error": null
+  },
+  {
+    "ticker": "STE",
+    "company_name": "STERIS plc",
+    "success": true,
+    "business_chars": 52413,
+    "risk_chars": 68737,
+    "error": null
+  },
+  {
+    "ticker": "SYK",
+    "company_name": "Stryker Corporation",
+    "success": true,
+    "business_chars": 23505,
+    "risk_chars": 58626,
+    "error": null
+  },
+  {
+    "ticker": "SMCI",
+    "company_name": "Super Micro Computer Inc.",
+    "success": true,
+    "business_chars": 44177,
+    "risk_chars": 122018,
+    "error": null
+  },
+  {
+    "ticker": "SYF",
+    "company_name": "Synchrony Financial",
+    "success": true,
+    "business_chars": 52,
+    "risk_chars": 49,
+    "error": null
+  },
+  {
+    "ticker": "SNPS",
+    "company_name": "Synopsys Inc.",
+    "success": true,
+    "business_chars": 51180,
+    "risk_chars": 69102,
+    "error": null
+  },
+  {
+    "ticker": "SYY",
+    "company_name": "Sysco Corporation",
+    "success": true,
+    "business_chars": 37531,
+    "risk_chars": 69755,
+    "error": null
+  },
+  {
+    "ticker": "TMUS",
+    "company_name": "T-Mobile US Inc.",
+    "success": true,
+    "business_chars": 30463,
+    "risk_chars": 65641,
+    "error": null
+  },
+  {
+    "ticker": "TROW",
+    "company_name": "T. Rowe Price Group Inc.",
+    "success": true,
+    "business_chars": 34196,
+    "risk_chars": 70775,
+    "error": null
+  },
+  {
+    "ticker": "TTWO",
+    "company_name": "Take-Two Interactive Software Inc.",
+    "success": true,
+    "business_chars": 34096,
+    "risk_chars": 162800,
+    "error": null
+  },
+  {
+    "ticker": "TPR",
+    "company_name": "Tapestry Inc.",
+    "success": true,
+    "business_chars": 40983,
+    "risk_chars": 77804,
+    "error": null
+  },
+  {
+    "ticker": "TRGP",
+    "company_name": "Targa Resources Corp.",
+    "success": true,
+    "business_chars": 113956,
+    "risk_chars": 134832,
+    "error": null
+  },
+  {
+    "ticker": "TGT",
+    "company_name": "Target Corporation",
+    "success": true,
+    "business_chars": 20347,
+    "risk_chars": 49108,
+    "error": null
+  },
+  {
+    "ticker": "TEL",
+    "company_name": "TE Connectivity Ltd.",
+    "success": true,
+    "business_chars": 30767,
+    "risk_chars": 66870,
+    "error": null
+  },
+  {
+    "ticker": "TDY",
+    "company_name": "Teledyne Technologies Incorporated",
+    "success": true,
+    "business_chars": 28128,
+    "risk_chars": 74451,
+    "error": null
+  },
+  {
+    "ticker": "TFX",
+    "company_name": "Teleflex Incorporated",
+    "success": true,
+    "business_chars": 49709,
+    "risk_chars": 81113,
+    "error": null
+  },
+  {
+    "ticker": "TER",
+    "company_name": "Teradyne Inc.",
+    "success": true,
+    "business_chars": 35510,
+    "risk_chars": 58364,
+    "error": null
+  },
+  {
+    "ticker": "TSLA",
+    "company_name": "Tesla Inc.",
+    "success": true,
+    "business_chars": 50198,
+    "risk_chars": 79928,
+    "error": null
+  },
+  {
+    "ticker": "TXN",
+    "company_name": "Texas Instruments Incorporated",
+    "success": true,
+    "business_chars": 22752,
+    "risk_chars": 26912,
+    "error": null
+  },
+  {
+    "ticker": "TPL",
+    "company_name": "Texas Pacific Land Corporation",
+    "success": true,
+    "business_chars": 28238,
+    "risk_chars": 30667,
+    "error": null
+  },
+  {
+    "ticker": "TXT",
+    "company_name": "Textron Inc.",
+    "success": true,
+    "business_chars": 33221,
+    "risk_chars": 47586,
+    "error": null
+  },
+  {
+    "ticker": "TMO",
+    "company_name": "Thermo Fisher Scientific Inc.",
+    "success": true,
+    "business_chars": 29462,
+    "risk_chars": 49676,
+    "error": null
+  },
+  {
+    "ticker": "TJX",
+    "company_name": "The TJX Companies Inc.",
+    "success": true,
+    "business_chars": 25675,
+    "risk_chars": 69242,
+    "error": null
+  },
+  {
+    "ticker": "TSCO",
+    "company_name": "Tractor Supply Company",
+    "success": true,
+    "business_chars": 49601,
+    "risk_chars": 67002,
+    "error": null
+  },
+  {
+    "ticker": "TT",
+    "company_name": "Trane Technologies plc",
+    "success": true,
+    "business_chars": 32590,
+    "risk_chars": 67475,
+    "error": null
+  },
+  {
+    "ticker": "TDG",
+    "company_name": "TransDigm Group Incorporated",
+    "success": true,
+    "business_chars": 21845,
+    "risk_chars": 50169,
+    "error": null
+  },
+  {
+    "ticker": "TRV",
+    "company_name": "The Travelers Companies Inc.",
+    "success": true,
+    "business_chars": 180994,
+    "risk_chars": 82318,
+    "error": null
+  },
+  {
+    "ticker": "TRMB",
+    "company_name": "TRIMBLE INC.",
+    "success": true,
+    "business_chars": 55355,
+    "risk_chars": 78634,
+    "error": null
+  },
+  {
+    "ticker": "TFC",
+    "company_name": "Truist Financial Corporation",
+    "success": true,
+    "business_chars": 78874,
+    "risk_chars": 116419,
+    "error": null
+  },
+  {
+    "ticker": "TYL",
+    "company_name": "Tyler Technologies Inc.",
+    "success": true,
+    "business_chars": 36314,
+    "risk_chars": 56072,
+    "error": null
+  },
+  {
+    "ticker": "TSN",
+    "company_name": "Tyson Foods Inc.",
+    "success": true,
+    "business_chars": 33895,
+    "risk_chars": 50399,
+    "error": null
+  },
+  {
+    "ticker": "USB",
+    "company_name": "U.S. Bancorp",
+    "success": true,
+    "business_chars": 84637,
+    "risk_chars": 237,
+    "error": null
+  },
+  {
+    "ticker": "UBER",
+    "company_name": "Uber Technologies Inc.",
+    "success": true,
+    "business_chars": 30908,
+    "risk_chars": 231784,
+    "error": null
+  },
+  {
+    "ticker": "UDR",
+    "company_name": "UDR Inc.",
+    "success": true,
+    "business_chars": 44617,
+    "risk_chars": 98045,
+    "error": null
+  },
+  {
+    "ticker": "ULTA",
+    "company_name": "Ulta Beauty Inc.",
+    "success": true,
+    "business_chars": 48867,
+    "risk_chars": 51876,
+    "error": null
+  },
+  {
+    "ticker": "UNP",
+    "company_name": "Union Pacific Corporation",
+    "success": true,
+    "business_chars": 28036,
+    "risk_chars": 33065,
+    "error": null
+  },
+  {
+    "ticker": "UAL",
+    "company_name": "United Airlines Holdings Inc.",
+    "success": true,
+    "business_chars": 68350,
+    "risk_chars": 91851,
+    "error": null
+  },
+  {
+    "ticker": "UPS",
+    "company_name": "United Parcel Service Inc.",
+    "success": true,
+    "business_chars": 31467,
+    "risk_chars": 42099,
+    "error": null
+  },
+  {
+    "ticker": "URI",
+    "company_name": "United Rentals Inc.",
+    "success": true,
+    "business_chars": 36102,
+    "risk_chars": 72109,
+    "error": null
+  },
+  {
+    "ticker": "UNH",
+    "company_name": "UnitedHealth Group Incorporated",
+    "success": true,
+    "business_chars": 47624,
+    "risk_chars": 65872,
+    "error": null
+  },
+  {
+    "ticker": "UHS",
+    "company_name": "Universal Health Services Inc.",
+    "success": true,
+    "business_chars": 77305,
+    "risk_chars": 79304,
+    "error": null
+  },
+  {
+    "ticker": "VLO",
+    "company_name": "Valero Energy Corporation",
+    "success": true,
+    "business_chars": 2729,
+    "risk_chars": 67986,
+    "error": null
+  },
+  {
+    "ticker": "VTR",
+    "company_name": "Ventas Inc.",
+    "success": true,
+    "business_chars": 65847,
+    "risk_chars": 120267,
+    "error": null
+  },
+  {
+    "ticker": "VLTO",
+    "company_name": "Veralto Corporation",
+    "success": true,
+    "business_chars": 36073,
+    "risk_chars": 81437,
+    "error": null
+  },
+  {
+    "ticker": "VRSN",
+    "company_name": "VERISIGN INC/CA",
+    "success": true,
+    "business_chars": 34849,
+    "risk_chars": 57406,
+    "error": null
+  },
+  {
+    "ticker": "VRSK",
+    "company_name": "Verisk Analytics Inc.",
+    "success": true,
+    "business_chars": 68696,
+    "risk_chars": 51942,
+    "error": null
+  },
+  {
+    "ticker": "VZ",
+    "company_name": "Verizon Communications Inc.",
+    "success": true,
+    "business_chars": 49323,
+    "risk_chars": 35926,
+    "error": null
+  },
+  {
+    "ticker": "VRTX",
+    "company_name": "Vertex Pharmaceuticals Incorporated",
+    "success": true,
+    "business_chars": 152925,
+    "risk_chars": 163055,
+    "error": null
+  },
+  {
+    "ticker": "VTRS",
+    "company_name": "Viatris Inc.",
+    "success": true,
+    "business_chars": 68467,
+    "risk_chars": 170228,
+    "error": null
+  },
+  {
+    "ticker": "VICI",
+    "company_name": "VICI Properties Inc.",
+    "success": true,
+    "business_chars": 69773,
+    "risk_chars": 101291,
+    "error": null
+  },
+  {
+    "ticker": "V",
+    "company_name": "Visa Inc.",
+    "success": true,
+    "business_chars": 74394,
+    "risk_chars": 82957,
+    "error": null
+  },
+  {
+    "ticker": "VST",
+    "company_name": "Vistra Corp.",
+    "success": true,
+    "business_chars": 83678,
+    "risk_chars": 140799,
+    "error": null
+  },
+  {
+    "ticker": "VMC",
+    "company_name": "Vulcan Materials Company",
+    "success": true,
+    "business_chars": 58810,
+    "risk_chars": 20455,
+    "error": null
+  },
+  {
+    "ticker": "WRB",
+    "company_name": "W. R. Berkley Corporation",
+    "success": true,
+    "business_chars": 96339,
+    "risk_chars": 58902,
+    "error": null
+  },
+  {
+    "ticker": "GWW",
+    "company_name": "W.W. Grainger Inc.",
+    "success": true,
+    "business_chars": 23603,
+    "risk_chars": 55669,
+    "error": null
+  },
+  {
+    "ticker": "WAB",
+    "company_name": "Westinghouse Air Brake Technologies Corporation",
+    "success": true,
+    "business_chars": 52688,
+    "risk_chars": 47812,
+    "error": null
+  },
+  {
+    "ticker": "WMT",
+    "company_name": "Walmart Inc.",
+    "success": true,
+    "business_chars": 40547,
+    "risk_chars": 97775,
+    "error": null
+  },
+  {
+    "ticker": "DIS",
+    "company_name": "The Walt Disney Company",
+    "success": true,
+    "business_chars": 68658,
+    "risk_chars": 63112,
+    "error": null
+  },
+  {
+    "ticker": "WBD",
+    "company_name": "Warner Bros. Discovery Inc.",
+    "success": true,
+    "business_chars": 40696,
+    "risk_chars": 82671,
+    "error": null
+  },
+  {
+    "ticker": "WM",
+    "company_name": "WASTE MANAGEMENT INC",
+    "success": true,
+    "business_chars": 96871,
+    "risk_chars": 96492,
+    "error": null
+  },
+  {
+    "ticker": "WAT",
+    "company_name": "Waters Corporation",
+    "success": true,
+    "business_chars": 59018,
+    "risk_chars": 63661,
+    "error": null
+  },
+  {
+    "ticker": "WEC",
+    "company_name": "WEC Energy Group Inc.",
+    "success": true,
+    "business_chars": 83488,
+    "risk_chars": 87396,
+    "error": null
+  },
+  {
+    "ticker": "WFC",
+    "company_name": "Wells Fargo & Company",
+    "success": true,
+    "business_chars": 47482,
+    "risk_chars": 300,
+    "error": null
+  },
+  {
+    "ticker": "WELL",
+    "company_name": "Welltower Inc.",
+    "success": true,
+    "business_chars": 165153,
+    "risk_chars": 106481,
+    "error": null
+  },
+  {
+    "ticker": "WST",
+    "company_name": "West Pharmaceutical Services Inc.",
+    "success": true,
+    "business_chars": 24726,
+    "risk_chars": 50387,
+    "error": null
+  },
+  {
+    "ticker": "WDC",
+    "company_name": "Western Digital Corporation",
+    "success": true,
+    "business_chars": 27125,
+    "risk_chars": 82098,
+    "error": null
+  },
+  {
+    "ticker": "WY",
+    "company_name": "Weyerhaeuser Company",
+    "success": true,
+    "business_chars": 127862,
+    "risk_chars": 66111,
+    "error": null
+  },
+  {
+    "ticker": "WMB",
+    "company_name": "The Williams Companies Inc.",
+    "success": true,
+    "business_chars": 83944,
+    "risk_chars": 97302,
+    "error": null
+  },
+  {
+    "ticker": "WTW",
+    "company_name": "Willis Towers Watson Public Limited Company",
+    "success": true,
+    "business_chars": 62625,
+    "risk_chars": 150557,
+    "error": null
+  },
+  {
+    "ticker": "WDAY",
+    "company_name": "Workday Inc.",
+    "success": true,
+    "business_chars": 32630,
+    "risk_chars": 117512,
+    "error": null
+  },
+  {
+    "ticker": "WYNN",
+    "company_name": "Wynn Resorts Limited",
+    "success": true,
+    "business_chars": 67427,
+    "risk_chars": 74315,
+    "error": null
+  },
+  {
+    "ticker": "XEL",
+    "company_name": "Xcel Energy Inc.",
+    "success": true,
+    "business_chars": 54181,
+    "risk_chars": 48881,
+    "error": null
+  },
+  {
+    "ticker": "XYL",
+    "company_name": "Xylem Inc.",
+    "success": true,
+    "business_chars": 50569,
+    "risk_chars": 75722,
+    "error": null
+  },
+  {
+    "ticker": "YUM",
+    "company_name": "Yum! Brands Inc.",
+    "success": true,
+    "business_chars": 26064,
+    "risk_chars": 89027,
+    "error": null
+  },
+  {
+    "ticker": "ZBRA",
+    "company_name": "Zebra Technologies Corporation",
+    "success": true,
+    "business_chars": 39096,
+    "risk_chars": 70370,
+    "error": null
+  },
+  {
+    "ticker": "ZBH",
+    "company_name": "Zimmer Biomet Holdings Inc.",
+    "success": true,
+    "business_chars": 45251,
+    "risk_chars": 63749,
+    "error": null
+  },
+  {
+    "ticker": "ZTS",
+    "company_name": "Zoetis Inc.",
+    "success": true,
+    "business_chars": 82060,
+    "risk_chars": 84497,
+    "error": null
+  }
+]
